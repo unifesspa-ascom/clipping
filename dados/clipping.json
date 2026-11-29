@@ -1,5 +1,87 @@
 [
  {
+  "data": "2026-11-29",
+  "veiculo": "scholar.google.fr",
+  "titulo": "‪Francisco Ribeiro da Costa‬ - ‪Google Scholar‬",
+  "link": "https://scholar.google.fr/citations?user=D6wPRnEAAAAJ&hl=ja",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Professor de Geologia, Universidade Federal do Sul e Sudeste do Pará - ‪‪引用: 1000 件‬‬ - ‪Geologia Estrutural‬ - ‪Sensoriamento Remoto‬ ...",
+  "dominio": "scholar.google.fr",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 4
+ },
+ {
+  "data": "2026-11-28",
+  "veiculo": "somos.ufmg.br",
+  "titulo": "LETRAS - Somos UFMG",
+  "link": "https://somos.ufmg.br/programa-pos-graduacao/205242-letras",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ – CAMPUS SÃO FÉLIX DO XINGU. UNIVERSIDADE ESTADUAL DO PIAUÍ – CAMPUS PARNAÍBA. INSTITUTO FEDERAL DE ...",
+  "dominio": "somos.ufmg.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 2
+ },
+ {
+  "data": "2026-11-28",
+  "veiculo": "notadecorte.ia.br",
+  "titulo": "Nota de corte da UNIFESSPA no SISU 2026: cursos da saúde",
+  "link": "https://notadecorte.ia.br/nota-de-corte/unifesspa",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "As ofertas ficam em Marabá, Xinguara, com 20 vagas abertas na ampla concorrência. Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) teve 2 ...",
+  "dominio": "notadecorte.ia.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 20,
+  "data_feed": "2026-11-29"
+ },
+ {
+  "data": "2026-11-28",
+  "veiculo": "notadecorte.ia.br",
+  "titulo": "Nota de corte Medicina Veterinária UNIFESSPA | SISU 2026",
+  "link": "https://notadecorte.ia.br/nota-de-corte/medicina-veterinaria/unifesspa",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Na Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA), o corte em ampla concorrência para medicina veterinária no SISU 2026 foi 692,9 pontos.",
+  "dominio": "notadecorte.ia.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 25,
+  "data_feed": "2026-11-29"
+ },
+ {
+  "data": "2026-11-28",
+  "veiculo": "canaadoscarajas.pa.gov.br",
+  "titulo": "IV Seminário da Educação Infantil promove troca de experiências e reflexão sobre o ...",
+  "link": "https://www.canaadoscarajas.pa.gov.br/novo/iv-seminario-da-educacao-infantil-promove-troca-de-experiencias-e-reflexao-sobre-o-protagonismo-das-criancas-em-canaa/",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Foto: Diego Barbosa. O secretário municipal de Educação, Leonardo Cruz, destacou que o ...",
+  "dominio": "canaadoscarajas.pa.gov.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 2
+ },
+ {
   "data": "2026-11-27",
   "veiculo": "zecanews.com.br",
   "titulo": "Marabá recebe o 16º Referendo Microfone Braille com programação voltada à inclusão e ...",
@@ -128,6 +210,23 @@
   ],
   "verificada": true,
   "mencoes": 4
+ },
+ {
+  "data": "2026-11-27",
+  "veiculo": "farmaciafarmanato.com",
+  "titulo": "Controle da venda de antibióticos avançou, mas uso inadequado ainda desafia o Brasil",
+  "link": "https://farmaciafarmanato.com/controle-da-venda-de-antibioticos-avancou-mas-uso-inadequado-ainda-desafia-o-brasil",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Os autores analisaram estudos publicados entre 2010 e 2025 e dados de sistemas oficiais ...",
+  "dominio": "farmaciafarmanato.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 2,
+  "data_feed": "2026-11-28"
  },
  {
   "data": "2026-11-27",
@@ -916,7 +1015,8 @@
   "resumo": "Mais Diário do Pará no seu Google! Um clique para dar preferência às notícias do Pará Adicionar Mais Diário do Pará no seu Google! Um clique para dar preferência às notícias do Pará Adicionar Dia de Sorte hoje: resultado do concurso 1354 e...",
   "dominio": "diariodopara.com.br",
   "fontes": [
-   "Diário do Pará"
+   "Diário do Pará",
+   "Google"
   ],
   "verificada": true,
   "mencoes": 0,
@@ -2475,7 +2575,8 @@
   "resumo": "Mais Diário do Pará no seu Google! Um clique para dar preferência às notícias do Pará Adicionar Mais Diário do Pará no seu Google! Um clique para dar preferência às notícias do Pará Adicionar Mega-Sena acumula e prêmio salta para R$ 65...",
   "dominio": "diariodopara.com.br",
   "fontes": [
-   "Diário do Pará"
+   "Diário do Pará",
+   "Google"
   ],
   "verificada": true,
   "mencoes": 0,
@@ -2625,6 +2726,25 @@
   "mencoes": 0,
   "descartada": true,
   "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-11-22",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Colégio suspende aulas após morte de professora em acidente de trânsito em Marabá",
+  "link": "https://carajasemfoco.com.br/noticia/10554/colegio-suspende-aulas-apos-morte-de-professora-em-acidente-de-transito-em-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco"
+  ],
+  "verificada": true,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
  },
  {
   "data": "2026-11-21",
@@ -7451,6 +7571,23 @@
   ],
   "verificada": true,
   "mencoes": 4
+ },
+ {
+  "data": "2026-10-28",
+  "veiculo": "periodicos.ufpel.edu.br",
+  "titulo": "Literatura sem-lugar nos anos finais | Revista Linguagem & Ensino",
+  "link": "https://periodicos.ufpel.edu.br/index.php/rle/article/view/30466",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Abilio Pacheco de Souza Universidade Federal do Sul e Sudeste do Pará · Márcio Araújo de Melo Universidade Federal do Norte do Tocantins.",
+  "dominio": "periodicos.ufpel.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 3,
+  "data_feed": "2026-11-28"
  },
  {
   "data": "2026-10-28",

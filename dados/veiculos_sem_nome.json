@@ -93,6 +93,22 @@
   "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
  },
  {
+  "dominio": "notadecorte.ia.br",
+  "materias": 2,
+  "nomes": [
+   "notadecorte.ia.br"
+  ],
+  "exemplo": "Nota de corte da UNIFESSPA no SISU 2026: cursos da saúde"
+ },
+ {
+  "dominio": "canaadoscarajas.pa.gov.br",
+  "materias": 2,
+  "nomes": [
+   "canaadoscarajas.pa.gov.br"
+  ],
+  "exemplo": "IV Seminário da Educação Infantil promove troca de experiências e reflexão sobre"
+ },
+ {
   "dominio": "news.folhadoprogresso.com.br",
   "materias": 2,
   "nomes": [
@@ -246,6 +262,22 @@
   "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
  },
  {
+  "dominio": "scholar.google.fr",
+  "materias": 1,
+  "nomes": [
+   "scholar.google.fr"
+  ],
+  "exemplo": "‪Francisco Ribeiro da Costa‬ - ‪Google Scholar‬"
+ },
+ {
+  "dominio": "somos.ufmg.br",
+  "materias": 1,
+  "nomes": [
+   "somos.ufmg.br"
+  ],
+  "exemplo": "LETRAS - Somos UFMG"
+ },
+ {
   "dominio": "zecanews.com.br",
   "materias": 1,
   "nomes": [
@@ -276,6 +308,14 @@
    "mapacultural.pa.gov.br"
   ],
   "exemplo": "WORKSHOP de Literatura de Cordel - Mapa cultural do Pará"
+ },
+ {
+  "dominio": "farmaciafarmanato.com",
+  "materias": 1,
+  "nomes": [
+   "farmaciafarmanato.com"
+  ],
+  "exemplo": "Controle da venda de antibióticos avançou, mas uso inadequado ainda desafia o Br"
  },
  {
   "dominio": "site.cff.org.br",
@@ -774,20 +814,20 @@
   "exemplo": "Unifesspa promove conferência sobre linguagem e educação em Canaã - Jornal In Fo"
  },
  {
-  "dominio": "canaadoscarajas.pa.gov.br",
-  "materias": 1,
-  "nomes": [
-   "canaadoscarajas.pa.gov.br"
-  ],
-  "exemplo": "Unifesspa vai realizar conferência sobre linguagem, interculturalidade e decolon"
- },
- {
   "dominio": "portalgildabonfim.com.br",
   "materias": 1,
   "nomes": [
    "portalgildabonfim.com.br"
   ],
   "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+ },
+ {
+  "dominio": "periodicos.ufpel.edu.br",
+  "materias": 1,
+  "nomes": [
+   "periodicos.ufpel.edu.br"
+  ],
+  "exemplo": "Literatura sem-lugar nos anos finais | Revista Linguagem & Ensino"
  },
  {
   "dominio": "periodicorease.pro.br",

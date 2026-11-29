@@ -1,13 +1,13 @@
 {
- "quando": "2026-11-28T17:40:17",
- "novas": 7,
+ "quando": "2026-11-29T17:57:43",
+ "novas": 8,
  "descartadas": 1,
- "total": 1075,
+ "total": 1083,
  "consultas": 162,
- "falhas": 6,
+ "falhas": 9,
  "por_fonte": {
   "Google": 0,
-  "Bing": 1,
+  "Bing": 0,
   "GDELT": 0,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
@@ -21,7 +21,6 @@
   "Carajás O Jornal": 0,
   "Portal Infopebas": 0,
   "Portal Chocopeba": 0,
-  "Jornal A Notícia (AN10)": 0,
   "Sudeste Paraense": 0,
   "Canaã Notícias": 0,
   "Gazeta Carajás": 0,
@@ -38,7 +37,7 @@
   "ADUNIFESSPA (Bing)": 0,
   "Blog do Branco": 0,
   "Blog do Branco (Bing)": 0,
-  "Carajás em Foco": 0,
+  "Carajás em Foco": 1,
   "Carajás em Foco (Bing)": 0,
   "Xinguara Ativa": 0,
   "Xinguara Ativa (Bing)": 0,
@@ -56,7 +55,7 @@
   "Rede Brasil de Televisão (Bing)": 0,
   "Diário do Pará": 0,
   "Diário do Pará (Bing)": 0,
-  "Zé Dudu (feed)": 1,
+  "Zé Dudu (feed)": 0,
   "Correio de Carajás (feed)": 0,
   "Portal Canaã (feed)": 0,
   "Portal Pebão (feed)": 0,
@@ -71,7 +70,7 @@
   "Jornal A Notícia (AN10) (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 5,
+  "Alerta do Google": 7,
   "Gazeta Carajás (sitemap)": 0
  },
  "sem_nome": [
@@ -167,6 +166,22 @@
     "AF Notícias"
    ],
    "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+  },
+  {
+   "dominio": "notadecorte.ia.br",
+   "materias": 2,
+   "nomes": [
+    "notadecorte.ia.br"
+   ],
+   "exemplo": "Nota de corte da UNIFESSPA no SISU 2026: cursos da saúde"
+  },
+  {
+   "dominio": "canaadoscarajas.pa.gov.br",
+   "materias": 2,
+   "nomes": [
+    "canaadoscarajas.pa.gov.br"
+   ],
+   "exemplo": "IV Seminário da Educação Infantil promove troca de experiências e reflexão sobre"
   },
   {
    "dominio": "news.folhadoprogresso.com.br",
@@ -322,6 +337,22 @@
    "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
   },
   {
+   "dominio": "scholar.google.fr",
+   "materias": 1,
+   "nomes": [
+    "scholar.google.fr"
+   ],
+   "exemplo": "‪Francisco Ribeiro da Costa‬ - ‪Google Scholar‬"
+  },
+  {
+   "dominio": "somos.ufmg.br",
+   "materias": 1,
+   "nomes": [
+    "somos.ufmg.br"
+   ],
+   "exemplo": "LETRAS - Somos UFMG"
+  },
+  {
    "dominio": "zecanews.com.br",
    "materias": 1,
    "nomes": [
@@ -352,6 +383,14 @@
     "mapacultural.pa.gov.br"
    ],
    "exemplo": "WORKSHOP de Literatura de Cordel - Mapa cultural do Pará"
+  },
+  {
+   "dominio": "farmaciafarmanato.com",
+   "materias": 1,
+   "nomes": [
+    "farmaciafarmanato.com"
+   ],
+   "exemplo": "Controle da venda de antibióticos avançou, mas uso inadequado ainda desafia o Br"
   },
   {
    "dominio": "site.cff.org.br",
@@ -850,20 +889,20 @@
    "exemplo": "Unifesspa promove conferência sobre linguagem e educação em Canaã - Jornal In Fo"
   },
   {
-   "dominio": "canaadoscarajas.pa.gov.br",
-   "materias": 1,
-   "nomes": [
-    "canaadoscarajas.pa.gov.br"
-   ],
-   "exemplo": "Unifesspa vai realizar conferência sobre linguagem, interculturalidade e decolon"
-  },
-  {
    "dominio": "portalgildabonfim.com.br",
    "materias": 1,
    "nomes": [
     "portalgildabonfim.com.br"
    ],
    "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+  },
+  {
+   "dominio": "periodicos.ufpel.edu.br",
+   "materias": 1,
+   "nomes": [
+    "periodicos.ufpel.edu.br"
+   ],
+   "exemplo": "Literatura sem-lugar nos anos finais | Revista Linguagem & Ensino"
   },
   {
    "dominio": "periodicorease.pro.br",
