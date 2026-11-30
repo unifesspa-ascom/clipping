@@ -1,14 +1,13 @@
 {
- "quando": "2026-11-29T17:57:43",
- "novas": 8,
+ "quando": "2026-11-30T22:44:37",
+ "novas": 4,
  "descartadas": 1,
- "total": 1083,
+ "total": 1087,
  "consultas": 162,
  "falhas": 9,
  "por_fonte": {
   "Google": 0,
-  "Bing": 0,
-  "GDELT": 0,
+  "Bing": 1,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
   "Portal Canaã": 0,
@@ -37,7 +36,7 @@
   "ADUNIFESSPA (Bing)": 0,
   "Blog do Branco": 0,
   "Blog do Branco (Bing)": 0,
-  "Carajás em Foco": 1,
+  "Carajás em Foco": 0,
   "Carajás em Foco (Bing)": 0,
   "Xinguara Ativa": 0,
   "Xinguara Ativa (Bing)": 0,
@@ -70,7 +69,7 @@
   "Jornal A Notícia (AN10) (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 7,
+  "Alerta do Google": 3,
   "Gazeta Carajás (sitemap)": 0
  },
  "sem_nome": [
@@ -337,12 +336,36 @@
    "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
   },
   {
+   "dominio": "ojeitocerto.com.br",
+   "materias": 1,
+   "nomes": [
+    "ojeitocerto.com.br"
+   ],
+   "exemplo": "Arquitetura indígena brasileira: ocas, malocas e aldeias"
+  },
+  {
+   "dominio": "indigenascientistas.one",
+   "materias": 1,
+   "nomes": [
+    "indigenascientistas.one"
+   ],
+   "exemplo": "Amazônia Legal - Cientistas Indígenas"
+  },
+  {
    "dominio": "scholar.google.fr",
    "materias": 1,
    "nomes": [
     "scholar.google.fr"
    ],
    "exemplo": "‪Francisco Ribeiro da Costa‬ - ‪Google Scholar‬"
+  },
+  {
+   "dominio": "agazetadotapajos.com.br",
+   "materias": 1,
+   "nomes": [
+    "agazetadotapajos.com.br"
+   ],
+   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
   },
   {
    "dominio": "somos.ufmg.br",

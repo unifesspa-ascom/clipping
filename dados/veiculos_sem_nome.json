@@ -262,12 +262,36 @@
   "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
  },
  {
+  "dominio": "ojeitocerto.com.br",
+  "materias": 1,
+  "nomes": [
+   "ojeitocerto.com.br"
+  ],
+  "exemplo": "Arquitetura indígena brasileira: ocas, malocas e aldeias"
+ },
+ {
+  "dominio": "indigenascientistas.one",
+  "materias": 1,
+  "nomes": [
+   "indigenascientistas.one"
+  ],
+  "exemplo": "Amazônia Legal - Cientistas Indígenas"
+ },
+ {
   "dominio": "scholar.google.fr",
   "materias": 1,
   "nomes": [
    "scholar.google.fr"
   ],
   "exemplo": "‪Francisco Ribeiro da Costa‬ - ‪Google Scholar‬"
+ },
+ {
+  "dominio": "agazetadotapajos.com.br",
+  "materias": 1,
+  "nomes": [
+   "agazetadotapajos.com.br"
+  ],
+  "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
  },
  {
   "dominio": "somos.ufmg.br",

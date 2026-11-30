@@ -1,5 +1,37 @@
 [
  {
+  "data": "2026-11-30",
+  "veiculo": "ojeitocerto.com.br",
+  "titulo": "Arquitetura indígena brasileira: ocas, malocas e aldeias",
+  "link": "https://ojeitocerto.com.br/arquitetura-indigena",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará . Cada povo tem seus próprios nomes para suas construções. Principais tipos de casas e aldeias. Oca. A ...",
+  "dominio": "ojeitocerto.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 1
+ },
+ {
+  "data": "2026-11-30",
+  "veiculo": "indigenascientistas.one",
+  "titulo": "Amazônia Legal - Cientistas Indígenas",
+  "link": "https://indigenascientistas.one/estado/pa",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "PROFHISTORIA · Universidade Federal do Sul e Sudeste do Pará . HISTÓRIAPROFISSIONAL; 35. História. PPGHIST · Universidade Federal do Sul e Sudeste do ...",
+  "dominio": "indigenascientistas.one",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 1
+ },
+ {
   "data": "2026-11-29",
   "veiculo": "scholar.google.fr",
   "titulo": "‪Francisco Ribeiro da Costa‬ - ‪Google Scholar‬",
@@ -14,6 +46,23 @@
   ],
   "verificada": true,
   "mencoes": 4
+ },
+ {
+  "data": "2026-11-29",
+  "veiculo": "agazetadotapajos.com.br",
+  "titulo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marabá",
+  "link": "https://agazetadotapajos.com.br/noticia/3325/veterinario-de-25-anos-morre-apos-carro-colidir-contra-poste-na-br-222-em-maraba.html",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa). A notícia de sua morte precoce provocou comoção entre amigos, familiares e ex-colegas ...",
+  "dominio": "agazetadotapajos.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 2,
+  "data_feed": "2026-11-30"
  },
  {
   "data": "2026-11-28",
@@ -314,6 +363,24 @@
    "Unifesspa"
   ],
   "resumo": "O Super El Niño, versão mais intensa do fenômeno climático que atinge o planeta e deve se estender pelo verão, é apenas o primeiro de uma série que atingirá os países nos próximos anos. A afirmação ...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "verificada": true,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-11-27",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Sicredi Sudoeste Araxingu conclui processo de integração e amplia capacidade de atendimento",
+  "link": "https://correiodecarajas.com.br/sicredi-sudoeste-araxingu-conclui-processo-de-integracao-e-amplia-capacidade-de-atendimento",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Desde a última segunda-feira, 23 de novembro, a Sicredi Sudoeste e a Sicredi Araxingu passam a atuar de forma unificada como Sicredi Sudoeste Araxingu. A integração dos sistemas, realizada entre os di ...",
   "dominio": "correiodecarajas.com.br",
   "fontes": [
    "Bing"
