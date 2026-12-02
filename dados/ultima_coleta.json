@@ -1,15 +1,16 @@
 {
- "quando": "2026-11-30T22:44:37",
- "novas": 4,
- "descartadas": 1,
- "total": 1087,
+ "quando": "2026-12-02T07:04:14",
+ "novas": 27,
+ "descartadas": 3,
+ "total": 1114,
  "consultas": 162,
- "falhas": 9,
+ "falhas": 3,
  "por_fonte": {
-  "Google": 0,
+  "Google": 2,
   "Bing": 1,
+  "GDELT": 0,
   "Zé Dudu": 0,
-  "Correio de Carajás": 0,
+  "Correio de Carajás": 1,
   "Portal Canaã": 0,
   "Portal Pebão": 0,
   "Blog do Hiroshi Bogéa": 0,
@@ -17,9 +18,10 @@
   "Pebinha de Açúcar": 0,
   "Fato Regional": 0,
   "Portal Amazônia": 0,
-  "Carajás O Jornal": 0,
+  "Carajás O Jornal": 1,
   "Portal Infopebas": 0,
   "Portal Chocopeba": 0,
+  "Jornal A Notícia (AN10)": 0,
   "Sudeste Paraense": 0,
   "Canaã Notícias": 0,
   "Gazeta Carajás": 0,
@@ -36,7 +38,7 @@
   "ADUNIFESSPA (Bing)": 0,
   "Blog do Branco": 0,
   "Blog do Branco (Bing)": 0,
-  "Carajás em Foco": 0,
+  "Carajás em Foco": 1,
   "Carajás em Foco (Bing)": 0,
   "Xinguara Ativa": 0,
   "Xinguara Ativa (Bing)": 0,
@@ -44,7 +46,7 @@
   "Plantão Canaã (Bing)": 0,
   "Roma News": 0,
   "Roma News (Bing)": 0,
-  "Agência Pará": 0,
+  "Agência Pará": 1,
   "Agência Pará (Bing)": 0,
   "O Liberal": 0,
   "O Liberal (Bing)": 0,
@@ -55,7 +57,7 @@
   "Diário do Pará": 0,
   "Diário do Pará (Bing)": 0,
   "Zé Dudu (feed)": 0,
-  "Correio de Carajás (feed)": 0,
+  "Correio de Carajás (feed)": 11,
   "Portal Canaã (feed)": 0,
   "Portal Pebão (feed)": 0,
   "Blog do Hiroshi Bogéa (feed)": 0,
@@ -69,7 +71,7 @@
   "Jornal A Notícia (AN10) (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 3,
+  "Alerta do Google": 9,
   "Gazeta Carajás (sitemap)": 0
  },
  "sem_nome": [
@@ -83,11 +85,11 @@
   },
   {
    "dominio": "portalpara24horas.com.br",
-   "materias": 4,
+   "materias": 5,
    "nomes": [
     "portalpara24horas.com.br"
    ],
-   "exemplo": "Livro resgata memória da atuação feminina na política de Marabá"
+   "exemplo": "Estudantes de Jornalismo da Unifesspa levam seis prêmios em simpósio no Maranhão"
   },
   {
    "dominio": "cursosdoportal.com.br",
@@ -104,6 +106,14 @@
     "proceedings.science"
    ],
    "exemplo": "Paiá News e as discussões da COP30 no Pará: práticas de um jornalismo audiovisua"
+  },
+  {
+   "dominio": "studocu.com",
+   "materias": 3,
+   "nomes": [
+    "studocu.com"
+   ],
+   "exemplo": "Diagrama de Ishikawa: Análise de Falhas no Processo de Envase e Rotulagem - Stud"
   },
   {
    "dominio": "pciconcursos.com.br",
@@ -165,6 +175,14 @@
     "AF Notícias"
    ],
    "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+  },
+  {
+   "dominio": "mapacultural.pa.gov.br",
+   "materias": 2,
+   "nomes": [
+    "mapacultural.pa.gov.br"
+   ],
+   "exemplo": "Henrique Sousa - Mapa cultural do Pará"
   },
   {
    "dominio": "notadecorte.ia.br",
@@ -272,14 +290,6 @@
    "exemplo": "Unifesspa usa matemática prática para preparar alunos do Pará para o Enem"
   },
   {
-   "dominio": "studocu.com",
-   "materias": 2,
-   "nomes": [
-    "studocu.com"
-   ],
-   "exemplo": "Relatório Técnico de Estágio Supervisionado em Geologia - GEOL 2026 - Studocu"
-  },
-  {
    "dominio": "bico24horas.com.br",
    "materias": 2,
    "nomes": [
@@ -334,6 +344,54 @@
     "jusbrasil.com.br"
    ],
    "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
+  },
+  {
+   "dominio": "rondonoficial.com.br",
+   "materias": 1,
+   "nomes": [
+    "rondonoficial.com.br"
+   ],
+   "exemplo": "Estudantes de jornalismo ganham seis prêmios com produções experimentais ... - R"
+  },
+  {
+   "dominio": "periodicos.ufmg.br",
+   "materias": 1,
+   "nomes": [
+    "periodicos.ufmg.br"
+   ],
+   "exemplo": "Por que não chamar o fascismo de fascismo? A fragilidade em utilizar outras nome"
+  },
+  {
+   "dominio": "even3.com.br",
+   "materias": 1,
+   "nomes": [
+    "even3.com.br"
+   ],
+   "exemplo": "V Jornada Acadêmica de Saúde Coletiva da Unifesspa | Hub Even3"
+  },
+  {
+   "dominio": "cms.stf.jus.br",
+   "materias": 1,
+   "nomes": [
+    "cms.stf.jus.br"
+   ],
+   "exemplo": "Regiões / Instituições - EDITAL PARA COLETA DE SUBSÍDIOS 02-2025 Tema: Autonomia"
+  },
+  {
+   "dominio": "aluno.com.br",
+   "materias": 1,
+   "nomes": [
+    "aluno.com.br"
+   ],
+   "exemplo": "Licenciatura Intercultural Indígena na UNIFESSPA | aluno.com.br"
+  },
+  {
+   "dominio": "cnbb.org.br",
+   "materias": 1,
+   "nomes": [
+    "CNBB – Conferência Nacional dos Bispos do Brasil"
+   ],
+   "exemplo": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível grat"
   },
   {
    "dominio": "ojeitocerto.com.br",
@@ -398,14 +456,6 @@
     "preprints.scielo.org"
    ],
    "exemplo": "A CRIAÇÃO DA UNIVERSIDADE FEDERAL DO MARAJÓ OCIDENTAL - SciELO Preprints"
-  },
-  {
-   "dominio": "mapacultural.pa.gov.br",
-   "materias": 1,
-   "nomes": [
-    "mapacultural.pa.gov.br"
-   ],
-   "exemplo": "WORKSHOP de Literatura de Cordel - Mapa cultural do Pará"
   },
   {
    "dominio": "farmaciafarmanato.com",

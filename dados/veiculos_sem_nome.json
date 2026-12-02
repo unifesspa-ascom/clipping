@@ -9,11 +9,11 @@
  },
  {
   "dominio": "portalpara24horas.com.br",
-  "materias": 4,
+  "materias": 5,
   "nomes": [
    "portalpara24horas.com.br"
   ],
-  "exemplo": "Livro resgata memória da atuação feminina na política de Marabá"
+  "exemplo": "Estudantes de Jornalismo da Unifesspa levam seis prêmios em simpósio no Maranhão"
  },
  {
   "dominio": "cursosdoportal.com.br",
@@ -30,6 +30,14 @@
    "proceedings.science"
   ],
   "exemplo": "Paiá News e as discussões da COP30 no Pará: práticas de um jornalismo audiovisua"
+ },
+ {
+  "dominio": "studocu.com",
+  "materias": 3,
+  "nomes": [
+   "studocu.com"
+  ],
+  "exemplo": "Diagrama de Ishikawa: Análise de Falhas no Processo de Envase e Rotulagem - Stud"
  },
  {
   "dominio": "pciconcursos.com.br",
@@ -91,6 +99,14 @@
    "AF Notícias"
   ],
   "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+ },
+ {
+  "dominio": "mapacultural.pa.gov.br",
+  "materias": 2,
+  "nomes": [
+   "mapacultural.pa.gov.br"
+  ],
+  "exemplo": "Henrique Sousa - Mapa cultural do Pará"
  },
  {
   "dominio": "notadecorte.ia.br",
@@ -198,14 +214,6 @@
   "exemplo": "Unifesspa usa matemática prática para preparar alunos do Pará para o Enem"
  },
  {
-  "dominio": "studocu.com",
-  "materias": 2,
-  "nomes": [
-   "studocu.com"
-  ],
-  "exemplo": "Relatório Técnico de Estágio Supervisionado em Geologia - GEOL 2026 - Studocu"
- },
- {
   "dominio": "bico24horas.com.br",
   "materias": 2,
   "nomes": [
@@ -260,6 +268,54 @@
    "jusbrasil.com.br"
   ],
   "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
+ },
+ {
+  "dominio": "rondonoficial.com.br",
+  "materias": 1,
+  "nomes": [
+   "rondonoficial.com.br"
+  ],
+  "exemplo": "Estudantes de jornalismo ganham seis prêmios com produções experimentais ... - R"
+ },
+ {
+  "dominio": "periodicos.ufmg.br",
+  "materias": 1,
+  "nomes": [
+   "periodicos.ufmg.br"
+  ],
+  "exemplo": "Por que não chamar o fascismo de fascismo? A fragilidade em utilizar outras nome"
+ },
+ {
+  "dominio": "even3.com.br",
+  "materias": 1,
+  "nomes": [
+   "even3.com.br"
+  ],
+  "exemplo": "V Jornada Acadêmica de Saúde Coletiva da Unifesspa | Hub Even3"
+ },
+ {
+  "dominio": "cms.stf.jus.br",
+  "materias": 1,
+  "nomes": [
+   "cms.stf.jus.br"
+  ],
+  "exemplo": "Regiões / Instituições - EDITAL PARA COLETA DE SUBSÍDIOS 02-2025 Tema: Autonomia"
+ },
+ {
+  "dominio": "aluno.com.br",
+  "materias": 1,
+  "nomes": [
+   "aluno.com.br"
+  ],
+  "exemplo": "Licenciatura Intercultural Indígena na UNIFESSPA | aluno.com.br"
+ },
+ {
+  "dominio": "cnbb.org.br",
+  "materias": 1,
+  "nomes": [
+   "CNBB – Conferência Nacional dos Bispos do Brasil"
+  ],
+  "exemplo": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível grat"
  },
  {
   "dominio": "ojeitocerto.com.br",
@@ -324,14 +380,6 @@
    "preprints.scielo.org"
   ],
   "exemplo": "A CRIAÇÃO DA UNIVERSIDADE FEDERAL DO MARAJÓ OCIDENTAL - SciELO Preprints"
- },
- {
-  "dominio": "mapacultural.pa.gov.br",
-  "materias": 1,
-  "nomes": [
-   "mapacultural.pa.gov.br"
-  ],
-  "exemplo": "WORKSHOP de Literatura de Cordel - Mapa cultural do Pará"
  },
  {
   "dominio": "farmaciafarmanato.com",
