@@ -8,6 +8,15 @@
   "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
  },
  {
+  "dominio": "pciconcursos.com.br",
+  "materias": 5,
+  "nomes": [
+   "pciconcursos.com.br",
+   "PCI Concursos"
+  ],
+  "exemplo": "Concursos com vagas para Professor - Educação do Campo em Ciências da Natureza"
+ },
+ {
   "dominio": "portalpara24horas.com.br",
   "materias": 5,
   "nomes": [
@@ -40,13 +49,12 @@
   "exemplo": "Diagrama de Ishikawa: Análise de Falhas no Processo de Envase e Rotulagem - Stud"
  },
  {
-  "dominio": "pciconcursos.com.br",
+  "dominio": "atlaspublico.com.br",
   "materias": 3,
   "nomes": [
-   "pciconcursos.com.br",
-   "PCI Concursos"
+   "atlaspublico"
   ],
-  "exemplo": "Concursos com vagas para Professor Substituto - Vigilância em Saúde"
+  "exemplo": "Processo Seletivo Universidade Federal do Sul e Sudeste do Pará (Unifesspa) 2027"
  },
  {
   "dominio": "giromixnews.com.br",
@@ -99,6 +107,14 @@
    "AF Notícias"
   ],
   "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+ },
+ {
+  "dominio": "govinfo.com.br",
+  "materias": 2,
+  "nomes": [
+   "govinfo.com.br"
+  ],
+  "exemplo": "Aquisição de material permanente de tecnologia da informação e comunic | GovInfo"
  },
  {
   "dominio": "portalf5.com.br",
@@ -156,14 +172,6 @@
    "Portal & TV Gurupi"
   ],
   "exemplo": "Jovem Veterinário Morre Em Trágico Acidente Na BR-222 Em Marabá"
- },
- {
-  "dominio": "atlaspublico.com.br",
-  "materias": 2,
-  "nomes": [
-   "atlaspublico"
-  ],
-  "exemplo": "Universidade Federal do Sul e Sudeste do para - Unifesspa"
  },
  {
   "dominio": "uruatapera.com",
@@ -284,6 +292,46 @@
    "jusbrasil.com.br"
   ],
   "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
+ },
+ {
+  "dominio": "revistas.ufg.br",
+  "materias": 1,
+  "nomes": [
+   "revistas.ufg.br"
+  ],
+  "exemplo": "Is the Brazilian pork export market mature? An analysis of the persistence of sh"
+ },
+ {
+  "dominio": "jornaldosertao.com.br",
+  "materias": 1,
+  "nomes": [
+   "jornaldosertao.com.br"
+  ],
+  "exemplo": "Gestores debatem interiorização das universidades em encontro na Ufob - Jornal d"
+ },
+ {
+  "dominio": "agenciasertao.com",
+  "materias": 1,
+  "nomes": [
+   "Agência Sertão"
+  ],
+  "exemplo": "Ufob sedia encontro de universidades federais em Barreiras a partir do dia 10"
+ },
+ {
+  "dominio": "stricto.social.br",
+  "materias": 1,
+  "nomes": [
+   "stricto.social.br"
+  ],
+  "exemplo": "Mestrados e doutorados no Pará (PA) - Stricto"
+ },
+ {
+  "dominio": "redenoticiasdamazonia.com.br",
+  "materias": 1,
+  "nomes": [
+   "redenoticiasdamazonia.com.br"
+  ],
+  "exemplo": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível grat"
  },
  {
   "dominio": "rondonoficial.com.br",

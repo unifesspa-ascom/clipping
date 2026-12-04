@@ -1,25 +1,27 @@
 {
- "quando": "2026-12-03T11:44:14",
- "novas": 6,
+ "quando": "2026-12-04T18:09:34",
+ "novas": 15,
  "descartadas": 0,
- "total": 1120,
+ "total": 1135,
  "consultas": 162,
- "falhas": 10,
+ "falhas": 4,
  "por_fonte": {
-  "Google": 2,
-  "Bing": 0,
+  "Google": 3,
+  "Bing": 1,
+  "GDELT": 0,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
   "Portal Canaã": 0,
   "Portal Pebão": 0,
-  "Blog do Hiroshi Bogéa": 1,
-  "Portal Debate Carajás": 0,
+  "Blog do Hiroshi Bogéa": 0,
+  "Portal Debate Carajás": 1,
   "Pebinha de Açúcar": 0,
   "Fato Regional": 0,
   "Portal Amazônia": 0,
   "Carajás O Jornal": 0,
   "Portal Infopebas": 1,
   "Portal Chocopeba": 0,
+  "Jornal A Notícia (AN10)": 0,
   "Sudeste Paraense": 0,
   "Canaã Notícias": 0,
   "Gazeta Carajás": 0,
@@ -69,7 +71,7 @@
   "Jornal A Notícia (AN10) (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 2,
+  "Alerta do Google": 9,
   "Gazeta Carajás (sitemap)": 0
  },
  "sem_nome": [
@@ -80,6 +82,15 @@
     "entretextosassessoria.com.br"
    ],
    "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
+  },
+  {
+   "dominio": "pciconcursos.com.br",
+   "materias": 5,
+   "nomes": [
+    "pciconcursos.com.br",
+    "PCI Concursos"
+   ],
+   "exemplo": "Concursos com vagas para Professor - Educação do Campo em Ciências da Natureza"
   },
   {
    "dominio": "portalpara24horas.com.br",
@@ -114,13 +125,12 @@
    "exemplo": "Diagrama de Ishikawa: Análise de Falhas no Processo de Envase e Rotulagem - Stud"
   },
   {
-   "dominio": "pciconcursos.com.br",
+   "dominio": "atlaspublico.com.br",
    "materias": 3,
    "nomes": [
-    "pciconcursos.com.br",
-    "PCI Concursos"
+    "atlaspublico"
    ],
-   "exemplo": "Concursos com vagas para Professor Substituto - Vigilância em Saúde"
+   "exemplo": "Processo Seletivo Universidade Federal do Sul e Sudeste do Pará (Unifesspa) 2027"
   },
   {
    "dominio": "giromixnews.com.br",
@@ -173,6 +183,14 @@
     "AF Notícias"
    ],
    "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+  },
+  {
+   "dominio": "govinfo.com.br",
+   "materias": 2,
+   "nomes": [
+    "govinfo.com.br"
+   ],
+   "exemplo": "Aquisição de material permanente de tecnologia da informação e comunic | GovInfo"
   },
   {
    "dominio": "portalf5.com.br",
@@ -230,14 +248,6 @@
     "Portal & TV Gurupi"
    ],
    "exemplo": "Jovem Veterinário Morre Em Trágico Acidente Na BR-222 Em Marabá"
-  },
-  {
-   "dominio": "atlaspublico.com.br",
-   "materias": 2,
-   "nomes": [
-    "atlaspublico"
-   ],
-   "exemplo": "Universidade Federal do Sul e Sudeste do para - Unifesspa"
   },
   {
    "dominio": "uruatapera.com",
@@ -358,6 +368,46 @@
     "jusbrasil.com.br"
    ],
    "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
+  },
+  {
+   "dominio": "revistas.ufg.br",
+   "materias": 1,
+   "nomes": [
+    "revistas.ufg.br"
+   ],
+   "exemplo": "Is the Brazilian pork export market mature? An analysis of the persistence of sh"
+  },
+  {
+   "dominio": "jornaldosertao.com.br",
+   "materias": 1,
+   "nomes": [
+    "jornaldosertao.com.br"
+   ],
+   "exemplo": "Gestores debatem interiorização das universidades em encontro na Ufob - Jornal d"
+  },
+  {
+   "dominio": "agenciasertao.com",
+   "materias": 1,
+   "nomes": [
+    "Agência Sertão"
+   ],
+   "exemplo": "Ufob sedia encontro de universidades federais em Barreiras a partir do dia 10"
+  },
+  {
+   "dominio": "stricto.social.br",
+   "materias": 1,
+   "nomes": [
+    "stricto.social.br"
+   ],
+   "exemplo": "Mestrados e doutorados no Pará (PA) - Stricto"
+  },
+  {
+   "dominio": "redenoticiasdamazonia.com.br",
+   "materias": 1,
+   "nomes": [
+    "redenoticiasdamazonia.com.br"
+   ],
+   "exemplo": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível grat"
   },
   {
    "dominio": "rondonoficial.com.br",
