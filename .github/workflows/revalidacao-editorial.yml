@@ -1,0 +1,29 @@
+name: Revalidacao editorial isolada
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/revalidacao-editorial.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  revalidar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        lote: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python auditoria/revalidar_base.py --lote ${{ matrix.lote }} --lotes 6
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revalidacao-lote-${{ matrix.lote }}
+          path: resultados/
+          retention-days: 30
