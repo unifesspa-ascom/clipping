@@ -270,16 +270,17 @@ var VEIC_PADRAO={'Correio de Carajás':'Local','Portal Debate':'Local','O Libera
 var LS='clipping-ascom-revisoes-v1';
 var $=function(id){return document.getElementById(id);};
 
+var storageError=false, localLoadError=false;
 var base=[], repoRev={over:{},manuais:[],veiculos:{}}, repoVeic={}, local=loadLocal();
-var selBol=[], editing={}, storageError=false, localLoadError=false;
+var selBol=[], editing={};
 
-function loadLocal(){ try{ var r=JSON.parse(localStorage.getItem(LS)); if(r&&r.over) return r; }catch(e){} return {over:{},manuais:[],veiculos:{}}; }
+function loadLocal(){ try{ var raw=localStorage.getItem(LS); if(raw){var r=JSON.parse(raw); if(r&&r.over) return r; localLoadError=true;} }catch(e){localLoadError=true;} return {over:{},manuais:[],veiculos:{}}; }
 function saveLocal(){ try{ localStorage.setItem(LS,JSON.stringify(local)); storageError=false; }catch(e){ storageError=true; } avisar(); }
 
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function safeUrl(u){ return /^https?:\/\//i.test(u||'')?u:''; }
 function hash(s){var h=5381;for(var i=0;i<s.length;i++){h=((h<<5)+h+s.charCodeAt(i))|0;}return 'a'+(h>>>0).toString(36);}
-function fmt(d){return d?d.split('-').reverse().join('/'):'s/d';}
+function fmt(d){return typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):'s/d';}
 function parseData(t){ var m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec((t||'').trim()); if(!m) return ''; var d=+m[1],mo=+m[2],y=+m[3]; if(mo<1||mo>12||d<1||d>lastDay(y,mo)) return ''; return y+'-'+pad(mo)+'-'+pad(d); }
 function mascara(el){ el.addEventListener('input',function(){ var v=el.value.replace(/\D/g,'').slice(0,8); if(v.length>4) v=v.slice(0,2)+'/'+v.slice(2,4)+'/'+v.slice(4); else if(v.length>2) v=v.slice(0,2)+'/'+v.slice(2); el.value=v; }); }
 function hojeBR(){ return fmt(new Date().toISOString().slice(0,10)); }
@@ -311,8 +312,8 @@ function setOver(id,campos){
 }
 function avisar(){
   var n=Object.keys(local.over).length+(local.manuais||[]).length+Object.keys(local.veiculos||{}).length;
-  $('notice').style.display=(n||storageError)?'flex':'none';
-  $('noticeTxt').innerHTML=(storageError?'<b>Atenção: o navegador não conseguiu salvar as alterações. Baixe as revisões imediatamente antes de sair. </b>':'')+'<b>'+n+' alteraç'+(n===1?'ão':'ões')+'</b> só neste navegador. Para valer para toda a equipe, baixe as revisões e envie o arquivo à pasta <b>dados</b> do repositório.';
+  $('notice').style.display=(n||storageError||localLoadError)?'flex':'none';
+  $('noticeTxt').innerHTML=(localLoadError?'<b>Atenção: não foi possível recuperar as revisões salvas neste navegador. Verifique o backup antes de continuar. </b>':'')+(storageError?'<b>Atenção: o navegador não conseguiu salvar as alterações. Baixe as revisões imediatamente antes de sair. </b>':'')+'<b>'+n+' alteraç'+(n===1?'ão':'ões')+'</b> só neste navegador. Para valer para toda a equipe, baixe as revisões e envie o arquivo à pasta <b>dados</b> do repositório.';
 }
 
 /* ---------- período ---------- */
@@ -409,11 +410,11 @@ function lista(){
   $('lista').innerHTML=its.map(function(r){
     var link=safeUrl(r.link), tit=link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo), on=selBol.indexOf(r.id)>=0, open=editing[r.id];
     var chips=(r.assunto?'<span class="chip">'+esc(r.assunto)+'</span>':'')+(r.origem?'<span class="chip">'+esc(r.origem)+'</span>':'');
-    return '<article class="item'+(on?' sel':'')+(r.descartada?' off':'')+'" data-id="'+r.id+'">'+
+    return '<article class="item'+(on?' sel':'')+(r.descartada?' off':'')+'" data-id="'+esc(r.id)+'">'+
       '<div class="row1"><span class="chip veic">'+esc(r.veiculo||'Veículo não informado')+'</span><span>'+fmt(r.data)+'</span>'+(r.alcance?'<span>· '+esc(r.alcance)+'</span>':'<span>· alcance não definido</span>')+
       '<span class="sp"></span>'+(r.verificada===false&&!r.manual?'<span class="badge naover" title="A página do veículo não pôde ser lida, então não deu para confirmar que o texto cita a Unifesspa.">texto não conferido</span>':'')+'<span class="badge t-'+r.tom+'">'+(r.tom==='Pendente'?'A classificar':r.tom)+(r.revisado?' ✓':'')+'</span></div>'+
       '<h3>'+tit+'</h3>'+
-      '<div class="meta">'+(r.manual?'Cadastro manual':'Encontrada por: '+esc((r.termos||[]).join(', ')))+(r.descartada?' · <b>descartada</b>':'')+'</div>'+
+      '<div class="meta">'+(r.manual?'Cadastro manual':'Encontrada por: '+esc((r.termos||[]).join(', ')))+(r.descartada?' · <b>descartada</b>'+(r.motivo?' · '+esc(r.motivo):''):'')+'</div>'+
       (chips?'<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">'+chips+'</div>':'')+
       '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
       '<button class="btn small" type="button" data-act="det">'+(open?'Fechar detalhes':'Detalhes')+'</button><span class="sp"></span>'+
@@ -437,7 +438,7 @@ $('lista').addEventListener('click',function(e){
 $('lista').addEventListener('change',function(e){
   var s=e.target.closest('[data-f]'); if(!s) return; var card=s.closest('.item'), id=card.getAttribute('data-id'), campo=s.getAttribute('data-f'), v=s.value;
   var it=todas().filter(function(r){return r.id===id;})[0]; if(!it) return;
-  if(campo==='alcance'&&it.veiculo&&v&&confirm('Aplicar o alcance "'+v+'" a todas as matérias de '+it.veiculo+'?')){ local.veiculos[it.veiculo]=v; saveLocal(); }
+  if(campo==='alcance'&&it.veiculo&&chaveSegura(it.veiculo)&&v&&confirm('Aplicar o alcance "'+v+'" a todas as matérias de '+it.veiculo+'?')){ local.veiculos[it.veiculo]=v; saveLocal(); }
   else { var o={}; o[campo]=v; setOver(id,o); }
   atualizar();
 });
@@ -652,9 +653,9 @@ function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k
 function idSeguro(k){return typeof k==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(k)&&chaveSegura(k);}
 function validarRevisoes(r){
   if(!objetoRevisao(r)||!objetoRevisao(r.over)||!Array.isArray(r.manuais)||!objetoRevisao(r.veiculos)) return false;
-  var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo','titulo','veiculo','data','link','resumo'];
+  var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo'];
   return Object.keys(r.over).every(function(k){return idSeguro(k)&&objetoRevisao(r.over[k])&&Object.keys(r.over[k]).every(function(f){return campos.indexOf(f)>=0&&(typeof r.over[k][f]==='string'||typeof r.over[k][f]==='boolean'||r.over[k][f]===null);});})
-    &&r.manuais.every(function(m){return objetoRevisao(m)&&idSeguro(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data||'')&&Object.keys(m).every(chaveSegura);})
+    &&r.manuais.every(function(m){return objetoRevisao(m)&&idSeguro(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&chaveSegura(m.veiculo)&&typeof m.data==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data)&&parseData(fmt(m.data))===m.data&&Object.keys(m).every(chaveSegura)&&(!m.termos||(Array.isArray(m.termos)&&m.termos.every(function(t){return typeof t==='string';})));})
     &&Object.keys(r.veiculos).every(function(k){return chaveSegura(k)&&typeof r.veiculos[k]==='string';});
 }
 $('btnImportRev').onclick=function(){$('inputRev').click();};
@@ -677,12 +678,12 @@ $('inputRev').onchange=async function(){
 function bolItens(){ var m={}; todas().forEach(function(r){m[r.id]=r;}); return selBol.map(function(i){return m[i];}).filter(Boolean); }
 function abrirBol(){
   var its=bolItens(), b=$('bolBody');
-  b.innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s). Elas seguem para o e-mail na ordem abaixo.</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+r.id+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada. Use o botão "+ Boletim" nas matérias.</div>';
+  b.innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s). Elas seguem para o e-mail na ordem abaixo.</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+esc(r.id)+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada. Use o botão "+ Boletim" nas matérias.</div>';
   $('dlgBol').showModal();
 }
 $('btnBol').onclick=abrirBol;
 $('bolBody').addEventListener('click',function(e){ var r=e.target.closest('[data-rm]'); if(!r) return; selBol=selBol.filter(function(i){return i!==r.getAttribute('data-rm');}); $('bolN').textContent=selBol.length; abrirBolRefresh(); atualizar(); });
-function abrirBolRefresh(){ var d=$('dlgBol'); var o=d.open; if(!o) return; var its=bolItens(); $('bolBody').innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s).</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+r.id+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada.</div>'; }
+function abrirBolRefresh(){ var d=$('dlgBol'); var o=d.open; if(!o) return; var its=bolItens(); $('bolBody').innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s).</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+esc(r.id)+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada.</div>'; }
 $('bolLimpar').onclick=function(){selBol=[];$('bolN').textContent=0;abrirBolRefresh();atualizar();};
 $('bolCopiar').onclick=function(){
   var its=bolItens(); if(!its.length) return; var f=faixa(periodoKey);
