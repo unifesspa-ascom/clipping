@@ -263,8 +263,21 @@ UA = "Mozilla/5.0 (compatible; ClippingASCOM/1.0)"
 
 def baixar(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return descompactar(r.read())
+    for tentativa in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return descompactar(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or tentativa == 1:
+                raise
+            espera = e.headers.get("Retry-After", "") if e.headers else ""
+            # Respeita uma espera explícita; não insiste se o servidor pede uma pausa longa.
+            if espera:
+                if not espera.isdigit() or int(espera) > 60:
+                    raise
+                time.sleep(max(5, int(espera)))
+            else:
+                time.sleep(10)
 
 def descompactar(dados):
     """Alguns servidores mandam a página compactada mesmo sem ser pedido (foi o caso do Metrópoles).
