@@ -1,0 +1,397 @@
+{
+  "data_auditoria": "2026-12-05",
+  "nota": "Fila de conferência; não constitui descarte ou correção de data.",
+  "datas_divergentes": [
+    {
+      "titulo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027 - berokan fm",
+      "veiculo": "radioberokanfm.com.br",
+      "link": "https://www.radioberokanfm.com.br/2026/12/04/unifesspa-tera-vestibular-proprio-para-ingresso-em-2027",
+      "data": "2026-12-04",
+      "data_feed": "2026-12-05"
+    },
+    {
+      "titulo": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível gratuitamente",
+      "veiculo": "redenoticiasdamazonia.com.br",
+      "link": "https://redenoticiasdamazonia.com.br/2026/12/02/e-book-com-reflexoes-do-14o-muticom-realizado-na-amazonia-esta-disponivel-gratuitamente",
+      "data": "2026-12-02",
+      "data_feed": "2026-12-03"
+    },
+    {
+      "titulo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marabá",
+      "veiculo": "agazetadotapajos.com.br",
+      "link": "https://agazetadotapajos.com.br/noticia/3325/veterinario-de-25-anos-morre-apos-carro-colidir-contra-poste-na-br-222-em-maraba.html",
+      "data": "2026-11-29",
+      "data_feed": "2026-11-30"
+    },
+    {
+      "titulo": "Marabá recebe o 16º Referendo Microfone Braille com programação voltada à inclusão e ...",
+      "veiculo": "zecanews.com.br",
+      "link": "https://zecanews.com.br/2026/11/maraba-recebe-o-16o-referendo-microfone-braille-com-programacao-voltada-a-inclusao-e-acessibilidade",
+      "data": "2026-11-27",
+      "data_feed": "2026-11-28"
+    },
+    {
+      "titulo": "Controle da venda de antibióticos avançou, mas uso inadequado ainda desafia o Brasil",
+      "veiculo": "farmaciafarmanato.com",
+      "link": "https://farmaciafarmanato.com/controle-da-venda-de-antibioticos-avancou-mas-uso-inadequado-ainda-desafia-o-brasil",
+      "data": "2026-11-27",
+      "data_feed": "2026-11-28"
+    },
+    {
+      "titulo": "Ex-nora é presa em Marabá suspeita de mandar matar empresária - Portal PZ Notícias",
+      "veiculo": "pznoticias.com.br",
+      "link": "https://www.pznoticias.com.br/ex-nora-presa-suspeita-encomendar-morte-empresaria-maraba/amp",
+      "data": "2026-11-13",
+      "data_feed": "2026-11-14"
+    },
+    {
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+      "veiculo": "infomoney.com.br",
+      "link": "https://www.infomoney.com.br/politica/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado",
+      "data": "2026-11-12",
+      "data_feed": "2026-11-13"
+    },
+    {
+      "titulo": "Mapa das vagas do Sisu 2027: veja universidades e institutos por região",
+      "veiculo": "sisu.pro.br",
+      "link": "https://www.sisu.pro.br/sisu/mapa-das-vagas-do-sisu-2027-instituicoes-por-estado.html",
+      "data": "2026-11-03",
+      "data_feed": "2026-11-04"
+    },
+    {
+      "titulo": "Projeto da Uece sobre ovinos e caprinos e mudanças climáticas é aprovado - Corrivus",
+      "veiculo": "corrivus.com.br",
+      "link": "https://corrivus.com.br/ceara/fortaleza/projeto-de-pesquisadores-da-uece-sobre-adaptacao-climatica-de-ovinos-e-caprinos-e-aprovado",
+      "data": "2026-10-27",
+      "data_feed": "2026-10-28"
+    },
+    {
+      "titulo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas ao clima - Portal Jijoca",
+      "veiculo": "portaljijoca.com.br",
+      "link": "https://portaljijoca.com.br/noticia/pesquisa-da-uece-busca-adaptar-criacao-de-cabras-e-ovelhas-ao-clima",
+      "data": "2026-10-26",
+      "data_feed": "2026-10-27"
+    },
+    {
+      "titulo": "Morar em Marabá-PA: guia da guarnição para militares e famílias",
+      "veiculo": "guiadeguarnicoes.com",
+      "link": "https://guiadeguarnicoes.com/maraba-pa",
+      "data": "2026-10-22",
+      "data_feed": "2026-10-23"
+    },
+    {
+      "titulo": "Ibama convoca audiência pública sobre projeto de cobre e ouro da Vale na Flona de Carajás, em Parauapebas",
+      "veiculo": "atlaspublico",
+      "link": "https://atlaspublico.com.br/noticias/ibama-convoca-audiencia-publica-sobre-projeto-de-cobre-e-94053",
+      "data": "2026-10-22",
+      "data_feed": "2026-10-21"
+    },
+    {
+      "titulo": "Unifap: inscrições abertas para doutorado em educação na Amazônia",
+      "veiculo": "Blog de Rocha",
+      "link": "https://www.blogderocha.com.br/unifap-inscricoes-abertas-para-doutorado-em-educacao-na-amazonia",
+      "data": "2026-10-22",
+      "data_feed": "2026-10-20"
+    },
+    {
+      "titulo": "A raiz da violência urbana e a omissão estatal: uma análise a partir da ótica ... - Portal Nilvan Oliveira",
+      "veiculo": "nilvanoliveira.com.br",
+      "link": "https://nilvanoliveira.com.br/a-raiz-da-violencia-urbana-e-a-omissao-estatal",
+      "data": "2026-10-20",
+      "data_feed": "2026-10-21"
+    },
+    {
+      "titulo": "Brasil ganhou mais de 1200 novas vagas de medicina em 2026 - Resmedica",
+      "veiculo": "resmedica.com.br",
+      "link": "https://www.resmedica.com.br/noticias/escolas/novas-vagas-medicina-brasil-2026",
+      "data": "2026-10-17",
+      "data_feed": "2026-10-18"
+    },
+    {
+      "titulo": "Cinco pesquisas recebem um total de R$ 2,5 milhões para transformar dados climáticos em ...",
+      "veiculo": "hubdeeconomiaeclima.org.br",
+      "link": "https://hubdeeconomiaeclima.org.br/cinco-pesquisas-recebem-um-total-de-r-25-milhoes-para-transformar-dados-climaticos-em-decisoes-economicas-no-brasil",
+      "data": "2026-09-29",
+      "data_feed": "2026-12-05"
+    },
+    {
+      "titulo": "MEC anuncia inscrições para o Mestrado em Educação Inclusiva – PROFEI",
+      "veiculo": "PEBSP Portal de Educação",
+      "link": "https://www.pebsp.com/mec-anuncia-inscricoes-para-o-mestrado-em-educacao-inclusiva-profei",
+      "data": "2026-09-22",
+      "data_feed": "2026-09-21"
+    },
+    {
+      "titulo": "Feira de profissões gratuita oferece cursos e orientação em Marabá",
+      "veiculo": "DOL Carajás",
+      "link": "https://dol.com.br/carajas/cidades/maraba/962544/feira-de-profissoes-gratuita-oferece-cursos-e-orientacao-em-maraba",
+      "data": "2026-09-11",
+      "data_feed": "2026-09-12"
+    },
+    {
+      "titulo": "Conselho da Ufes aprova criação de cotas trans na Ufes a partir do Sisu de 2027",
+      "veiculo": "seculodiario.com.br",
+      "link": "https://www.seculodiario.com.br/educacao/conselho-da-ufes-aprova-criacao-de-cotas-trans-na-ufes-a-partir-do-sisu-de-2027",
+      "data": "2026-07-20",
+      "data_feed": "2026-07-21"
+    },
+    {
+      "titulo": "Encontro regional de astronomia será realizado em Canaã dos Carajás",
+      "veiculo": "Carajás O Jornal",
+      "link": "https://carajasojornal.com.br/encontro-regional-de-astronomia-sera-realizado-em-canaa-dos-carajas",
+      "data": "2026-04-23",
+      "data_feed": "2026-04-22"
+    },
+    {
+      "titulo": "Sisu 2026: MEC divulga número de vagas por estado; confira lista",
+      "veiculo": "CNN Brasil",
+      "link": "https://www.cnnbrasil.com.br/educacao/sisu-2026-mec-divulga-numero-de-vagas-por-estado-confira-lista",
+      "data": "2026-01-13",
+      "data_feed": "2026-01-14"
+    },
+    {
+      "titulo": "Tese de professor paraense é premiada na Unicamp",
+      "veiculo": "A Província do Pará",
+      "link": "https://aprovinciadopara.com.br/tese-de-professor-paraense-e-premiada-na-unicamp",
+      "data": "2025-05-31",
+      "data_feed": "2026-10-19"
+    },
+    {
+      "titulo": "Inscrições abertas para doutorado em educação na Amazônia - UNIFAP",
+      "veiculo": "unifap.br",
+      "link": "https://www.unifap.br/inscricoes-abertas-para-doutorado-em-educacao-na-amazonia",
+      "data": "2024-05-14",
+      "data_feed": "2026-10-19"
+    },
+    {
+      "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e ...",
+      "veiculo": "afnoticias.com.br",
+      "link": "https://afnoticias.com.br/vida-sociedade/vozes-da-amazonia-professor-que-atua-na-ufnt-e-unifesspa-conquista-premio-da-unicamp-por-pesquisas-sobre-a-amazonia",
+      "data": "2018-07-11",
+      "data_feed": "2026-10-27"
+    },
+    {
+      "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e resistência na Amazônia",
+      "veiculo": "AF Notícias",
+      "link": "https://afnoticias.com.br/vida-sociedade/pesquisador-ligado-a-ufnt-ganha-premio-da-unicamp-por-estudos-sobre-memoria-e-resistencia-na-amazonia",
+      "data": "2018-07-11",
+      "data_feed": "2026-10-27"
+    },
+    {
+      "titulo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia tratativas",
+      "veiculo": "AF Notícias",
+      "link": "https://afnoticias.com.br/estado/norte-do-tocantins-podera-ganhar-novo-polo-de-doutorado-em-educacao-ufnt-inicia-tratativas",
+      "data": "2018-07-11",
+      "data_feed": "2026-11-06"
+    }
+  ],
+  "texto_nao_confirmado": [
+    {
+      "titulo": "Última semana para se inscrever no estágio da Vale Metais Básicos",
+      "link": "https://www.gazetacarajas.com/noticia/ultima-semana-para-se-inscrever-no-estagio-da-vale-metais-basicos",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Por 12 a 1, Domingos do Açaí é reeleito presidente da Câmara de Itupiranga",
+      "link": "https://www.gazetacarajas.com/noticia/por-12-a-1-domingos-do-acai-e-reeleito-presidente-da-camara-de-itupiranga",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Polícia intercepta van e prende passageiro com cocaína e crack em São Geraldo do Araguaia",
+      "link": "https://www.gazetacarajas.com/noticia/policia-intercepta-van-e-prende-passageiro-com-cocaina-e-crack-em-sao-geraldo-do-araguaia",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Parauapebas discute estratégias para avançar na avaliação dos indicadores do Selo Unicef",
+      "link": "https://www.gazetacarajas.com/noticia/parauapebas-discute-estrategias-para-avancar-na-avaliacao-dos-indicadores-do-selo-unicef",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Pai é preso em Belém suspeito de manter filho de 14 anos em cárcere privado",
+      "link": "https://www.gazetacarajas.com/noticia/pai-e-preso-em-belem-suspeito-de-manter-filho-de-14-anos-em-carcere-privado",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "PF resgata 7 mulheres escravizadas em Novo Progresso",
+      "link": "https://www.gazetacarajas.com/noticia/pf-resgata-7-mulheres-escravizadas-em-novo-progresso",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "PF apreende quatro toneladas de barbatanas de tubarão em Belém",
+      "link": "https://www.gazetacarajas.com/noticia/pf-apreende-quatro-toneladas-de-barbatanas-de-tubarao-em-belem",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Motorista foge após causar acidente com três carros em São Luís",
+      "link": "https://www.gazetacarajas.com/noticia/motorista-foge-apos-causar-acidente-com-tres-carros-em-sao-luis",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Monstro é preso por estuprar de criança de 13 anos em Ananindeua",
+      "link": "https://www.gazetacarajas.com/noticia/monstro-e-preso-por-estuprar-de-crianca-de-13-anos-em-ananindeua",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Homem é preso após dupla se passar por policiais e agredir vítima em Tailândia",
+      "link": "https://www.gazetacarajas.com/noticia/homem-e-preso-apos-dupla-se-passar-por-policiais-e-agredir-vitima-em-tailandia",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Homem morre após ser encontrado desacordado em poço no MA",
+      "link": "https://www.gazetacarajas.com/noticia/homem-morre-apos-ser-encontrado-desacordado-em-poco-no-ma",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Governo pede retirada de 348 perfis de influenciadores que divulgam bets ilegais",
+      "link": "https://www.gazetacarajas.com/noticia/governo-pede-retirada-de-348-perfis-de-influenciadores-que-divulgam-bets-ilegais",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Exportações de minérios de metais preciosos disparam 900% e as de ferro caem 27%",
+      "link": "https://www.gazetacarajas.com/noticia/exportacoes-de-minerios-de-metais-preciosos-disparam-900-e-as-de-ferro-caem-27",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Dom Eliseu terá R$ 514 mil para ações de emergência após temporais",
+      "link": "https://www.gazetacarajas.com/noticia/dom-eliseu-tera-r-514-mil-para-acoes-de-emergencia-apos-temporais",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "BR-155 entre Marabá e Redenção é o 9º pior trecho rodoviário do Brasil",
+      "link": "https://www.gazetacarajas.com/noticia/br-155-entre-maraba-e-redencao-e-o-9-pior-trecho-rodoviario-do-brasil",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Adolescente de 14 anos é resgatado de banheiro trancado e pai é preso em Belém",
+      "link": "https://www.gazetacarajas.com/noticia/adolescente-de-14-anos-e-resgatado-de-banheiro-trancado-e-pai-e-preso-em-belem",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Adolescente de 13 anos morre em acidente de moto em Novo Repartimento",
+      "link": "https://www.gazetacarajas.com/noticia/adolescente-de-13-anos-morre-em-acidente-de-moto-em-novo-repartimento",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Acidente na Bulgária: Engavetamento com 50 veículos deixa 11 mortos",
+      "link": "https://www.gazetacarajas.com/noticia/acidente-na-bulgaria-engavetamento-com-50-veiculos-deixa-11-mortos",
+      "data": "2026-11-10"
+    },
+    {
+      "titulo": "Notícias em Educação",
+      "link": "https://www.gazetacarajas.com/noticias/educacao/p/11",
+      "data": "2026-10-19"
+    },
+    {
+      "titulo": "Busca por tag canaa-dos-carajas",
+      "link": "https://www.gazetacarajas.com/noticias/tag/canaa-dos-carajas/p/23",
+      "data": "2026-10-13"
+    },
+    {
+      "titulo": "A integração universitária da América Latina volta ao centro da agenda e pode redefinir o futuro da ciência na região",
+      "link": "https://theconversation.com/a-integracao-universitaria-da-america-latina-volta-ao-centro-da-agenda-e-pode-redefinir-o-futuro-da-ciencia-na-regiao-286907",
+      "data": "2026-07-07"
+    },
+    {
+      "titulo": "Os ossos da nova espécie de dinossauro encontrados em obra no Maranhão",
+      "link": "https://www.diariodocentrodomundo.com.br/essencial/os-ossos-da-nova-especie-de-dinossauro-encontrados-em-obra-no-maranhao",
+      "data": "2026-02-28"
+    },
+    {
+      "titulo": "Ciência na Amazônia: apesar do potencial imenso, desigualdade de recursos persiste",
+      "link": "https://theconversation.com/ciencia-na-amazonia-apesar-do-potencial-imenso-desigualdade-de-recursos-persiste-274242",
+      "data": "2026-01-28"
+    }
+  ],
+  "mesmo_endereco_titulos_distintos": [
+    [
+      {
+        "titulo": "Nota de corte da Unifesspa no Sisu 2026: todos os cursos",
+        "veiculo": "O Tempo",
+        "data": "2026-10-17",
+        "link": "https://www.otempo.com.br/educacao/estudantes/nota-de-corte/unifesspa"
+      },
+      {
+        "titulo": "Nota de corte Unifesspa 2026: todos os cursos | O TEMPO",
+        "veiculo": "O Tempo",
+        "data": "2026-10-17",
+        "link": "https://www.otempo.com.br/educacao/estudantes/nota-de-corte/unifesspa"
+      }
+    ],
+    [
+      {
+        "titulo": "Estudante defende TCC em formato de cordel e surpreende banca examinadora em universidade do Pará",
+        "veiculo": "Portal Amazônia",
+        "data": "2026-10-07",
+        "link": "https://portalamazonia.com/educacao/defesa-tcc-cordel-para"
+      },
+      {
+        "titulo": "Defesa de TCC em cordel surpreende em universidade do Pará",
+        "veiculo": "Portal Amazônia",
+        "data": "2026-10-07",
+        "link": "https://portalamazonia.com/educacao/defesa-tcc-cordel-para"
+      }
+    ],
+    [
+      {
+        "titulo": "Resultado das eleições 2026 em Rondon do Pará (PA): votação para presidente no Unifesspa - Universidade Federal do Sul e Sudeste do Pará, na 51ª zona eleitoral",
+        "veiculo": "G1 Pará",
+        "data": "2026-10-06",
+        "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-votacao-para-presidente-no-unifesspa-universidade-federal-do-sul-e-sudeste-do-para-na-51a-zona-eleitoral.ghtml"
+      },
+      {
+        "titulo": "Eleições 2026 no Pará",
+        "veiculo": "G1 Pará",
+        "data": "2026-10-06",
+        "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-votacao-para-presidente-no-unifesspa-universidade-federal-do-sul-e-sudeste-do-para-na-51a-zona-eleitoral.ghtml"
+      }
+    ],
+    [
+      {
+        "titulo": "LGBTI+ Marabá: Redes de apoio combatem exclusão e garantem dignidade",
+        "veiculo": "Correio de Carajás",
+        "data": "2026-02-07",
+        "link": "https://correiodecarajas.com.br/entre-universidade-e-ongs-maraba-constroi-redes-de-apoio-a-populacao-lgbti"
+      },
+      {
+        "titulo": "Entre universidade e ONGs, Marabá constrói redes de apoio à população LGBTI+",
+        "veiculo": "Correio de Carajás",
+        "data": "2026-02-07",
+        "link": "https://correiodecarajas.com.br/entre-universidade-e-ongs-maraba-constroi-redes-de-apoio-a-populacao-lgbti"
+      }
+    ],
+    [
+      {
+        "titulo": "Saúde Mental LGBTQIAPN+ em Marabá: Lacunas e Soluções da ONG",
+        "veiculo": "Correio de Carajás",
+        "data": "2026-01-29",
+        "link": "https://correiodecarajas.com.br/falta-de-acolhimento-institucional-amplia-sofrimento-mental-de-pessoas-lgbti-em-maraba"
+      },
+      {
+        "titulo": "Falta de acolhimento institucional amplia sofrimento mental de pessoas LGBTI+ em Marabá",
+        "veiculo": "Correio de Carajás",
+        "data": "2026-01-29",
+        "link": "https://correiodecarajas.com.br/falta-de-acolhimento-institucional-amplia-sofrimento-mental-de-pessoas-lgbti-em-maraba"
+      }
+    ]
+  ],
+  "datas_suspeitas_afnoticias": [
+    {
+      "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e ...",
+      "link": "https://afnoticias.com.br/vida-sociedade/vozes-da-amazonia-professor-que-atua-na-ufnt-e-unifesspa-conquista-premio-da-unicamp-por-pesquisas-sobre-a-amazonia",
+      "data": "2018-07-11",
+      "data_feed": "2026-10-27"
+    },
+    {
+      "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e resistência na Amazônia",
+      "link": "https://afnoticias.com.br/vida-sociedade/pesquisador-ligado-a-ufnt-ganha-premio-da-unicamp-por-estudos-sobre-memoria-e-resistencia-na-amazonia",
+      "data": "2018-07-11",
+      "data_feed": "2026-10-27"
+    },
+    {
+      "titulo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia tratativas",
+      "link": "https://afnoticias.com.br/estado/norte-do-tocantins-podera-ganhar-novo-polo-de-doutorado-em-educacao-ufnt-inicia-tratativas",
+      "data": "2018-07-11",
+      "data_feed": "2026-11-06"
+    }
+  ]
+}
