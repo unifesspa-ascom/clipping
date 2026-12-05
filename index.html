@@ -286,6 +286,7 @@ function hojeBR(){ return fmt(new Date().toISOString().slice(0,10)); }
 function nomeMes(m){var p=m.split('-');return MESES[+p[1]-1]+' de '+p[0];}
 function pct(n,t){return t?Math.round(n/t*1000)/10:0;}
 function pct1(n,t){return (pct(n,t)+'').replace('.',',')+'%';}
+function pctTom(n,t){return t?pct1(n,t):'—';}
 function pad(n){return (n<10?'0':'')+n;}
 function lastDay(y,m){return new Date(y,m,0).getDate();}
 
@@ -346,7 +347,7 @@ function noPeriodo(its,f){ return its.filter(function(r){return r.data>=f.ini&&r
 function ativas(its){ return its.filter(function(r){return !r.descartada;}); }
 
 /* ---------- contagens ---------- */
-function contar(its,campo,lista){ var o={}; its.forEach(function(r){var k=r[campo]||'(não informado)'; o[k]=(o[k]||0)+1;}); return o; }
+function contar(its,campo,lista){ var o=Object.create(null); its.forEach(function(r){var k=r[campo]||'(não informado)'; o[k]=(o[k]||0)+1;}); return o; }
 function ordenar(o){ return Object.keys(o).map(function(k){return [k,o[k]];}).sort(function(a,b){return b[1]-a[1]||a[0].localeCompare(b[0],'pt');}); }
 function porTom(its){ var o={Positivo:0,Neutro:0,Negativo:0,Pendente:0}; its.forEach(function(r){o[r.tom]++;}); return o; }
 var COR={Positivo:'var(--pos)',Neutro:'var(--neu)',Negativo:'var(--neg)',Pendente:'var(--line)'};
@@ -363,7 +364,7 @@ function montarFiltros(){
   opts('fTom',[['Positivo','Positivo'],['Neutro','Neutro'],['Negativo','Negativo'],['Pendente','A classificar']],'Todos os tons');
   opts('fAssunto',ASSUNTOS.concat(['(sem assunto)']).map(function(a){return [a=='(sem assunto)'?'-':a,a];}),'Todos os assuntos');
   opts('fAlcance',ALCANCES.concat(['(sem alcance)']).map(function(a){return [a=='(sem alcance)'?'-':a,a];}),'Todos os alcances');
-  var v={}; its.forEach(function(r){if(r.veiculo)v[r.veiculo]=1;});
+  var v=Object.create(null); its.forEach(function(r){if(r.veiculo)v[r.veiculo]=1;});
   opts('fVeic',Object.keys(v).sort(function(a,b){return a.localeCompare(b,'pt');}).map(function(x){return [x,x];}),'Todos os veículos');
   opts('fOrigem',ORIGENS.concat(['(não informada)']).map(function(a){return [a=='(não informada)'?'-':a,a];}),'Todas as origens');
   $('fTom').value=cur.tom;$('fAssunto').value=cur.as;$('fAlcance').value=cur.al;$('fVeic').value=cur.ve;$('fOrigem').value=cur.or;
@@ -593,19 +594,19 @@ function relatorio(){
     '<p>'+esc(f.nome)+'. Gerado em '+fmt(new Date().toISOString().slice(0,10))+'.</p></div>'+
     '<div class="printonly meta" style="text-align:right">Universidade Federal do Sul e Sudeste do Pará<br>Assessoria de Comunicação</div></div>';
   h+='<div class="noprint" style="margin-bottom:12px"><button class="btn primary" id="btnPrint" type="button">Imprimir ou salvar em PDF</button> <button class="btn" id="btnCsv2" type="button">Baixar planilha (.csv)</button></div>';
-  if(tons.Pendente) h+='<div class="notice" style="display:flex"><span><b>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</b> Os percentuais de tom consideram apenas as '+cl+' classificadas.</span></div>';
+  if(tons.Pendente) h+='<p class="meta" style="margin:8px 0"><strong>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</strong> Os percentuais de tom consideram apenas as '+cl+' classificadas.</p>';
   h+='<div class="repbig"><div><b>'+t+'</b><span>inserções na mídia</span></div>'+
-     '<div><b style="color:var(--pos)">'+tons.Positivo+'</b><span>positivas ('+pct1(tons.Positivo,cl)+')</span></div>'+
-     '<div><b style="color:var(--neu)">'+tons.Neutro+'</b><span>neutras ('+pct1(tons.Neutro,cl)+')</span></div>'+
-     '<div><b style="color:var(--neg)">'+tons.Negativo+'</b><span>negativas ('+pct1(tons.Negativo,cl)+')</span></div></div>';
+     '<div><b style="color:var(--pos)">'+tons.Positivo+'</b><span>positivas ('+pctTom(tons.Positivo,cl)+')</span></div>'+
+     '<div><b style="color:var(--neu)">'+tons.Neutro+'</b><span>neutras ('+pctTom(tons.Neutro,cl)+')</span></div>'+
+     '<div><b style="color:var(--neg)">'+tons.Negativo+'</b><span>negativas ('+pctTom(tons.Negativo,cl)+')</span></div></div>';
   if(f.prev){ var pn=ativas(noPeriodo(all,f.prev)).length; h+='<p style="margin:12px 0 0;font-size:13px">'+(pn?'Período anterior: <b>'+pn+'</b> inserções ('+(t>=pn?'+':'')+Math.round((t-pn)/pn*100)+'%).':'Não há dados do período anterior nesta base.')+'</p>'; }
   h+='</section>';
 
-  h+='<section><h2>Tom da cobertura</h2><p>As neutras são contadas à parte e não entram no índice de publicação positiva.</p>'+
+  h+='<section><h2>Tom da cobertura</h2><p>Os percentuais de tom usam todas as matérias classificadas como denominador, incluindo as neutras. Sem classificação, o percentual não é calculado.</p>'+
     stackHtml(tons,t)+
-    '<div class="repbig" style="margin-top:12px"><div><b>'+pct1(tons.Positivo,cl)+'</b><span>índice de publicação positiva (positivas sobre as classificadas)</span></div>'+
-    '<div><b>'+pct1(tons.Neutro,cl)+'</b><span>neutras, apresentadas em separado</span></div>'+
-    '<div><b>'+pct1(tons.Negativo,cl)+'</b><span>negativas</span></div></div></section>';
+    '<div class="repbig" style="margin-top:12px"><div><b>'+pctTom(tons.Positivo,cl)+'</b><span>índice de publicação positiva (positivas sobre as classificadas)</span></div>'+
+    '<div><b>'+pctTom(tons.Neutro,cl)+'</b><span>neutras, apresentadas em separado</span></div>'+
+    '<div><b>'+pctTom(tons.Negativo,cl)+'</b><span>negativas</span></div></div></section>';
 
   h+='<section><h2>Inserções por mês</h2><p>Comparação com o mesmo mês do ano anterior.</p>'+tabelaMeses(ativasTodas,f)+'</section>';
 
@@ -621,7 +622,7 @@ function relatorio(){
   h+='<section><h2>Matérias negativas ('+neg.length+')</h2><p>Para análise e registro do contexto.</p>'+(neg.length?neg.map(function(r){var l=safeUrl(r.link);return '<div class="negitem"><b>'+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</div>';}).join(''):'<div class="meta">Nenhuma matéria negativa classificada neste período.</div>')+'</section>';
 
   h+='<section><h2>Como estes números foram apurados</h2><p>Para quem lê o relatório sem acompanhar a coleta.</p>'+
-    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região, em alertas e em bases abertas de notícias. Cada matéria nova é aberta e lida antes de entrar: o que não cita a universidade fica de fora da contagem.</p>'+
+    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada da cobertura jornalística.</p>'+
     '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+
     (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, porque o site bloqueia leitura ou exige assinatura, e estão marcadas no painel como texto não conferido.':'Todas as matérias do período tiveram o texto conferido.')+'</p></section>';
 
@@ -631,11 +632,12 @@ function relatorio(){
 
 /* ---------- exportações ---------- */
 function baixar(nome,conteudo,tipo){ var b=new Blob([conteudo],{type:tipo}), a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=nome; document.body.appendChild(a); a.click(); setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500); }
+function celulaCsv(c){var s=String(c==null?'':c); if(/^[\s]*[=+@-]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s; return '"'+s.replace(/"/g,'""')+'"';}
 function csv(its){
   var l=[['Data','Veículo','Título','Tom','Assunto','Alcance','Origem','Resumo','Link']].concat(its.map(function(r){return [fmt(r.data),r.veiculo,r.titulo,r.tom==='Pendente'?'A classificar':r.tom,r.assunto||'',r.alcance||'',r.origem||'',r.resumo||'',r.link||''];}));
-  baixar('clipping-ascom.csv','﻿'+l.map(function(x){return x.map(function(c){return '"'+String(c==null?'':c).replace(/"/g,'""')+'"';}).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
+  baixar('clipping-ascom.csv','﻿'+l.map(function(x){return x.map(function(c){return celulaCsv(c);}).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
 }
-$('btnCsv').onclick=function(){csv(filtrar());};
+$('btnCsv').onclick=function(){csv(ativas(filtrar()));};
 function revisoesExportaveis(){
   var out={over:Object.assign({},repoRev.over),manuais:(repoRev.manuais||[]).slice(),veiculos:Object.assign({},repoRev.veiculos)};
   Object.keys(local.over).forEach(function(k){out.over[k]=Object.assign({},out.over[k],local.over[k]);});
@@ -647,11 +649,12 @@ $('btnExport').onclick=function(){ baixar('revisoes.json',JSON.stringify(revisoe
 $('btnClearLocal').onclick=function(){ if(confirm('Baixar uma cópia de segurança e descartar as alterações feitas só neste navegador?')){ baixar('revisoes-backup.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); local={over:{},manuais:[],veiculos:{}}; saveLocal(); atualizar(); } };
 function objetoRevisao(x){return x!==null&&typeof x==='object'&&!Array.isArray(x);}
 function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k)<0;}
+function idSeguro(k){return typeof k==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(k)&&chaveSegura(k);}
 function validarRevisoes(r){
   if(!objetoRevisao(r)||!objetoRevisao(r.over)||!Array.isArray(r.manuais)||!objetoRevisao(r.veiculos)) return false;
   var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo','titulo','veiculo','data','link','resumo'];
-  return Object.keys(r.over).every(function(k){return chaveSegura(k)&&objetoRevisao(r.over[k])&&Object.keys(r.over[k]).every(function(f){return campos.indexOf(f)>=0&&(typeof r.over[k][f]==='string'||typeof r.over[k][f]==='boolean'||r.over[k][f]===null);});})
-    &&r.manuais.every(function(m){return objetoRevisao(m)&&typeof m.id==='string'&&chaveSegura(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data||'')&&Object.keys(m).every(chaveSegura);})
+  return Object.keys(r.over).every(function(k){return idSeguro(k)&&objetoRevisao(r.over[k])&&Object.keys(r.over[k]).every(function(f){return campos.indexOf(f)>=0&&(typeof r.over[k][f]==='string'||typeof r.over[k][f]==='boolean'||r.over[k][f]===null);});})
+    &&r.manuais.every(function(m){return objetoRevisao(m)&&idSeguro(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data||'')&&Object.keys(m).every(chaveSegura);})
     &&Object.keys(r.veiculos).every(function(k){return chaveSegura(k)&&typeof r.veiculos[k]==='string';});
 }
 $('btnImportRev').onclick=function(){$('inputRev').click();};
