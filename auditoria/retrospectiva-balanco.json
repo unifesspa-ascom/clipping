@@ -1,0 +1,30 @@
+{
+  "run_id": 47567144248,
+  "recuperados": 124,
+  "descartes_coletor": 67,
+  "candidatos": 57,
+  "incorporados": [
+    "https://agenciabrasil.ebc.com.br/radioagencia-nacional/inovacao/audio/2026-03/projeto-incentiva-mulheres-na-tecnologia-no-para",
+    "https://www.oliberal.com/para/recursos-para-bolsas-de-pos-graduacao-nas-universidades-publicas-do-para-aumentam-13-em-dois-anos-1.1090629",
+    "https://www.cbnrecife.com/2026/01/29/memorial-da-democracia-de-pernambuco-guardiao-da-memoria-viva-de-um-povo",
+    "https://ojoioeotrigo.com.br/2026/06/na-fartura-da-amazonia-avanco-do-agro-ameaca-comida-rios-e-modos-de-vida",
+    "https://www.gazetacarajas.com/noticia/unifesspa-divulga-homologacao-preliminar-das-inscricoes-para-o-vestibular-2026-em-canaa-dos-carajas",
+    "https://g1.globo.com/pa/santarem-regiao/noticia/2026/05/22/secas-e-queimadas-podem-afetar-producao-de-castanha-mandioca-e-acai-em-santarem-e-oriximina.ghtml",
+    "https://g1.globo.com/pa/para/noticia/2026/05/07/servidores-da-ufpa-fecham-portoes-da-universidade-em-belem-em-protesto-nacional.ghtml",
+    "https://oimpacto.com.br/2026/10/ufopa-promove-workshop-sobre-mineracao-e-inovacao-em-santarem",
+    "https://dol.com.br/carajas/cidades/maraba/963728/maraba-recebe-1-seminario-de-historia-negra-em-outubro",
+    "https://tvbrasil.ebc.com.br/reporter-brasil/2026/09/estudantes-aprendem-sobre-sustentabilidade-com-povos-indigenas",
+    "https://www.acritica.com/geral/finep-destina-r-148-milhoes-para-infraestrutura-de-pesquisa-na-amazonia-legal",
+    "https://www.guaranyjunior.com.br/2026/08/18/finep-destina-quase-r-150-milhoes-para-fortalecer-a-infraestrutura-de-pesquisa-na-amazonia-legal",
+    "https://www.pebsp.com/mestrado-profissional-computacao-vagas-2026"
+  ],
+  "ja_existentes": [
+    "Mutirão oferece retificação de nome e gênero a pessoas trans em Marabá",
+    "Bactérias beneficiam cultivo de pimenta-do-reino e podem reduzir uso de produtos químicos",
+    "R70: 'Annyeonghaseyo', diz Janja ao arriscar falar coreano"
+  ],
+  "pendentes": 41,
+  "consultas": 1692,
+  "falhas": 706,
+  "nota": "Seleção conservadora por trecho recuperado, não leitura integral independente. Demais candidatos preservados nos artefatos do workflow."
+}

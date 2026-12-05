@@ -549,5 +549,65 @@ class TestRotina(Base):
             c.TERMOS = termos
 
 
+class TestHigienizacao(unittest.TestCase):
+    def test_preserva_registros_e_descarta_apenas_fora_do_escopo(self):
+        regs = [
+            {"dominio": "studocu.com", "titulo": "Material de estudo"},
+            {"dominio": "pciconcursos.com.br", "titulo": "Concursos com vagas para Professor"},
+            {"dominio": "pciconcursos.com.br", "titulo": "Unifesspa anuncia novo concurso"},
+            {"dominio": "jornal-novo.com.br", "titulo": "Unifesspa lança curso"},
+            {"dominio": "periodicos.ufmg.br", "titulo": "Artigo científico"},
+            {"dominio": "jornal.com.br", "titulo": "Matéria antiga", "descartada": True, "motivo": "Anterior"},
+        ]
+        self.assertEqual(c.higienizar_registros(regs), 3)
+        self.assertEqual(len(regs), 6)
+        self.assertFalse(regs[2].get("descartada", False))
+        self.assertFalse(regs[3].get("descartada", False))
+        self.assertEqual(regs[5]["motivo"], "Anterior")
+        self.assertEqual(c.higienizar_registros(regs), 0)
+
+class TestConsolidacao(unittest.TestCase):
+    def test_consolida_identicos_sem_perder_fontes(self):
+        a = {"titulo": "Notícia", "veiculo": "Jornal", "data": "2026-10-01", "link": "https://jornal.com/a", "fontes": ["Google"], "termos": ["Unifesspa"]}
+        b = dict(a, fontes=["Bing"], termos=["Universidade"])
+        diferente = dict(a, titulo="Outro título")
+        descartada = dict(a, descartada=True)
+        out = c.consolidar_urls_iguais([a, b, diferente, descartada])
+        self.assertEqual(len(out), 3)
+        self.assertEqual(out[0]["fontes"], ["Google", "Bing"])
+        self.assertEqual(out[0]["termos"], ["Unifesspa", "Universidade"])
+        self.assertEqual(out[1]["titulo"], "Outro título")
+        self.assertTrue(out[2]["descartada"])
+
+class TestDataAuditada(unittest.TestCase):
+    def test_ignora_time_generico(self):
+        self.assertEqual(c.data_do_html('<time datetime="2018-07-11">Arquivo</time>'), "")
+
+    def test_prefere_data_publicacao(self):
+        self.assertEqual(c.data_do_html('<time datetime="2018-07-11">Arquivo</time><meta property="article:published_time" content="2026-10-27T15:29:00">'), "2026-10-27")
+
+class TestMencaoIncidentalAuditada(unittest.TestCase):
+    def test_resultado_eleitoral_por_secao(self):
+        r = {"titulo": "Unifesspa, 51ª zona eleitoral: resultado da votação", "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/exemplo", "resumo": ""}
+        self.assertTrue(c.motivo_mencao_incidental(r))
+        r["titulo"] = "Pesquisa da Unifesspa analisa eleições"
+        self.assertFalse(c.motivo_mencao_incidental(r))
+
+    def test_descarte_auditado_nao_reabre(self):
+        r = {"titulo": "Notícia duplicada", "link": "https://example.org/a", "descartada": True, "descarte_auditado": True, "motivo": "Duplicata confirmada"}
+        self.assertEqual(c.aplicar_verificacao(r), r)
+        self.assertTrue(r["descartada"])
+
+class TestTriagemEditorial(unittest.TestCase):
+    def test_categorias(self):
+        self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": True}), "valida")
+        self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": False}), "pendente")
+        self.assertEqual(c.situacao_editorial({"dominio": "ufopa.edu.br", "verificada": True}), "institucional")
+        self.assertEqual(c.situacao_editorial({"dominio": "agenciapara.com.br", "verificada": True}), "pendente")
+        self.assertEqual(c.situacao_editorial({"descartada": True}), "descartada")
+
+    def test_classificacao_explicita_preservada(self):
+        self.assertEqual(c.situacao_editorial({"situacao_editorial": "valida", "verificada": False}), "valida")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

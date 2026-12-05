@@ -160,6 +160,8 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
   .rep section{break-inside:avoid;box-shadow:none}
   main{padding:0}
 }
+:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -176,23 +178,27 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
       </div>
     </div>
     <div class="tabs" role="tablist">
-      <button class="tab" role="tab" aria-selected="true" data-tab="painel">Painel</button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="relatorio">Relatório</button>
+      <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel">Painel</button>
+      <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio">Relatório</button>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="notice" id="notice"><span id="noticeTxt"></span><span><button class="btn small" id="btnExport" type="button">Baixar revisões</button> <button class="btn small" id="btnClearLocal" type="button">Descartar alterações deste navegador</button></span></div>
+  <div class="notice" id="notice"><span id="noticeTxt" role="status" aria-live="polite"></span><span><button class="btn small" id="btnExport" type="button">Baixar revisões</button> <button class="btn small" id="btnClearLocal" type="button">Descartar alterações deste navegador</button></span></div>
 
   <div class="periodbar noprint">
     <label for="periodo">Período</label>
     <select id="periodo"></select>
-    <span id="custom" style="display:none;gap:8px;align-items:center"><input type="text" id="cIni" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"> até <input type="text" id="cFim" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"></span>
+    <span id="custom" style="display:none;gap:8px;align-items:center"><input type="text" id="cIni" aria-label="Data inicial" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"> até <input type="text" id="cFim" aria-label="Data final" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"></span>
     <span id="ultimaColeta" class="meta" style="margin-left:auto;margin-bottom:0"></span>
   </div>
 
-  <div id="viewPainel">
+  <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
+    <summary style="cursor:pointer;font-weight:700">Diagnóstico da coleta</summary>
+    <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
+  </details>
+  <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
     <div class="kpis" id="kpis"></div>
     <div class="panel" id="evoPanel"></div>
     <div class="layout">
@@ -204,10 +210,10 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
         <div class="f"><label for="fAlcance">Alcance</label><select id="fAlcance"></select></div>
         <div class="f"><label for="fVeic">Veículo</label><select id="fVeic"></select></div>
         <div class="f"><label for="fOrigem">Origem</label><select id="fOrigem"></select></div>
-        <label class="check"><input type="checkbox" id="fDesc"> Mostrar matérias descartadas</label>
-        <div class="count" id="contagem"></div>
+        <div class="f"><label for="fEditorial">Situação editorial</label><select id="fEditorial"><option value="valida">Notícias validadas</option><option value="pendente">Aguardando validação</option><option value="institucional">Comunicação institucional externa</option><option value="descartada">Descartadas</option><option value="todas">Todas as situações</option></select></div><input type="checkbox" id="fDesc" hidden aria-hidden="true" tabindex="-1">
+        <div class="count" id="contagem" role="status" aria-live="polite"></div>
         <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
-        <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button>
+        <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button> <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
       </aside>
       <section>
         <div class="list" id="lista"></div>
@@ -215,12 +221,12 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
     </div>
   </div>
 
-  <div id="viewRelatorio" class="rep" style="display:none"></div>
+  <div id="viewRelatorio" role="tabpanel" aria-labelledby="tabRelatorio" class="rep" style="display:none"></div>
 
   <footer class="pg">Ferramenta desenvolvida pela ASCOM. Os links levam à matéria no site do veículo.</footer>
 </main>
 
-<dialog id="dlgNew">
+<dialog id="dlgNew" aria-label="Cadastrar matéria">
   <div class="dh"><h3>Cadastrar matéria</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <form id="formNew" method="dialog">
     <div class="db">
@@ -242,7 +248,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
   </form>
 </dialog>
 
-<dialog id="dlgBol">
+<dialog id="dlgBol" aria-label="Boletim de clipping">
   <div class="dh"><h3>Boletim de clipping</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <div class="db" id="bolBody"></div>
   <div class="df">
@@ -251,7 +257,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
   </div>
 </dialog>
 
-<dialog id="dlgLote">
+<dialog id="dlgLote" aria-label="Classificar em lote">
   <div class="dh"><h3>Classificar em lote</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <div class="db" id="loteBody"></div>
   <div class="df" id="loteFoot"></div>
@@ -270,29 +276,31 @@ var VEIC_PADRAO={'Correio de Carajás':'Local','Portal Debate':'Local','O Libera
 var LS='clipping-ascom-revisoes-v1';
 var $=function(id){return document.getElementById(id);};
 
+var storageError=false, localLoadError=false;
 var base=[], repoRev={over:{},manuais:[],veiculos:{}}, repoVeic={}, local=loadLocal();
 var selBol=[], editing={};
 
-function loadLocal(){ try{ var r=JSON.parse(localStorage.getItem(LS)); if(r&&r.over) return r; }catch(e){} return {over:{},manuais:[],veiculos:{}}; }
-function saveLocal(){ try{ localStorage.setItem(LS,JSON.stringify(local)); }catch(e){} avisar(); }
+function loadLocal(){ try{ var raw=localStorage.getItem(LS); if(raw){var r=JSON.parse(raw); if(r&&r.over) return r; localLoadError=true;} }catch(e){localLoadError=true;} return {over:{},manuais:[],veiculos:{}}; }
+function saveLocal(){ try{ localStorage.setItem(LS,JSON.stringify(local)); storageError=false; }catch(e){ storageError=true; } avisar(); }
 
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function safeUrl(u){ return /^https?:\/\//i.test(u||'')?u:''; }
 function hash(s){var h=5381;for(var i=0;i<s.length;i++){h=((h<<5)+h+s.charCodeAt(i))|0;}return 'a'+(h>>>0).toString(36);}
-function fmt(d){return d?d.split('-').reverse().join('/'):'s/d';}
+function fmt(d){return typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):'s/d';}
 function parseData(t){ var m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec((t||'').trim()); if(!m) return ''; var d=+m[1],mo=+m[2],y=+m[3]; if(mo<1||mo>12||d<1||d>lastDay(y,mo)) return ''; return y+'-'+pad(mo)+'-'+pad(d); }
 function mascara(el){ el.addEventListener('input',function(){ var v=el.value.replace(/\D/g,'').slice(0,8); if(v.length>4) v=v.slice(0,2)+'/'+v.slice(2,4)+'/'+v.slice(4); else if(v.length>2) v=v.slice(0,2)+'/'+v.slice(2); el.value=v; }); }
 function hojeBR(){ return fmt(new Date().toISOString().slice(0,10)); }
 function nomeMes(m){var p=m.split('-');return MESES[+p[1]-1]+' de '+p[0];}
 function pct(n,t){return t?Math.round(n/t*1000)/10:0;}
 function pct1(n,t){return (pct(n,t)+'').replace('.',',')+'%';}
+function pctTom(n,t){return t?pct1(n,t):'—';}
 function pad(n){return (n<10?'0':'')+n;}
 function lastDay(y,m){return new Date(y,m,0).getDate();}
 
 /* ---------- dados ---------- */
 function veicAlcance(v){ return local.veiculos[v]||repoRev.veiculos[v]||repoVeic[v]||VEIC_PADRAO[v]||''; }
 function todas(){
-  var manuais=(repoRev.manuais||[]).concat(local.manuais||[]);
+  var manuais=(repoRev.manuais||[]).filter(function(m){return !(local.manuais||[]).some(function(x){return x.id===m.id;});}).concat(local.manuais||[]);
   var arr=base.map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
   return arr.map(function(r){
     var o=Object.assign({},repoRev.over[r.id],local.over[r.id]);
@@ -310,8 +318,8 @@ function setOver(id,campos){
 }
 function avisar(){
   var n=Object.keys(local.over).length+(local.manuais||[]).length+Object.keys(local.veiculos||{}).length;
-  $('notice').style.display=n?'flex':'none';
-  $('noticeTxt').innerHTML='<b>'+n+' alteraç'+(n===1?'ão':'ões')+'</b> só neste navegador. Para valer para toda a equipe, baixe as revisões e envie o arquivo à pasta <b>dados</b> do repositório.';
+  $('notice').style.display=(n||storageError||localLoadError)?'flex':'none';
+  $('noticeTxt').innerHTML=(localLoadError?'<b>Atenção: não foi possível recuperar as revisões salvas neste navegador. Verifique o backup antes de continuar. </b>':'')+(storageError?'<b>Atenção: o navegador não conseguiu salvar as alterações. Baixe as revisões imediatamente antes de sair. </b>':'')+'<b>'+n+' alteraç'+(n===1?'ão':'ões')+'</b> só neste navegador. Para valer para toda a equipe, baixe as revisões e envie o arquivo à pasta <b>dados</b> do repositório.';
 }
 
 /* ---------- período ---------- */
@@ -343,10 +351,15 @@ function faixa(key){
   return {ini:'0000-00-00',fim:'9999-99-99',prev:null,nome:''};
 }
 function noPeriodo(its,f){ return its.filter(function(r){return r.data>=f.ini&&r.data<=f.fim;}); }
-function ativas(its){ return its.filter(function(r){return !r.descartada;}); }
+function situacaoEditorial(r){
+  if(r.descartada)return 'descartada';
+  if(['valida','pendente','institucional'].includes(r.situacao_editorial))return r.situacao_editorial;
+  return r.verificada===false&&!r.manual?'pendente':'valida';
+}
+function ativas(its){ return its.filter(function(r){return situacaoEditorial(r)==='valida';}); }
 
 /* ---------- contagens ---------- */
-function contar(its,campo,lista){ var o={}; its.forEach(function(r){var k=r[campo]||'(não informado)'; o[k]=(o[k]||0)+1;}); return o; }
+function contar(its,campo,lista){ var o=Object.create(null); its.forEach(function(r){var k=r[campo]||'(não informado)'; o[k]=(o[k]||0)+1;}); return o; }
 function ordenar(o){ return Object.keys(o).map(function(k){return [k,o[k]];}).sort(function(a,b){return b[1]-a[1]||a[0].localeCompare(b[0],'pt');}); }
 function porTom(its){ var o={Positivo:0,Neutro:0,Negativo:0,Pendente:0}; its.forEach(function(r){o[r.tom]++;}); return o; }
 var COR={Positivo:'var(--pos)',Neutro:'var(--neu)',Negativo:'var(--neg)',Pendente:'var(--line)'};
@@ -363,7 +376,7 @@ function montarFiltros(){
   opts('fTom',[['Positivo','Positivo'],['Neutro','Neutro'],['Negativo','Negativo'],['Pendente','A classificar']],'Todos os tons');
   opts('fAssunto',ASSUNTOS.concat(['(sem assunto)']).map(function(a){return [a=='(sem assunto)'?'-':a,a];}),'Todos os assuntos');
   opts('fAlcance',ALCANCES.concat(['(sem alcance)']).map(function(a){return [a=='(sem alcance)'?'-':a,a];}),'Todos os alcances');
-  var v={}; its.forEach(function(r){if(r.veiculo)v[r.veiculo]=1;});
+  var v=Object.create(null); its.forEach(function(r){if(r.veiculo)v[r.veiculo]=1;});
   opts('fVeic',Object.keys(v).sort(function(a,b){return a.localeCompare(b,'pt');}).map(function(x){return [x,x];}),'Todos os veículos');
   opts('fOrigem',ORIGENS.concat(['(não informada)']).map(function(a){return [a=='(não informada)'?'-':a,a];}),'Todas as origens');
   $('fTom').value=cur.tom;$('fAssunto').value=cur.as;$('fAlcance').value=cur.al;$('fVeic').value=cur.ve;$('fOrigem').value=cur.or;
@@ -375,7 +388,7 @@ function filtrar(){
   var f=faixa(periodoKey), q=$('q').value.trim().toLowerCase();
   var tom=$('fTom').value,as=$('fAssunto').value,al=$('fAlcance').value,ve=$('fVeic').value,or=$('fOrigem').value,desc=$('fDesc').checked;
   return noPeriodo(todas(),f).filter(function(r){
-    if(r.descartada&&!desc) return false;
+    var editorial=$('fEditorial').value||'valida'; if(editorial!=='todas'&&situacaoEditorial(r)!==editorial&&!(desc&&situacaoEditorial(r)==='descartada'))return false;
     if(q&&((r.titulo||'')+' '+(r.veiculo||'')).toLowerCase().indexOf(q)<0) return false;
     if(tom&&r.tom!==tom) return false;
     if(as&&(as==='-'?r.assunto:r.assunto!==as)) return false;
@@ -401,49 +414,49 @@ function kpis(){
 function selOpts(lista,atual,vazio){ return '<option value="">'+vazio+'</option>'+lista.map(function(a){return '<option'+(a===atual?' selected':'')+'>'+a+'</option>';}).join(''); }
 function lista(){
   var its=filtrar(); $('contagem').textContent=its.length+(its.length===1?' matéria':' matérias');
-  var pend=its.filter(function(r){return !r.descartada&&r.tom==='Pendente';}).length;
+  var pend=ativas(its).filter(function(r){return r.tom==='Pendente';}).length;
   $('btnLote').textContent=pend?'Classificar em lote ('+pend+')':'Classificar em lote';
   $('btnLote').disabled=!pend;
   if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; return; }
   $('lista').innerHTML=its.map(function(r){
     var link=safeUrl(r.link), tit=link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo), on=selBol.indexOf(r.id)>=0, open=editing[r.id];
     var chips=(r.assunto?'<span class="chip">'+esc(r.assunto)+'</span>':'')+(r.origem?'<span class="chip">'+esc(r.origem)+'</span>':'');
-    return '<article class="item'+(on?' sel':'')+(r.descartada?' off':'')+'" data-id="'+r.id+'">'+
+    return '<article class="item'+(on?' sel':'')+(r.descartada?' off':'')+'" data-id="'+esc(r.id)+'">'+
       '<div class="row1"><span class="chip veic">'+esc(r.veiculo||'Veículo não informado')+'</span><span>'+fmt(r.data)+'</span>'+(r.alcance?'<span>· '+esc(r.alcance)+'</span>':'<span>· alcance não definido</span>')+
       '<span class="sp"></span>'+(r.verificada===false&&!r.manual?'<span class="badge naover" title="A página do veículo não pôde ser lida, então não deu para confirmar que o texto cita a Unifesspa.">texto não conferido</span>':'')+'<span class="badge t-'+r.tom+'">'+(r.tom==='Pendente'?'A classificar':r.tom)+(r.revisado?' ✓':'')+'</span></div>'+
       '<h3>'+tit+'</h3>'+
-      '<div class="meta">'+(r.manual?'Cadastro manual':'Encontrada por: '+esc((r.termos||[]).join(', ')))+(r.descartada?' · <b>descartada</b>':'')+'</div>'+
+      '<div class="meta">'+(r.manual?'Cadastro manual':'Encontrada por: '+esc((r.termos||[]).join(', ')))+(r.descartada?' · <b>descartada</b>'+(r.motivo?' · '+esc(r.motivo):''):'')+'</div>'+
       (chips?'<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">'+chips+'</div>':'')+
-      '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
-      '<button class="btn small" type="button" data-act="det">'+(open?'Fechar detalhes':'Detalhes')+'</button><span class="sp"></span>'+
+      '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" aria-pressed="'+(r.tom===t)+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
+      '<button class="btn small" type="button" data-act="det" aria-expanded="'+!!open+'">'+(open?'Fechar detalhes':'Detalhes')+'</button><span class="sp"></span>'+
       '<button class="btn small" type="button" data-act="bol">'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
-      '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar':'Descartar')+'</button></div>'+
-      '<div class="det'+(open?' open':'')+'"><div><label>Assunto</label><select data-f="assunto">'+selOpts(ASSUNTOS,r.assunto,'Não informado')+'</select></div>'+
-      '<div><label>Alcance</label><select data-f="alcance">'+selOpts(ALCANCES,r.alcance,'Não definido')+'</select></div>'+
-      '<div><label>Origem</label><select data-f="origem">'+selOpts(ORIGENS,r.origem,'Não informada')+'</select></div></div>'+
+      '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+ '<div class="meta" style="margin-top:8px"><label>Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial" '+(r.descartada?'disabled':'')+'>'+[['valida','Notícia validada'],['pendente','Aguardando validação'],['institucional','Comunicação institucional externa']].map(function(x){return '<option value="'+x[0]+'"'+(situacaoEditorial(r)===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label></div>'+
+      '<div class="det'+(open?' open':'')+'"><div><label>Assunto</label><select data-f="assunto" aria-label="Assunto">'+selOpts(ASSUNTOS,r.assunto,'Não informado')+'</select></div>'+
+      '<div><label>Alcance</label><select data-f="alcance" aria-label="Alcance">'+selOpts(ALCANCES,r.alcance,'Não definido')+'</select></div>'+
+      '<div><label>Origem</label><select data-f="origem" aria-label="Origem">'+selOpts(ORIGENS,r.origem,'Não informada')+'</select></div></div>'+
     '</article>';
   }).join('');
 }
 $('lista').addEventListener('click',function(e){
   var b=e.target.closest('[data-act]'); if(!b) return; var card=b.closest('.item'), id=card.getAttribute('data-id'), act=b.getAttribute('data-act');
   var it=todas().filter(function(r){return r.id===id;})[0]; if(!it) return;
-  if(act==='tom'){ var v=b.getAttribute('data-v'); if(it.tom===v) setOver(id,{tom:'',revisado:false}); else setOver(id,{tom:v,revisado:true}); }
+  if(act==='tom'){ if(situacaoEditorial(it)!=='valida'){alert('Valide a notícia antes de classificar o tom.');return;} var v=b.getAttribute('data-v'); if(it.tom===v) setOver(id,{tom:'',revisado:false}); else setOver(id,{tom:v,revisado:true}); }
   else if(act==='det'){ editing[id]=!editing[id]; }
-  else if(act==='bol'){ var i=selBol.indexOf(id); if(i>=0) selBol.splice(i,1); else selBol.push(id); $('bolN').textContent=selBol.length; }
-  else if(act==='desc'){ setOver(id,{descartada:!it.descartada}); }
+  else if(act==='bol'){ if(situacaoEditorial(it)!=='valida'){alert('Inclua apenas notícias validadas no boletim.');return;} var i=selBol.indexOf(id); if(i>=0) selBol.splice(i,1); else selBol.push(id); $('bolN').textContent=selBol.length; }
+  else if(act==='desc'){ setOver(id,it.descartada?{descartada:false,situacao_editorial:'pendente'}:{descartada:true}); }
   atualizar();
 });
 $('lista').addEventListener('change',function(e){
   var s=e.target.closest('[data-f]'); if(!s) return; var card=s.closest('.item'), id=card.getAttribute('data-id'), campo=s.getAttribute('data-f'), v=s.value;
   var it=todas().filter(function(r){return r.id===id;})[0]; if(!it) return;
-  if(campo==='alcance'&&it.veiculo&&v&&confirm('Aplicar o alcance "'+v+'" a todas as matérias de '+it.veiculo+'?')){ local.veiculos[it.veiculo]=v; saveLocal(); }
+  if(campo==='alcance'&&it.veiculo&&chaveSegura(it.veiculo)&&v&&confirm('Aplicar o alcance "'+v+'" a todas as matérias de '+it.veiculo+'?')){ local.veiculos[it.veiculo]=v; saveLocal(); }
   else { var o={}; o[campo]=v; setOver(id,o); }
   atualizar();
 });
 
 /* ---------- classificação em lote ---------- */
 var fila=[], filaPos=0, feitos=0, desfazer=[];
-function pendentesNaTela(){ return filtrar().filter(function(r){return !r.descartada&&r.tom==='Pendente';}); }
+function pendentesNaTela(){ return ativas(filtrar()).filter(function(r){return r.tom==='Pendente';}); }
 function abrirLote(){
   fila=pendentesNaTela(); filaPos=0; feitos=0; desfazer=[];
   pintarLote(); if(!$('dlgLote').open) $('dlgLote').showModal();
@@ -588,24 +601,25 @@ function relatorio(){
   var pend=noPeriodo(all,f).filter(function(r){return r.descartada;}).length;
   var its=ativas(noPeriodo(all,f)), t=its.length, tons=porTom(its), cl=tons.Positivo+tons.Neutro+tons.Negativo;
   var naoConf=its.filter(function(r){return r.verificada===false&&!r.manual;}).length;
+  var triagem=noPeriodo(all,f), emValidacao=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length, institucionais=triagem.filter(function(r){return situacaoEditorial(r)==='institucional';}).length;
 
   var h='<section><div class="capa"><div><h2>Indicadores Assessoria de Imprensa</h2>'+
     '<p>'+esc(f.nome)+'. Gerado em '+fmt(new Date().toISOString().slice(0,10))+'.</p></div>'+
     '<div class="printonly meta" style="text-align:right">Universidade Federal do Sul e Sudeste do Pará<br>Assessoria de Comunicação</div></div>';
   h+='<div class="noprint" style="margin-bottom:12px"><button class="btn primary" id="btnPrint" type="button">Imprimir ou salvar em PDF</button> <button class="btn" id="btnCsv2" type="button">Baixar planilha (.csv)</button></div>';
-  if(tons.Pendente) h+='<div class="notice" style="display:flex"><span><b>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</b> Os percentuais de tom consideram apenas as '+cl+' classificadas.</span></div>';
+  if(tons.Pendente) h+='<p class="meta" style="margin:8px 0"><strong>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</strong> Os percentuais de tom consideram apenas as '+cl+' classificadas.</p>';
   h+='<div class="repbig"><div><b>'+t+'</b><span>inserções na mídia</span></div>'+
-     '<div><b style="color:var(--pos)">'+tons.Positivo+'</b><span>positivas ('+pct1(tons.Positivo,cl)+')</span></div>'+
-     '<div><b style="color:var(--neu)">'+tons.Neutro+'</b><span>neutras ('+pct1(tons.Neutro,cl)+')</span></div>'+
-     '<div><b style="color:var(--neg)">'+tons.Negativo+'</b><span>negativas ('+pct1(tons.Negativo,cl)+')</span></div></div>';
+     '<div><b style="color:var(--pos)">'+tons.Positivo+'</b><span>positivas ('+pctTom(tons.Positivo,cl)+')</span></div>'+
+     '<div><b style="color:var(--neu)">'+tons.Neutro+'</b><span>neutras ('+pctTom(tons.Neutro,cl)+')</span></div>'+
+     '<div><b style="color:var(--neg)">'+tons.Negativo+'</b><span>negativas ('+pctTom(tons.Negativo,cl)+')</span></div></div>';
   if(f.prev){ var pn=ativas(noPeriodo(all,f.prev)).length; h+='<p style="margin:12px 0 0;font-size:13px">'+(pn?'Período anterior: <b>'+pn+'</b> inserções ('+(t>=pn?'+':'')+Math.round((t-pn)/pn*100)+'%).':'Não há dados do período anterior nesta base.')+'</p>'; }
   h+='</section>';
 
-  h+='<section><h2>Tom da cobertura</h2><p>As neutras são contadas à parte e não entram no índice de publicação positiva.</p>'+
+  h+='<section><h2>Tom da cobertura</h2><p>Os percentuais de tom usam todas as matérias classificadas como denominador, incluindo as neutras. Sem classificação, o percentual não é calculado.</p>'+
     stackHtml(tons,t)+
-    '<div class="repbig" style="margin-top:12px"><div><b>'+pct1(tons.Positivo,cl)+'</b><span>índice de publicação positiva (positivas sobre as classificadas)</span></div>'+
-    '<div><b>'+pct1(tons.Neutro,cl)+'</b><span>neutras, apresentadas em separado</span></div>'+
-    '<div><b>'+pct1(tons.Negativo,cl)+'</b><span>negativas</span></div></div></section>';
+    '<div class="repbig" style="margin-top:12px"><div><b>'+pctTom(tons.Positivo,cl)+'</b><span>índice de publicação positiva (positivas sobre as classificadas)</span></div>'+
+    '<div><b>'+pctTom(tons.Neutro,cl)+'</b><span>neutras, apresentadas em separado</span></div>'+
+    '<div><b>'+pctTom(tons.Negativo,cl)+'</b><span>negativas</span></div></div></section>';
 
   h+='<section><h2>Inserções por mês</h2><p>Comparação com o mesmo mês do ano anterior.</p>'+tabelaMeses(ativasTodas,f)+'</section>';
 
@@ -621,8 +635,8 @@ function relatorio(){
   h+='<section><h2>Matérias negativas ('+neg.length+')</h2><p>Para análise e registro do contexto.</p>'+(neg.length?neg.map(function(r){var l=safeUrl(r.link);return '<div class="negitem"><b>'+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</div>';}).join(''):'<div class="meta">Nenhuma matéria negativa classificada neste período.</div>')+'</section>';
 
   h+='<section><h2>Como estes números foram apurados</h2><p>Para quem lê o relatório sem acompanhar a coleta.</p>'+
-    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região, em alertas e em bases abertas de notícias. Cada matéria nova é aberta e lida antes de entrar: o que não cita a universidade fica de fora da contagem.</p>'+
-    '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+
+    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada da cobertura jornalística.</p>'+
+    '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação e '+institucionais+' publicação(ões) institucional(is) externa(s) também estão fora dos indicadores. '+
     (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, porque o site bloqueia leitura ou exige assinatura, e estão marcadas no painel como texto não conferido.':'Todas as matérias do período tiveram o texto conferido.')+'</p></section>';
 
   $('viewRelatorio').innerHTML=h;
@@ -631,30 +645,57 @@ function relatorio(){
 
 /* ---------- exportações ---------- */
 function baixar(nome,conteudo,tipo){ var b=new Blob([conteudo],{type:tipo}), a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=nome; document.body.appendChild(a); a.click(); setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500); }
+function celulaCsv(c){var s=String(c==null?'':c); if(/^[\s]*[=+@-]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s; return '"'+s.replace(/"/g,'""')+'"';}
 function csv(its){
   var l=[['Data','Veículo','Título','Tom','Assunto','Alcance','Origem','Resumo','Link']].concat(its.map(function(r){return [fmt(r.data),r.veiculo,r.titulo,r.tom==='Pendente'?'A classificar':r.tom,r.assunto||'',r.alcance||'',r.origem||'',r.resumo||'',r.link||''];}));
-  baixar('clipping-ascom.csv','﻿'+l.map(function(x){return x.map(function(c){return '"'+String(c==null?'':c).replace(/"/g,'""')+'"';}).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
+  baixar('clipping-ascom.csv','﻿'+l.map(function(x){return x.map(function(c){return celulaCsv(c);}).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
 }
-$('btnCsv').onclick=function(){csv(filtrar());};
-$('btnExport').onclick=function(){
+$('btnCsv').onclick=function(){csv(ativas(filtrar()));};
+function revisoesExportaveis(){
   var out={over:Object.assign({},repoRev.over),manuais:(repoRev.manuais||[]).slice(),veiculos:Object.assign({},repoRev.veiculos)};
   Object.keys(local.over).forEach(function(k){out.over[k]=Object.assign({},out.over[k],local.over[k]);});
   (local.manuais||[]).forEach(function(m){out.manuais=out.manuais.filter(function(x){return x.id!==m.id;}); out.manuais.push(m);});
   Object.assign(out.veiculos,local.veiculos);
-  baixar('revisoes.json',JSON.stringify(out,null,1),'application/json');
+  return out;
+}
+$('btnExport').onclick=function(){ baixar('revisoes.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); };
+$('btnClearLocal').onclick=function(){ if(confirm('Baixar uma cópia de segurança e descartar as alterações feitas só neste navegador?')){ baixar('revisoes-backup.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); local={over:{},manuais:[],veiculos:{}}; saveLocal(); atualizar(); } };
+function objetoRevisao(x){return x!==null&&typeof x==='object'&&!Array.isArray(x);}
+function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k)<0;}
+function idSeguro(k){return typeof k==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(k)&&chaveSegura(k);}
+function validarRevisoes(r){
+  if(!objetoRevisao(r)||!objetoRevisao(r.over)||!Array.isArray(r.manuais)||!objetoRevisao(r.veiculos)) return false;
+  var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo','situacao_editorial'];
+  return Object.keys(r.over).every(function(k){return idSeguro(k)&&objetoRevisao(r.over[k])&&Object.keys(r.over[k]).every(function(f){return campos.indexOf(f)>=0&&(typeof r.over[k][f]==='string'||typeof r.over[k][f]==='boolean'||r.over[k][f]===null);});})
+    &&r.manuais.every(function(m){return objetoRevisao(m)&&idSeguro(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&chaveSegura(m.veiculo)&&typeof m.data==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data)&&parseData(fmt(m.data))===m.data&&Object.keys(m).every(chaveSegura)&&(!m.termos||(Array.isArray(m.termos)&&m.termos.every(function(t){return typeof t==='string';})));})
+    &&Object.keys(r.veiculos).every(function(k){return chaveSegura(k)&&typeof r.veiculos[k]==='string';});
+}
+$('btnImportRev').onclick=function(){$('inputRev').click();};
+$('inputRev').onchange=async function(){
+  var f=this.files[0]; this.value=''; if(!f)return;
+  try{
+    var r=JSON.parse(await f.text());
+    if(!validarRevisoes(r))throw Error('Formato inválido de revisões.');
+    if(!confirm('Importar revisões? Alterações já presentes neste navegador terão prioridade.'))return;
+    var over={}, veiculos={}, manuais=[];
+    Object.keys(r.over).forEach(function(k){over[k]=Object.assign({},r.over[k],local.over[k]);});
+    Object.keys(local.over).forEach(function(k){if(!Object.prototype.hasOwnProperty.call(over,k))over[k]=local.over[k];});
+    manuais=r.manuais.filter(function(m){return !(local.manuais||[]).some(function(x){return x.id===m.id;});}).concat(local.manuais||[]);
+    Object.assign(veiculos,r.veiculos,local.veiculos);
+    local={over:over,manuais:manuais,veiculos:veiculos}; saveLocal(); atualizar();
+  }catch(e){alert('Não foi possível importar o arquivo de revisões. Nenhum arquivo do repositório foi modificado.');}
 };
-$('btnClearLocal').onclick=function(){ if(confirm('Descartar as alterações feitas só neste navegador? Faça isso depois de enviar o arquivo revisoes.json ao repositório, ou se quiser desfazer.')){ local={over:{},manuais:[],veiculos:{}}; saveLocal(); atualizar(); } };
 
 /* ---------- boletim ---------- */
-function bolItens(){ var m={}; todas().forEach(function(r){m[r.id]=r;}); return selBol.map(function(i){return m[i];}).filter(Boolean); }
+function bolItens(){ var m={}; todas().forEach(function(r){m[r.id]=r;}); return selBol.map(function(i){return m[i];}).filter(function(r){return r&&situacaoEditorial(r)==='valida';}); }
 function abrirBol(){
   var its=bolItens(), b=$('bolBody');
-  b.innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s). Elas seguem para o e-mail na ordem abaixo.</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+r.id+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada. Use o botão "+ Boletim" nas matérias.</div>';
+  b.innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s). Elas seguem para o e-mail na ordem abaixo.</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+esc(r.id)+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada. Use o botão "+ Boletim" nas matérias.</div>';
   $('dlgBol').showModal();
 }
 $('btnBol').onclick=abrirBol;
 $('bolBody').addEventListener('click',function(e){ var r=e.target.closest('[data-rm]'); if(!r) return; selBol=selBol.filter(function(i){return i!==r.getAttribute('data-rm');}); $('bolN').textContent=selBol.length; abrirBolRefresh(); atualizar(); });
-function abrirBolRefresh(){ var d=$('dlgBol'); var o=d.open; if(!o) return; var its=bolItens(); $('bolBody').innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s).</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+r.id+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada.</div>'; }
+function abrirBolRefresh(){ var d=$('dlgBol'); var o=d.open; if(!o) return; var its=bolItens(); $('bolBody').innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s).</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+esc(r.id)+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada.</div>'; }
 $('bolLimpar').onclick=function(){selBol=[];$('bolN').textContent=0;abrirBolRefresh();atualizar();};
 $('bolCopiar').onclick=function(){
   var its=bolItens(); if(!its.length) return; var f=faixa(periodoKey);
@@ -679,16 +720,25 @@ Array.prototype.forEach.call(document.querySelectorAll('[data-close]'),function(
 
 /* ---------- navegação ---------- */
 Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(t){t.addEventListener('click',function(){
-  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.setAttribute('aria-selected',x===t?'true':'false');});
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.setAttribute('aria-selected',x===t?'true':'false'); x.tabIndex=x===t?0:-1;});
   var rel=t.getAttribute('data-tab')==='relatorio'; $('viewPainel').style.display=rel?'none':''; $('viewRelatorio').style.display=rel?'':'none'; atualizar();
 });});
 $('periodo').addEventListener('change',function(){ periodoKey=$('periodo').value; $('custom').style.display=periodoKey==='c'?'inline-flex':'none'; atualizar(); });
 ['cIni','cFim'].forEach(function(id){mascara($(id));$(id).addEventListener('input',atualizar);});
 mascara($('nData'));
-['q','fTom','fAssunto','fAlcance','fVeic','fOrigem','fDesc'].forEach(function(id){$(id).addEventListener('input',function(){lista();});$(id).addEventListener('change',function(){lista();});});
-$('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;lista();};
+['q','fTom','fAssunto','fAlcance','fVeic','fOrigem','fDesc','fEditorial'].forEach(function(id){$(id).addEventListener('input',function(){lista();});$(id).addEventListener('change',function(){lista();});});
+$('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;$('fEditorial').value='valida';lista();};
 
 function atualizar(){ montarFiltros(); kpis(); painelEvo(); lista(); if($('viewRelatorio').style.display!=='none') relatorio(); avisar(); }
+
+document.querySelector('.tabs').addEventListener('keydown',function(e){
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  var tabs=Array.from(this.querySelectorAll('[role="tab"]')), i=tabs.indexOf(document.activeElement);
+  if(i<0)return;
+  e.preventDefault();
+  var next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;
+  tabs[next].click();tabs[next].focus();
+});
 
 /* ---------- carga ---------- */
 function get(url){ return fetch(url,{cache:'no-cache'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }); }
@@ -698,6 +748,18 @@ Promise.all([
   get('dados/veiculos.json').catch(function(){return null;}),
   get('dados/ultima_coleta.json').catch(function(){return null;})
 ]).then(function(r){
+  var coleta=r[3];
+  if(!coleta){ $('saudeColetaBody').textContent='Informações de coleta indisponíveis.'; }
+  else {
+    var consultas=Number(coleta.consultas)||0, falhas=Number(coleta.falhas)||0;
+    var resumo='<p>'+consultas+' consultas · '+falhas+' falhas'+(consultas?' ('+pct1(falhas,consultas)+')':'')+'.</p>';
+    resumo+='<p>Uma consulta bem-sucedida pode não retornar notícias novas. Falhas não significam ausência de cobertura jornalística.</p>';
+    var fontes=coleta.saude_fontes||{}, nomes=Object.keys(fontes);
+    if(nomes.length){
+      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Situação</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?'Sem falhas':f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td></tr>';}).join('')+'</tbody></table></div>';
+    } else resumo+='<p>Detalhamento por fonte disponível após uma coleta com a nova versão do coletor.</p>';
+    $('saudeColetaBody').innerHTML=resumo;
+  }
   if(r[3]&&r[3].quando){
     var q=String(r[3].quando), dia=fmt(q.slice(0,10)), hora=q.slice(11,16);
     var dias=Math.floor((new Date().setHours(0,0,0,0)-new Date(q.slice(0,10)+'T00:00:00').getTime())/864e5);

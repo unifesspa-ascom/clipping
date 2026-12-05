@@ -83,6 +83,14 @@ LOCAIS_SEM_FEED = {
     "estadodoparaonline.com": "Estado do Pará Online",
     "rbtv.com.br": "Rede Brasil de Televisão",
     "diariodopara.com.br": "Diário do Pará",
+    "portalvocenews.com.br": "Você News",
+    "uruatapera.com": "Uruá-Tapera",
+    "portalespia.com.br": "Portal Espia",
+    "portalavancapara.com.br": "Portal Avança Pará",
+    "portalcanaanoticias.com.br": "Portal Canaã Notícias",
+    "afnoticias.com.br": "AF Notícias",
+    "radioberokanfm.com.br": "Berokan FM",
+    "agazetadotapajos.com.br": "A Gazeta do Tapajós",
 }
 # Quando o domínio aparece em qualquer fonte, o veículo recebe sempre o mesmo nome.
 NOMES_POR_DOMINIO = {
@@ -142,6 +150,14 @@ NOMES_POR_DOMINIO = {
     "ufopa.edu.br": "Ufopa",
     "ufca.edu.br": "UFCA",
     "parauapebas.pa.gov.br": "Prefeitura de Parauapebas",
+    "portalvocenews.com.br": "Você News",
+    "uruatapera.com": "Uruá-Tapera",
+    "portalespia.com.br": "Portal Espia",
+    "portalavancapara.com.br": "Portal Avança Pará",
+    "portalcanaanoticias.com.br": "Portal Canaã Notícias",
+    "afnoticias.com.br": "AF Notícias",
+    "radioberokanfm.com.br": "Berokan FM",
+    "agazetadotapajos.com.br": "A Gazeta do Tapajós",
 }
 # Alertas do Google entregues em feed RSS. Criados na conta natalia.travassos@unifesspa.edu.br,
 # em google.com/alerts, com "Enviar para: Feed RSS" e "Quantos: Ver todos". Para acrescentar um termo,
@@ -184,7 +200,7 @@ DIAS_BING = 30           # janela que o Bing Notícias consegue consultar
 MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
-CACHE_VERSAO = 2           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
+CACHE_VERSAO = 3           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
@@ -247,8 +263,21 @@ UA = "Mozilla/5.0 (compatible; ClippingASCOM/1.0)"
 
 def baixar(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return descompactar(r.read())
+    for tentativa in range(2):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return descompactar(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or tentativa == 1:
+                raise
+            espera = e.headers.get("Retry-After", "") if e.headers else ""
+            # Respeita uma espera explícita; não insiste se o servidor pede uma pausa longa.
+            if espera:
+                if not espera.isdigit() or int(espera) > 60:
+                    raise
+                time.sleep(max(5, int(espera)))
+            else:
+                time.sleep(10)
 
 def descompactar(dados):
     """Alguns servidores mandam a página compactada mesmo sem ser pedido (foi o caso do Metrópoles).
@@ -655,8 +684,7 @@ def data_do_html(pag):
     O GDELT grava a data em que viu a matéria, não a da publicação; esta corrige."""
     for padrao in (r'article:published_time"[^>]*content="([^"]+)"',
                    r'content="([^"]+)"[^>]*property="article:published_time"',
-                   r'"datePublished"\s*:\s*"([^"]+)"',
-                   r'<time[^>]+datetime="([^"]+)"'):
+                   r'"datePublished"\s*:\s*"([^"]+)"'):
         m = re.search(padrao, pag, re.I)
         if not m:
             continue
@@ -745,6 +773,96 @@ def verificar(it, baixar_fn=baixar):
         return "?", r
     return "nao", r
 
+# Triagem conservadora: fontes explicitamente não jornalísticas revisadas na auditoria.
+DOMINIOS_NAO_JORNALISTICOS = {
+    "ocupabrasil.com.br",
+    "forproex.ufrj.br",
+    "even3.com.br",
+    "revistas.ufg.br",
+    "ojs.revistadcs.com",
+    "govinfo.com.br",
+    "ceps.ufpa.br",
+    "studocu.com",
+    "mapacultural.pa.gov.br",
+    "cms.stf.jus.br",
+    "aluno.com.br",
+    "indigenascientistas.one",
+    "scholar.google.fr",
+    "somos.ufmg.br",
+    "notadecorte.ia.br",
+    "preprints.scielo.org",
+    "seeklogo.com",
+    "querolicitacao.com.br",
+    "ojs.veredasjournal.com",
+    "empresas.listapa.com.br",
+    "mapadoacerto.com.br",
+    "latindex.org",
+    "vouprafaculdade.com.br",
+    "sitedoenem.com.br",
+    "livrosabertos.abcd.usp.br",
+    "docsity.com",
+    "cursosdoportal.com.br",
+    "comperve.ufrn.br",
+    "researchgate.net",
+    "redeintegra.mec.gov.br",
+    "portal.amelica.org",
+    "pubs.acs.org",
+    "hotmart.com",
+    "wfkadvogados.com",
+    "revistaaposta.com",
+    "seletivo.profei.com.br",
+    "proceedings.science",
+    "revista.rbc.org.br",
+    "gabaritopro.com",
+    "fotto.com.br",
+    "concursos.estrategia.com",
+    "collegematcher.com",
+    "sisusimulator.com.br",
+    "jusbrasil.com.br",
+    "enemhub.com.br",
+    "superprof.co.mz",
+    "educa.fcc.org.br",
+    "reeleito.com.br",
+    "plataformaassaad.com.br",
+    "dialogosmediterranicos.com.br",
+    "questoes.grancursosonline.com.br",
+}
+
+def motivo_nao_jornalistico(reg):
+    """Identifica conteúdo inequivocamente fora do escopo, sem bloquear veículos novos."""
+    dom = (reg.get("dominio") or dominio_de(reg.get("link", ""))).lower()
+    titulo = norm(reg.get("titulo", ""))
+    if dom in DOMINIOS_NAO_JORNALISTICOS or dom.startswith("periodicos."):
+        return "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+    if dom == "pciconcursos.com.br" and titulo.startswith("concursos com vagas"):
+        return "Conteúdo não jornalístico: listagem de vagas."
+    if titulo in ("noticias", "unifesspa o liberal", "noticias jader barbalho"):
+        return "Conteúdo não jornalístico: página de índice ou categoria."
+    return ""
+
+def motivo_mencao_incidental(reg):
+    """Resultados eleitorais por seção: universidade usada exclusivamente como local de votação."""
+    titulo = norm(reg.get("titulo", ""))
+    resumo = norm(reg.get("resumo", ""))
+    link = reg.get("link", "")
+    if ("g1.globo.com/pa/para/eleicoes/" in link
+            and re.search(r"zona eleitoral|resultado da votacao|resultado das eleicoes", titulo + " " + resumo)
+            and re.search(r"zona eleitoral|secao eleitoral", titulo + " " + resumo)):
+        return "Menção incidental: universidade utilizada como local de votação."
+    return ""
+
+
+def higienizar_registros(regs):
+    """Preserva os registros e seus identificadores, marcando apenas descartes novos."""
+    n = 0
+    for reg in regs:
+        motivo = motivo_nao_jornalistico(reg) or motivo_mencao_incidental(reg)
+        if motivo and not reg.get("descartada"):
+            reg["descartada"] = True
+            reg["motivo"] = motivo
+            n += 1
+    return n
+
 def aplicar_verificacao(reg, baixar_fn=baixar):
     """Confere a matéria e aproveita a leitura para guardar o endereço real (no lugar do redirecionamento
     do Google), a data que o site declara e o começo do texto. Descarta quando leu a matéria e a
@@ -752,6 +870,13 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
     cite, quando é menção de passagem em lista de locais de votação e agenda, quando a única menção
     é a credencial de quem assina o texto, ou quando é link de rede social (Instagram, Facebook,
     YouTube etc.: não é imprensa)."""
+    if reg.get("descarte_auditado") and reg.get("descartada"):
+        return reg
+    motivo_escopo = motivo_nao_jornalistico(reg) or motivo_mencao_incidental(reg)
+    if motivo_escopo:
+        reg["descartada"] = True
+        reg["motivo"] = motivo_escopo
+        return reg
     if reg.pop("motivo", None):  # resultado de uma verificação anterior: refaz do zero
         reg.pop("descartada", None)
     if eh_rede_social(reg.get("link", "")):
@@ -771,7 +896,16 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
         # matéria por título e veículo, e trocar o nome perderia o tom já classificado pela jornalista.
         if not reg.get("veiculo") or reg["veiculo"] in ("Sem identificação", reg["dominio"]):
             padronizar(reg)
-    if r.get("pub") and r["pub"] != reg.get("data"):
+    if eh_rede_social(reg.get("link", "")):
+        reg["descartada"] = True
+        reg["motivo"] = "Link de rede social após redirecionamento."
+        return reg
+    motivo_escopo = motivo_nao_jornalistico(reg) or motivo_mencao_incidental(reg)
+    if motivo_escopo:
+        reg["descartada"] = True
+        reg["motivo"] = motivo_escopo
+        return reg
+    if r.get("pub") and r["pub"] != reg.get("data") and not reg.get("data_fonte"):
         reg["data_feed"] = reg.get("data")
         reg["data"] = r["pub"]
     if r.get("ini") and (not reg.get("resumo") or
@@ -833,18 +967,62 @@ def carregar():
     return []
 
 
+def consolidar_urls_iguais(regs):
+    """Une cópias com identidade de título, veículo, data e URL, sem alterar IDs de revisão."""
+    vistos = {}
+    saida = []
+    for reg in regs:
+        chave = (reg.get("titulo"), reg.get("veiculo"), reg.get("data"), reg.get("link"))
+        if reg.get("descartada") or not reg.get("link") or chave not in vistos:
+            saida.append(reg)
+            if not reg.get("descartada") and reg.get("link"):
+                vistos[chave] = reg
+            continue
+        anterior = vistos[chave]
+        for campo in ("fontes", "termos"):
+            anterior[campo] = list(dict.fromkeys(anterior.get(campo, []) + reg.get(campo, [])))
+        for campo, valor in reg.items():
+            if not anterior.get(campo) and valor:
+                anterior[campo] = valor
+    return saida
+
+
+DOMINIOS_INSTITUCIONAIS = {"andifes.org.br", "cptnacional.org.br", "cnbb.org.br",
+    "cfn.org.br", "site.cff.org.br", "sindjuf-paap.org.br", "adunifesspa.org.br",
+    "sindtifes.org.br", "abde.org.br", "consed.org.br", "ipam.org.br", "consecti.org.br",
+    "arqrio.org.br", "anpur.org.br", "rondonoficial.com.br", "mpf.mp.br"}
+DOMINIOS_EDITORIAL_AMBIGUO = {"agenciapara.com.br", "camara.leg.br", "www12.senado.leg.br"}
+
+def situacao_editorial(reg):
+    if reg.get("descartada"):
+        return "descartada"
+    if reg.get("situacao_editorial") in ("valida", "pendente", "institucional"):
+        return reg["situacao_editorial"]
+    dom = reg.get("dominio") or dominio_de(reg.get("link", ""))
+    if not reg.get("verificada") or dom in DOMINIOS_EDITORIAL_AMBIGUO:
+        return "pendente"
+    if dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
+        return "institucional"
+    return "valida"
+
+
 def salvar(regs):
+    higienizar_registros(regs)
+    regs[:] = consolidar_urls_iguais(regs)
+    for reg in regs:
+        if not reg.get("descartada"):
+            reg["situacao_editorial"] = situacao_editorial(reg)
     PASTA.mkdir(exist_ok=True)
     regs.sort(key=lambda r: (r["data"], r["veiculo"], r["titulo"]), reverse=True)
     JSON_PATH.write_text(json.dumps(regs, ensure_ascii=False, indent=1), encoding="utf-8")
     with open(CSV_PATH, "w", newline="", encoding="utf-8-sig") as f:   # utf-8-sig: abre certo no Excel
         w = csv.writer(f, delimiter=";")
-        w.writerow(["Data", "Veículo", "Título", "Termos encontrados", "Resumo", "Link"])
+        w.writerow(["Data", "Veículo", "Título", "Termos encontrados", "Resumo", "Link", "Situação editorial"])
         for r in regs:
             if r.get("descartada"):
                 continue
             w.writerow([br(r["data"]), r["veiculo"], r["titulo"], ", ".join(r["termos"]),
-                        r.get("resumo", ""), r["link"]])
+                        r.get("resumo", ""), r["link"], situacao_editorial(r)])
 
 
 class Indice:
@@ -1118,20 +1296,24 @@ def principal(argv=None, baixar_fn=baixar):
         VEICULOS_PATH.write_text(json.dumps(veiculos_sem_nome(regs), ensure_ascii=False, indent=1),
                                  encoding="utf-8")
         depois = sum(1 for r in regs if r.get("descartada"))
-        nao_lidas = sum(1 for r in pendentes if not r["verificada"])
+        nao_lidas = sum(1 for r in pendentes if not r.get("verificada"))
         print(f"Reverificação: {len(pendentes)} matérias revistas, saldo de {depois - antes} descartadas "
               f"({depois} no total), {nao_lidas} não puderam ser lidas (mantidas). Clipping: {len(regs)}.")
         return 0
     indice = Indice(regs)
     novos, avisos, falhas, total_consultas, descartadas = 0, [], 0, 0, 0
     por_fonte = {}
+    saude_fontes = {}
     todas_tarefas = list(tarefas(fontes, ini, fim, a.janela, hoje)) + list(tarefas_extras(fontes, ini, fim, hoje))
     for fonte, desc, fn, nome, termo in todas_tarefas:
         total_consultas += 1
+        saude = saude_fontes.setdefault(fonte, {"consultas": 0, "falhas": 0, "novas": 0})
+        saude["consultas"] += 1
         try:
             itens = fn(baixar_fn, avisos)
         except Exception as e:
             falhas += 1
+            saude["falhas"] += 1
             print(f"  falha em {fonte} '{desc}': {e}", file=sys.stderr)
             continue
         achou = 0
@@ -1165,11 +1347,12 @@ def principal(argv=None, baixar_fn=baixar):
                     descartadas += 1
             indice.add(reg); regs.append(reg); novos += 1; achou += 1
         por_fonte[fonte] = por_fonte.get(fonte, 0) + achou
+        saude["novas"] += achou
         print(f"{fonte:18} {desc[:60]:60} {len(itens):4} itens, {achou} novos", flush=True)
     salvar(regs); salvar_cache()
     registrar_resumo({"quando": datetime.now().isoformat(timespec="seconds"), "novas": novos,
                       "descartadas": descartadas, "total": len(regs), "consultas": total_consultas,
-                      "falhas": falhas, "por_fonte": por_fonte, "sem_nome": veiculos_sem_nome(regs)})
+                      "falhas": falhas, "por_fonte": por_fonte, "saude_fontes": saude_fontes, "sem_nome": veiculos_sem_nome(regs)})
     print("\nNovas matérias por fonte:", ", ".join(f"{k} {v}" for k, v in por_fonte.items()) or "nenhuma")
     print(f"Descartadas pela verificação do texto: {descartadas}")
     print(f"Concluído: {novos} matérias novas, {len(regs)} no total. Consultas: {total_consultas}. Falhas: {falhas}.")

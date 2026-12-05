@@ -1,0 +1,343 @@
+{
+  "criterio": "Candidatos a categoria separada; não excluídos automaticamente. Agência pública e veículos universitários exigem decisão editorial.",
+  "dominios": [
+    "abde.org.br",
+    "agenciapara.com.br",
+    "andifes.org.br",
+    "anpur.org.br",
+    "arqrio.org.br",
+    "camara.leg.br",
+    "canaadoscarajas.pa.gov.br",
+    "cfn.org.br",
+    "cnbb.org.br",
+    "consecti.org.br",
+    "consed.org.br",
+    "cptnacional.org.br",
+    "ifpa.edu.br",
+    "ipam.org.br",
+    "mpf.mp.br",
+    "parauapebas.pa.gov.br",
+    "rondonoficial.com.br",
+    "sindjuf-paap.org.br",
+    "site.cff.org.br",
+    "ufca.edu.br",
+    "ufnt.edu.br",
+    "ufopa.edu.br",
+    "www12.senado.leg.br",
+    "xinguara.pa.gov.br"
+  ],
+  "registros": [
+    {
+      "titulo": "Ufopa compõe simpósio internacional na Universidade de Varsóvia",
+      "veiculo": "Ufopa",
+      "data": "2026-12-02",
+      "link": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-compoe-simposio-internacional-na-universidade-de-varsovia"
+    },
+    {
+      "titulo": "Seminário regional fortalece debate sobre igualdade racial e de gênero e direitos das mulheres",
+      "veiculo": "Prefeitura de Parauapebas",
+      "data": "2026-12-02",
+      "link": "https://parauapebas.pa.gov.br/destaque/seminario-regional-fortalece-debate-sobre-igualdade-racial-e-de-genero-e-direitos-das-mulheres"
+    },
+    {
+      "titulo": "Estudantes de jornalismo ganham seis prêmios com produções experimentais ... - Rondon Oficial",
+      "veiculo": "rondonoficial.com.br",
+      "data": "2026-12-01",
+      "link": "https://www.rondonoficial.com.br/estudantes-de-jornalismo-ganham-seis-premios-com-producoes-experimentais-desenvolvidas-na-unifesspa/9829/rondondopara-oficialgmail-com"
+    },
+    {
+      "titulo": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível gratuitamente",
+      "veiculo": "CNBB – Conferência Nacional dos Bispos do Brasil",
+      "data": "2026-12-01",
+      "link": "https://www.cnbb.org.br/e-book-com-reflexoes-do-14o-muticom"
+    },
+    {
+      "titulo": "MPF defende em Marabá (PA) políticas públicas integradas para mulheres, pessoas negras e população LGBTQIAPN+",
+      "veiculo": "Ministério Público Federal",
+      "data": "2026-11-30",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-defende-em-maraba-pa-politicas-publicas-integradas-para-mulheres-pessoas-negras-e-populacao-lgbtqiapn"
+    },
+    {
+      "titulo": "IV Seminário da Educação Infantil promove troca de experiências e reflexão sobre o ...",
+      "veiculo": "canaadoscarajas.pa.gov.br",
+      "data": "2026-11-28",
+      "link": "https://www.canaadoscarajas.pa.gov.br/novo/iv-seminario-da-educacao-infantil-promove-troca-de-experiencias-e-reflexao-sobre-o-protagonismo-das-criancas-em-canaa/"
+    },
+    {
+      "titulo": "Controle da venda de antibióticos avançou, mas uso inadequado ainda desafia o Brasil",
+      "veiculo": "Conselho Federal de Farmácia",
+      "data": "2026-11-26",
+      "link": "https://site.cff.org.br/noticia/Noticias-gerais/26/11/2026/controle-da-venda-de-antibioticos-avancou-mas-uso-inadequado-ainda-desafia-o-brasil"
+    },
+    {
+      "titulo": "Campanha Mamas Protegidas oferece atendimento gratuito para cães e gatos em Xinguara",
+      "veiculo": "xinguara.pa.gov.br",
+      "data": "2026-11-24",
+      "link": "https://xinguara.pa.gov.br/campanha-mamas-protegidas-oferece-atendimento-gratuito-para-caes-e-gatos-em-xinguara"
+    },
+    {
+      "titulo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos",
+      "veiculo": "Senado",
+      "data": "2026-11-19",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/19/obras-em-presidios-e-combate-ao-crime-na-amazonia-legal-terao-mais-recursos"
+    },
+    {
+      "titulo": "NOTA DE REPÚDIO E COBRANÇA – Os rios Fresco, Carapanã e Carapanãzinho não podem ser assassinados: queremos justiça, investigação e responsabilização pela recorrente ...",
+      "veiculo": "CPT Nacional",
+      "data": "2026-11-18",
+      "link": "https://www.cptnacional.org.br/2026/11/18/nota-repudio-morte-peixes-xingu"
+    },
+    {
+      "titulo": "Duas servidoras paraenses da Justiça Federal são aprovadas em concurso para juíza ...",
+      "veiculo": "sindjuf-paap.org.br",
+      "data": "2026-11-13",
+      "link": "https://sindjuf-paap.org.br/duas-servidoras-paraenses-da-justica-federal-sao-aprovadas-em-concurso-para-juiza-federal-substituta/"
+    },
+    {
+      "titulo": "I Workshop de Mineração da Região Norte começa na segunda-feira, 16",
+      "veiculo": "Ufopa",
+      "data": "2026-11-12",
+      "link": "https://ufopa.edu.br/ufopa/comunica/noticias/i-workshop-de-mineracao-da-regiao-norte-comeca-na-segunda-feira-16"
+    },
+    {
+      "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário",
+      "veiculo": "Senado",
+      "data": "2026-11-12",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/12/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario"
+    },
+    {
+      "titulo": "Seleção para mestrado em Planejamento e Desenvolvimento Regional e Urbano na ... - ANPUR",
+      "veiculo": "anpur.org.br",
+      "data": "2026-11-10",
+      "link": "https://anpur.org.br/selecao-para-mestrado-em-planejamento-e-desenvolvimento-regional-e-urbano-na-amazonia-ppgpam-unifesspa"
+    },
+    {
+      "titulo": "Prêmio ABDE-BID divulga vencedores da 12ª edição",
+      "veiculo": "abde.org.br",
+      "data": "2026-11-07",
+      "link": "https://abde.org.br/noticia-a/premio-abde-bid-divulga-vencedores-da-12a-edicao"
+    },
+    {
+      "titulo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede ...",
+      "veiculo": "ufnt.edu.br",
+      "data": "2026-11-05",
+      "link": "https://ufnt.edu.br/2026/11/05/ufnt-inicia-tratativas-para-implantacao-de-polo-do-doutorado-em-educacao-da-rede-educanorte-em-tocantinopolis"
+    },
+    {
+      "titulo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém quatro trilhas de debate",
+      "veiculo": "Agência Pará",
+      "data": "2026-11-05",
+      "link": "https://agenciapara.com.br/noticia/80459/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia-reune-em-santarem-quatro-trilhas-de-debate"
+    },
+    {
+      "titulo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na Amazônia",
+      "veiculo": "Agência Pará",
+      "data": "2026-11-05",
+      "link": "https://agenciapara.com.br/noticia/80410/fapespa-se-destaca-como-agencia-fomentadora-de-ciencia-tecnologia-e-inovacao-na-amazonia"
+    },
+    {
+      "titulo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia - Ufopa",
+      "veiculo": "Ufopa",
+      "data": "2026-10-29",
+      "link": "https://www.ufopa.edu.br/ufopa/comunica/eventos/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia"
+    },
+    {
+      "titulo": "Unifesspa vai realizar conferência sobre linguagem, interculturalidade e decolonialidade em Canaã",
+      "veiculo": "canaadoscarajas.pa.gov.br",
+      "data": "2026-10-29",
+      "link": "https://www.canaadoscarajas.pa.gov.br/novo/unifesspa-vai-realizar-conferencia-sobre-linguagem-interculturalidade-e-decolonialidade-em-canaa/"
+    },
+    {
+      "titulo": "Ufopa sedia IV Seminário de Contas Regionais e Bioeconomia",
+      "veiculo": "Ufopa",
+      "data": "2026-10-28",
+      "link": "https://www.ufopa.edu.br/ufopa/comunica/noticias/ufopa-sedia-iv-seminario-de-contas-regionais-e-bioeconomia"
+    },
+    {
+      "titulo": "Prazo prorrogado para concurso nacional de boas práticas de gestão das Novíssimas e Supernovas Universidades Federais. Inscrições seguem até 1º de novembro",
+      "veiculo": "UFCA",
+      "data": "2026-10-27",
+      "link": "https://www.ufca.edu.br/noticias/prazo-prorrogado-para-concurso-nacional-de-boas-praticas-de-gestao-das-novissimas-e-supernovas-universidades-federais-inscricoes-seguem-ate-1o-de-novembro"
+    },
+    {
+      "titulo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas às mudanças climáticas",
+      "veiculo": "consecti.org.br",
+      "data": "2026-10-27",
+      "link": "https://consecti.org.br/pesquisa-da-uece-busca-adaptar-criacao-de-cabras-e-ovelhas-as-mudancas-climaticas"
+    },
+    {
+      "titulo": "Ufopa realiza posse de 12 novos servidores - Universidade Federal do Oeste do Pará",
+      "veiculo": "Ufopa",
+      "data": "2026-10-23",
+      "link": "https://www.ufopa.edu.br/ufopa/comunica/noticias/ufopa-realiza-posse-de-12-novos-servidores"
+    },
+    {
+      "titulo": "Ranking de universidades: Ufopa avança na pesquisa, no ensino e na internacionalização",
+      "veiculo": "Ufopa",
+      "data": "2026-10-23",
+      "link": "https://www.ufopa.edu.br/ufopa/comunica/noticias/ranking-de-universidades-ufopa-avanca-na-pesquisa-no-ensino-e-na-internacionalizacao"
+    },
+    {
+      "titulo": "Universidade Federal do Oeste do Pará",
+      "veiculo": "Ufopa",
+      "data": "2026-09-25",
+      "link": "https://www.ufopa.edu.br/ufopa/comunica/noticias/ufopa-nomeia-12-novos-servidores-para-atuacao-em-santarem-e-nos-campi"
+    },
+    {
+      "titulo": "Unifesspa ganha Polo da Rede EducaNorte e expande a oferta de Doutorado em Educação no Sul e Sudeste do Pará",
+      "veiculo": "Andifes",
+      "data": "2026-09-21",
+      "link": "https://www.andifes.org.br/2026/09/21/unifesspa-ganha-polo-da-rede-educanorte-e-expande-a-oferta-de-doutorado-em-educacao-no-sul-e-sudeste-do-para"
+    },
+    {
+      "titulo": "Departamento de Teologia da PUC-Rio promove XVII Semana da Cultura Religiosa sobre a Magnifica Humanitas e a inteligência artificial – Arquidiocese de São Sebastião do Rio de Janeiro",
+      "veiculo": "Arquidiocese de São Sebastião do Rio de Janeiro",
+      "data": "2026-09-17",
+      "link": "https://arqrio.org.br/departamento-de-teologia-da-puc-rio-promove-xvii-semana-da-cultura-religiosa-sobre-a-magnifica-humanitas-ea-inteligencia-artificial"
+    },
+    {
+      "titulo": "Universidade Federal do Pará acata recomendação do MPF e vai aderir à Rede Nacional de Direitos LGBTQIA+",
+      "veiculo": "Ministério Público Federal",
+      "data": "2026-09-16",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/universidade-federal-do-para-acata-recomendacao-do-mpf-e-vai-aderir-a-rede-nacional-de-direitos-lgbtqia"
+    },
+    {
+      "titulo": "RENAP-PA reúne advocacia popular em Marabá",
+      "veiculo": "CPT Nacional",
+      "data": "2026-08-25",
+      "link": "https://cptnacional.org.br/2026/08/25/encontro-renap-para"
+    },
+    {
+      "titulo": "Universidade Federal Rural da Amazônia acata recomendação do MPF e vai aderir à Política Nacional de Direitos LGBTQIA+",
+      "veiculo": "Ministério Público Federal",
+      "data": "2026-08-21",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/universidade-federal-rural-da-amazonia-acata-recomendacao-do-mpf-e-vai-aderir-a-politica-nacional-de-direitos-lgbtqia"
+    },
+    {
+      "titulo": "MPF recomenda adesão do estado do Pará à Política Nacional dos Direitos das Pessoas LGBTQIA+",
+      "veiculo": "Ministério Público Federal",
+      "data": "2026-07-30",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-recomenda-adesao-do-estado-do-para-a-politica-nacional-dos-direitos-das-pessoas-lgbtqia"
+    },
+    {
+      "titulo": "MPF recomenda às universidades federais do Pará adesão à rede nacional de direitos LGBTQIA+",
+      "veiculo": "Ministério Público Federal",
+      "data": "2026-07-29",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-recomenda-as-universidades-federais-do-para-adesao-a-rede-nacional-de-direitos-lgbtqia"
+    },
+    {
+      "titulo": "MPF realiza visita técnica em universidade para instalação de memorial de Gabriel Sales Pimenta, em Marabá (PA)",
+      "veiculo": "Ministério Público Federal",
+      "data": "2026-07-27",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-realiza-visita-tecnica-em-universidade-para-instalacao-de-memorial-de-gabriel-sales-pimenta-em-maraba-pa"
+    },
+    {
+      "titulo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia",
+      "veiculo": "Senado Federal",
+      "data": "2026-07-24",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/07/24/cmo-analisa-credito-de-r-24-9-milhoes-para-agu-e-seguranca-da-amazonia"
+    },
+    {
+      "titulo": "MPF recomenda que Unifesspa adote ações afirmativas de ingresso e permanência para pessoas trans",
+      "veiculo": "Ministério Público Federal",
+      "data": "2026-06-25",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-recomenda-que-unifesspa-adote-acoes-afirmativas-de-ingresso-e-permanencia-para-pessoas-trans"
+    },
+    {
+      "titulo": "CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alimentação e na saúde",
+      "veiculo": "CFN - Conselho Federal de Nutrição",
+      "data": "2026-06-25",
+      "link": "https://cfn.org.br/cfn-promove-3o-webinario-da-serie-sobre-mudanca-do-clima-e-seus-impactos-na-alimentacao-e-na-saude"
+    },
+    {
+      "titulo": "Proteção Animal em Movimento abre inscrições para nova ação gratuita de castração em Parauapebas",
+      "veiculo": "Prefeitura de Parauapebas",
+      "data": "2026-06-19",
+      "link": "https://parauapebas.pa.gov.br/destaque/protecao-animal-em-movimento-abre-inscricoes-para-nova-acao-gratuita-de-castracao-em-parauapebas"
+    },
+    {
+      "titulo": "CAPES Global.edu",
+      "veiculo": "UFCA",
+      "data": "2026-06-10",
+      "link": "https://www.ufca.edu.br/instituicao/administrativo/estrutura-organizacional/pro-reitorias/prpi/capes-global-edu"
+    },
+    {
+      "titulo": "IFPA realiza seu VI Encontro de Internacionalização com foco em trajetórias e desafios",
+      "veiculo": "IFPA",
+      "data": "2026-05-29",
+      "link": "https://ifpa.edu.br/ultimas-noticias/2961-ifpa-realiza-seu-vi-encontro-de-internacionalizacao-com-foco-em-trajetorias-e-desafios"
+    },
+    {
+      "titulo": "Parauapebas lança projeto “Proteção Animal em Movimento” com serviços gratuitos para a população de Parauapebas",
+      "veiculo": "Prefeitura de Parauapebas",
+      "data": "2026-05-26",
+      "link": "https://parauapebas.pa.gov.br/destaque/parauapebas-lanca-projeto-protecao-animal-em-movimento-com-servicos-gratuitos-para-a-populacao-de-parauapebas"
+    },
+    {
+      "titulo": "Santarém recebe encontro sobre cadeia de valor do cumaru",
+      "veiculo": "IPAM Amazônia",
+      "data": "2026-05-26",
+      "link": "https://ipam.org.br/santarem-recebe-encontro-sobre-cadeia-de-valor-do-cumaru"
+    },
+    {
+      "titulo": "Projeto libera recursos no Orçamento para direitos humanos, educação e segurança",
+      "veiculo": "Portal da Câmara dos Deputados",
+      "data": "2026-05-13",
+      "link": "https://www.camara.leg.br/noticias/1271418-projeto-libera-recursos-no-orcamento-para-direitos-humanos-educacao-e-seguranca"
+    },
+    {
+      "titulo": "4º Seminário Nacional de Ensino em Extensão Rural",
+      "veiculo": "UFCA",
+      "data": "2026-05-05",
+      "link": "https://www.ufca.edu.br/evento/4o-seminario-nacional-de-ensino-em-extensao-rural"
+    },
+    {
+      "titulo": "Mulheres defensoras dos Direitos Humanos são homenageadas no VI Prêmio Frei Henri des Roziers; Agente histórica da CPT recebe título de Doutora Honoris Causa",
+      "veiculo": "CPT Nacional",
+      "data": "2026-04-20",
+      "link": "https://cptnacional.org.br/2026/04/20/premio-frei-henri-des-roziers"
+    },
+    {
+      "titulo": "Preço da castanha-do-pará cai na região do Baixo Amazonas em abril",
+      "veiculo": "Ufopa",
+      "data": "2026-04-09",
+      "link": "https://www.ufopa.edu.br/ufopa/comunica/noticias/preco-da-castanha-do-para-cai-na-regiao-do-baixo-amazonas-em-abril"
+    },
+    {
+      "titulo": "Andifes participa do I Fórum Nacional de Ações Afirmativas, em Brasília",
+      "veiculo": "Andifes",
+      "data": "2026-03-27",
+      "link": "https://www.andifes.org.br/2026/03/27/andifes-participa-do-i-forum-nacional-de-acoes-afirmativas-em-brasilia"
+    },
+    {
+      "titulo": "Andifes apoia campanha Banco Vermelho e incentiva adesão das universidades federais",
+      "veiculo": "Andifes",
+      "data": "2026-03-09",
+      "link": "https://www.andifes.org.br/2026/03/09/andifes-apoia-campanha-banco-vermelho-e-incentiva-adesao-das-universidades-federais"
+    },
+    {
+      "titulo": "Unifesspa: Em visita histórica, ministro da Educação oficializa curso de Medicina, entrega instalações e anuncia novos investimentos",
+      "veiculo": "Andifes",
+      "data": "2026-03-03",
+      "link": "https://www.andifes.org.br/2026/03/03/unifesspa-em-visita-historica-ministro-da-educacao-oficializa-curso-de-medicina-entrega-instalacoes-e-anuncia-novos-investimentos"
+    },
+    {
+      "titulo": "Educação do Pará entrega benefício do programa \"Bora Estudar\" em Redenção",
+      "veiculo": "Consed",
+      "data": "2026-02-26",
+      "link": "https://www.consed.org.br/noticia/educacao-do-para-entrega-beneficio-do-programa-bora-estudar-em-redencao"
+    },
+    {
+      "titulo": "Andifes debate fortalecimento das universidades novíssimas e supernovas",
+      "veiculo": "Andifes",
+      "data": "2026-02-25",
+      "link": "https://www.andifes.org.br/2026/02/25/andifes-debate-fortalecimento-das-universidades-novissimas-e-supernovas"
+    },
+    {
+      "titulo": "Semana Nacional de Combate ao Trabalho Escravo é marcada por ações da CPT",
+      "veiculo": "CPT Nacional",
+      "data": "2026-02-03",
+      "link": "https://cptnacional.org.br/2026/02/03/semana-nacional-de-combate-ao-trabalho-escravo-e-marcada-por-acoes-da-cpt"
+    }
+  ]
+}
