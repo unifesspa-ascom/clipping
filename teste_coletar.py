@@ -549,5 +549,22 @@ class TestRotina(Base):
             c.TERMOS = termos
 
 
+class TestHigienizacao(unittest.TestCase):
+    def test_preserva_registros_e_descarta_apenas_fora_do_escopo(self):
+        regs = [
+            {"dominio": "studocu.com", "titulo": "Material de estudo"},
+            {"dominio": "pciconcursos.com.br", "titulo": "Concursos com vagas para Professor"},
+            {"dominio": "pciconcursos.com.br", "titulo": "Unifesspa anuncia novo concurso"},
+            {"dominio": "jornal-novo.com.br", "titulo": "Unifesspa lança curso"},
+            {"dominio": "periodicos.ufmg.br", "titulo": "Artigo científico"},
+            {"dominio": "jornal.com.br", "titulo": "Matéria antiga", "descartada": True, "motivo": "Anterior"},
+        ]
+        self.assertEqual(c.higienizar_registros(regs), 3)
+        self.assertEqual(len(regs), 6)
+        self.assertFalse(regs[2].get("descartada", False))
+        self.assertFalse(regs[3].get("descartada", False))
+        self.assertEqual(regs[5]["motivo"], "Anterior")
+        self.assertEqual(c.higienizar_registros(regs), 0)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
