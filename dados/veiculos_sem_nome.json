@@ -9,12 +9,12 @@
  },
  {
   "dominio": "pciconcursos.com.br",
-  "materias": 5,
+  "materias": 6,
   "nomes": [
    "pciconcursos.com.br",
    "PCI Concursos"
   ],
-  "exemplo": "Concursos com vagas para Professor - Educação do Campo em Ciências da Natureza"
+  "exemplo": "Concursos com vagas para Professor - Ciências e Agroecologia"
  },
  {
   "dominio": "portalpara24horas.com.br",
@@ -23,6 +23,15 @@
    "portalpara24horas.com.br"
   ],
   "exemplo": "Estudantes de Jornalismo da Unifesspa levam seis prêmios em simpósio no Maranhão"
+ },
+ {
+  "dominio": "gov.br",
+  "materias": 4,
+  "nomes": [
+   "gov.br",
+   "GOV.BR"
+  ],
+  "exemplo": "Linha 3: Abrangência nacional - GOV.BR"
  },
  {
   "dominio": "cursosdoportal.com.br",
@@ -82,15 +91,6 @@
   "exemplo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos"
  },
  {
-  "dominio": "gov.br",
-  "materias": 3,
-  "nomes": [
-   "gov.br",
-   "GOV.BR"
-  ],
-  "exemplo": "Ibama promove audiência pública sobre o Projeto Mina do Alemão, em Parauapebas ("
- },
- {
   "dominio": "revistaamazonia.com.br",
   "materias": 3,
   "nomes": [
@@ -107,6 +107,22 @@
    "AF Notícias"
   ],
   "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+ },
+ {
+  "dominio": "even3.com.br",
+  "materias": 2,
+  "nomes": [
+   "even3.com.br"
+  ],
+  "exemplo": "IX SEMANA ACADÊMICA DE ENGENHARIA CIVIL - UNIFESSPA | Hub Even3"
+ },
+ {
+  "dominio": "ojs.revistadcs.com",
+  "materias": 2,
+  "nomes": [
+   "ojs.revistadcs.com"
+  ],
+  "exemplo": "a mediação de um professor de matemática em uma escola do campo à luz da maiêuti"
  },
  {
   "dominio": "govinfo.com.br",
@@ -294,6 +310,22 @@
   "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
  },
  {
+  "dominio": "ocupabrasil.com.br",
+  "materias": 1,
+  "nomes": [
+   "ocupabrasil.com.br"
+  ],
+  "exemplo": "Patricia Gomes Maciel · Função gratificada FG nível 1 · UNIFESSPA"
+ },
+ {
+  "dominio": "forproex.ufrj.br",
+  "materias": 1,
+  "nomes": [
+   "forproex.ufrj.br"
+  ],
+  "exemplo": "Instituições Associadas - FORPROEX - UFRJ"
+ },
+ {
   "dominio": "revistas.ufg.br",
   "materias": 1,
   "nomes": [
@@ -302,12 +334,36 @@
   "exemplo": "Is the Brazilian pork export market mature? An analysis of the persistence of sh"
  },
  {
+  "dominio": "radioberokanfm.com.br",
+  "materias": 1,
+  "nomes": [
+   "radioberokanfm.com.br"
+  ],
+  "exemplo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027 - berokan fm"
+ },
+ {
   "dominio": "jornaldosertao.com.br",
   "materias": 1,
   "nomes": [
    "jornaldosertao.com.br"
   ],
   "exemplo": "Gestores debatem interiorização das universidades em encontro na Ufob - Jornal d"
+ },
+ {
+  "dominio": "ceps.ufpa.br",
+  "materias": 1,
+  "nomes": [
+   "ceps.ufpa.br"
+  ],
+  "exemplo": "PSE UNIFESSPA 2016-1 - CEPS/UFPA"
+ },
+ {
+  "dominio": "_dc-mx.56a89b1d18e3.enanpege.com.br",
+  "materias": 1,
+  "nomes": [
+   "_dc-mx.56a89b1d18e3.enanpege.com.br"
+  ],
+  "exemplo": "o jogo da memória de geometria e a planificação das formas ge"
  },
  {
   "dominio": "agenciasertao.com",
@@ -348,14 +404,6 @@
    "periodicos.ufmg.br"
   ],
   "exemplo": "Por que não chamar o fascismo de fascismo? A fragilidade em utilizar outras nome"
- },
- {
-  "dominio": "even3.com.br",
-  "materias": 1,
-  "nomes": [
-   "even3.com.br"
-  ],
-  "exemplo": "V Jornada Acadêmica de Saúde Coletiva da Unifesspa | Hub Even3"
  },
  {
   "dominio": "cms.stf.jus.br",
@@ -1038,14 +1086,6 @@
   "exemplo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas ao clima - Portal Jij"
  },
  {
-  "dominio": "ojs.revistadcs.com",
-  "materias": 1,
-  "nomes": [
-   "ojs.revistadcs.com"
-  ],
-  "exemplo": "NARRATIVAS ANCESTRAIS E APAGAMENTO DA MEMÓRIA DE COMUNIDADES TRADICIONAIS"
- },
- {
   "dominio": "embrapa.br",
   "materias": 1,
   "nomes": [
@@ -1252,6 +1292,14 @@
    "agresteportal.com.br"
   ],
   "exemplo": "Educação: Primeira Mostra Científica mobiliza estudantes e professores da EMEF M"
+ },
+ {
+  "dominio": "hubdeeconomiaeclima.org.br",
+  "materias": 1,
+  "nomes": [
+   "hubdeeconomiaeclima.org.br"
+  ],
+  "exemplo": "Cinco pesquisas recebem um total de R$ 2,5 milhões para transformar dados climát"
  },
  {
   "dominio": "vaticannews.va",
