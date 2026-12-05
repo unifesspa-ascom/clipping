@@ -9431,7 +9431,8 @@
   "data_anterior_auditoria": "2018-07-11",
   "data_fonte": "Publicação original AF Notícias, conferida em auditoria",
   "descartada": true,
-  "motivo": "Duplicata confirmada: endereço redireciona para a mesma publicação do AF Notícias."
+  "motivo": "Duplicata confirmada: endereço redireciona para a mesma publicação do AF Notícias.",
+  "descarte_auditado": true
  },
  {
   "data": "2026-10-27",
@@ -9580,7 +9581,10 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 6
+  "mencoes": 6,
+  "descartada": true,
+  "motivo": "Menção incidental: universidade utilizada como local de votação.",
+  "descarte_auditado": true
  },
  {
   "data": "2026-10-26",
@@ -9642,7 +9646,10 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 6
+  "mencoes": 6,
+  "descartada": true,
+  "motivo": "Menção incidental: universidade utilizada como local de votação.",
+  "descarte_auditado": true
  },
  {
   "data": "2026-10-26",
@@ -11246,7 +11253,10 @@
   ],
   "verificada": true,
   "mencoes": 6,
-  "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 1º turno | G1 Pular para o conteúdo Pará Eleições 2026 no Pará Unifesspa - Universidade Federal do Sul e Sudeste..."
+  "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 1º turno | G1 Pular para o conteúdo Pará Eleições 2026 no Pará Unifesspa - Universidade Federal do Sul e Sudeste...",
+  "descartada": true,
+  "motivo": "Menção incidental: universidade utilizada como local de votação.",
+  "descarte_auditado": true
  },
  {
   "data": "2026-10-06",
@@ -11262,7 +11272,10 @@
   ],
   "verificada": true,
   "mencoes": 6,
-  "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 1º turno | G1 Pular para o conteúdo Pará Eleições 2026 no Pará Unifesspa - Universidade Federal do Sul e Sudeste..."
+  "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 1º turno | G1 Pular para o conteúdo Pará Eleições 2026 no Pará Unifesspa - Universidade Federal do Sul e Sudeste...",
+  "descartada": true,
+  "motivo": "Menção incidental: universidade utilizada como local de votação.",
+  "descarte_auditado": true
  },
  {
   "data": "2026-10-06",
