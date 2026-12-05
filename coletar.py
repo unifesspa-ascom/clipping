@@ -925,8 +925,29 @@ def carregar():
     return []
 
 
+def consolidar_urls_iguais(regs):
+    """Une cópias com identidade de título, veículo, data e URL, sem alterar IDs de revisão."""
+    vistos = {}
+    saida = []
+    for reg in regs:
+        chave = (reg.get("titulo"), reg.get("veiculo"), reg.get("data"), reg.get("link"))
+        if reg.get("descartada") or not reg.get("link") or chave not in vistos:
+            saida.append(reg)
+            if not reg.get("descartada") and reg.get("link"):
+                vistos[chave] = reg
+            continue
+        anterior = vistos[chave]
+        for campo in ("fontes", "termos"):
+            anterior[campo] = list(dict.fromkeys(anterior.get(campo, []) + reg.get(campo, [])))
+        for campo, valor in reg.items():
+            if not anterior.get(campo) and valor:
+                anterior[campo] = valor
+    return saida
+
+
 def salvar(regs):
     higienizar_registros(regs)
+    regs[:] = consolidar_urls_iguais(regs)
     PASTA.mkdir(exist_ok=True)
     regs.sort(key=lambda r: (r["data"], r["veiculo"], r["titulo"]), reverse=True)
     JSON_PATH.write_text(json.dumps(regs, ensure_ascii=False, indent=1), encoding="utf-8")
