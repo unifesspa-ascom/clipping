@@ -811,11 +811,23 @@ def motivo_nao_jornalistico(reg):
         return "Conteúdo não jornalístico: página de índice ou categoria."
     return ""
 
+def motivo_mencao_incidental(reg):
+    """Resultados eleitorais por seção: universidade usada exclusivamente como local de votação."""
+    titulo = norm(reg.get("titulo", ""))
+    resumo = norm(reg.get("resumo", ""))
+    link = reg.get("link", "")
+    if ("g1.globo.com/pa/para/eleicoes/" in link
+            and re.search(r"zona eleitoral|resultado da votacao|resultado das eleicoes", titulo + " " + resumo)
+            and re.search(r"zona eleitoral|secao eleitoral", titulo + " " + resumo)):
+        return "Menção incidental: universidade utilizada como local de votação."
+    return ""
+
+
 def higienizar_registros(regs):
     """Preserva os registros e seus identificadores, marcando apenas descartes novos."""
     n = 0
     for reg in regs:
-        motivo = motivo_nao_jornalistico(reg)
+        motivo = motivo_nao_jornalistico(reg) or motivo_mencao_incidental(reg)
         if motivo and not reg.get("descartada"):
             reg["descartada"] = True
             reg["motivo"] = motivo
@@ -829,7 +841,9 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
     cite, quando é menção de passagem em lista de locais de votação e agenda, quando a única menção
     é a credencial de quem assina o texto, ou quando é link de rede social (Instagram, Facebook,
     YouTube etc.: não é imprensa)."""
-    motivo_escopo = motivo_nao_jornalistico(reg)
+    if reg.get("descarte_auditado") and reg.get("descartada"):
+        return reg
+    motivo_escopo = motivo_nao_jornalistico(reg) or motivo_mencao_incidental(reg)
     if motivo_escopo:
         reg["descartada"] = True
         reg["motivo"] = motivo_escopo
@@ -857,7 +871,7 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
         reg["descartada"] = True
         reg["motivo"] = "Link de rede social após redirecionamento."
         return reg
-    motivo_escopo = motivo_nao_jornalistico(reg)
+    motivo_escopo = motivo_nao_jornalistico(reg) or motivo_mencao_incidental(reg)
     if motivo_escopo:
         reg["descartada"] = True
         reg["motivo"] = motivo_escopo
