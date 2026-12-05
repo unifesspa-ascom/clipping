@@ -836,6 +836,20 @@ def motivo_nao_jornalistico(reg):
     if caminho.endswith(".pdf") and (
             "/chamadas/" in caminho or "/editais/" in caminho or "/anais/" in caminho):
         return "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
+    # Regras por tipo de página, não por palavras isoladas do título.
+    if (dom in {"revistaedugeo.com.br", "periodicorease.pro.br", "recima21.com.br", "educacaotecnologica.com.br"}
+            and "/article/view/" in caminho):
+        return "Conteúdo não jornalístico: artigo científico em periódico."
+    if ((dom == "atlaspublico.com.br" and caminho.startswith(("/empresa/", "/concursos/")))
+            or (dom == "stricto.social.br" and caminho.startswith("/estados/"))
+            or (dom == "asmecbeneficios.com" and caminho.startswith("/entidades-vinculadas"))
+            or (dom == "www2.mppa.mp.br" and caminho == "/estagio-de-nivel-superior.htm")
+            or (dom == "hubpolitico.com.br" and "/proposicao/" in caminho)
+            or (dom == "guiadeguarnicoes.com" and caminho == "/maraba-pa")
+            or (dom == "mondru.com" and caminho.startswith(("/livros/", "/autores/")))
+            or (dom == "ubi.pt" and caminho.startswith("/pessoa/"))
+            or (dom == "embrapa.br" and "/equipe/-/empregado/" in caminho)):
+        return "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
     if dom in DOMINIOS_NAO_JORNALISTICOS or dom.startswith("periodicos."):
         return "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
     if dom == "pciconcursos.com.br" and titulo.startswith("concursos com vagas"):
