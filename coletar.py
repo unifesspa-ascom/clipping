@@ -1261,20 +1261,24 @@ def principal(argv=None, baixar_fn=baixar):
         VEICULOS_PATH.write_text(json.dumps(veiculos_sem_nome(regs), ensure_ascii=False, indent=1),
                                  encoding="utf-8")
         depois = sum(1 for r in regs if r.get("descartada"))
-        nao_lidas = sum(1 for r in pendentes if not r["verificada"])
+        nao_lidas = sum(1 for r in pendentes if not r.get("verificada"))
         print(f"Reverificação: {len(pendentes)} matérias revistas, saldo de {depois - antes} descartadas "
               f"({depois} no total), {nao_lidas} não puderam ser lidas (mantidas). Clipping: {len(regs)}.")
         return 0
     indice = Indice(regs)
     novos, avisos, falhas, total_consultas, descartadas = 0, [], 0, 0, 0
     por_fonte = {}
+    saude_fontes = {}
     todas_tarefas = list(tarefas(fontes, ini, fim, a.janela, hoje)) + list(tarefas_extras(fontes, ini, fim, hoje))
     for fonte, desc, fn, nome, termo in todas_tarefas:
         total_consultas += 1
+        saude = saude_fontes.setdefault(fonte, {"consultas": 0, "falhas": 0, "novas": 0})
+        saude["consultas"] += 1
         try:
             itens = fn(baixar_fn, avisos)
         except Exception as e:
             falhas += 1
+            saude["falhas"] += 1
             print(f"  falha em {fonte} '{desc}': {e}", file=sys.stderr)
             continue
         achou = 0
@@ -1308,11 +1312,12 @@ def principal(argv=None, baixar_fn=baixar):
                     descartadas += 1
             indice.add(reg); regs.append(reg); novos += 1; achou += 1
         por_fonte[fonte] = por_fonte.get(fonte, 0) + achou
+        saude["novas"] += achou
         print(f"{fonte:18} {desc[:60]:60} {len(itens):4} itens, {achou} novos", flush=True)
     salvar(regs); salvar_cache()
     registrar_resumo({"quando": datetime.now().isoformat(timespec="seconds"), "novas": novos,
                       "descartadas": descartadas, "total": len(regs), "consultas": total_consultas,
-                      "falhas": falhas, "por_fonte": por_fonte, "sem_nome": veiculos_sem_nome(regs)})
+                      "falhas": falhas, "por_fonte": por_fonte, "saude_fontes": saude_fontes, "sem_nome": veiculos_sem_nome(regs)})
     print("\nNovas matérias por fonte:", ", ".join(f"{k} {v}" for k, v in por_fonte.items()) or "nenhuma")
     print(f"Descartadas pela verificação do texto: {descartadas}")
     print(f"Concluído: {novos} matérias novas, {len(regs)} no total. Consultas: {total_consultas}. Falhas: {falhas}.")
