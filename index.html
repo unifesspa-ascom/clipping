@@ -194,6 +194,10 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
     <span id="ultimaColeta" class="meta" style="margin-left:auto;margin-bottom:0"></span>
   </div>
 
+  <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
+    <summary style="cursor:pointer;font-weight:700">Diagnóstico da coleta</summary>
+    <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
+  </details>
   <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
     <div class="kpis" id="kpis"></div>
     <div class="panel" id="evoPanel"></div>
@@ -738,6 +742,18 @@ Promise.all([
   get('dados/veiculos.json').catch(function(){return null;}),
   get('dados/ultima_coleta.json').catch(function(){return null;})
 ]).then(function(r){
+  var coleta=r[3];
+  if(!coleta){ $('saudeColetaBody').textContent='Informações de coleta indisponíveis.'; }
+  else {
+    var consultas=Number(coleta.consultas)||0, falhas=Number(coleta.falhas)||0;
+    var resumo='<p>'+consultas+' consultas · '+falhas+' falhas'+(consultas?' ('+pct1(falhas,consultas)+')':'')+'.</p>';
+    resumo+='<p>Uma consulta bem-sucedida pode não retornar notícias novas. Falhas não significam ausência de cobertura jornalística.</p>';
+    var fontes=coleta.saude_fontes||{}, nomes=Object.keys(fontes);
+    if(nomes.length){
+      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Situação</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?'Sem falhas':f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td></tr>';}).join('')+'</tbody></table></div>';
+    } else resumo+='<p>Detalhamento por fonte disponível após uma coleta com a nova versão do coletor.</p>';
+    $('saudeColetaBody').innerHTML=resumo;
+  }
   if(r[3]&&r[3].quando){
     var q=String(r[3].quando), dia=fmt(q.slice(0,10)), hora=q.slice(11,16);
     var dias=Math.floor((new Date().setHours(0,0,0,0)-new Date(q.slice(0,10)+'T00:00:00').getTime())/864e5);
