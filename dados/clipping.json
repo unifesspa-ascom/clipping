@@ -8009,6 +8009,26 @@
   "mencoes": 6
  },
  {
+  "data": "2026-11-06",
+  "veiculo": "AF Notícias",
+  "titulo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia tratativas",
+  "link": "https://afnoticias.com.br/estado/norte-do-tocantins-podera-ganhar-novo-polo-de-doutorado-em-educacao-ufnt-inicia-tratativas",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) Federal do Tocantins (UFT), Universidade Federal do Oeste do Pará (Ufopa), Universidade Federal de Roraima (UFRR) e Universidade Federal do Sul e Sudeste do Pará (Unifesspa). As instituições estão distribuídas pelos estados do Pará,...",
+  "dominio": "afnoticias.com.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 2,
+  "data_feed": "2026-11-06",
+  "data_anterior_auditoria": "2018-07-11",
+  "data_fonte": "Publicação original AF Notícias, conferida em auditoria"
+ },
+ {
   "data": "2026-11-05",
   "veiculo": "ufnt.edu.br",
   "titulo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede ...",
@@ -9391,6 +9411,48 @@
   ],
   "verificada": true,
   "mencoes": 2
+ },
+ {
+  "data": "2026-10-27",
+  "veiculo": "afnoticias.com.br",
+  "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e ...",
+  "link": "https://afnoticias.com.br/vida-sociedade/vozes-da-amazonia-professor-que-atua-na-ufnt-e-unifesspa-conquista-premio-da-unicamp-por-pesquisas-sobre-a-amazonia",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "O professor Abílio Pacheco de Souza, docente da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e colaborador da Universidade Federal do ...",
+  "dominio": "afnoticias.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 4,
+  "data_feed": "2026-10-27",
+  "data_anterior_auditoria": "2018-07-11",
+  "data_fonte": "Publicação original AF Notícias, conferida em auditoria",
+  "descartada": true,
+  "motivo": "Duplicata confirmada: endereço redireciona para a mesma publicação do AF Notícias."
+ },
+ {
+  "data": "2026-10-27",
+  "veiculo": "AF Notícias",
+  "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e resistência na Amazônia",
+  "link": "https://afnoticias.com.br/vida-sociedade/pesquisador-ligado-a-ufnt-ganha-premio-da-unicamp-por-estudos-sobre-memoria-e-resistencia-na-amazonia",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) dor com atuação no Tocantins a conquistar reconhecimento nacional. O professor Abílio Pacheco de Souza , docente da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e colaborador da Universidade Federal do Norte do Tocantins...",
+  "dominio": "afnoticias.com.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 4,
+  "data_feed": "2026-10-27",
+  "data_anterior_auditoria": "2018-07-11",
+  "data_fonte": "Publicação original AF Notícias, conferida em auditoria"
  },
  {
   "data": "2026-10-26",
@@ -20051,60 +20113,6 @@
   "data_feed": "2026-11-25",
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
- },
- {
-  "data": "2018-07-11",
-  "veiculo": "afnoticias.com.br",
-  "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e ...",
-  "link": "https://afnoticias.com.br/vida-sociedade/vozes-da-amazonia-professor-que-atua-na-ufnt-e-unifesspa-conquista-premio-da-unicamp-por-pesquisas-sobre-a-amazonia",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "O professor Abílio Pacheco de Souza, docente da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e colaborador da Universidade Federal do ...",
-  "dominio": "afnoticias.com.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 4,
-  "data_feed": "2026-10-27"
- },
- {
-  "data": "2018-07-11",
-  "veiculo": "AF Notícias",
-  "titulo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e resistência na Amazônia",
-  "link": "https://afnoticias.com.br/vida-sociedade/pesquisador-ligado-a-ufnt-ganha-premio-da-unicamp-por-estudos-sobre-memoria-e-resistencia-na-amazonia",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "(…) dor com atuação no Tocantins a conquistar reconhecimento nacional. O professor Abílio Pacheco de Souza , docente da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e colaborador da Universidade Federal do Norte do Tocantins...",
-  "dominio": "afnoticias.com.br",
-  "fontes": [
-   "Google",
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 4,
-  "data_feed": "2026-10-27"
- },
- {
-  "data": "2018-07-11",
-  "veiculo": "AF Notícias",
-  "titulo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia tratativas",
-  "link": "https://afnoticias.com.br/estado/norte-do-tocantins-podera-ganhar-novo-polo-de-doutorado-em-educacao-ufnt-inicia-tratativas",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "(…) Federal do Tocantins (UFT), Universidade Federal do Oeste do Pará (Ufopa), Universidade Federal de Roraima (UFRR) e Universidade Federal do Sul e Sudeste do Pará (Unifesspa). As instituições estão distribuídas pelos estados do Pará,...",
-  "dominio": "afnoticias.com.br",
-  "fontes": [
-   "Google",
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "data_feed": "2026-11-06"
  },
  {
   "data": "2014-01-01",
