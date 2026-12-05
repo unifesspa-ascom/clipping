@@ -598,5 +598,16 @@ class TestMencaoIncidentalAuditada(unittest.TestCase):
         self.assertEqual(c.aplicar_verificacao(r), r)
         self.assertTrue(r["descartada"])
 
+class TestTriagemEditorial(unittest.TestCase):
+    def test_categorias(self):
+        self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": True}), "valida")
+        self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": False}), "pendente")
+        self.assertEqual(c.situacao_editorial({"dominio": "ufopa.edu.br", "verificada": True}), "institucional")
+        self.assertEqual(c.situacao_editorial({"dominio": "agenciapara.com.br", "verificada": True}), "pendente")
+        self.assertEqual(c.situacao_editorial({"descartada": True}), "descartada")
+
+    def test_classificacao_explicita_preservada(self):
+        self.assertEqual(c.situacao_editorial({"situacao_editorial": "valida", "verificada": False}), "valida")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
