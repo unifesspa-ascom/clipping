@@ -72,7 +72,10 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 1
+  "mencoes": 1,
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
  },
  {
   "data": "2026-12-05",
@@ -502,7 +505,10 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
  },
  {
   "data": "2026-12-03",
@@ -9862,7 +9868,10 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 1
+  "mencoes": 1,
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
  },
  {
   "data": "2026-10-23",
