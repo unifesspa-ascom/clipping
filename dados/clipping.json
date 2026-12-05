@@ -162,7 +162,8 @@
    "Estado do Pará Online"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-05",
@@ -575,7 +576,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-12-02",
@@ -611,7 +613,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 4
+  "mencoes": 4,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-12-02",
@@ -730,7 +733,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 13
+  "mencoes": 13,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-12-01",
@@ -1021,7 +1025,8 @@
    "Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-12-01",
@@ -1183,7 +1188,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 4
+  "mencoes": 4,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-30",
@@ -1236,7 +1242,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "data_feed": "2026-11-30"
+  "data_feed": "2026-11-30",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-28",
@@ -1308,7 +1315,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-27",
@@ -1500,7 +1508,8 @@
    "Gazeta Carajás (sitemap)"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-27",
@@ -1538,7 +1547,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 4
+  "mencoes": 4,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-27",
@@ -1662,7 +1672,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-26",
@@ -1703,7 +1714,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-26",
@@ -1721,7 +1733,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 3
+  "mencoes": 3,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-26",
@@ -1781,7 +1794,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-26",
@@ -1798,7 +1812,8 @@
    "Bing"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-26",
@@ -1836,7 +1851,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-26",
@@ -1897,7 +1913,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-26",
@@ -1916,7 +1933,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-26",
@@ -2096,7 +2114,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-24",
@@ -4602,7 +4621,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 1
+  "mencoes": 1,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-19",
@@ -5591,7 +5611,8 @@
    "Bing"
   ],
   "verificada": true,
-  "mencoes": 1
+  "mencoes": 1,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-18",
@@ -6332,7 +6353,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-13",
@@ -6478,7 +6500,8 @@
    "Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-12",
@@ -6528,7 +6551,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 1
+  "mencoes": 1,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-12",
@@ -7208,7 +7232,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7224,7 +7249,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7240,7 +7266,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7256,7 +7283,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7272,7 +7300,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7288,7 +7317,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7304,7 +7334,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7320,7 +7351,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7336,7 +7368,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7352,7 +7385,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7368,7 +7402,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7384,7 +7419,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7400,7 +7436,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7416,7 +7453,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7432,7 +7470,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7448,7 +7487,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7464,7 +7504,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7480,7 +7521,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-10",
@@ -7556,7 +7598,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 6
+  "mencoes": 6,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-09",
@@ -7918,7 +7961,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-06",
@@ -8042,7 +8086,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-11-05",
@@ -8245,7 +8290,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 7
+  "mencoes": 7,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-05",
@@ -8262,7 +8308,8 @@
    "Agência Pará"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-11-04",
@@ -8815,7 +8862,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-10-29",
@@ -8915,7 +8963,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-10-28",
@@ -8932,7 +8981,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 8
+  "mencoes": 8,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-10-28",
@@ -9211,7 +9261,8 @@
    "Bing"
   ],
   "verificada": true,
-  "mencoes": 1
+  "mencoes": 1,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-10-27",
@@ -9394,7 +9445,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-10-27",
@@ -9826,7 +9878,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 3
+  "mencoes": 3,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-10-23",
@@ -9842,7 +9895,8 @@
    "Alerta do Google"
   ],
   "verificada": true,
-  "mencoes": 2
+  "mencoes": 2,
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-10-23",
@@ -10286,7 +10340,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-10-19",
@@ -10930,7 +10985,8 @@
    "Gazeta Carajás"
   ],
   "verificada": false,
-  "mencoes": 0
+  "mencoes": 0,
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-10-10",
@@ -11688,7 +11744,8 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "resumo": "MARABÁ (PA) — Um carro foi encontrado bastante danificado na manhã desta segunda-feira (28/9), nas proximidades do muro do Campus II da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), na Folha 17, em Marabá, no sudeste do Pará...."
+  "resumo": "MARABÁ (PA) — Um carro foi encontrado bastante danificado na manhã desta segunda-feira (28/9), nas proximidades do muro do Campus II da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), na Folha 17, em Marabá, no sudeste do Pará....",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-09-28",
@@ -11705,7 +11762,8 @@
   "resumo": "Geral Por Giovanna Noláscio Em 28/09/2026 12:41 A- A+ IMPRIMIR REPORTAR ERROS /ouça este conteúdo/ 0:00 Um carro foi encontrado bastante danificado na manhã desta segunda-feira (28), nas proximidades do muro do Campus II da Universidade...",
   "fontes": [
    "Google"
-  ]
+  ],
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-09-28",
@@ -11856,7 +11914,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Universidade Federal do Oeste do Pará Ir para o conteúdo [1] Ir para o menu [2] Ir para a busca [3] Ir para o rodapé [4] Alto contraste Mapa do site A A- A+ Acessar Portal do Governo Brasileiro Atualize sua Barra de Governo Início -..."
+  "resumo": "Universidade Federal do Oeste do Pará Ir para o conteúdo [1] Ir para o menu [2] Ir para a busca [3] Ir para o rodapé [4] Alto contraste Mapa do site A A- A+ Acessar Portal do Governo Brasileiro Atualize sua Barra de Governo Início -...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-09-25",
@@ -12144,7 +12203,8 @@
   ],
   "verificada": true,
   "mencoes": 11,
-  "resumo": "chevron_left Postada em 21 setembro 2026 Unifesspa ganha Polo da Rede EducaNorte e expande a oferta de Doutorado em Educação no Sul e Sudeste do Pará Na manhã da última sexta-feira (04/09), a Universidade Federal do Sul e Sudeste do Pará..."
+  "resumo": "chevron_left Postada em 21 setembro 2026 Unifesspa ganha Polo da Rede EducaNorte e expande a oferta de Doutorado em Educação no Sul e Sudeste do Pará Na manhã da última sexta-feira (04/09), a Universidade Federal do Sul e Sudeste do Pará...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-09-18",
@@ -12213,7 +12273,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Departamento de Teologia da PUC-Rio promove XVII Semana da Cultura Religiosa sobre a Magnifica Humanitas e a inteligência artificial – Arquidiocese de São Sebastião do Rio de Janeiro Ir para o conteúdo Departamento de Teologia da PUC-Rio..."
+  "resumo": "Departamento de Teologia da PUC-Rio promove XVII Semana da Cultura Religiosa sobre a Magnifica Humanitas e a inteligência artificial – Arquidiocese de São Sebastião do Rio de Janeiro Ir para o conteúdo Departamento de Teologia da PUC-Rio...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-09-16",
@@ -12298,7 +12359,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Foto: Juan Moyano/Canva A Universidade Federal do Pará (UFPA) confirmou ao Ministério Público Federal (MPF) que vai aderir à Rede Nacional de Promoção, Proteção e Defesa das Pessoas LGBTQIA+. A decisão atende de forma integral a uma..."
+  "resumo": "Foto: Juan Moyano/Canva A Universidade Federal do Pará (UFPA) confirmou ao Ministério Público Federal (MPF) que vai aderir à Rede Nacional de Promoção, Proteção e Defesa das Pessoas LGBTQIA+. A decisão atende de forma integral a uma...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-09-16",
@@ -12574,7 +12636,8 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "resumo": "MARABÁ (PA) — Duas motocicletas se envolveram em um acidente de trânsito na manhã desta sexta-feira (11/9), na Avenida VP-8, Folha 28, núcleo Nova Marabá, em frente ao Campus I da Universidade Federal do Sul e Sudeste do Pará (Unifesspa)...."
+  "resumo": "MARABÁ (PA) — Duas motocicletas se envolveram em um acidente de trânsito na manhã desta sexta-feira (11/9), na Avenida VP-8, Folha 28, núcleo Nova Marabá, em frente ao Campus I da Universidade Federal do Sul e Sudeste do Pará (Unifesspa)....",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-09-11",
@@ -13073,7 +13136,8 @@
   ],
   "verificada": true,
   "mencoes": 3,
-  "resumo": "RENAP-PA reúne advocacia popular em Marabá - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar Carrinho R$ 0,00 0 DOE AGORA Menu RENAP-PA reúne advocacia popular em Marabá Encontro Estadual permite mapear..."
+  "resumo": "RENAP-PA reúne advocacia popular em Marabá - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar Carrinho R$ 0,00 0 DOE AGORA Menu RENAP-PA reúne advocacia popular em Marabá Encontro Estadual permite mapear...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-08-25",
@@ -13240,7 +13304,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Imagem ilustrativa: Keitma/Adobe Stock A Universidade Federal Rural da Amazônia (Ufra) acatou integralmente uma recomendação do Ministério Público Federal (MPF) para avaliar a adesão à Rede Nacional de Promoção, Proteção e Defesa das..."
+  "resumo": "Imagem ilustrativa: Keitma/Adobe Stock A Universidade Federal Rural da Amazônia (Ufra) acatou integralmente uma recomendação do Ministério Público Federal (MPF) para avaliar a adesão à Rede Nacional de Promoção, Proteção e Defesa das...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-08-21",
@@ -14040,7 +14105,8 @@
   ],
   "verificada": true,
   "mencoes": 3,
-  "resumo": "Foto: Comunicação/MPF O Ministério Público Federal (MPF) recomendou ao governo do estado do Pará formalizar a adesão à Política Nacional dos Direitos das Pessoas LGBTQIA+, instituída pelo Ministério dos Direitos Humanos e da Cidadania..."
+  "resumo": "Foto: Comunicação/MPF O Ministério Público Federal (MPF) recomendou ao governo do estado do Pará formalizar a adesão à Política Nacional dos Direitos das Pessoas LGBTQIA+, instituída pelo Ministério dos Direitos Humanos e da Cidadania...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-07-30",
@@ -14125,7 +14191,8 @@
   ],
   "verificada": true,
   "mencoes": 3,
-  "resumo": "Foto ilustrativa: Canva O Ministério Público Federal (MPF) recomendou às universidades federais do Pará que passem a aderir à Rede Nacional de Promoção, Proteção e Defesa das Pessoas LGBTQIA+. O documento foi enviado à Universidade Federal..."
+  "resumo": "Foto ilustrativa: Canva O Ministério Público Federal (MPF) recomendou às universidades federais do Pará que passem a aderir à Rede Nacional de Promoção, Proteção e Defesa das Pessoas LGBTQIA+. O documento foi enviado à Universidade Federal...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-07-29",
@@ -14193,7 +14260,8 @@
   ],
   "verificada": true,
   "mencoes": 5,
-  "resumo": "Fotos: MPF Na última terça-feira (21), o Ministério Público Federal (MPF) realizou uma visita técnica à Universidade Federal do Sul e Sudeste do Pará (Unifesspa), em Marabá (PA). O objetivo da diligência foi conhecer e avaliar as condições..."
+  "resumo": "Fotos: MPF Na última terça-feira (21), o Ministério Público Federal (MPF) realizou uma visita técnica à Universidade Federal do Sul e Sudeste do Pará (Unifesspa), em Marabá (PA). O objetivo da diligência foi conhecer e avaliar as condições...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-07-27",
@@ -14226,7 +14294,8 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "resumo": "Quer receber notificações do portal Senado Notícias?"
+  "resumo": "Quer receber notificações do portal Senado Notícias?",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-07-24",
@@ -14592,7 +14661,8 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "resumo": "Foto: Moises do Nascimento Bonfim, SECOM/Unila Quando líderes universitários de 17 países se reuniram no 1º Fórum de Reitoras e Reitores da América Latina e do Caribe, em Foz do Iguaçu , no fim de junho de 2026, o objetivo não era apenas..."
+  "resumo": "Foto: Moises do Nascimento Bonfim, SECOM/Unila Quando líderes universitários de 17 países se reuniram no 1º Fórum de Reitoras e Reitores da América Latina e do Caribe, em Foz do Iguaçu , no fim de junho de 2026, o objetivo não era apenas...",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-07-07",
@@ -15088,7 +15158,8 @@
   ],
   "verificada": true,
   "mencoes": 8,
-  "resumo": "Arte: Comunicação MPF O Ministério Público Federal (MPF) recomendou à Universidade Federal do Sul e Sudeste do Pará (Unifesspa) que elabore um cronograma objetivo de ações voltado à efetivação dos direitos fundamentais e à inclusão de..."
+  "resumo": "Arte: Comunicação MPF O Ministério Público Federal (MPF) recomendou à Universidade Federal do Sul e Sudeste do Pará (Unifesspa) que elabore um cronograma objetivo de ações voltado à efetivação dos direitos fundamentais e à inclusão de...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-06-25",
@@ -15105,7 +15176,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alimentação e na saúde - CFN - Conselho Federal de Nutrição CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alimentação e na saúde..."
+  "resumo": "CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alimentação e na saúde - CFN - Conselho Federal de Nutrição CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alimentação e na saúde...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-06-24",
@@ -15256,7 +15328,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Ação promovida pela Prefeitura, por meio da Semma, fortalece políticas de bem-estar animal e saúde pública no município A Prefeitura de Parauapebas, por meio da Secretaria Municipal de Meio Ambiente (Semma), abriu as inscrições para mais..."
+  "resumo": "Ação promovida pela Prefeitura, por meio da Semma, fortalece políticas de bem-estar animal e saúde pública no município A Prefeitura de Parauapebas, por meio da Secretaria Municipal de Meio Ambiente (Semma), abriu as inscrições para mais...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-06-19",
@@ -15497,7 +15570,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Apresentação Rede Ciência Rede Clima Rede Sinapse O Programa Redes para Internacionalização Institucional – CAPES-Global.Edu com a finalidade de fomentar a criação de redes de cooperação entre instituições nacionais com estágios de..."
+  "resumo": "Apresentação Rede Ciência Rede Clima Rede Sinapse O Programa Redes para Internacionalização Institucional – CAPES-Global.Edu com a finalidade de fomentar a criação de redes de cooperação entre instituições nacionais com estágios de...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-06-09",
@@ -15703,7 +15777,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Página inicial > Últimas Notícias > IFPA realiza seu VI Encontro de Internacionalização com foco em trajetórias e desafios Menu Início do menu principal Fim do menu principal Início do conteúdo da página Últimas notícias IFPA realiza seu..."
+  "resumo": "Página inicial > Últimas Notícias > IFPA realiza seu VI Encontro de Internacionalização com foco em trajetórias e desafios Menu Início do menu principal Fim do menu principal Início do conteúdo da página Últimas notícias IFPA realiza seu...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-05-28",
@@ -15808,7 +15883,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Projeto inédito da Prefeitura de Parauapebas oferecerá serviços gratuitos, ações educativas e atendimento voltado ao bem-estar animal, fortalecendo a saúde pública e a guarda responsável no município. A Prefeitura de Parauapebas, por meio..."
+  "resumo": "Projeto inédito da Prefeitura de Parauapebas oferecerá serviços gratuitos, ações educativas e atendimento voltado ao bem-estar animal, fortalecendo a saúde pública e a guarda responsável no município. A Prefeitura de Parauapebas, por meio...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-05-26",
@@ -15858,7 +15934,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Criação de abelha sem ferrão contribui para produção sustentável de açaí Criação de abelha sem ferrão contribui para produção sustentável de açaí No Pará, curso reúne produtores de comunidades amazônicas para troca de experiências sobre..."
+  "resumo": "Criação de abelha sem ferrão contribui para produção sustentável de açaí Criação de abelha sem ferrão contribui para produção sustentável de açaí No Pará, curso reúne produtores de comunidades amazônicas para troca de experiências sobre...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-05-26",
@@ -16129,7 +16206,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Política e Administração Pública Projeto libera recursos no Orçamento para direitos humanos, educação e segurança Texto será analisado pela Comissão Mista de Orçamento e pelo Plenário do Congresso Nacional Da Agência Câmara - 13/05/2026 -..."
+  "resumo": "Política e Administração Pública Projeto libera recursos no Orçamento para direitos humanos, educação e segurança Texto será analisado pela Comissão Mista de Orçamento e pelo Plenário do Congresso Nacional Da Agência Câmara - 13/05/2026 -...",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-05-12",
@@ -16365,7 +16443,8 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "resumo": "« Todos Eventos Este evento já passou. Entre os dias 5 e 8 de maio de 2026, a Universidade Federal do Cariri sediará o quarto Seminário Nacional de Ensino em Extensão Rural , que será realizado no campus Juazeiro do Norte, no Auditório..."
+  "resumo": "« Todos Eventos Este evento já passou. Entre os dias 5 e 8 de maio de 2026, a Universidade Federal do Cariri sediará o quarto Seminário Nacional de Ensino em Extensão Rural , que será realizado no campus Juazeiro do Norte, no Auditório...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-05-05",
@@ -16757,7 +16836,8 @@
   ],
   "verificada": true,
   "mencoes": 6,
-  "resumo": "Mulheres defensoras dos Direitos Humanos são homenageadas no VI Prêmio Frei Henri des Roziers; Agente histórica da CPT recebe título de Doutora Honoris Causa - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar..."
+  "resumo": "Mulheres defensoras dos Direitos Humanos são homenageadas no VI Prêmio Frei Henri des Roziers; Agente histórica da CPT recebe título de Doutora Honoris Causa - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-04-19",
@@ -17240,7 +17320,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Universidade Federal do Oeste do Pará Ir para o conteúdo [1] Ir para o menu [2] Ir para a busca [3] Ir para o rodapé [4] Alto contraste Mapa do site A A- A+ Acessar Portal do Governo Brasileiro Atualize sua Barra de Governo Início -..."
+  "resumo": "Universidade Federal do Oeste do Pará Ir para o conteúdo [1] Ir para o menu [2] Ir para a busca [3] Ir para o rodapé [4] Alto contraste Mapa do site A A- A+ Acessar Portal do Governo Brasileiro Atualize sua Barra de Governo Início -...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-04-09",
@@ -17707,7 +17788,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "chevron_left Postada em 27 março 2026 Andifes participa do I Fórum Nacional de Ações Afirmativas, em Brasília A Andifes participou, representada por reitoras e reitores de todas as regiões, do I Fórum Nacional de Ações Afirmativas (FNAA),..."
+  "resumo": "chevron_left Postada em 27 março 2026 Andifes participa do I Fórum Nacional de Ações Afirmativas, em Brasília A Andifes participou, representada por reitoras e reitores de todas as regiões, do I Fórum Nacional de Ações Afirmativas (FNAA),...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-03-26",
@@ -18026,7 +18108,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "chevron_left Postada em 09 março 2026 Andifes apoia campanha Banco Vermelho e incentiva adesão das universidades federais A Andifes aprovou, na última reunião do Conselho Pleno, a adesão institucional à campanha Banco Vermelho , iniciativa..."
+  "resumo": "chevron_left Postada em 09 março 2026 Andifes apoia campanha Banco Vermelho e incentiva adesão das universidades federais A Andifes aprovou, na última reunião do Conselho Pleno, a adesão institucional à campanha Banco Vermelho , iniciativa...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-03-08",
@@ -18292,7 +18375,8 @@
   ],
   "verificada": true,
   "mencoes": 12,
-  "resumo": "chevron_left Postada em 03 março 2026 Unifesspa: Em visita histórica, ministro da Educação oficializa curso de Medicina, entrega instalações e anuncia novos investimentos Camilo Santana assina a portaria que autoriza a criação do curso de..."
+  "resumo": "chevron_left Postada em 03 março 2026 Unifesspa: Em visita histórica, ministro da Educação oficializa curso de Medicina, entrega instalações e anuncia novos investimentos Camilo Santana assina a portaria que autoriza a criação do curso de...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-03-02",
@@ -18420,7 +18504,8 @@
   "verificada": false,
   "mencoes": 0,
   "dominio": "diariodocentrodomundo.com.br",
-  "resumo": "Os ossos da nova espécie de dinossauro encontrados em obra no Maranhão Os ossos da nova espécie de dinossauro encontrados em obra no Maranhão Apoie o DCM ÚLTIMAS POLÍTICA BRASIL MUNDO MÍDIA COMPORTAMENTO CULTURA ECONOMIA ESPORTE Especiais..."
+  "resumo": "Os ossos da nova espécie de dinossauro encontrados em obra no Maranhão Os ossos da nova espécie de dinossauro encontrados em obra no Maranhão Apoie o DCM ÚLTIMAS POLÍTICA BRASIL MUNDO MÍDIA COMPORTAMENTO CULTURA ECONOMIA ESPORTE Especiais...",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-02-28",
@@ -18542,7 +18627,8 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "resumo": "Portal Consed Educação do Pará entrega benefício do programa \"Bora Estudar\" em Redenção Pará 26.02.2026 O governo do Estado entregou, nesta quarta-feira (25), mais 130 benefícios do programa \"Bora Estudar\" a estudantes do município de..."
+  "resumo": "Portal Consed Educação do Pará entrega benefício do programa \"Bora Estudar\" em Redenção Pará 26.02.2026 O governo do Estado entregou, nesta quarta-feira (25), mais 130 benefícios do programa \"Bora Estudar\" a estudantes do município de...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-02-26",
@@ -18660,7 +18746,8 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "resumo": "chevron_left Postada em 25 fevereiro 2026 Andifes debate fortalecimento das universidades novíssimas e supernovas A Diretoria da Andifes realizou reunião, na tarde dessa terça-feira, com reitores e reitoras das universidades novíssimas e..."
+  "resumo": "chevron_left Postada em 25 fevereiro 2026 Andifes debate fortalecimento das universidades novíssimas e supernovas A Diretoria da Andifes realizou reunião, na tarde dessa terça-feira, com reitores e reitoras das universidades novíssimas e...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-02-24",
@@ -19088,7 +19175,8 @@
   ],
   "verificada": true,
   "mencoes": 3,
-  "resumo": "Semana Nacional de Combate ao Trabalho Escravo é marcada por ações da CPT - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar Carrinho R$ 0,00 0 DOE AGORA Menu Semana Nacional de Combate ao Trabalho Escravo é..."
+  "resumo": "Semana Nacional de Combate ao Trabalho Escravo é marcada por ações da CPT - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar Carrinho R$ 0,00 0 DOE AGORA Menu Semana Nacional de Combate ao Trabalho Escravo é...",
+  "situacao_editorial": "institucional"
  },
  {
   "data": "2026-02-03",
@@ -19362,7 +19450,8 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "resumo": "O Campus da Universidade Federal do Pará (UFPA): um dos maiores produtores de conhecimento sobre a Amazônia do mundo está entre as instituições científicas da região que sofrem com a distribuição desigual de verbas para pesquisa, que..."
+  "resumo": "O Campus da Universidade Federal do Pará (UFPA): um dos maiores produtores de conhecimento sobre a Amazônia do mundo está entre as instituições científicas da região que sofrem com a distribuição desigual de verbas para pesquisa, que...",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-01-28",
