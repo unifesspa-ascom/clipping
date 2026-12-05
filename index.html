@@ -210,7 +210,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
         <div class="f"><label for="fAlcance">Alcance</label><select id="fAlcance"></select></div>
         <div class="f"><label for="fVeic">Veículo</label><select id="fVeic"></select></div>
         <div class="f"><label for="fOrigem">Origem</label><select id="fOrigem"></select></div>
-        <label class="check"><input type="checkbox" id="fDesc"> Mostrar matérias descartadas</label>
+        <div class="f"><label for="fEditorial">Situação editorial</label><select id="fEditorial"><option value="valida">Notícias validadas</option><option value="pendente">Aguardando validação</option><option value="institucional">Comunicação institucional externa</option><option value="descartada">Descartadas</option><option value="todas">Todas as situações</option></select></div><input type="checkbox" id="fDesc" hidden aria-hidden="true" tabindex="-1">
         <div class="count" id="contagem" role="status" aria-live="polite"></div>
         <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
         <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button> <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
@@ -351,7 +351,12 @@ function faixa(key){
   return {ini:'0000-00-00',fim:'9999-99-99',prev:null,nome:''};
 }
 function noPeriodo(its,f){ return its.filter(function(r){return r.data>=f.ini&&r.data<=f.fim;}); }
-function ativas(its){ return its.filter(function(r){return !r.descartada;}); }
+function situacaoEditorial(r){
+  if(r.descartada)return 'descartada';
+  if(['valida','pendente','institucional'].includes(r.situacao_editorial))return r.situacao_editorial;
+  return r.verificada===false&&!r.manual?'pendente':'valida';
+}
+function ativas(its){ return its.filter(function(r){return situacaoEditorial(r)==='valida';}); }
 
 /* ---------- contagens ---------- */
 function contar(its,campo,lista){ var o=Object.create(null); its.forEach(function(r){var k=r[campo]||'(não informado)'; o[k]=(o[k]||0)+1;}); return o; }
@@ -383,7 +388,7 @@ function filtrar(){
   var f=faixa(periodoKey), q=$('q').value.trim().toLowerCase();
   var tom=$('fTom').value,as=$('fAssunto').value,al=$('fAlcance').value,ve=$('fVeic').value,or=$('fOrigem').value,desc=$('fDesc').checked;
   return noPeriodo(todas(),f).filter(function(r){
-    if(r.descartada&&!desc) return false;
+    var editorial=$('fEditorial').value||'valida'; if(editorial!=='todas'&&situacaoEditorial(r)!==editorial&&!(desc&&situacaoEditorial(r)==='descartada'))return false;
     if(q&&((r.titulo||'')+' '+(r.veiculo||'')).toLowerCase().indexOf(q)<0) return false;
     if(tom&&r.tom!==tom) return false;
     if(as&&(as==='-'?r.assunto:r.assunto!==as)) return false;
@@ -409,7 +414,7 @@ function kpis(){
 function selOpts(lista,atual,vazio){ return '<option value="">'+vazio+'</option>'+lista.map(function(a){return '<option'+(a===atual?' selected':'')+'>'+a+'</option>';}).join(''); }
 function lista(){
   var its=filtrar(); $('contagem').textContent=its.length+(its.length===1?' matéria':' matérias');
-  var pend=its.filter(function(r){return !r.descartada&&r.tom==='Pendente';}).length;
+  var pend=ativas(its).filter(function(r){return r.tom==='Pendente';}).length;
   $('btnLote').textContent=pend?'Classificar em lote ('+pend+')':'Classificar em lote';
   $('btnLote').disabled=!pend;
   if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; return; }
@@ -425,7 +430,7 @@ function lista(){
       '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" aria-pressed="'+(r.tom===t)+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
       '<button class="btn small" type="button" data-act="det" aria-expanded="'+!!open+'">'+(open?'Fechar detalhes':'Detalhes')+'</button><span class="sp"></span>'+
       '<button class="btn small" type="button" data-act="bol">'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
-      '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar':'Descartar')+'</button></div>'+
+      '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+ '<div class="meta" style="margin-top:8px"><label>Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial" '+(r.descartada?'disabled':'')+'>'+[['valida','Notícia validada'],['pendente','Aguardando validação'],['institucional','Comunicação institucional externa']].map(function(x){return '<option value="'+x[0]+'"'+(situacaoEditorial(r)===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label></div>'+
       '<div class="det'+(open?' open':'')+'"><div><label>Assunto</label><select data-f="assunto" aria-label="Assunto">'+selOpts(ASSUNTOS,r.assunto,'Não informado')+'</select></div>'+
       '<div><label>Alcance</label><select data-f="alcance" aria-label="Alcance">'+selOpts(ALCANCES,r.alcance,'Não definido')+'</select></div>'+
       '<div><label>Origem</label><select data-f="origem" aria-label="Origem">'+selOpts(ORIGENS,r.origem,'Não informada')+'</select></div></div>'+
@@ -435,10 +440,10 @@ function lista(){
 $('lista').addEventListener('click',function(e){
   var b=e.target.closest('[data-act]'); if(!b) return; var card=b.closest('.item'), id=card.getAttribute('data-id'), act=b.getAttribute('data-act');
   var it=todas().filter(function(r){return r.id===id;})[0]; if(!it) return;
-  if(act==='tom'){ var v=b.getAttribute('data-v'); if(it.tom===v) setOver(id,{tom:'',revisado:false}); else setOver(id,{tom:v,revisado:true}); }
+  if(act==='tom'){ if(situacaoEditorial(it)!=='valida'){alert('Valide a notícia antes de classificar o tom.');return;} var v=b.getAttribute('data-v'); if(it.tom===v) setOver(id,{tom:'',revisado:false}); else setOver(id,{tom:v,revisado:true}); }
   else if(act==='det'){ editing[id]=!editing[id]; }
-  else if(act==='bol'){ var i=selBol.indexOf(id); if(i>=0) selBol.splice(i,1); else selBol.push(id); $('bolN').textContent=selBol.length; }
-  else if(act==='desc'){ setOver(id,{descartada:!it.descartada}); }
+  else if(act==='bol'){ if(situacaoEditorial(it)!=='valida'){alert('Inclua apenas notícias validadas no boletim.');return;} var i=selBol.indexOf(id); if(i>=0) selBol.splice(i,1); else selBol.push(id); $('bolN').textContent=selBol.length; }
+  else if(act==='desc'){ setOver(id,it.descartada?{descartada:false,situacao_editorial:'pendente'}:{descartada:true}); }
   atualizar();
 });
 $('lista').addEventListener('change',function(e){
@@ -451,7 +456,7 @@ $('lista').addEventListener('change',function(e){
 
 /* ---------- classificação em lote ---------- */
 var fila=[], filaPos=0, feitos=0, desfazer=[];
-function pendentesNaTela(){ return filtrar().filter(function(r){return !r.descartada&&r.tom==='Pendente';}); }
+function pendentesNaTela(){ return ativas(filtrar()).filter(function(r){return r.tom==='Pendente';}); }
 function abrirLote(){
   fila=pendentesNaTela(); filaPos=0; feitos=0; desfazer=[];
   pintarLote(); if(!$('dlgLote').open) $('dlgLote').showModal();
@@ -596,6 +601,7 @@ function relatorio(){
   var pend=noPeriodo(all,f).filter(function(r){return r.descartada;}).length;
   var its=ativas(noPeriodo(all,f)), t=its.length, tons=porTom(its), cl=tons.Positivo+tons.Neutro+tons.Negativo;
   var naoConf=its.filter(function(r){return r.verificada===false&&!r.manual;}).length;
+  var triagem=noPeriodo(all,f), emValidacao=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length, institucionais=triagem.filter(function(r){return situacaoEditorial(r)==='institucional';}).length;
 
   var h='<section><div class="capa"><div><h2>Indicadores Assessoria de Imprensa</h2>'+
     '<p>'+esc(f.nome)+'. Gerado em '+fmt(new Date().toISOString().slice(0,10))+'.</p></div>'+
@@ -630,7 +636,7 @@ function relatorio(){
 
   h+='<section><h2>Como estes números foram apurados</h2><p>Para quem lê o relatório sem acompanhar a coleta.</p>'+
     '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada da cobertura jornalística.</p>'+
-    '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+
+    '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação e '+institucionais+' publicação(ões) institucional(is) externa(s) também estão fora dos indicadores. '+
     (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, porque o site bloqueia leitura ou exige assinatura, e estão marcadas no painel como texto não conferido.':'Todas as matérias do período tiveram o texto conferido.')+'</p></section>';
 
   $('viewRelatorio').innerHTML=h;
@@ -659,7 +665,7 @@ function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k
 function idSeguro(k){return typeof k==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(k)&&chaveSegura(k);}
 function validarRevisoes(r){
   if(!objetoRevisao(r)||!objetoRevisao(r.over)||!Array.isArray(r.manuais)||!objetoRevisao(r.veiculos)) return false;
-  var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo'];
+  var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo','situacao_editorial'];
   return Object.keys(r.over).every(function(k){return idSeguro(k)&&objetoRevisao(r.over[k])&&Object.keys(r.over[k]).every(function(f){return campos.indexOf(f)>=0&&(typeof r.over[k][f]==='string'||typeof r.over[k][f]==='boolean'||r.over[k][f]===null);});})
     &&r.manuais.every(function(m){return objetoRevisao(m)&&idSeguro(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&chaveSegura(m.veiculo)&&typeof m.data==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data)&&parseData(fmt(m.data))===m.data&&Object.keys(m).every(chaveSegura)&&(!m.termos||(Array.isArray(m.termos)&&m.termos.every(function(t){return typeof t==='string';})));})
     &&Object.keys(r.veiculos).every(function(k){return chaveSegura(k)&&typeof r.veiculos[k]==='string';});
@@ -681,7 +687,7 @@ $('inputRev').onchange=async function(){
 };
 
 /* ---------- boletim ---------- */
-function bolItens(){ var m={}; todas().forEach(function(r){m[r.id]=r;}); return selBol.map(function(i){return m[i];}).filter(Boolean); }
+function bolItens(){ var m={}; todas().forEach(function(r){m[r.id]=r;}); return selBol.map(function(i){return m[i];}).filter(function(r){return r&&situacaoEditorial(r)==='valida';}); }
 function abrirBol(){
   var its=bolItens(), b=$('bolBody');
   b.innerHTML=its.length?'<p class="meta" style="margin:0">'+its.length+' matéria(s) selecionada(s). Elas seguem para o e-mail na ordem abaixo.</p>'+its.map(function(r,i){return '<div class="negitem"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+esc(r.titulo)+' <button class="btn small" data-rm="'+esc(r.id)+'" type="button">Remover</button></div>';}).join(''):'<div class="empty">Nenhuma matéria selecionada. Use o botão "+ Boletim" nas matérias.</div>';
@@ -720,8 +726,8 @@ Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(t){t.add
 $('periodo').addEventListener('change',function(){ periodoKey=$('periodo').value; $('custom').style.display=periodoKey==='c'?'inline-flex':'none'; atualizar(); });
 ['cIni','cFim'].forEach(function(id){mascara($(id));$(id).addEventListener('input',atualizar);});
 mascara($('nData'));
-['q','fTom','fAssunto','fAlcance','fVeic','fOrigem','fDesc'].forEach(function(id){$(id).addEventListener('input',function(){lista();});$(id).addEventListener('change',function(){lista();});});
-$('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;lista();};
+['q','fTom','fAssunto','fAlcance','fVeic','fOrigem','fDesc','fEditorial'].forEach(function(id){$(id).addEventListener('input',function(){lista();});$(id).addEventListener('change',function(){lista();});});
+$('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;$('fEditorial').value='valida';lista();};
 
 function atualizar(){ montarFiltros(); kpis(); painelEvo(); lista(); if($('viewRelatorio').style.display!=='none') relatorio(); avisar(); }
 
