@@ -1,7 +1,7 @@
 name: Testes do clipping
 on:
   push:
-    branches: [auditoria-higienizacao-2026]
+    branches: [main, auditoria-higienizacao-2026]
   pull_request:
     branches: [main]
   workflow_dispatch:
