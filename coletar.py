@@ -26,6 +26,7 @@ acrescenta o que for novo e não duplica o que já existe.
 """
 import argparse, base64, csv, gzip, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from datetime import date, datetime, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -200,7 +201,7 @@ DIAS_BING = 30           # janela que o Bing Notícias consegue consultar
 MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
-CACHE_VERSAO = 3           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
+CACHE_VERSAO = 4           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
@@ -644,6 +645,68 @@ def texto_do_html(pag, estrito=True):
     costuma aparecer em lista ou tabela, que ficam fora de <article>."""
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"(?s)<[^>]+>", " ", _sem_enfeite(pag, estrito)))).strip()
 
+class ExtratorEditorial(HTMLParser):
+    """Extrai blocos semânticos, ignorando recomendações e elementos acessórios."""
+    VAZIOS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+    BLOQUEADOS = {"script", "style", "noscript", "svg", "nav", "footer", "form", "aside"}
+    ACESSORIOS = re.compile(r"(?:^|[\s_-])(?:related|recommendations?|recommended|recommendation|recirculation|sidebar|widget|share|social|comments?|newsletter|advertisement|publicidade|leia[-_ ]tambem|veja[-_ ]tambem|noticias[-_ ]relacionadas|mais[-_ ]noticias)(?:$|[\s_-])", re.I)
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.pilha = []
+        self.blocos = []
+        self.geral = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        classes = " ".join(str(a.get(k) or "") for k in ("class", "id", "aria-label"))
+        bloqueio = tag in self.BLOQUEADOS or bool(self.ACESSORIOS.search(classes)) or a.get("aria-hidden") == "true"
+        bloco = None
+        if not bloqueio and not any(x[1] for x in self.pilha):
+            if tag == "article":
+                bloco = (3, [])
+            elif a.get("itemprop") == "articleBody" or re.search(r"(?:^|[\s_-])(?:article[-_]body|entry[-_]content|post[-_]content|materia[-_]texto|texto[-_]materia)(?:$|[\s_-])", classes, re.I):
+                bloco = (4, [])
+            elif tag == "main":
+                bloco = (1, [])
+            if bloco is not None:
+                self.blocos.append(bloco)
+        if tag not in self.VAZIOS:
+            self.pilha.append((tag, bloqueio, bloco))
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.pilha)-1, -1, -1):
+            if self.pilha[i][0] == tag:
+                del self.pilha[i:]
+                break
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in self.VAZIOS:
+            self.handle_endtag(tag)
+
+    def handle_data(self, data):
+        if any(x[1] for x in self.pilha):
+            return
+        self.geral.append(data)
+        for _, _, bloco in self.pilha:
+            if bloco is not None:
+                bloco[1].append(data)
+
+def extrair_editorial(pag):
+    parser = ExtratorEditorial()
+    try:
+        parser.feed(pag)
+    except Exception:
+        return "", False
+    candidatos = [(p, " ".join(" ".join(t).split())) for p, t in parser.blocos]
+    candidatos = [(p, t) for p, t in candidatos if len(t) >= 180]
+    if candidatos:
+        p, t = max(candidatos, key=lambda x: (x[0], len(x[1])))
+        return t, p >= 3
+    return " ".join(" ".join(parser.geral).split()), False
+
+
 def texto_principal(pag):
     """Só o corpo da matéria, para servir de resumo."""
     corpo = _sem_enfeite(pag, True)
@@ -716,16 +779,18 @@ def ler_artigo(link, titulo="", baixar_fn=baixar):
                 pag = bruto.decode("latin-1")
         except Exception:
             pag = ""
-        corpo = norm(texto_do_html(pag, True)) if pag else ""
+        principal, estrutural = extrair_editorial(pag) if pag else ("", False)
+        corpo = norm(principal)
         todo = norm(texto_do_html(pag, False)) if pag else ""
         n = mencoes(corpo)
         # Página vazia, bloqueio, muro de assinatura ou lixo compactado: não dá para concluir nada.
         # Com menção achada, a leitura serviu, mesmo que o resto da página tenha vindo capado.
         if len(todo) >= 300 and (n or leu_de_verdade(titulo, todo)):
-            bruto_ini = texto_principal(pag) or texto_do_html(pag, False)
+            bruto_ini = principal
             r = {"final": limpar_url(final), "m": n, "pub": data_do_html(pag),
                  "ini": limpar_resumo(trecho_da_mencao(bruto_ini) if n else bruto_ini), "ok": True,
                  "margem": bool(not n and cita(todo)), "bio": bool(n and mencao_so_na_bio(corpo)),
+                 "corpo_confirmado": estrutural,
                  "v": CACHE_VERSAO}
     CACHE_TEXTOS[link] = r
     return r
@@ -756,20 +821,20 @@ def verificar(it, baixar_fn=baixar):
     n_pista = mencoes(pista)
     r = ler_artigo(it["link"], it["titulo"], baixar_fn)
     if n_pista and not r["ok"]:
-        return "sim", {"final": "", "m": n_pista, "pub": "", "ini": "", "ok": False, "v": CACHE_VERSAO}
+        return "?", dict(r, m=n_pista)
     if not r["ok"]:
         # A busca (sobretudo Google e GDELT) às vezes devolve matéria que não fala da universidade,
         # mesmo com o termo entre aspas. Sem conseguir ler o texto para confirmar e sem nenhuma pista
         # no título ou no resumo que a própria busca já trouxe, é mais seguro descartar (dá para
         # restaurar na página) do que deixar "a classificar" para sempre.
         return "nao", r
-    if n_pista:
-        return "sim", r
     if r["m"]:
         # Quando a única menção no texto é a credencial de quem assina (ex.: coluna de opinião que
         # termina com "bacharel pela Unifesspa"), não conta como cobertura da universidade.
-        return ("nao" if r.get("bio") else "sim"), r
-    if r.get("margem"):   # aparece só no menu ou no "veja também": não conta, mas não descarta
+        if r.get("bio"):
+            return "nao", r
+        return ("sim" if r.get("corpo_confirmado") else "?"), r
+    if n_pista or r.get("margem") or not r.get("corpo_confirmado"):   # evidência insuficiente: revisar
         return "?", r
     return "nao", r
 
@@ -906,6 +971,7 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
         return reg
     situacao, r = verificar(reg, baixar_fn)
     reg["verificada"] = situacao != "?"
+    reg["evidencia_corpo"] = bool(r.get("corpo_confirmado") and r.get("m") and situacao == "sim")
     reg["mencoes"] = r["m"]
     if r.get("final") and "news.google.com" not in r["final"]:
         reg["link"] = r["final"]
@@ -1021,7 +1087,7 @@ def situacao_editorial(reg):
         return "pendente"
     if not reg.get("verificada") or dom in DOMINIOS_EDITORIAL_AMBIGUO:
         return "pendente"
-    if dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
+    if dom == "gov.br" or dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
         return "institucional"
     return "valida"
 
