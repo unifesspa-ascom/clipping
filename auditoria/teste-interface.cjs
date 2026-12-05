@@ -1,0 +1,65 @@
+const { chromium } = require('playwright');
+const assert = require('node:assert/strict');
+const http = require('node:http');
+const fs = require('node:fs');
+const fixture = [
+ {titulo:'Pesquisa da Unifesspa',veiculo:'Jornal A',data:'2026-11-01',link:'https://example.org/a',termos:['Unifesspa'],verificada:true},
+ {titulo:'Calendário da Unifesspa',veiculo:'Jornal B',data:'2026-11-02',link:'https://example.org/b',termos:['Unifesspa'],verificada:true},
+ {titulo:'Conteúdo fora do escopo',veiculo:'Diretório',data:'2026-11-03',link:'https://example.org/c',termos:['Unifesspa'],descartada:true,motivo:'Não jornalístico'}
+];
+const shared = {over:{},manuais:[],veiculos:{}};
+const server=http.createServer((req,res)=>{
+ if(req.url==='/dados/clipping.json')res.end(JSON.stringify(fixture));
+ else if(req.url==='/dados/revisoes.json')res.end(JSON.stringify(shared));
+ else if(req.url.startsWith('/dados/'))res.end('{}');
+ else if(req.url==='/'){res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('index.html'));}
+ else {res.statusCode=404;res.end();}
+});
+(async()=>{
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ let browser;
+ try{
+ browser=await chromium.launch({headless:true});
+ const page=await browser.newPage({acceptDownloads:true});
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ page.on('dialog',d=>d.accept());
+ await page.goto('http://127.0.0.1:'+server.address().port+'/');
+ await page.locator('.item').first().waitFor();
+ assert.equal(await page.locator('.item').count(),2);
+ await page.locator('[data-tab="relatorio"]').click();
+ assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
+ assert.match(await page.locator('#viewRelatorio').innerText(),/—/);
+ await page.emulateMedia({media:'print'});
+ assert.equal(await page.getByText('2 matérias ainda sem classificação.',{exact:true}).isVisible(),true);
+ await page.emulateMedia({media:'screen'});
+ await page.locator('[data-tab="painel"]').click();
+ await page.locator('.item').filter({hasText:'Pesquisa da Unifesspa'}).locator('[data-v="Positivo"]').click();
+ await page.locator('#btnLote').click();
+ await page.locator('[data-lote="Neutro"]').click();
+ await page.locator('[data-lote="fim"]').click();
+ assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),1);
+ assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Neutro').length),1);
+ await page.locator('[data-tab="relatorio"]').click();
+ assert.match(await page.locator('#viewRelatorio').innerText(),/50%/);
+ await page.locator('[data-tab="painel"]').click();
+ await page.locator('#fDesc').check();
+ assert.equal(await page.locator('.item').count(),3);
+ const csvPromise=page.waitForEvent('download'); await page.locator('#btnCsv').click();
+ const csv=fs.readFileSync(await (await csvPromise).path(),'utf8');
+ assert(!csv.includes('Conteúdo fora do escopo'));
+ const exportPromise=page.waitForEvent('download');await page.locator('#btnExport').click();
+ const exported=JSON.parse(fs.readFileSync(await (await exportPromise).path(),'utf8'));
+ assert.equal(Object.keys(exported.over).length,2);
+ const backupPromise=page.waitForEvent('download');await page.locator('#btnClearLocal').click();await backupPromise;
+ assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),0);
+ await page.locator('#inputRev').setInputFiles({name:'revisoes.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(exported))});
+ await page.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
+ await page.reload();await page.locator('.item').first().waitFor();
+ assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
+ await page.locator('#inputRev').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({over:{},veiculos:{},manuais:[{id:'bad\"',titulo:'Teste',veiculo:'Jornal',data:'2026-11-01'}]}))});
+ await page.waitForTimeout(200);
+ assert.equal(await page.evaluate(()=>window.__clip.todas().length),3);
+ assert.deepEqual(errors,[]);
+ console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, backup, importação, persistência e rejeição de ID inválido.');
+ }finally{if(browser)await browser.close();server.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
