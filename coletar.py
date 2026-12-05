@@ -184,7 +184,7 @@ DIAS_BING = 30           # janela que o Bing Notícias consegue consultar
 MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
-CACHE_VERSAO = 2           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
+CACHE_VERSAO = 3           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
@@ -655,8 +655,7 @@ def data_do_html(pag):
     O GDELT grava a data em que viu a matéria, não a da publicação; esta corrige."""
     for padrao in (r'article:published_time"[^>]*content="([^"]+)"',
                    r'content="([^"]+)"[^>]*property="article:published_time"',
-                   r'"datePublished"\s*:\s*"([^"]+)"',
-                   r'<time[^>]+datetime="([^"]+)"'):
+                   r'"datePublished"\s*:\s*"([^"]+)"'):
         m = re.search(padrao, pag, re.I)
         if not m:
             continue
@@ -863,7 +862,7 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
         reg["descartada"] = True
         reg["motivo"] = motivo_escopo
         return reg
-    if r.get("pub") and r["pub"] != reg.get("data"):
+    if r.get("pub") and r["pub"] != reg.get("data") and not reg.get("data_fonte"):
         reg["data_feed"] = reg.get("data")
         reg["data"] = r["pub"]
     if r.get("ini") and (not reg.get("resumo") or
