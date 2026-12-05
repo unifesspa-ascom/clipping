@@ -207,7 +207,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
         <label class="check"><input type="checkbox" id="fDesc"> Mostrar matérias descartadas</label>
         <div class="count" id="contagem"></div>
         <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
-        <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button>
+        <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button> <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
       </aside>
       <section>
         <div class="list" id="lista"></div>
@@ -271,10 +271,10 @@ var LS='clipping-ascom-revisoes-v1';
 var $=function(id){return document.getElementById(id);};
 
 var base=[], repoRev={over:{},manuais:[],veiculos:{}}, repoVeic={}, local=loadLocal();
-var selBol=[], editing={};
+var selBol=[], editing={}, storageError=false, localLoadError=false;
 
 function loadLocal(){ try{ var r=JSON.parse(localStorage.getItem(LS)); if(r&&r.over) return r; }catch(e){} return {over:{},manuais:[],veiculos:{}}; }
-function saveLocal(){ try{ localStorage.setItem(LS,JSON.stringify(local)); }catch(e){} avisar(); }
+function saveLocal(){ try{ localStorage.setItem(LS,JSON.stringify(local)); storageError=false; }catch(e){ storageError=true; } avisar(); }
 
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function safeUrl(u){ return /^https?:\/\//i.test(u||'')?u:''; }
@@ -292,7 +292,7 @@ function lastDay(y,m){return new Date(y,m,0).getDate();}
 /* ---------- dados ---------- */
 function veicAlcance(v){ return local.veiculos[v]||repoRev.veiculos[v]||repoVeic[v]||VEIC_PADRAO[v]||''; }
 function todas(){
-  var manuais=(repoRev.manuais||[]).concat(local.manuais||[]);
+  var manuais=(repoRev.manuais||[]).filter(function(m){return !(local.manuais||[]).some(function(x){return x.id===m.id;});}).concat(local.manuais||[]);
   var arr=base.map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
   return arr.map(function(r){
     var o=Object.assign({},repoRev.over[r.id],local.over[r.id]);
@@ -310,8 +310,8 @@ function setOver(id,campos){
 }
 function avisar(){
   var n=Object.keys(local.over).length+(local.manuais||[]).length+Object.keys(local.veiculos||{}).length;
-  $('notice').style.display=n?'flex':'none';
-  $('noticeTxt').innerHTML='<b>'+n+' alteraç'+(n===1?'ão':'ões')+'</b> só neste navegador. Para valer para toda a equipe, baixe as revisões e envie o arquivo à pasta <b>dados</b> do repositório.';
+  $('notice').style.display=(n||storageError)?'flex':'none';
+  $('noticeTxt').innerHTML=(storageError?'<b>Atenção: o navegador não conseguiu salvar as alterações. Baixe as revisões imediatamente antes de sair. </b>':'')+'<b>'+n+' alteraç'+(n===1?'ão':'ões')+'</b> só neste navegador. Para valer para toda a equipe, baixe as revisões e envie o arquivo à pasta <b>dados</b> do repositório.';
 }
 
 /* ---------- período ---------- */
@@ -636,14 +636,39 @@ function csv(its){
   baixar('clipping-ascom.csv','﻿'+l.map(function(x){return x.map(function(c){return '"'+String(c==null?'':c).replace(/"/g,'""')+'"';}).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
 }
 $('btnCsv').onclick=function(){csv(filtrar());};
-$('btnExport').onclick=function(){
+function revisoesExportaveis(){
   var out={over:Object.assign({},repoRev.over),manuais:(repoRev.manuais||[]).slice(),veiculos:Object.assign({},repoRev.veiculos)};
   Object.keys(local.over).forEach(function(k){out.over[k]=Object.assign({},out.over[k],local.over[k]);});
   (local.manuais||[]).forEach(function(m){out.manuais=out.manuais.filter(function(x){return x.id!==m.id;}); out.manuais.push(m);});
   Object.assign(out.veiculos,local.veiculos);
-  baixar('revisoes.json',JSON.stringify(out,null,1),'application/json');
+  return out;
+}
+$('btnExport').onclick=function(){ baixar('revisoes.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); };
+$('btnClearLocal').onclick=function(){ if(confirm('Baixar uma cópia de segurança e descartar as alterações feitas só neste navegador?')){ baixar('revisoes-backup.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); local={over:{},manuais:[],veiculos:{}}; saveLocal(); atualizar(); } };
+function objetoRevisao(x){return x!==null&&typeof x==='object'&&!Array.isArray(x);}
+function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k)<0;}
+function validarRevisoes(r){
+  if(!objetoRevisao(r)||!objetoRevisao(r.over)||!Array.isArray(r.manuais)||!objetoRevisao(r.veiculos)) return false;
+  var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo','titulo','veiculo','data','link','resumo'];
+  return Object.keys(r.over).every(function(k){return chaveSegura(k)&&objetoRevisao(r.over[k])&&Object.keys(r.over[k]).every(function(f){return campos.indexOf(f)>=0&&(typeof r.over[k][f]==='string'||typeof r.over[k][f]==='boolean'||r.over[k][f]===null);});})
+    &&r.manuais.every(function(m){return objetoRevisao(m)&&typeof m.id==='string'&&chaveSegura(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data||'')&&Object.keys(m).every(chaveSegura);})
+    &&Object.keys(r.veiculos).every(function(k){return chaveSegura(k)&&typeof r.veiculos[k]==='string';});
+}
+$('btnImportRev').onclick=function(){$('inputRev').click();};
+$('inputRev').onchange=async function(){
+  var f=this.files[0]; this.value=''; if(!f)return;
+  try{
+    var r=JSON.parse(await f.text());
+    if(!validarRevisoes(r))throw Error('Formato inválido de revisões.');
+    if(!confirm('Importar revisões? Alterações já presentes neste navegador terão prioridade.'))return;
+    var over={}, veiculos={}, manuais=[];
+    Object.keys(r.over).forEach(function(k){over[k]=Object.assign({},r.over[k],local.over[k]);});
+    Object.keys(local.over).forEach(function(k){if(!Object.prototype.hasOwnProperty.call(over,k))over[k]=local.over[k];});
+    manuais=r.manuais.filter(function(m){return !(local.manuais||[]).some(function(x){return x.id===m.id;});}).concat(local.manuais||[]);
+    Object.assign(veiculos,r.veiculos,local.veiculos);
+    local={over:over,manuais:manuais,veiculos:veiculos}; saveLocal(); atualizar();
+  }catch(e){alert('Não foi possível importar o arquivo de revisões. Nenhum arquivo do repositório foi modificado.');}
 };
-$('btnClearLocal').onclick=function(){ if(confirm('Descartar as alterações feitas só neste navegador? Faça isso depois de enviar o arquivo revisoes.json ao repositório, ou se quiser desfazer.')){ local={over:{},manuais:[],veiculos:{}}; saveLocal(); atualizar(); } };
 
 /* ---------- boletim ---------- */
 function bolItens(){ var m={}; todas().forEach(function(r){m[r.id]=r;}); return selBol.map(function(i){return m[i];}).filter(Boolean); }
