@@ -83,6 +83,14 @@ LOCAIS_SEM_FEED = {
     "estadodoparaonline.com": "Estado do Pará Online",
     "rbtv.com.br": "Rede Brasil de Televisão",
     "diariodopara.com.br": "Diário do Pará",
+    "portalvocenews.com.br": "Você News",
+    "uruatapera.com": "Uruá-Tapera",
+    "portalespia.com.br": "Portal Espia",
+    "portalavancapara.com.br": "Portal Avança Pará",
+    "portalcanaanoticias.com.br": "Portal Canaã Notícias",
+    "afnoticias.com.br": "AF Notícias",
+    "radioberokanfm.com.br": "Berokan FM",
+    "agazetadotapajos.com.br": "A Gazeta do Tapajós",
 }
 # Quando o domínio aparece em qualquer fonte, o veículo recebe sempre o mesmo nome.
 NOMES_POR_DOMINIO = {
@@ -142,6 +150,14 @@ NOMES_POR_DOMINIO = {
     "ufopa.edu.br": "Ufopa",
     "ufca.edu.br": "UFCA",
     "parauapebas.pa.gov.br": "Prefeitura de Parauapebas",
+    "portalvocenews.com.br": "Você News",
+    "uruatapera.com": "Uruá-Tapera",
+    "portalespia.com.br": "Portal Espia",
+    "portalavancapara.com.br": "Portal Avança Pará",
+    "portalcanaanoticias.com.br": "Portal Canaã Notícias",
+    "afnoticias.com.br": "AF Notícias",
+    "radioberokanfm.com.br": "Berokan FM",
+    "agazetadotapajos.com.br": "A Gazeta do Tapajós",
 }
 # Alertas do Google entregues em feed RSS. Criados na conta natalia.travassos@unifesspa.edu.br,
 # em google.com/alerts, com "Enviar para: Feed RSS" e "Quantos: Ver todos". Para acrescentar um termo,
