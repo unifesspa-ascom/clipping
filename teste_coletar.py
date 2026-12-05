@@ -586,5 +586,17 @@ class TestDataAuditada(unittest.TestCase):
     def test_prefere_data_publicacao(self):
         self.assertEqual(c.data_do_html('<time datetime="2018-07-11">Arquivo</time><meta property="article:published_time" content="2026-10-27T15:29:00">'), "2026-10-27")
 
+class TestMencaoIncidentalAuditada(unittest.TestCase):
+    def test_resultado_eleitoral_por_secao(self):
+        r = {"titulo": "Unifesspa, 51ª zona eleitoral: resultado da votação", "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/exemplo", "resumo": ""}
+        self.assertTrue(c.motivo_mencao_incidental(r))
+        r["titulo"] = "Pesquisa da Unifesspa analisa eleições"
+        self.assertFalse(c.motivo_mencao_incidental(r))
+
+    def test_descarte_auditado_nao_reabre(self):
+        r = {"titulo": "Notícia duplicada", "link": "https://example.org/a", "descartada": True, "descarte_auditado": True, "motivo": "Duplicata confirmada"}
+        self.assertEqual(c.aplicar_verificacao(r), r)
+        self.assertTrue(r["descartada"])
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
