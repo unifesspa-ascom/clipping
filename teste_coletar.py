@@ -579,5 +579,12 @@ class TestConsolidacao(unittest.TestCase):
         self.assertEqual(out[1]["titulo"], "Outro título")
         self.assertTrue(out[2]["descartada"])
 
+class TestDataAuditada(unittest.TestCase):
+    def test_ignora_time_generico(self):
+        self.assertEqual(c.data_do_html('<time datetime="2018-07-11">Arquivo</time>'), "")
+
+    def test_prefere_data_publicacao(self):
+        self.assertEqual(c.data_do_html('<time datetime="2018-07-11">Arquivo</time><meta property="article:published_time" content="2026-10-27T15:29:00">'), "2026-10-27")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
