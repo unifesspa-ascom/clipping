@@ -5,6 +5,8 @@ const fs = require('node:fs');
 const fixture = [
  {titulo:'Pesquisa da Unifesspa',veiculo:'Jornal A',data:'2026-11-01',link:'https://example.org/a',termos:['Unifesspa'],verificada:true},
  {titulo:'Calendário da Unifesspa',veiculo:'Jornal B',data:'2026-11-02',link:'https://example.org/b',termos:['Unifesspa'],verificada:true},
+ {titulo:'Notícia pendente',veiculo:'Jornal C',data:'2026-11-04',link:'https://example.org/d',termos:['Unifesspa'],verificada:false},
+ {titulo:'Comunicado institucional',veiculo:'Prefeitura',data:'2026-11-05',link:'https://example.org/e',termos:['Unifesspa'],verificada:true,situacao_editorial:'institucional'},
  {titulo:'Conteúdo fora do escopo',veiculo:'Diretório',data:'2026-11-03',link:'https://example.org/c',termos:['Unifesspa'],descartada:true,motivo:'Não jornalístico'}
 ];
 const shared = {over:{},manuais:[],veiculos:{}};
@@ -42,11 +44,20 @@ const server=http.createServer((req,res)=>{
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/50%/);
  await page.locator('[data-tab="painel"]').click();
- await page.locator('#fDesc').check();
- assert.equal(await page.locator('.item').count(),3);
+ await page.locator('#fEditorial').selectOption('pendente');
+ assert.equal(await page.locator('.item').count(),1);
+ assert.match(await page.locator('.item').innerText(),/Notícia pendente/);
+ await page.locator('#fEditorial').selectOption('institucional');
+ assert.equal(await page.locator('.item').count(),1);
+ await page.locator('#fEditorial').selectOption('descartada');
+ assert.equal(await page.locator('.item').count(),1);
+ await page.locator('#fEditorial').selectOption('todas');
+ assert.equal(await page.locator('.item').count(),5);
  const csvPromise=page.waitForEvent('download'); await page.locator('#btnCsv').click();
  const csv=fs.readFileSync(await (await csvPromise).path(),'utf8');
  assert(!csv.includes('Conteúdo fora do escopo'));
+ assert(!csv.includes('Notícia pendente'));
+ assert(!csv.includes('Comunicado institucional'));
  const exportPromise=page.waitForEvent('download');await page.locator('#btnExport').click();
  const exported=JSON.parse(fs.readFileSync(await (await exportPromise).path(),'utf8'));
  assert.equal(Object.keys(exported.over).length,2);
@@ -58,7 +69,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  await page.locator('#inputRev').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({over:{},veiculos:{},manuais:[{id:'bad\"',titulo:'Teste',veiculo:'Jornal',data:'2026-11-01'}]}))});
  await page.waitForTimeout(200);
- assert.equal(await page.evaluate(()=>window.__clip.todas().length),3);
+ assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
  assert.deepEqual(errors,[]);
  console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, backup, importação, persistência e rejeição de ID inválido.');
  }finally{if(browser)await browser.close();server.close();}
