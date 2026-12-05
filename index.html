@@ -160,6 +160,8 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
   .rep section{break-inside:avoid;box-shadow:none}
   main{padding:0}
 }
+:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
@@ -176,23 +178,23 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
       </div>
     </div>
     <div class="tabs" role="tablist">
-      <button class="tab" role="tab" aria-selected="true" data-tab="painel">Painel</button>
-      <button class="tab" role="tab" aria-selected="false" data-tab="relatorio">Relatório</button>
+      <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel">Painel</button>
+      <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio">Relatório</button>
     </div>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="notice" id="notice"><span id="noticeTxt"></span><span><button class="btn small" id="btnExport" type="button">Baixar revisões</button> <button class="btn small" id="btnClearLocal" type="button">Descartar alterações deste navegador</button></span></div>
+  <div class="notice" id="notice"><span id="noticeTxt" role="status" aria-live="polite"></span><span><button class="btn small" id="btnExport" type="button">Baixar revisões</button> <button class="btn small" id="btnClearLocal" type="button">Descartar alterações deste navegador</button></span></div>
 
   <div class="periodbar noprint">
     <label for="periodo">Período</label>
     <select id="periodo"></select>
-    <span id="custom" style="display:none;gap:8px;align-items:center"><input type="text" id="cIni" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"> até <input type="text" id="cFim" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"></span>
+    <span id="custom" style="display:none;gap:8px;align-items:center"><input type="text" id="cIni" aria-label="Data inicial" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"> até <input type="text" id="cFim" aria-label="Data final" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"></span>
     <span id="ultimaColeta" class="meta" style="margin-left:auto;margin-bottom:0"></span>
   </div>
 
-  <div id="viewPainel">
+  <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
     <div class="kpis" id="kpis"></div>
     <div class="panel" id="evoPanel"></div>
     <div class="layout">
@@ -205,7 +207,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
         <div class="f"><label for="fVeic">Veículo</label><select id="fVeic"></select></div>
         <div class="f"><label for="fOrigem">Origem</label><select id="fOrigem"></select></div>
         <label class="check"><input type="checkbox" id="fDesc"> Mostrar matérias descartadas</label>
-        <div class="count" id="contagem"></div>
+        <div class="count" id="contagem" role="status" aria-live="polite"></div>
         <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
         <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button> <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
       </aside>
@@ -215,12 +217,12 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
     </div>
   </div>
 
-  <div id="viewRelatorio" class="rep" style="display:none"></div>
+  <div id="viewRelatorio" role="tabpanel" aria-labelledby="tabRelatorio" class="rep" style="display:none"></div>
 
   <footer class="pg">Ferramenta desenvolvida pela ASCOM. Os links levam à matéria no site do veículo.</footer>
 </main>
 
-<dialog id="dlgNew">
+<dialog id="dlgNew" aria-label="Cadastrar matéria">
   <div class="dh"><h3>Cadastrar matéria</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <form id="formNew" method="dialog">
     <div class="db">
@@ -242,7 +244,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
   </form>
 </dialog>
 
-<dialog id="dlgBol">
+<dialog id="dlgBol" aria-label="Boletim de clipping">
   <div class="dh"><h3>Boletim de clipping</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <div class="db" id="bolBody"></div>
   <div class="df">
@@ -251,7 +253,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
   </div>
 </dialog>
 
-<dialog id="dlgLote">
+<dialog id="dlgLote" aria-label="Classificar em lote">
   <div class="dh"><h3>Classificar em lote</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <div class="db" id="loteBody"></div>
   <div class="df" id="loteFoot"></div>
@@ -416,13 +418,13 @@ function lista(){
       '<h3>'+tit+'</h3>'+
       '<div class="meta">'+(r.manual?'Cadastro manual':'Encontrada por: '+esc((r.termos||[]).join(', ')))+(r.descartada?' · <b>descartada</b>'+(r.motivo?' · '+esc(r.motivo):''):'')+'</div>'+
       (chips?'<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">'+chips+'</div>':'')+
-      '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
-      '<button class="btn small" type="button" data-act="det">'+(open?'Fechar detalhes':'Detalhes')+'</button><span class="sp"></span>'+
+      '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" aria-pressed="'+(r.tom===t)+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
+      '<button class="btn small" type="button" data-act="det" aria-expanded="'+!!open+'">'+(open?'Fechar detalhes':'Detalhes')+'</button><span class="sp"></span>'+
       '<button class="btn small" type="button" data-act="bol">'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
       '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar':'Descartar')+'</button></div>'+
-      '<div class="det'+(open?' open':'')+'"><div><label>Assunto</label><select data-f="assunto">'+selOpts(ASSUNTOS,r.assunto,'Não informado')+'</select></div>'+
-      '<div><label>Alcance</label><select data-f="alcance">'+selOpts(ALCANCES,r.alcance,'Não definido')+'</select></div>'+
-      '<div><label>Origem</label><select data-f="origem">'+selOpts(ORIGENS,r.origem,'Não informada')+'</select></div></div>'+
+      '<div class="det'+(open?' open':'')+'"><div><label>Assunto</label><select data-f="assunto" aria-label="Assunto">'+selOpts(ASSUNTOS,r.assunto,'Não informado')+'</select></div>'+
+      '<div><label>Alcance</label><select data-f="alcance" aria-label="Alcance">'+selOpts(ALCANCES,r.alcance,'Não definido')+'</select></div>'+
+      '<div><label>Origem</label><select data-f="origem" aria-label="Origem">'+selOpts(ORIGENS,r.origem,'Não informada')+'</select></div></div>'+
     '</article>';
   }).join('');
 }
@@ -708,7 +710,7 @@ Array.prototype.forEach.call(document.querySelectorAll('[data-close]'),function(
 
 /* ---------- navegação ---------- */
 Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(t){t.addEventListener('click',function(){
-  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.setAttribute('aria-selected',x===t?'true':'false');});
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.setAttribute('aria-selected',x===t?'true':'false'); x.tabIndex=x===t?0:-1;});
   var rel=t.getAttribute('data-tab')==='relatorio'; $('viewPainel').style.display=rel?'none':''; $('viewRelatorio').style.display=rel?'':'none'; atualizar();
 });});
 $('periodo').addEventListener('change',function(){ periodoKey=$('periodo').value; $('custom').style.display=periodoKey==='c'?'inline-flex':'none'; atualizar(); });
@@ -718,6 +720,15 @@ mascara($('nData'));
 $('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;lista();};
 
 function atualizar(){ montarFiltros(); kpis(); painelEvo(); lista(); if($('viewRelatorio').style.display!=='none') relatorio(); avisar(); }
+
+document.querySelector('.tabs').addEventListener('keydown',function(e){
+  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  var tabs=Array.from(this.querySelectorAll('[role="tab"]')), i=tabs.indexOf(document.activeElement);
+  if(i<0)return;
+  e.preventDefault();
+  var next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;
+  tabs[next].click();tabs[next].focus();
+});
 
 /* ---------- carga ---------- */
 function get(url){ return fetch(url,{cache:'no-cache'}).then(function(r){ if(!r.ok) throw 0; return r.json(); }); }
