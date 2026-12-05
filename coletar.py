@@ -832,6 +832,10 @@ def motivo_nao_jornalistico(reg):
     """Identifica conteúdo inequivocamente fora do escopo, sem bloquear veículos novos."""
     dom = (reg.get("dominio") or dominio_de(reg.get("link", ""))).lower()
     titulo = norm(reg.get("titulo", ""))
+    caminho = urllib.parse.unquote(urllib.parse.urlsplit(reg.get("link", "")).path).lower()
+    if caminho.endswith(".pdf") and (
+            "/chamadas/" in caminho or "/editais/" in caminho or "/anais/" in caminho):
+        return "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
     if dom in DOMINIOS_NAO_JORNALISTICOS or dom.startswith("periodicos."):
         return "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
     if dom == "pciconcursos.com.br" and titulo.startswith("concursos com vagas"):
@@ -999,6 +1003,8 @@ def situacao_editorial(reg):
     if reg.get("situacao_editorial") in ("valida", "pendente", "institucional"):
         return reg["situacao_editorial"]
     dom = reg.get("dominio") or dominio_de(reg.get("link", ""))
+    if urllib.parse.urlsplit(reg.get("link", "")).path.lower().endswith(".pdf"):
+        return "pendente"
     if not reg.get("verificada") or dom in DOMINIOS_EDITORIAL_AMBIGUO:
         return "pendente"
     if dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
