@@ -745,6 +745,84 @@ def verificar(it, baixar_fn=baixar):
         return "?", r
     return "nao", r
 
+# Triagem conservadora: fontes explicitamente não jornalísticas revisadas na auditoria.
+DOMINIOS_NAO_JORNALISTICOS = {
+    "ocupabrasil.com.br",
+    "forproex.ufrj.br",
+    "even3.com.br",
+    "revistas.ufg.br",
+    "ojs.revistadcs.com",
+    "govinfo.com.br",
+    "ceps.ufpa.br",
+    "studocu.com",
+    "mapacultural.pa.gov.br",
+    "cms.stf.jus.br",
+    "aluno.com.br",
+    "indigenascientistas.one",
+    "scholar.google.fr",
+    "somos.ufmg.br",
+    "notadecorte.ia.br",
+    "preprints.scielo.org",
+    "seeklogo.com",
+    "querolicitacao.com.br",
+    "ojs.veredasjournal.com",
+    "empresas.listapa.com.br",
+    "mapadoacerto.com.br",
+    "latindex.org",
+    "vouprafaculdade.com.br",
+    "sitedoenem.com.br",
+    "livrosabertos.abcd.usp.br",
+    "docsity.com",
+    "cursosdoportal.com.br",
+    "comperve.ufrn.br",
+    "researchgate.net",
+    "redeintegra.mec.gov.br",
+    "portal.amelica.org",
+    "pubs.acs.org",
+    "hotmart.com",
+    "wfkadvogados.com",
+    "revistaaposta.com",
+    "seletivo.profei.com.br",
+    "proceedings.science",
+    "revista.rbc.org.br",
+    "gabaritopro.com",
+    "fotto.com.br",
+    "concursos.estrategia.com",
+    "collegematcher.com",
+    "sisusimulator.com.br",
+    "jusbrasil.com.br",
+    "enemhub.com.br",
+    "superprof.co.mz",
+    "educa.fcc.org.br",
+    "reeleito.com.br",
+    "plataformaassaad.com.br",
+    "dialogosmediterranicos.com.br",
+    "questoes.grancursosonline.com.br",
+}
+
+def motivo_nao_jornalistico(reg):
+    """Identifica conteúdo inequivocamente fora do escopo, sem bloquear veículos novos."""
+    dom = (reg.get("dominio") or dominio_de(reg.get("link", ""))).lower()
+    titulo = norm(reg.get("titulo", ""))
+    if dom in DOMINIOS_NAO_JORNALISTICOS or dom.startswith("periodicos."):
+        return "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+    if dom == "pciconcursos.com.br" and titulo.startswith("concursos com vagas"):
+        return "Conteúdo não jornalístico: listagem de vagas."
+    if titulo in ("noticias", "unifesspa o liberal", "noticias jader barbalho"):
+        return "Conteúdo não jornalístico: página de índice ou categoria."
+    return ""
+
+def higienizar_registros(regs):
+    """Preserva os registros e seus identificadores, marcando apenas descartes novos."""
+    n = 0
+    for reg in regs:
+        motivo = motivo_nao_jornalistico(reg)
+        if motivo and not reg.get("descartada"):
+            reg["descartada"] = True
+            reg["motivo"] = motivo
+            n += 1
+    return n
+
 def aplicar_verificacao(reg, baixar_fn=baixar):
     """Confere a matéria e aproveita a leitura para guardar o endereço real (no lugar do redirecionamento
     do Google), a data que o site declara e o começo do texto. Descarta quando leu a matéria e a
@@ -752,6 +830,11 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
     cite, quando é menção de passagem em lista de locais de votação e agenda, quando a única menção
     é a credencial de quem assina o texto, ou quando é link de rede social (Instagram, Facebook,
     YouTube etc.: não é imprensa)."""
+    motivo_escopo = motivo_nao_jornalistico(reg)
+    if motivo_escopo:
+        reg["descartada"] = True
+        reg["motivo"] = motivo_escopo
+        return reg
     if reg.pop("motivo", None):  # resultado de uma verificação anterior: refaz do zero
         reg.pop("descartada", None)
     if eh_rede_social(reg.get("link", "")):
@@ -771,6 +854,15 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
         # matéria por título e veículo, e trocar o nome perderia o tom já classificado pela jornalista.
         if not reg.get("veiculo") or reg["veiculo"] in ("Sem identificação", reg["dominio"]):
             padronizar(reg)
+    if eh_rede_social(reg.get("link", "")):
+        reg["descartada"] = True
+        reg["motivo"] = "Link de rede social após redirecionamento."
+        return reg
+    motivo_escopo = motivo_nao_jornalistico(reg)
+    if motivo_escopo:
+        reg["descartada"] = True
+        reg["motivo"] = motivo_escopo
+        return reg
     if r.get("pub") and r["pub"] != reg.get("data"):
         reg["data_feed"] = reg.get("data")
         reg["data"] = r["pub"]
@@ -834,6 +926,7 @@ def carregar():
 
 
 def salvar(regs):
+    higienizar_registros(regs)
     PASTA.mkdir(exist_ok=True)
     regs.sort(key=lambda r: (r["data"], r["veiculo"], r["titulo"]), reverse=True)
     JSON_PATH.write_text(json.dumps(regs, ensure_ascii=False, indent=1), encoding="utf-8")
