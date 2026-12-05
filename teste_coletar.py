@@ -566,5 +566,18 @@ class TestHigienizacao(unittest.TestCase):
         self.assertEqual(regs[5]["motivo"], "Anterior")
         self.assertEqual(c.higienizar_registros(regs), 0)
 
+class TestConsolidacao(unittest.TestCase):
+    def test_consolida_identicos_sem_perder_fontes(self):
+        a = {"titulo": "Notícia", "veiculo": "Jornal", "data": "2026-10-01", "link": "https://jornal.com/a", "fontes": ["Google"], "termos": ["Unifesspa"]}
+        b = dict(a, fontes=["Bing"], termos=["Universidade"])
+        diferente = dict(a, titulo="Outro título")
+        descartada = dict(a, descartada=True)
+        out = c.consolidar_urls_iguais([a, b, diferente, descartada])
+        self.assertEqual(len(out), 3)
+        self.assertEqual(out[0]["fontes"], ["Google", "Bing"])
+        self.assertEqual(out[0]["termos"], ["Unifesspa", "Universidade"])
+        self.assertEqual(out[1]["titulo"], "Outro título")
+        self.assertTrue(out[2]["descartada"])
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
