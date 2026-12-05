@@ -158,6 +158,7 @@ class TestVerificacao(Base):
         reg["resumo"] = "Durante o evento, a Unifesspa recebeu uma homenagem."
         r = c.aplicar_verificacao(reg, self.baixar)
         self.assertNotIn("descartada", r)
+        self.assertFalse(r["verificada"])
 
     def test_rede_social_e_sempre_descartada(self):
         # Instagram, Facebook e YouTube não são imprensa e, mesmo citando a universidade de verdade,
@@ -608,6 +609,26 @@ class TestTriagemEditorial(unittest.TestCase):
 
     def test_classificacao_explicita_preservada(self):
         self.assertEqual(c.situacao_editorial({"situacao_editorial": "valida", "verificada": False}), "valida")
+
+class TestEvidenciaEditorial(Base):
+    def test_recomendacao_interna_nao_valida(self):
+        url = "https://v.com/futebol"
+        self.paginas["v.com/futebol"] = pagina("O time venceu. " + ENCHE + '<div class="related-posts">Unifesspa anuncia curso</div>', titulo="Futebol regional")
+        reg = materia("Futebol regional", url)
+        reg["resumo"] = "Unifesspa anuncia curso"
+        c.aplicar_verificacao(reg, self.baixar)
+        self.assertFalse(reg["verificada"])
+        self.assertFalse(reg["evidencia_corpo"])
+
+    def test_sem_bloco_editorial_fica_pendente(self):
+        self.paginas["v.com/solta"] = "<html><body>Notícia sobre a Unifesspa. " + ENCHE + "</body></html>"
+        reg = c.aplicar_verificacao(materia("Notícia sobre a Unifesspa", "https://v.com/solta"), self.baixar)
+        self.assertFalse(reg["verificada"])
+
+    def test_cadastro_e_artigo_nao_sao_noticias(self):
+        for url in ["https://atlaspublico.com.br/empresa/123", "https://revistaedugeo.com.br/pt/article/view/1", "https://gov.br/cnpq/chamadas/edital.pdf", "https://ufpi.br/images/editais/errata.pdf"]:
+            self.assertTrue(c.motivo_nao_jornalistico(materia("Unifesspa", url)))
+        self.assertFalse(c.motivo_nao_jornalistico(materia("Unifesspa publica edital", "https://correiodecarajas.com.br/unifesspa-publica-edital")))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
