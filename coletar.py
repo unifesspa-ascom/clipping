@@ -974,20 +974,42 @@ def consolidar_urls_iguais(regs):
     return saida
 
 
+DOMINIOS_INSTITUCIONAIS = {"andifes.org.br", "cptnacional.org.br", "cnbb.org.br",
+    "cfn.org.br", "site.cff.org.br", "sindjuf-paap.org.br", "adunifesspa.org.br",
+    "sindtifes.org.br", "abde.org.br", "consed.org.br", "ipam.org.br", "consecti.org.br",
+    "arqrio.org.br", "anpur.org.br", "rondonoficial.com.br", "mpf.mp.br"}
+DOMINIOS_EDITORIAL_AMBIGUO = {"agenciapara.com.br", "camara.leg.br", "www12.senado.leg.br"}
+
+def situacao_editorial(reg):
+    if reg.get("descartada"):
+        return "descartada"
+    if reg.get("situacao_editorial") in ("valida", "pendente", "institucional"):
+        return reg["situacao_editorial"]
+    dom = reg.get("dominio") or dominio_de(reg.get("link", ""))
+    if not reg.get("verificada") or dom in DOMINIOS_EDITORIAL_AMBIGUO:
+        return "pendente"
+    if dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
+        return "institucional"
+    return "valida"
+
+
 def salvar(regs):
     higienizar_registros(regs)
     regs[:] = consolidar_urls_iguais(regs)
+    for reg in regs:
+        if not reg.get("descartada"):
+            reg["situacao_editorial"] = situacao_editorial(reg)
     PASTA.mkdir(exist_ok=True)
     regs.sort(key=lambda r: (r["data"], r["veiculo"], r["titulo"]), reverse=True)
     JSON_PATH.write_text(json.dumps(regs, ensure_ascii=False, indent=1), encoding="utf-8")
     with open(CSV_PATH, "w", newline="", encoding="utf-8-sig") as f:   # utf-8-sig: abre certo no Excel
         w = csv.writer(f, delimiter=";")
-        w.writerow(["Data", "Veículo", "Título", "Termos encontrados", "Resumo", "Link"])
+        w.writerow(["Data", "Veículo", "Título", "Termos encontrados", "Resumo", "Link", "Situação editorial"])
         for r in regs:
             if r.get("descartada"):
                 continue
             w.writerow([br(r["data"]), r["veiculo"], r["titulo"], ", ".join(r["termos"]),
-                        r.get("resumo", ""), r["link"]])
+                        r.get("resumo", ""), r["link"], situacao_editorial(r)])
 
 
 class Indice:
