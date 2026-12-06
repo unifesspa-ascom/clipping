@@ -201,7 +201,7 @@ DIAS_BING = 30           # janela que o Bing Notícias consegue consultar
 MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
-CACHE_VERSAO = 6           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
+CACHE_VERSAO = 7           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
@@ -663,6 +663,9 @@ class ExtratorEditorial(HTMLParser):
         tokens = set((a.get("class") or "").split())
         bloqueio = (tag in self.BLOQUEADOS or bool(self.ACESSORIOS.search(classes)) or a.get("aria-hidden") == "true"
                     or bool(tokens & {"elementor-post", "elementor-widget-posts", "elementor-widget-theme-post-excerpt", "elementor-widget-theme-post-title", "elementor-widget-theme-post-navigation", "elementor-widget-nav-menu", "cmplz-cookiebanner", "addtoany_content"}))
+        # Classes de layout do tema no body (ex.: ast-right-sidebar) não são barras laterais.
+        if tag in {"html", "body"}:
+            bloqueio = False
         bloco = None
         if not bloqueio and not any(x[1] for x in self.pilha):
             if tokens & {"elementor-widget-theme-post-content", "td-post-content", "entry-content"}:
