@@ -1,0 +1,24 @@
+name: Diagnostico dos portais regionais
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/diagnostico-portais.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python auditoria/diagnosticar_portais.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diagnostico-portais
+          path: diagnostico-portais.json
+          retention-days: 30
