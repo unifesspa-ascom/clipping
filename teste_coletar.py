@@ -229,18 +229,18 @@ class TestVerificacao(Base):
         self.assertTrue(r["descartada"])
         self.assertIn("incidental", r["motivo"])
 
-    def test_mencao_so_na_bio_do_autor_e_descartada(self):
-        # Coluna de opinião sobre outro assunto, que só cita a Unifesspa na credencial de quem
-        # assina, no fim do texto (como de fato costuma vir, sem nada depois): não é cobertura
-        # da universidade.
+    def test_mencao_so_na_bio_do_autor_e_incluida(self):
+        # Coluna de opinião assinada com credencial institucional é visibilidade.
         recheio = "Este texto fala de literatura e não tem nenhuma relação com a universidade. " * 10
         corpo = (f"<article><h1>Coluna de livros</h1>{recheio}"
                  "Graduada em Letras pela UFPA; bacharela em Direito pela UNIFESSPA e leitora voraz, "
                  "por amor e vocação.</article>")
         self.paginas["v.com/h"] = f"<html><body>{corpo}</body></html>"
         r = c.aplicar_verificacao(materia("Coluna de livros", "https://v.com/h"), self.baixar)
-        self.assertTrue(r["descartada"])
-        self.assertIn("credencial", r["motivo"])
+        self.assertFalse(r.get("descartada",False))
+        self.assertTrue(r["evidencia_corpo"])
+        self.assertEqual(r["tipo_visibilidade"],"artigo_assinado_com_vinculo")
+        self.assertEqual(c.situacao_editorial(r),"valida")
 
     def test_professor_da_unifesspa_nao_e_tratado_como_bio(self):
         # Cobertura de verdade sobre um professor ("o professor Fulano, da Unifesspa, foi premiado")
@@ -853,6 +853,7 @@ class TestTriagemEditorial(unittest.TestCase):
         self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": True}), "valida")
         self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": False}), "pendente")
         self.assertEqual(c.situacao_editorial({"dominio": "ufopa.edu.br", "verificada": True}), "institucional")
+        self.assertEqual(c.situacao_editorial({"dominio": "ufopa.edu.br", "verificada": True, "evidencia_corpo": True, "visibilidade_institucional_confirmada": True}), "valida")
         self.assertEqual(c.situacao_editorial({"dominio": "agenciapara.com.br", "verificada": True}), "pendente")
         self.assertEqual(c.situacao_editorial({"descartada": True}), "descartada")
 
