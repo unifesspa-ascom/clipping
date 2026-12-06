@@ -1,0 +1,929 @@
+{
+  "resultados": {
+    "duplicata": 9,
+    "candidata_confirmada": 76,
+    "pendente": 31,
+    "descartada": 1
+  },
+  "pendencias_e_exclusoes": [
+    {
+      "url_original": "https://www.oliberal.com/para/universidades-federais-do-para-terao-corte-de-mais-de-r-25-milhoes-no-orcamento-de-2026-1.1067460",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Universidades federais do Pará terão corte de mais de R$ 25 milhões no orçamento de 2026",
+        "veiculo": "O Liberal",
+        "dominio": "oliberal.com",
+        "data": "2026-01-03",
+        "link": "https://www.oliberal.com/para/universidades-federais-do-para-terao-corte-de-mais-de-r-25-milhoes-no-orcamento-de-2026-1.1067460",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://correiodopara.com.br/canaa-dos-carajas-faz-historia-com-a-oficializacao-de-seu-primeiro-campus-universitario/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Canaã dos Carajás faz história com a oficialização de seu primeiro Campus Universitário",
+        "veiculo": "correiodopara.com.br",
+        "dominio": "correiodopara.com.br",
+        "data": "2026-01-08",
+        "link": "https://correiodopara.com.br/canaa-dos-carajas-faz-historia-com-a-oficializacao-de-seu-primeiro-campus-universitario",
+        "resumo": "Home Destaques Noticias Todos Cidade Cultura Esporte Polícia Política Região Saúde Social Vereadores apresentam propostas voltadas para melhorias na infraestrutura urbana, na zona rural e nos espaços de lazer de Parauapebas Homem é...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0
+      }
+    },
+    {
+      "url_original": "https://reporterbrasil.org.br/2026/02/corrida-por-minerais-criticos-avanca-em-carajas-e-pressiona-areas-de-reforma-agraria/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Minerais críticos avançam em Carajás e pressionam áreas de reforma agrária",
+        "veiculo": "reporterbrasil.org.br",
+        "dominio": "reporterbrasil.org.br",
+        "data": "2026-02-23",
+        "link": "https://reporterbrasil.org.br/2026/02/corrida-por-minerais-criticos-avanca-em-carajas-e-pressiona-areas-de-reforma-agraria",
+        "resumo": "DE PARAUAPEBAS (PA) — Numa estrada de chão que corta o assentamento Rio Novo no Sudeste do Pará, motos surradas levam pequenas cargas de alimentos orgânicos para vender na cidade, enquanto desviam de caminhões carregados de minérios para...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://plantaonews.com.br/mec-empossa-reitora-da-ufopa-e-inaugura-obras/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "MEC empossa reitora da Ufopa e inaugura obras",
+        "veiculo": "plantaonews.com.br",
+        "dominio": "plantaonews.com.br",
+        "data": "2026-02-27",
+        "link": "https://plantaonews.com.br/mec-empossa-reitora-da-ufopa-e-inaugura-obras",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://plantaonews.com.br/mec-inaugura-e-autoriza-obras-na-unifesspa/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "MEC inaugura e autoriza obras na Unifesspa",
+        "veiculo": "plantaonews.com.br",
+        "dominio": "plantaonews.com.br",
+        "data": "2026-02-28",
+        "link": "https://plantaonews.com.br/mec-inaugura-e-autoriza-obras-na-unifesspa",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://plantaonews.com.br/no-para-mdhc-defende-atuacao-local-para-promocao-da-memoria-e-da-verdade-sobre-a-ditadura-militar/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "No Pará, MDHC defende atuação local para promoção da memória e da verdade sobre a ditadura militar",
+        "veiculo": "plantaonews.com.br",
+        "dominio": "plantaonews.com.br",
+        "data": "2026-03-30",
+        "link": "https://plantaonews.com.br/no-para-mdhc-defende-atuacao-local-para-promocao-da-memoria-e-da-verdade-sobre-a-ditadura-militar",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://jornalpp.com.br/noticias/cidades/ufscar-coordena-rede-de-internacionalizacao-no-capes-global-2/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "UFSCar coordena rede de internacionalização no Capes Global",
+        "veiculo": "jornalpp.com.br",
+        "dominio": "jornalpp.com.br",
+        "data": "2026-04-04",
+        "link": "https://jornalpp.com.br/noticias/cidades/ufscar-coordena-rede-de-internacionalizacao-no-capes-global-2",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://dol.com.br/carajas/cidades/maraba/938697/unifesspa-abre-processo-seletivo-para-professores-substitutos",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Unifesspa abre processo seletivo para professores substitutos",
+        "veiculo": "DOL Carajás",
+        "dominio": "dol.com.br",
+        "data": "2026-04-07",
+        "link": "https://dol.com.br/carajas/cidades/maraba/938697/unifesspa-abre-processo-seletivo-para-professores-substitutos",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://dol.com.br/carajas/cidades/maraba/938731/sespa-realiza-seminario-contra-a-tuberculose-em-maraba",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Sespa realiza seminário contra a tuberculose em Marabá",
+        "veiculo": "DOL Carajás",
+        "dominio": "dol.com.br",
+        "data": "2026-04-08",
+        "link": "https://dol.com.br/carajas/cidades/maraba/938731/sespa-realiza-seminario-contra-a-tuberculose-em-maraba",
+        "resumo": "(…) dade social. Veja também O que aconteceu nesta prisão do Pará emocionou até os agentes Conceição do Araguaia realiza caminhada pelo autismo Unifesspa abre processo seletivo para professores substitutos Diagnóstico e Prevenção A...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://dol.com.br/carajas/cidades/canaa-dos-carajas/939876/canaa-dos-carajas-sedia-encontro-regional-de-astronomia",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Canaã dos Carajás sedia encontro regional de astronomia",
+        "veiculo": "DOL Carajás",
+        "dominio": "dol.com.br",
+        "data": "2026-04-23",
+        "link": "https://dol.com.br/carajas/cidades/canaa-dos-carajas/939876/canaa-dos-carajas-sedia-encontro-regional-de-astronomia",
+        "resumo": "EDUCAÇÃO E CIÊNCIA Canaã dos Carajás sedia encontro regional de astronomia Evento na Unifesspa capacita professores e estudantes com atividades práticas, incluindo planetário digital e lançamento de foguetes. quinta-feira, 23/04/2026, (…)",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 3
+      }
+    },
+    {
+      "url_original": "https://noticiamarajo.com.br/home/servidores-da-ufpa-fecham-portoes-da-universidade-em-belem-em-protesto-nacional/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Servidores da UFPA fecham portões da universidade em Belém em protesto nacional",
+        "veiculo": "noticiamarajo.com.br",
+        "dominio": "noticiamarajo.com.br",
+        "data": "2026-05-07",
+        "link": "https://noticiamarajo.com.br/home/servidores-da-ufpa-fecham-portoes-da-universidade-em-belem-em-protesto-nacional",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://noticiamarajo.com.br/home/time-de-do-piaui-encara-30-horas-de-viagem-para-duelo-decisivo-contra-o-bregafo-em-breves/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Time de do Piauí encara 30 horas de viagem para duelo decisivo contra o Bregafó em Breves",
+        "veiculo": "noticiamarajo.com.br",
+        "dominio": "noticiamarajo.com.br",
+        "data": "2026-05-07",
+        "link": "https://noticiamarajo.com.br/home/time-de-do-piaui-encara-30-horas-de-viagem-para-duelo-decisivo-contra-o-bregafo-em-breves",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.bbc.com/portuguese/articles/cde5e07lyrko?at_medium=RSS&at_campaign=rss",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Quem foi Apolônio, o \"Jesus grego\" que foi cancelado pelo cristianismo",
+        "veiculo": "BBC",
+        "dominio": "bbc.com",
+        "data": "2026-05-07",
+        "link": "https://www.bbc.com/portuguese/articles/cde5e07lyrko?at_medium=RSS&at_campaign=rss",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://noticiamarajo.com.br/politica-nacional/projeto-libera-recursos-no-orcamento-para-direitos-humanos-educacao-e-seguranca/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Projeto libera recursos no Orçamento para direitos humanos, educação e segurança",
+        "veiculo": "noticiamarajo.com.br",
+        "dominio": "noticiamarajo.com.br",
+        "data": "2026-05-13",
+        "link": "https://noticiamarajo.com.br/politica-nacional/projeto-libera-recursos-no-orcamento-para-direitos-humanos-educacao-e-seguranca",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://plantaonews.com.br/projeto-libera-recursos-no-orcamento-para-direitos-humanos-educacao-e-seguranca/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Projeto libera recursos no Orçamento para direitos humanos, educação e segurança",
+        "veiculo": "plantaonews.com.br",
+        "dominio": "plantaonews.com.br",
+        "data": "2026-05-13",
+        "link": "https://plantaonews.com.br/projeto-libera-recursos-no-orcamento-para-direitos-humanos-educacao-e-seguranca",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://dol.com.br/carajas/noticias/942106/defensoria-em-maraba-bate-recorde-com-135-mil-atendimentos",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Defensoria em Marabá bate recorde com 135 mil atendimentos",
+        "veiculo": "DOL Carajás",
+        "dominio": "dol.com.br",
+        "data": "2026-05-19",
+        "link": "https://dol.com.br/carajas/noticias/942106/defensoria-em-maraba-bate-recorde-com-135-mil-atendimentos",
+        "resumo": "(…) tivas recentes focadas no público trans, como o mutirão de retificação e restauração de registro civil realizado na Universidade Federal do Sul e Sudeste do Pará (Unifesspa). • Proteção de Direitos Básicos: Defesa de mulheres vítimas...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 4
+      }
+    },
+    {
+      "url_original": "https://monitormercantil.com.br/estudo-aponta-que-para-consolida-lideranca-em-bioeconomia-sustentavel/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Estudo aponta que Pará consolida liderança em bioeconomia sustentável",
+        "veiculo": "monitormercantil.com.br",
+        "dominio": "monitormercantil.com.br",
+        "data": "2026-05-22",
+        "link": "https://monitormercantil.com.br/estudo-aponta-que-para-consolida-lideranca-em-bioeconomia-sustentavel",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://noticiamarajo.com.br/educacao/mec-credencia-novos-campi-da-ufrgs-e-da-unifesspa/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "MEC credencia novos campi da UFRGS e da Unifesspa",
+        "veiculo": "noticiamarajo.com.br",
+        "dominio": "noticiamarajo.com.br",
+        "data": "2026-06-19",
+        "link": "https://noticiamarajo.com.br/educacao/mec-credencia-novos-campi-da-ufrgs-e-da-unifesspa",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://plantaonews.com.br/mec-credencia-novos-campi-da-ufrgs-e-da-unifesspa/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "MEC credencia novos campi da UFRGS e da Unifesspa",
+        "veiculo": "plantaonews.com.br",
+        "dominio": "plantaonews.com.br",
+        "data": "2026-06-19",
+        "link": "https://plantaonews.com.br/mec-credencia-novos-campi-da-ufrgs-e-da-unifesspa",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://noticiamarajo.com.br/home/bioeconomia-do-para-ja-movimenta-r-135-bi-ao-ano-e-emprega-270-mil-pessoas/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Bioeconomia do Pará já movimenta R$ 13,5 bi ao ano e emprega 270 mil pessoas",
+        "veiculo": "noticiamarajo.com.br",
+        "dominio": "noticiamarajo.com.br",
+        "data": "2026-06-26",
+        "link": "https://noticiamarajo.com.br/home/bioeconomia-do-para-ja-movimenta-r-135-bi-ao-ano-e-emprega-270-mil-pessoas",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://folhadojurua.com.br/noticia/1240/cmo-analisa-credito-de-r-24-9-milhoes-para-agu-e-seguranca-da-amazonia",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia",
+        "veiculo": "folhadojurua.com.br",
+        "dominio": "folhadojurua.com.br",
+        "data": "2026-07-24",
+        "link": "https://folhadojurua.com.br/noticia/1240/cmo-analisa-credito-de-r-24-9-milhoes-para-agu-e-seguranca-da-amazonia",
+        "resumo": "(…) a (MA), Rorainópolis (RR) e Uiramutã (RR). Já o Ministério da Educação contará com cerca de R$ 74 mil (0,3%) para a Universidade Federal do Sul e Sudeste do Pará, destinados ao pagamento de contribuição à Associação Grupo de...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://noticiamarajo.com.br/politica-nacional/cmo-analisa-credito-de-r-249-milhoes-para-agu-e-seguranca-da-amazonia/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia",
+        "veiculo": "noticiamarajo.com.br",
+        "dominio": "noticiamarajo.com.br",
+        "data": "2026-07-24",
+        "link": "https://noticiamarajo.com.br/politica-nacional/cmo-analisa-credito-de-r-249-milhoes-para-agu-e-seguranca-da-amazonia",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://plantaonews.com.br/cmo-analisa-credito-de-r-249-milhoes-para-agu-e-seguranca-da-amazonia/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia",
+        "veiculo": "plantaonews.com.br",
+        "dominio": "plantaonews.com.br",
+        "data": "2026-07-24",
+        "link": "https://plantaonews.com.br/cmo-analisa-credito-de-r-249-milhoes-para-agu-e-seguranca-da-amazonia",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://noticiamarajo.com.br/home/mpf-recomenda-as-universidades-federais-do-para-adesao-a-rede-nacional-de-direitos-lgbtqia/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "MPF recomenda às universidades federais do Pará adesão à rede nacional de direitos LGBTQIA+",
+        "veiculo": "noticiamarajo.com.br",
+        "dominio": "noticiamarajo.com.br",
+        "data": "2026-07-30",
+        "link": "https://noticiamarajo.com.br/home/mpf-recomenda-as-universidades-federais-do-para-adesao-a-rede-nacional-de-direitos-lgbtqia",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.bbc.com/portuguese/articles/cd0x42ryeelo?at_medium=RSS&at_campaign=rss",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Homero existiu? O mistério por trás do autor de 'A Odisseia'",
+        "veiculo": "BBC",
+        "dominio": "bbc.com",
+        "data": "2026-08-07",
+        "link": "https://www.bbc.com/portuguese/articles/cd0x42ryeelo?at_medium=RSS&at_campaign=rss",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://www.em.com.br/cultura/2026/08/7475586-homero-existiu-o-misterio-por-tras-do-autor-de-a-odisseia.html",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Homero existiu? O mistério por trás do autor de 'A Odisseia'",
+        "veiculo": "em.com.br",
+        "dominio": "em.com.br",
+        "data": "2026-08-07",
+        "link": "https://www.em.com.br/cultura/2026/08/7475586-homero-existiu-o-misterio-por-tras-do-autor-de-a-odisseia.html",
+        "resumo": "(…) isseia', versão grandiosa e milionária do poema de Homero Segundo o o historiador Daniel Brasil Justi, professor na Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e na Universidade Federal do Rio de Janeiro (UFRJ) há um...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 2
+      }
+    },
+    {
+      "url_original": "https://www.bbc.com/mundo/articles/c8en8768wzro",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "¿Existió Homero? El misterio que rodea al autor de \"La Odisea\"",
+        "veiculo": "BBC",
+        "dominio": "bbc.com",
+        "data": "2026-08-16",
+        "link": "https://www.bbc.com/mundo/articles/c8en8768wzro",
+        "resumo": "(…) de Homeros y no de un solo Homero, según el historiador Daniel Brasil Justi, profesor de la Universidad Federal del Sur y Sureste de Pará (Unifesspa) y de la Universidad Federal de Río de Janeiro (UFRJ). \"Podemos suponer que estos...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://www.bbc.com/mundo/articles/c8en8768wzro?at_medium=RSS&at_campaign=rss",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "¿Existió Homero? El misterio que rodea al autor de \"La Odisea\"",
+        "veiculo": "BBC",
+        "dominio": "bbc.com",
+        "data": "2026-08-16",
+        "link": "https://www.bbc.com/mundo/articles/c8en8768wzro?at_medium=RSS&at_campaign=rss",
+        "resumo": "(…) de Homeros y no de un solo Homero, según el historiador Daniel Brasil Justi, profesor de la Universidad Federal del Sur y Sureste de Pará (Unifesspa) y de la Universidad Federal de Río de Janeiro (UFRJ). \"Podemos suponer que estos...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://gazetadepinheiros.com.br/noticia/19023/jovem-paraense-cria-holding-e-projeta-faturar-r-50-milhoes-ate-2030",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Jovem paraense cria holding e projeta faturar R$ 50 milhões, até 2030",
+        "veiculo": "gazetadepinheiros.com.br",
+        "dominio": "gazetadepinheiros.com.br",
+        "data": "2026-08-27",
+        "link": "https://gazetadepinheiros.com.br/noticia/19023/jovem-paraense-cria-holding-e-projeta-faturar-r-50-milhoes-ate-2030",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "http_403",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.oliberal.com/para/feira-gratuita-apresenta-mais-de-90-cursos-e-orientacoes-a-estudantes-em-maraba-1.1169379",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Feira gratuita apresenta mais de 90 cursos e orientações a estudantes",
+        "veiculo": "O Liberal",
+        "dominio": "oliberal.com",
+        "data": "2026-09-16",
+        "link": "https://www.oliberal.com/para/feira-gratuita-apresenta-mais-de-90-cursos-e-orientacoes-a-estudantes-em-maraba-1.1169379",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://tnonline.uol.com.br/noticias/cotidiano/ics-5-universidades-recebem-r-25-mi-para-estudos-sobre-relacao-economiamudanca-climatica-1150696",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "iCS: 5 universidades recebem R$ 2,5 mi para estudos sobre relação economia/mudança climática",
+        "veiculo": "UOL Notícias",
+        "dominio": "tnonline.uol.com.br",
+        "data": "2026-09-30",
+        "link": "https://tnonline.uol.com.br/noticias/cotidiano/ics-5-universidades-recebem-r-25-mi-para-estudos-sobre-relacao-economiamudanca-climatica-1150696",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://www.dgabc.com.br/Noticia/4349987/ics-5-universidades-recebem-rs-2-5-mi-para-estudos-sobre-relacao-economia-mudanca-climatica",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "iCS: 5 universidades recebem R$ 2,5 mi para estudos sobre relação economia/mudança climática",
+        "veiculo": "dgabc.com.br",
+        "dominio": "dgabc.com.br",
+        "data": "2026-09-30",
+        "link": "https://www.dgabc.com.br/Noticia/4349987/ics-5-universidades-recebem-rs-2-5-mi-para-estudos-sobre-relacao-economia-mudanca-climatica",
+        "resumo": "(…) em projeto iniciado com gestores de Natal e com possibilidade de replicação. A lista é completada por um projeto da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) voltado à adaptação climática na Amazônia, que pretende...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 2
+      }
+    },
+    {
+      "url_original": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-como-foi-a-votacao-nos-locais-de-votacao-da-51a-zona-eleitoral.ghtml",
+      "resultado": "descartada",
+      "registro": {
+        "titulo": "51ª zona eleitoral em Rondon do Pará (PA): votos por local| g1",
+        "veiculo": "G1 Pará",
+        "dominio": "g1.globo.com",
+        "data": "2026-10-06",
+        "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-como-foi-a-votacao-nos-locais-de-votacao-da-51a-zona-eleitoral.ghtml",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "descartada": true,
+        "motivo": "Menção incidental: universidade utilizada como local de votação."
+      }
+    },
+    {
+      "url_original": "https://valor.globo.com/brasil/noticia/2026/10/14/crise-climatica-leva-amazonidas-a-necessitar-de-pocos-e-cisternas.ghtml",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Crise climática leva amazônidas a necessitar de poços e cisternas",
+        "veiculo": "Valor Econômico",
+        "dominio": "valor.globo.com",
+        "data": "2026-10-14",
+        "link": "https://valor.globo.com/brasil/noticia/2026/10/14/crise-climatica-leva-amazonidas-a-necessitar-de-pocos-e-cisternas.ghtml",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://tnonline.uol.com.br/noticias/economia/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado-1173322",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+        "veiculo": "UOL Notícias",
+        "dominio": "tnonline.uol.com.br",
+        "data": "2026-11-12",
+        "link": "https://tnonline.uol.com.br/noticias/economia/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado-1173322",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://www.agenciatocantins.com.br/noticia/112682/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário",
+        "veiculo": "agenciatocantins.com.br",
+        "dominio": "agenciatocantins.com.br",
+        "data": "2026-11-12",
+        "link": "https://www.agenciatocantins.com.br/noticia/112682/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario",
+        "resumo": "(…) para a construção e reajuste das obras em andamento. No Ministério da Educação (0,09% dos recursos) - no âmbito da Universidade Federal do Sul e Sudeste do Pará, para o pagamento de Contribuição à Associação Grupo de Tordesilhas de...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://www.dgabc.com.br/Noticia/4368412/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+        "veiculo": "dgabc.com.br",
+        "dominio": "dgabc.com.br",
+        "data": "2026-11-12",
+        "link": "https://www.dgabc.com.br/Noticia/4368412/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado",
+        "resumo": "(…) Amazônia Mais Segura. O restante financia contribuições internacionais do Ministério do Planejamento, do INPI e da Universidade Federal do Sul e Sudeste do Pará; - PLN 26/2026 - R$ 4,85 milhões: cria dotações para pagamento de...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://www.estadao.com.br/economia/congresso-aval-creditos-suplementares-especiais-veja-o-que-foi-aprovado/",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+        "veiculo": "estadao.com.br",
+        "dominio": "estadao.com.br",
+        "data": "2026-11-12",
+        "link": "https://www.estadao.com.br/economia/congresso-aval-creditos-suplementares-especiais-veja-o-que-foi-aprovado",
+        "resumo": "(…) Amazônia Mais Segura. O restante financia contribuições internacionais do Ministério do Planejamento, do INPI e da Universidade Federal do Sul e Sudeste do Pará; PLN 26/2026 - R$ 4,85 milhões: cria dotações para pagamento de...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://ac24horas.com/2026/11/17/sem-atendimento-pessoas-trans-recorrem-a-hormonios-veterinarios-em-maraba/",
+      "resultado": "duplicata",
+      "registro": {
+        "titulo": "Sem atendimento, pessoas trans recorrem a hormônios veterinários em Marabá",
+        "veiculo": "ac24horas.com",
+        "dominio": "ac24horas.com",
+        "data": "2026-11-17",
+        "link": "https://ac24horas.com/2026/11/17/sem-atendimento-pessoas-trans-recorrem-a-hormonios-veterinarios-em-maraba/",
+        "resumo": "",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ]
+      }
+    },
+    {
+      "url_original": "https://www.agenciatocantins.com.br/noticia/112999/obras-em-presidios-e-combate-ao-crime-na-amazonia-legal-terao-mais-recursos",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos",
+        "veiculo": "agenciatocantins.com.br",
+        "dominio": "agenciatocantins.com.br",
+        "data": "2026-11-19",
+        "link": "https://www.agenciatocantins.com.br/noticia/112999/obras-em-presidios-e-combate-ao-crime-na-amazonia-legal-terao-mais-recursos",
+        "resumo": "(…) Propriedade Industrial (Ibepi). Também é liberada verba ao Ministério da Educação para pagamento de contribuição da Universidade Federal do Sul e Sudeste do Pará à Associação Grupo de Tordesilhas de Universidades. Já a Lei 15.542...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 1
+      }
+    },
+    {
+      "url_original": "https://correiodopara.com.br/medico-veterinario-de-25-anos-morre-apos-acidente-na-br-222-em-maraba/?utm_source=rss&utm_medium=rss&utm_campaign=medico-veterinario-de-25-anos-morre-apos-acidente-na-br-222-em-maraba",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Médico veterinário de 25 anos morre após acidente na BR-222, em Marabá",
+        "veiculo": "correiodopara.com.br",
+        "dominio": "correiodopara.com.br",
+        "data": "2026-11-26",
+        "link": "https://correiodopara.com.br/medico-veterinario-de-25-anos-morre-apos-acidente-na-br-222-em-maraba",
+        "resumo": "Home Destaques Noticias Todos Cidade Cultura Esporte Polícia Política Região Saúde Social Vereadores apresentam propostas voltadas para melhorias na infraestrutura urbana, na zona rural e nos espaços de lazer de Parauapebas Homem é...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "Media Cloud"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0
+      }
+    }
+  ]
+}
