@@ -1,0 +1,24 @@
+name: Teste real cobertura regional
+on:
+  push:
+    branches: [auditoria-cobertura-regional]
+    paths: ['.github/workflows/teste-cobertura.yml','auditoria/diagnosticar_cobertura.py','coletar.py','teste_coletar.py']
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest teste_coletar
+      - run: python auditoria/diagnosticar_cobertura.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diagnostico-cobertura
+          path: diagnostico-cobertura.json
+          if-no-files-found: warn
