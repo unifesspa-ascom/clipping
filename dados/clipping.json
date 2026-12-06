@@ -2865,7 +2865,8 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 1,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "pendente",
+  "motivo_revisao": "Menção histórica contextual à criação de universidades federais; requer avaliação editorial antes de entrar nos indicadores."
  },
  {
   "data": "2026-11-24",
