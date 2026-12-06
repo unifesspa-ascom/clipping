@@ -2849,6 +2849,26 @@
   "situacao_editorial": "institucional"
  },
  {
+  "titulo": "UFSB assina memorandos de entendimento com duas universidades chinesas - Jornal Alerta",
+  "veiculo": "jornalalerta.com.br",
+  "dominio": "jornalalerta.com.br",
+  "data": "2026-11-24",
+  "link": "https://jornalalerta.com.br/ufsb-assina-memorandos-de-entendimento-com-duas-universidades-chinesas",
+  "resumo": "(…) o Superior da UFSB em 2023. A presidenta Dilma criou a UFSB e as universidades federais do Cariri ( UFCA ), do Oeste da Bahia ( UFOB ) e do Sul e Sudeste do Pará ( UNIFESSPA ) em 5 de junho de 2013, data das respectivas leis federais....",
+  "termos": [
+   "Unifesspa"
+  ],
+  "fontes": [
+   "newsapi_ai"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "pendente",
+  "motivo_revisao": "Menção histórica contextual à criação de universidades federais; requer avaliação editorial antes de entrar nos indicadores."
+ },
+ {
   "data": "2026-11-24",
   "veiculo": "Zé Dudu",
   "titulo": "Municípios do Pará recebem circuito cultural com foco em bioeconomia e turismo regenerativo; veja o roteiro",
@@ -5958,6 +5978,25 @@
   "mencoes": 2,
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "titulo": "O que está em jogo após forças argentinas serem consideradas como terroristas pelo Irã? (VÍDEOS)",
+  "veiculo": "noticiabrasil.net.br",
+  "dominio": "noticiabrasil.net.br",
+  "data": "2026-11-18",
+  "link": "https://noticiabrasil.net.br/20261118/o-que-esta-em-jogo-apos-forcas-argentinas-serem-consideradas-como-terroristas-pelo-ira-videos-56225179.html",
+  "resumo": "(…) ionais dos conflitos no Oriente Médio, conforme explica Marco Antonio Serafim, especialista em história contemporânea e pós-doutorando pela Unifesspa e pela Université Sorbonne Paris Nord (CAPES-COFECUB).O pesquisador também ressalta...",
+  "termos": [
+   "Unifesspa"
+  ],
+  "fontes": [
+   "newsapi_ai"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-18",

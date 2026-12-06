@@ -1,0 +1,245 @@
+{
+  "originais": 1274,
+  "novas": 2,
+  "total": 1276,
+  "resultados": {
+    "pendente": 3,
+    "duplicada": 2,
+    "descartada": 21,
+    "incorporada": 1,
+    "data_fora_escopo": 1,
+    "incorporada_pendente": 1
+  },
+  "candidatas": [
+    {
+      "fonte": "mediacloud",
+      "titulo": "Canaã dos Carajás faz história com a oficialização de seu primeiro Campus Universitário",
+      "url": "https://correiodopara.com.br/canaa-dos-carajas-faz-historia-com-a-oficializacao-de-seu-primeiro-campus-universitario/",
+      "data": "2026-01-08",
+      "resultado": "pendente",
+      "motivo": ""
+    },
+    {
+      "fonte": "mediacloud",
+      "titulo": "Universidades federais do Pará terão corte de mais de R$ 25 milhões no orçamento de 2026",
+      "url": "https://www.oliberal.com/para/universidades-federais-do-para-terao-corte-de-mais-de-r-25-milhoes-no-orcamento-de-2026-1.1067460",
+      "data": "2026-01-03",
+      "resultado": "duplicada"
+    },
+    {
+      "fonte": "mediacloud",
+      "titulo": "MEC inaugura e autoriza obras na Unifesspa",
+      "url": "https://plantaonews.com.br/mec-inaugura-e-autoriza-obras-na-unifesspa/",
+      "data": "2026-02-28",
+      "resultado": "pendente",
+      "motivo": ""
+    },
+    {
+      "fonte": "mediacloud",
+      "titulo": "MEC empossa reitora da Ufopa e inaugura obras",
+      "url": "https://plantaonews.com.br/mec-empossa-reitora-da-ufopa-e-inaugura-obras/",
+      "data": "2026-02-27",
+      "resultado": "descartada",
+      "motivo": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa."
+    },
+    {
+      "fonte": "mediacloud",
+      "titulo": "Minerais críticos avançam em Carajás e pressionam áreas de reforma agrária",
+      "url": "https://reporterbrasil.org.br/2026/02/corrida-por-minerais-criticos-avanca-em-carajas-e-pressiona-areas-de-reforma-agraria/",
+      "data": "2026-02-23",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Amazônia abriga reserva gigantesca de água doce, mas pesquisa revela alerta sobre aquíferos brasileiros",
+      "url": "https://entretenimento.r7.com/vivaavida/prisma/passaporte-para-o-mundo/amazonia-abriga-reserva-gigantesca-de-agua-doce-mas-pesquisa-revela-alerta-sobre-aquiferos-brasileiros-12112026",
+      "data": "2026-11-11",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Escravidão no Brasil: Um genocídio singular",
+      "url": "https://revistaconsciencia.com/escravidao-no-brasil-um-genocidio-singular",
+      "data": "2026-11-10",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "De onde vem o ódio a Lula?",
+      "url": "https://revistaconsciencia.com/de-onde-vem-o-odio-a-lula",
+      "data": "2026-11-09",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Brasilianista progressista, amigo de Hobsbawm, lembra como perdeu apoio do PT",
+      "url": "https://www1.folha.uol.com.br/ilustrissima/2026/11/brasilianista-progressista-amigo-de-hobsbawm-lembra-como-perdeu-apoio-do-pt.shtml",
+      "data": "2026-11-08",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Estudo mostra que guerra às drogas gastou R$ 14,5 bi em 2024",
+      "url": "https://www.correiobraziliense.com.br/brasil/2026/11/7539725-estudo-mostra-que-guerra-as-drogas-gastou-rs-145-bi-em-2024.html",
+      "data": "2026-11-17",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Na Ásia, Trump se prepara para encontro inédito com Putin e Xi Jinping",
+      "url": "https://www.metropoles.com/mundo/na-asia-trump-se-prepara-para-encontro-inedito-com-putin-e-xi-jinping",
+      "data": "2026-11-17",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Nordeste não aceita mais ser subalterno e isso irrita, diz professor sobre novela",
+      "url": "https://revistaconsciencia.com/nordeste-nao-aceita-mais-ser-subalterno-e-isso-irrita-diz-professor-sobre-novela",
+      "data": "2026-11-15",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Enem 2026: veja o que levar e a previsão do tempo para domingo (15/11)",
+      "url": "https://www.metropoles.com/brasil/enem-2026-veja-o-que-levar-e-a-previsao-do-tempo-para-domingo-15-11",
+      "data": "2026-11-15",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "El Niño \"muito forte\" até 2027 acende alerta de seca e cheias no Brasil",
+      "url": "https://www.metropoles.com/brasil/el-nino-muito-forte-ate-2027-acende-alerta-de-seca-e-cheias-no-brasil",
+      "data": "2026-11-14",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "127 bandas neonazistas são identificadas no Brasil",
+      "url": "https://www.brasil247.com/geral/127-bandas-neonazistas-sao-identificadas-no-brasil",
+      "data": "2026-11-26",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "'Não sou monotemática': a senadora que faz o PT dialogar com a direita",
+      "url": "https://www.em.com.br/politica/2026/11/7543218-nao-sou-monotematica-a-senadora-que-faz-o-pt-dialogar-com-a-direita.html",
+      "data": "2026-11-24",
+      "resultado": "pendente",
+      "motivo": ""
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Não sou identitária, sou uma pessoa universal, diz 1ª senadora do PT eleita em MG",
+      "url": "https://www1.folha.uol.com.br/poder/2026/11/nao-sou-identitaria-sou-uma-pessoa-universal-diz-1a-senadora-do-pt-eleita-em-mg.shtml",
+      "data": "2026-11-24",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Supercélula: tempestade que matou 5 pessoas no RS causa ventos destrutivos",
+      "url": "https://www.metropoles.com/ciencia/supercelula-tempestade-que-matou-5-pessoas-no-rs-causa-ventos-destrutivos",
+      "data": "2026-11-23",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "O Brasil é uma invenção do Nordeste que sofre xenofobia copa do mundo",
+      "url": "https://www.brasil247.com/blog/o-brasil-e-uma-invencao-do-nordeste-que-sofre-xenofobia-copa-do-mundo",
+      "data": "2026-11-22",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Quem manda no tempo do povo?",
+      "url": "https://www.brasil247.com/blog/quem-manda-no-tempo-do-povo",
+      "data": "2026-11-21",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Políticos das cinco regiões do Brasil gastam com Réveillon mesmo com problemas financeiros",
+      "url": "https://www1.folha.uol.com.br/poder/2026/12/politicos-das-cinco-regioes-do-brasil-gastam-com-reveillon-mesmo-com-problemas-financeiros.shtml",
+      "data": "2026-12-04",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "DNA revela nova espécie de morcego-cara-de-cachorro na Mata Atlântica",
+      "url": "https://www.metropoles.com/ciencia/dna-revela-nova-especie-de-morcego-cara-de-cachorro-na-mata-atlantica",
+      "data": "2026-12-03",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Vencemos a batalha, mas não a guerra",
+      "url": "https://revistaconsciencia.com/vencemos-a-batalha-mas-nao-a-guerra",
+      "data": "2026-12-02",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Alckmin terá de enfrentar crime transnacional, diz professor",
+      "url": "https://sbtnews.sbt.com.br/noticia/politica/alckmin-tera-de-enfrentar-crime-transnacional-diz-professor",
+      "data": "2026-12-01",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "worldnews",
+      "titulo": "Confira lista com 56 concursos abertos e 23.025 vagas em todo o país",
+      "url": "https://www.correiobraziliense.com.br/euestudante/concursos/2026/12/7549529-confira-lista-com-56-concursos-abertos-e-23-025-vagas-em-todo-o-pais.html",
+      "data": "2026-12-06",
+      "resultado": "descartada",
+      "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "UFSB assina memorandos de entendimento com duas universidades chinesas - Jornal Alerta",
+      "url": "https://jornalalerta.com.br/ufsb-assina-memorandos-de-entendimento-com-duas-universidades-chinesas/",
+      "data": "2026-11-24",
+      "resultado": "incorporada_pendente",
+      "motivo": "Menção histórica contextual à criação de universidades federais; requer avaliação editorial antes de entrar nos indicadores."
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "O que está em jogo após forças argentinas serem consideradas como terroristas pelo Irã? (VÍDEOS)",
+      "url": "https://noticiabrasil.net.br/20261118/o-que-esta-em-jogo-apos-forcas-argentinas-serem-consideradas-como-terroristas-pelo-ira-videos-56225179.html",
+      "data": "2026-11-18",
+      "resultado": "incorporada"
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Sem atendimento, pessoas trans recorrem a hormônios veterinários em Marabá",
+      "url": "https://ac24horas.com/2026/11/17/sem-atendimento-pessoas-trans-recorrem-a-hormonios-veterinarios-em-maraba/",
+      "data": "2026-11-17",
+      "resultado": "duplicada"
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Mariana: desastres viram chance de ganhar dinheiro sobre o sofrimento - Envolverde",
+      "url": "https://envolverde.com.br/noticia/mariana-desastres-viram-chance-de-ganhar-dinheiro-sobre-o-sofrimento",
+      "data": "2026-11-13",
+      "resultado": "data_fora_escopo"
+    }
+  ],
+  "novas_validas": 1,
+  "novas_pendentes": 1
+}

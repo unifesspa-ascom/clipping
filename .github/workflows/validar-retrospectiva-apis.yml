@@ -1,0 +1,32 @@
+name: Validacao retrospectiva APIs
+on:
+  push:
+    branches: [validar-retrospectiva-apis]
+    paths: ['.github/workflows/validar-retrospectiva-apis.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: retrospectiva-apis
+          run-id: 47697213024
+          github-token: ${{ github.token }}
+          path: entrada
+      - run: python -m unittest teste_coletar
+      - run: python auditoria/validar_retrospectiva_apis.py
+      - name: Registrar somente na branch de validacao
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados/clipping.json dados/clipping.csv auditoria/validacao-retrospectiva-apis.json
+          git diff --cached --quiet || git commit -m "Valida retrospectiva e incorpora apenas materias confirmadas"
+          git push origin HEAD:validar-retrospectiva-apis
