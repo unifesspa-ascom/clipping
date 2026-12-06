@@ -35,6 +35,15 @@
   "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
  },
  {
+  "dominio": "maraba.pa.gov.br",
+  "materias": 6,
+  "nomes": [
+   "Prefeitura de Marabá",
+   "maraba.pa.gov.br"
+  ],
+  "exemplo": "Educação: Seminário Unificado de Práticas Exitosas valoriza experiências e integ"
+ },
+ {
   "dominio": "opovo.com.br",
   "materias": 6,
   "nomes": [
@@ -52,12 +61,38 @@
   "exemplo": "Estudantes de Jornalismo da Unifesspa levam seis prêmios em simpósio no Maranhão"
  },
  {
+  "dominio": "gov.br",
+  "materias": 5,
+  "nomes": [
+   "GOV.BR",
+   "gov.br"
+  ],
+  "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
+ },
+ {
   "dominio": "destakjornal.com.br",
   "materias": 4,
   "nomes": [
    "destakjornal.com.br"
   ],
   "exemplo": "Recursos para segurança e educação na Amazônia e melhorias em presídios federais"
+ },
+ {
+  "dominio": "atlaspublico.com.br",
+  "materias": 4,
+  "nomes": [
+   "atlaspublico"
+  ],
+  "exemplo": "LEI Nº 15.535, DE 18 DE NOVEMBRO DE 2026"
+ },
+ {
+  "dominio": "terra.com.br",
+  "materias": 4,
+  "nomes": [
+   "terra.com.br",
+   "Terra"
+  ],
+  "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },
  {
   "dominio": "pontaporainforma.com.br",
@@ -94,13 +129,12 @@
   "exemplo": "Recursos adicionais para segurança e educação em presídios e na Amazônia"
  },
  {
-  "dominio": "gov.br",
+  "dominio": "edestaquebrasilia.com.br",
   "materias": 3,
   "nomes": [
-   "gov.br",
-   "GOV.BR"
+   "edestaquebrasilia.com.br"
   ],
-  "exemplo": "Ibama promove audiência pública sobre o Projeto Mina do Alemão, em Parauapebas ("
+  "exemplo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém qua"
  },
  {
   "dominio": "revistaamazonia.com.br",
@@ -121,15 +155,6 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
-  "dominio": "terra.com.br",
-  "materias": 3,
-  "nomes": [
-   "Terra",
-   "terra.com.br"
-  ],
-  "exemplo": "MEC autoriza cursos de Inteligência Artificial e Ciência de Dados em federais"
- },
- {
   "dominio": "portalf5.com.br",
   "materias": 2,
   "nomes": [
@@ -146,6 +171,14 @@
   "exemplo": "IV Seminário da Educação Infantil promove troca de experiências e reflexão sobre"
  },
  {
+  "dominio": "jornaldeuberaba.com.br",
+  "materias": 2,
+  "nomes": [
+   "Jornal de Uberaba"
+  ],
+  "exemplo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos"
+ },
+ {
   "dominio": "tribunadoagreste.com.br",
   "materias": 2,
   "nomes": [
@@ -154,20 +187,29 @@
   "exemplo": "Tensões entre Argentina e Irã após classificação de forças como terroristas"
  },
  {
+  "dominio": "ac24horas.com",
+  "materias": 2,
+  "nomes": [
+   "ac24horas"
+  ],
+  "exemplo": "Sem atendimento, pessoas trans recorrem a hormônios veterinários em Marabá"
+ },
+ {
+  "dominio": "msn.com",
+  "materias": 2,
+  "nomes": [
+   "Estadão on MSN",
+   "Jetss on MSN"
+  ],
+  "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+ },
+ {
   "dominio": "bico24horas.com.br",
   "materias": 2,
   "nomes": [
    "Bico 24 Horas"
   ],
   "exemplo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede"
- },
- {
-  "dominio": "edestaquebrasilia.com.br",
-  "materias": 2,
-  "nomes": [
-   "edestaquebrasilia.com.br"
-  ],
-  "exemplo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém qua"
  },
  {
   "dominio": "blogdovestibular.com",
@@ -299,6 +341,14 @@
   "exemplo": "Campanha Mamas Protegidas oferece atendimento gratuito para cães e gatos em Xing"
  },
  {
+  "dominio": "jornalalerta.com.br",
+  "materias": 1,
+  "nomes": [
+   "jornalalerta.com.br"
+  ],
+  "exemplo": "UFSB assina memorandos de entendimento com duas universidades chinesas - Jornal "
+ },
+ {
   "dominio": "18horas.com.br",
   "materias": 1,
   "nomes": [
@@ -331,6 +381,14 @@
   "exemplo": "Inteligência artificial pode gerar economia de até 30% nas prefeituras, acredita"
  },
  {
+  "dominio": "cna7.com.br",
+  "materias": 1,
+  "nomes": [
+   "CNA7"
+  ],
+  "exemplo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos"
+ },
+ {
   "dominio": "deolhonosertao.com.br",
   "materias": 1,
   "nomes": [
@@ -345,6 +403,22 @@
    "bra1.com.br"
   ],
   "exemplo": "Lei 15.535 abre crédito de R$ 11,5 milhões para Educação e Segurança Pública"
+ },
+ {
+  "dominio": "exclusivonews.com.br",
+  "materias": 1,
+  "nomes": [
+   "EXCLUSIVO NEWS"
+  ],
+  "exemplo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos"
+ },
+ {
+  "dominio": "noticiabrasil.net.br",
+  "materias": 1,
+  "nomes": [
+   "noticiabrasil.net.br"
+  ],
+  "exemplo": "O que está em jogo após forças argentinas serem consideradas como terroristas pe"
  },
  {
   "dominio": "sindjuf-paap.org.br",
@@ -371,12 +445,28 @@
   "exemplo": "LaQuiProN marca presença em dois importantes congressos científicos nacionais co"
  },
  {
+  "dominio": "novo2026.portaldoholanda.com.br",
+  "materias": 1,
+  "nomes": [
+   "novo2026.portaldoholanda.com.br"
+  ],
+  "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+ },
+ {
   "dominio": "infomoney.com.br",
   "materias": 1,
   "nomes": [
    "infomoney.com.br"
   ],
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+ },
+ {
+  "dominio": "f5noticias.com.br",
+  "materias": 1,
+  "nomes": [
+   "f5noticias.com.br"
+  ],
+  "exemplo": "Congresso aprova reforço orçamentário para ministérios e Judiciário -- Senado No"
  },
  {
   "dominio": "spacemoney.com.br",
@@ -393,6 +483,14 @@
    "anpur.org.br"
   ],
   "exemplo": "Seleção para mestrado em Planejamento e Desenvolvimento Regional e Urbano na ..."
+ },
+ {
+  "dominio": "oprogressonet.com",
+  "materias": 1,
+  "nomes": [
+   "oprogressonet"
+  ],
+  "exemplo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia"
  },
  {
   "dominio": "racismoambiental.net.br",
@@ -427,6 +525,14 @@
   "exemplo": "Prêmio ABDE-BID divulga vencedores da 12ª edição"
  },
  {
+  "dominio": "surgiu.com.br",
+  "materias": 1,
+  "nomes": [
+   "Surgiu"
+  ],
+  "exemplo": "UFNT inicia articulação para levar doutorado em Educação a Tocantinópolis"
+ },
+ {
   "dominio": "ufnt.edu.br",
   "materias": 1,
   "nomes": [
@@ -455,6 +561,14 @@
   "materias": 1,
   "nomes": [
    "conexaoamazonas.com"
+  ],
+  "exemplo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na"
+ },
+ {
+  "dominio": "ibi.ong.br",
+  "materias": 1,
+  "nomes": [
+   "Inteligência Brasil Imprensa"
   ],
   "exemplo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na"
  },
@@ -491,6 +605,14 @@
   "exemplo": "IT Forum Mulheres: de Eldorado do Carajás ao doutorado, Léia Sousa “hackeou” o s"
  },
  {
+  "dominio": "itforum.com.br",
+  "materias": 1,
+  "nomes": [
+   "IT Forum"
+  ],
+  "exemplo": "IT Forum Mulheres: de Eldorado do Carajás ao doutorado, Léia Sousa “hackeou” o s"
+ },
+ {
   "dominio": "portalpne.com",
   "materias": 1,
   "nomes": [
@@ -521,6 +643,14 @@
    "comprerural.com"
   ],
   "exemplo": "Pesquisa brasileira busca cabras e ovelhas mais resistentes ao clima extremo"
+ },
+ {
+  "dominio": "opiniaoce.com.br",
+  "materias": 1,
+  "nomes": [
+   "OpiniãoCE"
+  ],
+  "exemplo": "Uece aprova pesquisa para tornar criação de ovinos e caprinos mais resistente às"
  },
  {
   "dominio": "avozdesantaquiteria.com.br",
@@ -587,20 +717,20 @@
   "exemplo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas ao clima - Portal Jij"
  },
  {
+  "dominio": "ce.gov.br",
+  "materias": 1,
+  "nomes": [
+   "Governo do Estado do Ceará"
+  ],
+  "exemplo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas às mudanças climática"
+ },
+ {
   "dominio": "midianinja.org",
   "materias": 1,
   "nomes": [
    "Mídia NINJA"
   ],
   "exemplo": "Prouni abre caminhos para estudantes que enfrentam barreiras para chegar à unive"
- },
- {
-  "dominio": "atlaspublico.com.br",
-  "materias": 1,
-  "nomes": [
-   "atlaspublico"
-  ],
-  "exemplo": "Ibama convoca audiência pública sobre projeto de cobre e ouro da Vale na Flona d"
  },
  {
   "dominio": "plural.jor.br",
@@ -779,6 +909,14 @@
   "exemplo": "Finep destina R$ 148 milhões para infraestrutura de pesquisa na Amazônia Legal"
  },
  {
+  "dominio": "gazetadasemana.com.br",
+  "materias": 1,
+  "nomes": [
+   "Gazeta da Semana"
+  ],
+  "exemplo": "Jovem paraense cria holding e projeta faturar R$ 50 milhões, até 2030"
+ },
+ {
   "dominio": "portaldozacarias.com.br",
   "materias": 1,
   "nomes": [
@@ -859,12 +997,28 @@
   "exemplo": "Comissão analisa crédito de R$ 24,9 milhões para AGU, segurança na Amazônia e ed"
  },
  {
+  "dominio": "bahiajornal.com.br",
+  "materias": 1,
+  "nomes": [
+   ":: Bahia Jornal ::"
+  ],
+  "exemplo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia"
+ },
+ {
   "dominio": "seculodiario.com.br",
   "materias": 1,
   "nomes": [
    "seculodiario.com.br"
   ],
   "exemplo": "Conselho da Ufes aprova criação de cotas trans na Ufes a partir do Sisu de 2027"
+ },
+ {
+  "dominio": "nexojornal.com.br",
+  "materias": 1,
+  "nomes": [
+   "Nexo Jornal"
+  ],
+  "exemplo": "Onde a segurança alimentar preocupa mais na Amazônia"
  },
  {
   "dominio": "ojoioeotrigo.com.br",
@@ -905,6 +1059,14 @@
    "Opinião em Pauta"
   ],
   "exemplo": "Brasília ganha exposição sobre Transamazônica e Cuiabá-Santarém"
+ },
+ {
+  "dominio": "ufrn.br",
+  "materias": 1,
+  "nomes": [
+   "Portal da UFRN"
+  ],
+  "exemplo": "Programa Tô no Clima estreia na Rádio Universitária"
  },
  {
   "dominio": "amazonasatual.com.br",
@@ -961,14 +1123,6 @@
    "agazeta.com.br"
   ],
   "exemplo": "Quem foi Apolônio, o 'Jesus grego' que foi cancelado pelo cristianismo"
- },
- {
-  "dominio": "ac24horas.com",
-  "materias": 1,
-  "nomes": [
-   "ac24horas"
-  ],
-  "exemplo": "Servidores da UFPA bloqueiam acessos ao campus em Belém durante mobilização naci"
  },
  {
   "dominio": "metropoles.com",
@@ -1153,6 +1307,14 @@
    "O GLOBO"
   ],
   "exemplo": "Naufrágio no Amazonas gera alerta sobre segurança fluvial na Região Norte; país "
+ },
+ {
+  "dominio": "tapajosdefato.com.br",
+  "materias": 1,
+  "nomes": [
+   "TAPAJÓS DE FATO"
+  ],
+  "exemplo": "Estudo aponta risco elevado à saúde de ribeirinhos por consumo de peixes contami"
  },
  {
   "dominio": "cbnrecife.com",
