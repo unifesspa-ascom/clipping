@@ -1,0 +1,30 @@
+name: Teste de precisao das APIs
+on:
+  workflow_dispatch:
+  push:
+    branches: [refinar-apis-noticias]
+    paths: ['auditoria/refinar_apis.py','.github/workflows/refinar-apis.yml']
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest teste_coletar
+      - name: Consultas refinadas
+        env:
+          NEWS_API_TOKEN: ${{ secrets.NEWS_API_TOKEN }}
+          WORLDNEWS_API_TOKEN: ${{ secrets.WORLDNEWS_API_TOKEN }}
+        run: python auditoria/refinar_apis.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diagnostico-refinado
+          path: diagnostico-refinado.json
+          if-no-files-found: warn
+          retention-days: 30
