@@ -61,12 +61,14 @@ LOCAIS_WORDPRESS = {
     "https://www.carajasojornal.com.br": "Carajás O Jornal",
     "https://www.infopebas.com": "Portal Infopebas",
     "https://chocopeba.com.br": "Portal Chocopeba",
-    "http://www.an10.com.br": "Jornal A Notícia (AN10)",
     "https://sudesteparaense.com": "Sudeste Paraense",
     "https://www.canaanoticias.com.br": "Canaã Notícias",
 }
+# Veículos com RSS indisponível no diagnóstico: manter o canal WordPress funcional.
+LOCAIS_APENAS_API = {"https://portalamazonia.com"}
 # Veículos sem feed: busca no Google Notícias e no Bing restrita ao site (domínio -> nome).
 LOCAIS_SEM_FEED = {
+    "an10.com.br": "Jornal A Notícia (AN10)",
     "gazetacarajas.com": "Gazeta Carajás",
     "dol.com.br": "DOL Carajás",
     "g1.globo.com/pa": "G1 Pará",
@@ -498,6 +500,10 @@ def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar, avisos=None):
 def consulta_local(site, nome, termo, ini, baixar_fn=baixar, avisos=None):
     """Busca no próprio veículo: tenta a API do WordPress e, se não houver, o feed da pesquisa."""
     itens = consulta_wp_rest(site, nome, termo, ini, baixar_fn, avisos)
+    if site in LOCAIS_APENAS_API:
+        if not itens and avisos and any(f"{nome}: WordPress" in av for av in avisos):
+            raise RuntimeError(f"{nome}: API indisponível")
+        return itens
     return itens if itens else consulta_wordpress(site, nome, termo, ini, baixar_fn)
 
 
@@ -1323,6 +1329,8 @@ def tarefas_extras(fontes, ini, fim, hoje):
     """Fontes que não dependem de busca: o feed geral de cada veículo e o sitemap de notícias."""
     if "feeds" in fontes:
         for site, nome in LOCAIS_WORDPRESS.items():
+            if site in LOCAIS_APENAS_API:
+                continue
             yield (nome + " (feed)", "últimas publicadas",
                    lambda baixar_fn, avisos, site=site, nome=nome: consulta_feed(site, nome, ini, baixar_fn, avisos),
                    nome, "Feed do veículo")
