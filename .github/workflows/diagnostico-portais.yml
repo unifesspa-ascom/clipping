@@ -22,3 +22,5 @@ jobs:
           name: diagnostico-portais
           path: diagnostico-portais.json
           retention-days: 30
+
+# Reexecuta amostra após correção dos seletores editoriais.
