@@ -1,0 +1,35 @@
+name: Recuperacao retrospectiva de APIs 2026
+on:
+  workflow_dispatch:
+  push:
+    branches: [retrospectiva-todas-apis]
+    paths: ['auditoria/retrospectiva_apis.py', '.github/workflows/retrospectiva-apis.yml']
+permissions:
+  contents: read
+jobs:
+  retrospectiva:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install mediacloud==5.2.0
+      - run: python -m unittest teste_coletar
+      - name: Consultar historico
+        env:
+          MEDIACLOUD_API_TOKEN: ${{ secrets.MEDIACLOUD_API_TOKEN }}
+          NEWS_API_TOKEN: ${{ secrets.NEWS_API_TOKEN }}
+          WORLDNEWS_API_TOKEN: ${{ secrets.WORLDNEWS_API_TOKEN }}
+          NEWSDATA_API_TOKEN: ${{ secrets.NEWSDATA_API_TOKEN }}
+          NEWSAPI_AI_TOKEN: ${{ secrets.NEWSAPI_AI_TOKEN }}
+          THENEWS_API_TOKEN: ${{ secrets.THENEWS_API_TOKEN }}
+          GNEWS_API_TOKEN: ${{ secrets.GNEWS_API_TOKEN }}
+        run: python auditoria/retrospectiva_apis.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: retrospectiva-apis
+          path: retrospectiva-apis.json
+          retention-days: 7
