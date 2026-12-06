@@ -201,7 +201,7 @@ DIAS_BING = 30           # janela que o Bing Notícias consegue consultar
 MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
-CACHE_VERSAO = 4           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
+CACHE_VERSAO = 5           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
@@ -777,8 +777,9 @@ def ler_artigo(link, titulo="", baixar_fn=baixar):
                 pag = bruto.decode("utf-8")
             except UnicodeDecodeError:
                 pag = bruto.decode("latin-1")
-        except Exception:
+        except Exception as exc:
             pag = ""
+            r["diagnostico_leitura"] = ("http_" + str(exc.code) if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__)
         principal, estrutural = extrair_editorial(pag) if pag else ("", False)
         corpo = norm(principal)
         todo = norm(texto_do_html(pag, False)) if pag else ""
@@ -792,6 +793,12 @@ def ler_artigo(link, titulo="", baixar_fn=baixar):
                  "margem": bool(not n and cita(todo)), "bio": bool(n and mencao_so_na_bio(corpo)),
                  "corpo_confirmado": estrutural,
                  "v": CACHE_VERSAO}
+    if not final:
+        r["diagnostico_leitura"] = "redirecionamento_nao_resolvido"
+    elif r.get("ok"):
+        r["diagnostico_leitura"] = "corpo_identificado" if r.get("corpo_confirmado") else "sem_bloco_editorial"
+    else:
+        r.setdefault("diagnostico_leitura", "pagina_insuficiente_ou_incompativel")
     CACHE_TEXTOS[link] = r
     return r
 
@@ -970,6 +977,7 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
                           "acompanha a imprensa, não publicações em redes sociais.")
         return reg
     situacao, r = verificar(reg, baixar_fn)
+    reg["diagnostico_leitura"] = r.get("diagnostico_leitura", "indisponivel")
     reg["verificada"] = situacao != "?"
     reg["evidencia_corpo"] = bool(r.get("corpo_confirmado") and r.get("m") and situacao == "sim")
     reg["mencoes"] = r["m"]
