@@ -18610,11 +18610,14 @@
   "termos": [
    "Universidade Federal do Sul e Sudeste do Pará"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "dominio": "diariodocentrodomundo.com.br",
   "resumo": "Os ossos da nova espécie de dinossauro encontrados em obra no Maranhão Os ossos da nova espécie de dinossauro encontrados em obra no Maranhão Apoie o DCM ÚLTIMAS POLÍTICA BRASIL MUNDO MÍDIA COMPORTAMENTO CULTURA ECONOMIA ESPORTE Especiais...",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "corpo_identificado",
+  "motivo_validacao": "Revalidação 47661372812: fóssil encaminhado à Unifesspa para análise, participação institucional no corpo da reportagem."
  },
  {
   "data": "2026-02-28",
