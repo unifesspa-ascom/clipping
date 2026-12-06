@@ -204,6 +204,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
     <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
   </details>
   <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
+    <p class="meta">Indicadores de todas as notícias validadas do período. Os filtros de consulta abaixo afetam apenas a lista.</p>
     <div class="kpis" id="kpis"></div>
     <div class="panel" id="evoPanel"></div>
     <div class="layout">
@@ -211,10 +212,10 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
         <h2>Filtros <button class="btn small" id="limpar" type="button">Limpar</button></h2>
         <div class="f"><label for="q">Palavra-chave</label><input type="search" id="q" placeholder="Título ou veículo"></div>
         <div class="f"><label for="fTom">Tom</label><select id="fTom"></select></div>
-        <div class="f"><label for="fAssunto">Assunto</label><select id="fAssunto"></select></div>
-        <div class="f"><label for="fAlcance">Alcance</label><select id="fAlcance"></select></div>
+        <div hidden><select id="fAssunto" aria-label="Assunto (legado)"></select></div>
+        <div class="f"><label for="fAlcance">Abrangência do veículo</label><select id="fAlcance"></select></div>
         <div class="f"><label for="fVeic">Veículo</label><select id="fVeic"></select></div>
-        <div class="f"><label for="fOrigem">Origem</label><select id="fOrigem"></select></div>
+        <div hidden><select id="fOrigem" aria-label="Origem (legado)"></select></div>
         <div class="f"><label for="fEditorial">Situação editorial</label><select id="fEditorial"><option value="valida">Notícias validadas</option><option value="pendente">Aguardando validação</option><option value="institucional">Comunicação institucional externa</option><option value="descartada">Descartadas</option><option value="todas">Todas as situações</option></select></div><input type="checkbox" id="fDesc" hidden aria-hidden="true" tabindex="-1">
         <div class="count" id="contagem" role="status" aria-live="polite"></div>
         <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
@@ -243,9 +244,9 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
       <div><label for="nLink">Link da matéria</label><input type="url" id="nLink" placeholder="https://"></div>
       <div class="grid2">
         <div><label for="nTom">Tom</label><select id="nTom"></select></div>
-        <div><label for="nAssunto">Assunto</label><select id="nAssunto"></select></div>
-        <div><label for="nAlcance">Alcance</label><select id="nAlcance"></select></div>
-        <div><label for="nOrigem">Origem</label><select id="nOrigem"></select></div>
+        <div hidden><select id="nAssunto" aria-label="Assunto (legado)"></select></div>
+        <div hidden><select id="nAlcance" aria-label="Alcance (legado)"></select></div>
+        <div hidden><select id="nOrigem" aria-label="Origem (legado)"></select></div>
       </div>
       <datalist id="listVeic"></datalist>
     </div>
@@ -294,7 +295,7 @@ function hash(s){var h=5381;for(var i=0;i<s.length;i++){h=((h<<5)+h+s.charCodeAt
 function fmt(d){return typeof d==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(d)?d.split('-').reverse().join('/'):'s/d';}
 function parseData(t){ var m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec((t||'').trim()); if(!m) return ''; var d=+m[1],mo=+m[2],y=+m[3]; if(mo<1||mo>12||d<1||d>lastDay(y,mo)) return ''; return y+'-'+pad(mo)+'-'+pad(d); }
 function mascara(el){ el.addEventListener('input',function(){ var v=el.value.replace(/\D/g,'').slice(0,8); if(v.length>4) v=v.slice(0,2)+'/'+v.slice(2,4)+'/'+v.slice(4); else if(v.length>2) v=v.slice(0,2)+'/'+v.slice(2); el.value=v; }); }
-function hojeBR(){ return fmt(new Date().toISOString().slice(0,10)); }
+function hojeBR(){ return fmt(hojeLocal()); }
 function nomeMes(m){var p=m.split('-');return MESES[+p[1]-1]+' de '+p[0];}
 function pct(n,t){return t?Math.round(n/t*1000)/10:0;}
 function pct1(n,t){return (pct(n,t)+'').replace('.',',')+'%';}
@@ -427,7 +428,7 @@ function kpis(){
   var vc=ordenar(contar(cur,'veiculo')).slice(0,3), al=contar(cur,'alcance');
   var h='<div class="kpi"><h3>Matérias no período</h3><div class="big">'+t+'</div><div class="sub">'+esc(f.nome)+(prevHtml?'<br>'+prevHtml:'')+'</div></div>';
   h+='<div class="kpi"><h3>Tom da cobertura</h3>'+(t?stackHtml(tons,t):'<div class="sub">Sem matérias</div>')+(classif?'<div class="sub">'+pct1(tons.Positivo,classif)+' positivas, '+pct1(tons.Neutro,classif)+' neutras e '+pct1(tons.Negativo,classif)+' negativas entre as '+classif+' classificadas</div>':'')+'</div>';
-  h+='<div class="kpi"><h3>Alcance</h3>'+(t?ALCANCES.concat(['(não informado)']).filter(function(a){return al[a];}).map(function(a){return '<div class="meta" style="display:flex;justify-content:space-between"><span>'+a+'</span><b>'+al[a]+'</b></div>';}).join(''):'<div class="sub">Sem matérias</div>')+'</div>';
+  h+='<div class="kpi"><h3>Abrangência do veículo</h3>'+(t?ALCANCES.concat(['(não informado)']).filter(function(a){return al[a];}).map(function(a){return '<div class="meta" style="display:flex;justify-content:space-between"><span>'+a+'</span><b>'+al[a]+'</b></div>';}).join(''):'<div class="sub">Sem matérias</div>')+'</div>';
   h+='<div class="kpi"><h3>Veículos que mais citam</h3>'+(vc.length?vc.map(function(x){return '<div class="meta" style="display:flex;justify-content:space-between;gap:8px"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(x[0])+'</span><b>'+x[1]+'</b></div>';}).join(''):'<div class="sub">Sem matérias</div>')+'</div>';
   $('kpis').innerHTML=h;
   $('periodoStatus').textContent=f.parcial?'Dados parciais até '+fmt(f.fim):'';
@@ -441,7 +442,7 @@ function lista(){
   if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; return; }
   $('lista').innerHTML=its.map(function(r){
     var link=safeUrl(r.link), tit=link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo), on=selBol.indexOf(r.id)>=0, open=editing[r.id];
-    var chips=(r.assunto?'<span class="chip">'+esc(r.assunto)+'</span>':'')+(r.origem?'<span class="chip">'+esc(r.origem)+'</span>':'');
+    var chips='';
     return '<article class="item'+(on?' sel':'')+(r.descartada?' off':'')+'" data-id="'+esc(r.id)+'">'+
       '<div class="row1"><span class="chip veic">'+esc(r.veiculo||'Veículo não informado')+'</span><span>'+fmt(r.data)+'</span>'+(r.alcance?'<span>· '+esc(r.alcance)+'</span>':'<span>· alcance não definido</span>')+
       '<span class="sp"></span>'+(r.verificada===false&&!r.manual?'<span class="badge naover" title="A página do veículo não pôde ser lida, então não deu para confirmar que o texto cita a Unifesspa.">texto não conferido</span>':'')+'<span class="badge t-'+r.tom+'">'+(r.tom==='Pendente'?'A classificar':r.tom)+(r.revisado?' ✓':'')+'</span></div>'+
@@ -449,12 +450,9 @@ function lista(){
       '<div class="meta">'+(r.manual?'Cadastro manual':'Encontrada por: '+esc((r.termos||[]).join(', ')))+(r.descartada?' · <b>descartada</b>'+(r.motivo?' · '+esc(r.motivo):''):'')+'</div>'+
       (chips?'<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">'+chips+'</div>':'')+
       '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" aria-pressed="'+(r.tom===t)+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
-      '<button class="btn small" type="button" data-act="det" aria-expanded="'+!!open+'">'+(open?'Fechar detalhes':'Detalhes')+'</button><span class="sp"></span>'+
+      '<span class="sp"></span>'+
       '<button class="btn small" type="button" data-act="bol">'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
       '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+ '<div class="meta" style="margin-top:8px"><label>Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial" '+(r.descartada?'disabled':'')+'>'+[['valida','Notícia validada'],['pendente','Aguardando validação'],['institucional','Comunicação institucional externa']].map(function(x){return '<option value="'+x[0]+'"'+(situacaoEditorial(r)===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label></div>'+
-      '<div class="det'+(open?' open':'')+'"><div><label>Assunto</label><select data-f="assunto" aria-label="Assunto">'+selOpts(ASSUNTOS,r.assunto,'Não informado')+'</select></div>'+
-      '<div><label>Alcance</label><select data-f="alcance" aria-label="Alcance">'+selOpts(ALCANCES,r.alcance,'Não definido')+'</select></div>'+
-      '<div><label>Origem</label><select data-f="origem" aria-label="Origem">'+selOpts(ORIGENS,r.origem,'Não informada')+'</select></div></div>'+
     '</article>';
   }).join('');
 }
@@ -492,8 +490,8 @@ function pintarLote(){
   var r=fila[filaPos], link=safeUrl(r.link);
   $('loteBody').innerHTML='<div class="lote">'+
     '<div class="prog"><i style="width:'+pct(filaPos,total)+'%"></i></div>'+
-    '<div class="cab"><span class="chip veic">'+esc(r.veiculo||'Veículo não informado')+'</span><span>'+fmt(r.data)+'</span>'+(r.alcance?'<span>· '+esc(r.alcance)+'</span>':'')+'<span class="sp"></span><span>'+(filaPos+1)+' de '+total+'</span></div>'+
-    '<h4>'+(link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</h4>'+
+    '<div class="cab"><span class="chip veic">'+esc(r.veiculo||'Veículo não informado')+'</span><span>'+fmt(r.data)+'</span>'+'<span class="sp"></span><span>'+(filaPos+1)+' de '+total+'</span></div>'+
+    '<h4>'+esc(r.titulo)+'</h4>'+(link?'<p><a class="btn" href="'+esc(link)+'" target="_blank" rel="noopener">Ler matéria original ↗</a></p>':'<p class="meta">Link original indisponível.</p>')+
     '<div class="res">'+(r.resumo?esc(r.resumo):'<span class="meta">Sem resumo guardado para esta matéria. Abra o link para ler.</span>')+'</div>'+
     '<div class="lotebtn">'+
       '<button type="button" class="p" data-lote="Positivo">Positiva<small>tecla 1</small></button>'+
@@ -637,9 +635,9 @@ function relatorio(){
 
   var ev=evolucao(its); h+='<section><h2>Evolução '+({dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo])+'</h2><p>Inserções ao longo do período, divididas por tom (verde positivas, cinza neutras, vermelho negativas, claro a classificar).</p>'+ev.html+'</section>';
 
-  h+='<section><h2>Alcance</h2><p>Onde a universidade foi citada.</p>'+blocoAlcance(its,t)+'</section>';
+  h+='<section><h2>Abrangência dos veículos</h2><p>Classificação geográfica dos veículos, não audiência medida.</p>'+blocoAlcance(its,t)+'</section>';
   h+='<section><h2>Ranking de veículos</h2><p>Quem mais citou a universidade no período.</p>'+tabelaVeiculos(its,t)+'</section>';
-  h+='<div class="twocol"><section><h2>Assuntos</h2><p>Temas das matérias.</p>'+barras(ordenar(contar(its,'assunto')),t)+'</section><section><h2>Origem da pauta</h2><p>Divulgação da ASCOM e matérias espontâneas.</p>'+barras(ordenar(contar(its,'origem')),t)+'</section></div>';
+
 
   h+='<section><h2>Destaques do período</h2><p>Matérias positivas e de maior alcance.</p>'+blocoDestaques(its)+'</section>';
 
