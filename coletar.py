@@ -1007,8 +1007,7 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
     if r.get("pub") and r["pub"] != reg.get("data") and not reg.get("data_fonte"):
         reg["data_feed"] = reg.get("data")
         reg["data"] = r["pub"]
-    if r.get("ini") and (not reg.get("resumo") or
-                          (r["m"] and not cita(norm(reg["resumo"])))):
+    if r.get("ini") and r.get("corpo_confirmado") and situacao == "sim" and (not reg.get("resumo") or not cita(norm(reg["resumo"]))):
         # Troca o resumo (geralmente a descrição genérica trazida pela busca) pelo trecho lido na
         # própria matéria quando esse trecho de fato fala da Unifesspa e o resumo anterior não fala:
         # em boletins e colunas de vários assuntos (ex.: "Em Poucas Linhas"), a busca costuma trazer
