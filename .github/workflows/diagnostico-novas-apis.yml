@@ -1,0 +1,37 @@
+name: Diagnostico das quatro novas APIs
+on:
+  workflow_dispatch:
+  push:
+    branches: [diagnostico-novas-apis]
+    paths:
+      - 'auditoria/diagnosticar_apis.py'
+      - '.github/workflows/diagnostico-novas-apis.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Testar coletor
+        run: python -m unittest teste_coletar
+      - name: Consultar quatro APIs sem publicar dados
+        env:
+          DIAGNOSTICO_APIS: novas
+          NEWSDATA_API_TOKEN: ${{ secrets.NEWSDATA_API_TOKEN }}
+          NEWSAPI_AI_TOKEN: ${{ secrets.NEWSAPI_AI_TOKEN }}
+          THENEWS_API_TOKEN: ${{ secrets.THENEWS_API_TOKEN }}
+          GNEWS_API_TOKEN: ${{ secrets.GNEWS_API_TOKEN }}
+        run: python auditoria/diagnosticar_apis.py
+      - name: Guardar diagnostico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-novas-apis
+          path: diagnostico-apis.json
+          if-no-files-found: warn
+          retention-days: 7
