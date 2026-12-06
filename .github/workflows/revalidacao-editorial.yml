@@ -27,3 +27,5 @@ jobs:
           name: revalidacao-lote-${{ matrix.lote }}
           path: resultados/
           retention-days: 30
+
+# Revalidacao ampliada com extrator Astra e Elementor corrigido (cache v7).
