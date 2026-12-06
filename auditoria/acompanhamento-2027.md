@@ -79,6 +79,12 @@ Na execução manual bem-sucedida, Media Cloud consultou uma vez e retornou seis
 
 O workflow está agendado diariamente às 09:17 UTC. Às 22:09 UTC de 06/12/2026, ainda não havia execução agendada posterior disponível para verificar; não foi disparada uma nova coleta. A próxima execução esperada é 07/12/2026 às 09:17 UTC.
 
+### Publicação desta revisão
+
+PR #17 foi integrado à `main` em 06/12/2026 às 22:16 UTC, no commit `e869796ec04eb3c9c04a09bee3439eedeb7979d1`. O run de validação do PR `47708913056` passou. No push à `main`, o run `47709055746` inicialmente ficou em `action_required` sem jobs; a segunda tentativa executou com sucesso os 89 testes Python e o Playwright. Nenhuma permissão foi alterada.
+
+O deployment do GitHub Pages `47709054499` concluiu com sucesso; a API do Pages reportou `built` para o commit integrado. A URL pública está configurada como `https://unifesspa-ascom.github.io/clipping/`; a leitura HTTP direta deste ambiente continua limitada por resolução DNS.
+
 ## Evidências históricas
 
 ### Referência anterior à revisão editorial final
