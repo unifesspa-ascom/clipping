@@ -234,6 +234,24 @@ class TestVerificacao(Base):
         self.assertIn("Unifesspa", reg["resumo"])
         self.assertIn("Abílio", reg["resumo"])
 
+    def test_resumo_nao_usa_corpo_sem_confirmacao(self):
+        from unittest.mock import patch
+        reg = materia("Notícia", "https://v.com/sem-bloco")
+        leitura = {"m": 1, "ok": True, "ini": "Unifesspa em recomendação lateral", "corpo_confirmado": False}
+        with patch.object(c, "verificar", return_value=("?", leitura)):
+            c.aplicar_verificacao(reg, self.baixar)
+        self.assertEqual(reg["resumo"], "")
+        self.assertFalse(reg["verificada"])
+
+    def test_resumo_nao_usa_texto_sem_mencao(self):
+        from unittest.mock import patch
+        reg = materia("Notícia", "https://v.com/sem-mencao")
+        leitura = {"m": 0, "ok": True, "ini": "Outra notícia", "corpo_confirmado": True}
+        with patch.object(c, "verificar", return_value=("nao", leitura)):
+            c.aplicar_verificacao(reg, self.baixar)
+        self.assertEqual(reg["resumo"], "")
+        self.assertTrue(reg["descartada"])
+
     def test_resumo_existente_que_ja_cita_e_preservado(self):
         # Quando o resumo que já veio da busca já fala da Unifesspa, não há por que trocar.
         self.paginas["v.com/g"] = pagina("A Unifesspa também participou.", titulo="Notícia")
