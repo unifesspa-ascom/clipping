@@ -10,6 +10,12 @@ const fixture = [
  {titulo:'Comunicado institucional',veiculo:'Prefeitura',data:'2026-11-05',link:'https://example.org/e',termos:['Unifesspa'],verificada:true,situacao_editorial:'institucional'},
  {titulo:'Conteúdo fora do escopo',veiculo:'Diretório',data:'2026-11-03',link:'https://example.org/c',termos:['Unifesspa'],descartada:true,motivo:'Não jornalístico'}
 ];
+const realArchive=JSON.parse(fs.readFileSync('dados/clipping.json','utf8')).filter(r=>{
+ if(r.descartada)return false;
+ if(['valida','pendente','institucional'].includes(r.situacao_editorial))
+   return r.situacao_editorial==='valida';
+ return !(r.verificada===false&&!r.manual);
+});
 const shared = {over:{},manuais:[],veiculos:{}};
 const server=http.createServer((req,res)=>{
  if(req.url==='/dados/clipping.json')res.end(JSON.stringify(fixture));
@@ -97,6 +103,12 @@ const server=http.createServer((req,res)=>{
    return window.__clip.gruposRepercussao(fixture).map(g=>({n:g.registros.length,v:g.veiculos}));
  });
  assert.deepEqual(grupos,[{n:2,v:2}]);
+ const repercussaoReal=await page.evaluate(rows=>{
+   const g=window.__clip.gruposRepercussao(rows).find(x=>
+     x.registros.some(r=>r.titulo.toLowerCase().includes('vestibular próprio')));
+   return g&&{n:g.registros.length,v:g.veiculos,links:new Set(g.registros.map(r=>r.link)).size};
+ },realArchive);
+ assert.deepEqual(repercussaoReal,{n:3,v:3,links:3});
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/Notícias de maior repercussão/);
  assert.equal(await page.evaluate(()=>window.__clip.corrigirTexto("mistÃ©rio por trÃ¡s de ApolÃ´nio")),"mistério por trás de Apolônio");
