@@ -33,15 +33,6 @@ def search(source, token, start, end):
                 raise ValueError("Resposta inesperada")
             for item in data["news"]:
                 yield item
-    elif source == "worldnews":
-        for term in TERMS:
-            data = request("https://api.worldnewsapi.com/search-news",
-                {"text":term,"language":"pt","earliest-publish-date":str(start)+" 00:00:00",
-                 "latest-publish-date":str(end)+" 23:59:59","number":10},
-                {"x-api-key":token})
-            if not isinstance(data.get("news"),list):
-                raise ValueError("Resposta inesperada")
-            yield from data["news"]
     else:
         from mediacloud.api import SearchApi
         # Colecoes selecionadas na pesquisa manual da ASCOM.
@@ -70,7 +61,7 @@ def main():
     start = end - dt.timedelta(days=5)
     known = {canonical(x["link"]) for x in json.loads((ROOT/"dados/clipping.json").read_text(encoding="utf-8")) if x.get("link")}
     report = {"inicio":str(start),"fim":str(end),"limite":"Amostra inicial, sem paginação; novidade por URL, não validação editorial.","fontes":{}}
-    for source, secret in (("currents","NEWS_API_TOKEN"),("mediacloud","MEDIACLOUD_API_TOKEN"),("worldnews","WORLDNEWS_API_TOKEN")):
+    for source, secret in (("currents","NEWS_API_TOKEN"),("mediacloud","MEDIACLOUD_API_TOKEN")):
         token = os.environ.get(secret)
         rows = []
         status = "ok"

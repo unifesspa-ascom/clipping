@@ -5,9 +5,10 @@ Rodar:  python teste_coletar.py
 O trecho mais frágil é o que descobre o endereço real dos links do Google Notícias; se o Google mudar
 o formato, é aqui que se percebe, e não com o clipping já cheio de matérias erradas.
 """
-import base64, json, shutil, tempfile, unittest
+import base64, email.message, json, os, shutil, tempfile, unittest
 from datetime import date, timedelta
 from pathlib import Path
+from unittest.mock import MagicMock, Mock, patch
 
 import coletar as c
 
@@ -29,8 +30,12 @@ class TestTermosInstitucionais(unittest.TestCase):
         self.assertEqual(set(c.TERMOS_BASE), esperados)
         self.assertEqual(set(c.TERMOS_SITES), esperados)
         self.assertEqual(set(c.ALERTAS_RSS.values()), esperados)
+        self.assertIn("currents", c.FONTES_ROTINA)
+        self.assertNotIn("gnews", c.FONTES_ROTINA)
         hoje = date.today()
-        tarefas = list(c.tarefas(["google", "bing", "gdelt", "locais", "sites"], hoje, hoje, 7, hoje))
+        tarefas = list(c.tarefas(
+            ["google", "bing", "gdelt", "currents", "gnews", "locais", "sites"],
+            hoje, hoje, 7, hoje))
         self.assertEqual({t[-1] for t in tarefas}, esperados)
 
 
@@ -45,7 +50,13 @@ class Base(unittest.TestCase):
         c.RESUMO_PATH = c.PASTA / "ultima_coleta.json"
         c.VEICULOS_PATH = c.PASTA / "veiculos_sem_nome.json"
         c.REVISOES_PATH = c.PASTA / "revisoes.json"
+        c.RESULTADOS_PATH = c.PASTA / "ultima_coleta_resultados.json"
+        c.USO_APIS_PATH = c.PASTA / "consumo_apis.json"
         c.CACHE_TEXTOS = {}
+        c.REQUISICOES_API.clear()
+        c.USO_APIS.clear()
+        c.USO_APIS_VALIDO = True
+        c.USO_APIS_ATIVO = False
         self.baixados = []
         self.paginas = {}
 
@@ -154,14 +165,12 @@ class TestVerificacao(Base):
         self.assertTrue(r["descartada"])
         self.assertIn("não cita", r["motivo"])
 
-    def test_pagina_inacessivel_sem_pista_e_descartada(self):
-        # Sem conseguir ler a matéria e sem o título ou o resumo (o que a busca já trouxe) darem
-        # nenhuma pista de que fale da universidade, é mais seguro descartar do que deixar
-        # "a classificar" para sempre (dá para restaurar na página).
+    def test_pagina_inacessivel_sem_pista_fica_pendente(self):
+        # Sem conseguir ler a matéria, não há evidência suficiente para descartá-la automaticamente.
         r = c.aplicar_verificacao(materia("Qualquer", "https://v.com/sem-resposta"), self.baixar)
-        self.assertTrue(r["descartada"])
-        self.assertIn("não foi possível ler", r["motivo"].lower())
-        self.assertTrue(r["verificada"])
+        self.assertNotIn("descartada", r)
+        self.assertFalse(r["verificada"])
+        self.assertIn("inconclusiva", r["motivo"].lower())
 
     def test_pagina_inacessivel_mas_resumo_cita_fica(self):
         # O título não ajuda, mas o resumo que a busca trouxe já cita a universidade: fica, mesmo
@@ -295,6 +304,130 @@ class TestVerificacao(Base):
         self.assertEqual(reg["data"], "2026-04-02", "a data do site corrige a do agregador")
         self.assertEqual(reg["data_feed"], "2026-04-09")
         self.assertTrue(reg["resumo"])
+
+
+class TestAPIs(Base):
+    def test_gnews_respeita_cota_diaria_persistida(self):
+        respostas = []
+
+        def baixar(url):
+            respostas.append(url)
+            return json.dumps({"totalArticles": 0, "articles": []}).encode()
+
+        c.LIMITES_REQUISICOES_API["gnews"] = 1
+        self.addCleanup(c.LIMITES_REQUISICOES_API.update, {"gnews": 40})
+        estado, valido = c.carregar_consumo_apis()
+        self.assertTrue(valido)
+        c.USO_APIS.update(estado)
+        c.USO_APIS_ATIVO = True
+        avisos = []
+        with patch.dict(os.environ, {"GNEWS_API_TOKEN": "test-token"}):
+            c.consulta_gnews("Unifesspa", date(2026, 3, 1), date(2026, 3, 8), baixar, avisos)
+            c.USO_APIS.clear()
+            estado, valido = c.carregar_consumo_apis()
+            self.assertTrue(valido)
+            c.USO_APIS.update(estado)
+            c.REQUISICOES_API.clear()
+            c.consulta_gnews("Unifesspa", date(2026, 3, 1), date(2026, 3, 8), baixar, avisos)
+        self.assertEqual(len(respostas), 1)
+        self.assertEqual(json.loads(c.USO_APIS_PATH.read_text())["requests"]["gnews"], 1)
+        self.assertTrue(any("teto diário" in aviso for aviso in avisos))
+
+    def test_contador_diario_invalido_bloqueia_api(self):
+        c.USO_APIS_PATH.write_text("{", encoding="utf-8")
+        estado, valido = c.carregar_consumo_apis()
+        self.assertFalse(valido)
+        c.USO_APIS_VALIDO = False
+        c.USO_APIS_ATIVO = True
+        chamadas = []
+        avisos = []
+        with patch.dict(os.environ, {"GNEWS_API_TOKEN": "test-token"}):
+            itens = c.consulta_gnews(
+                "Unifesspa", date(2026, 3, 1), date(2026, 3, 8),
+                lambda url: chamadas.append(url), avisos)
+        self.assertEqual(itens, [])
+        self.assertEqual(chamadas, [])
+        self.assertTrue(any("contador diário" in aviso.lower() for aviso in avisos))
+
+    def test_currents_pagina_em_janelas_e_normaliza_data(self):
+        chamadas = []
+
+        def baixar(url):
+            chamadas.append(url)
+            pagina_api = int(c.urllib.parse.parse_qs(c.urllib.parse.urlsplit(url).query)["page_number"][0])
+            quantidade = 20 if pagina_api == 1 else 1
+            noticias = [{
+                "title": f"Notícia {i}",
+                "author": "Portal",
+                "url": f"https://portal.example/noticia-{pagina_api}-{i}",
+                "published": "2026-03-04T10:00:00Z",
+                "description": "Unifesspa em destaque",
+            } for i in range(quantidade)]
+            return json.dumps({"status": "ok", "news": noticias}).encode()
+
+        c.REQUISICOES_API.clear()
+        with patch.dict(os.environ, {"NEWS_API_TOKEN": "test-token"}):
+            itens = c.consulta_currents(
+                "Universidade Federal do Sul e Sudeste do Pará",
+                date(2026, 3, 1), date(2026, 3, 8), baixar, [])
+        self.assertEqual(len(itens), 21)
+        self.assertEqual(itens[0]["data"], "2026-03-04")
+        self.assertEqual(c.padronizar(itens[0])["veiculo"], "portal.example")
+        self.assertEqual(len(chamadas), 2)
+        self.assertEqual(
+            c.urllib.parse.parse_qs(c.urllib.parse.urlsplit(chamadas[0]).query)["keywords"],
+            ['"Universidade Federal do Sul e Sudeste do Pará"'])
+
+    def test_gnews_respeita_linguagem_paginacao_e_nao_guarda_token(self):
+        chamadas = []
+
+        def baixar(url):
+            chamadas.append(url)
+            return json.dumps({
+                "totalArticles": 1,
+                "articles": [{"title": "Notícia Unifesspa", "description": "Resumo",
+                              "url": "https://portal.example/a",
+                              "publishedAt": "2026-03-04T10:00:00Z",
+                              "source": {"name": "Portal"}}],
+            }).encode()
+
+        c.REQUISICOES_API.clear()
+        with patch.dict(os.environ, {"GNEWS_API_TOKEN": "test-token"}):
+            itens = c.consulta_gnews("Unifesspa", date(2026, 3, 1), date(2026, 3, 8), baixar, [])
+        params = c.urllib.parse.parse_qs(c.urllib.parse.urlsplit(chamadas[0]).query)
+        self.assertEqual(params["lang"], ["pt"])
+        self.assertEqual(params["country"], ["br"])
+        self.assertEqual(params["token"], ["test-token"])
+        self.assertEqual(itens[0]["data"], "2026-03-04")
+        self.assertNotIn("test-token", json.dumps(itens))
+
+    def test_gdelt_repete_mensagem_de_limite_e_detecta_truncamento(self):
+        respostas = iter([b"Please limit your requests", b'{"articles":[]}'])
+        self.assertEqual(
+            c.consulta_gdelt("Unifesspa", date(2026, 3, 1), date(2026, 3, 2),
+                             lambda _url: next(respostas)), [])
+        with self.assertRaisesRegex(RuntimeError, "limite/indisponibilidade"):
+            c.consulta_gdelt("Unifesspa", date(2026, 3, 1), date(2026, 3, 2),
+                             lambda _url: b"Please limit your requests")
+        artigos = [{"title": f"Matéria {i}", "domain": "portal.example",
+                    "seendate": "20260304120000", "url": f"https://portal.example/{i}"}
+                   for i in range(c.LIMITE_GDELT)]
+        avisos = []
+        c.coletar_gdelt("Unifesspa", date(2026, 3, 4), date(2026, 3, 5),
+                        lambda _url: json.dumps({"articles": artigos}).encode(), avisos)
+        self.assertTrue(any("truncada" in aviso for aviso in avisos))
+
+    def test_baixar_respeita_retry_after(self):
+        headers = email.message.Message()
+        headers["Retry-After"] = "2"
+        erro = c.urllib.error.HTTPError(
+            "https://example.test", 429, "Too Many Requests", headers, None)
+        resposta = MagicMock()
+        resposta.__enter__.return_value.read.return_value = b"ok"
+        with patch("urllib.request.urlopen", side_effect=[erro, resposta]), \
+                patch("time.sleep") as dormir:
+            self.assertEqual(c.baixar("https://example.test"), b"ok")
+        dormir.assert_called_once_with(2.0)
 
 
 class TestFontes(Base):
@@ -533,6 +666,15 @@ class TestArquivo(Base):
         self.assertIn("Resumo", planilha.splitlines()[0])
         self.assertIn("Primeiras linhas da matéria.", planilha)
 
+    def test_inconclusiva_permanece_pendente_no_csv(self):
+        reg = materia("Leitura não conclusiva", "https://v.com/a")
+        reg.update({"verificada": False, "motivo": "Leitura inconclusiva; aguarda revisão editorial."})
+        c.salvar([reg])
+        salvo = json.loads(c.JSON_PATH.read_text(encoding="utf-8"))[0]
+        self.assertFalse(salvo.get("descartada", False))
+        self.assertEqual(salvo["situacao_editorial"], "pendente")
+        self.assertIn("pendente", c.CSV_PATH.read_text(encoding="utf-8-sig"))
+
 
 class TestRotina(Base):
     def test_reverificacao_limpa_o_que_ja_estava_salvo(self):
@@ -588,6 +730,10 @@ class TestRotina(Base):
         numeros = json.loads(c.RESUMO_PATH.read_text(encoding="utf-8"))
         self.assertEqual(numeros["novas"], 2)
         self.assertEqual(numeros["descartadas"], 1)
+        auditoria = json.loads(c.RESULTADOS_PATH.read_text(encoding="utf-8"))
+        self.assertEqual(len(auditoria["itens"]), 2)
+        self.assertEqual(numeros["saude_fontes"]["Google"]["novas_validas"], 1)
+        self.assertEqual(numeros["saude_fontes"]["Google"]["falsos_positivos"], 1)
 
     def test_coleta_ignora_links_de_rede_social(self):
         termos = c.TERMOS

@@ -27,7 +27,7 @@ acrescenta o que for novo e não duplica o que já existe.
 import argparse, base64, csv, gzip, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -191,6 +191,13 @@ LIMITE_FEED = 100        # o Google devolve no máximo ~100 itens por consulta
 LIMITE_GDELT = 250       # máximo de artigos por consulta do GDELT
 PAUSA = 1.5              # segundos entre consultas, para não sobrecarregar o serviço
 PAUSA_GDELT = 6          # o GDELT pede no mínimo 5 segundos entre consultas
+LIMITE_PAGINAS_CURRENTS = 5  # plano gratuito: até 100 resultados por termo
+LIMITE_PAGINAS_GNEWS = 5      # plano gratuito: até 50 resultados por termo
+LIMITES_REQUISICOES_API = {"currents": 200, "gnews": 40}
+REQUISICOES_API = {}
+USO_APIS = {}
+USO_APIS_VALIDO = True
+USO_APIS_ATIVO = False
 MAX_PAGINAS_WP = 40      # páginas de 10 itens por termo e veículo local
 DIAS_GDELT = 90          # janela que o GDELT consegue consultar
 DIAS_BING = 30           # janela que o Bing Notícias consegue consultar
@@ -198,7 +205,9 @@ MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
 CACHE_VERSAO = 7           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
-FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas", "mediacloud"]
+FONTES = ["google", "bing", "gdelt", "currents", "gnews", "locais",
+          "sites", "feeds", "sitemaps", "alertas", "mediacloud"]
+FONTES_ROTINA = [fonte for fonte in FONTES if fonte != "gnews"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
 # universidade. Antes de entrar no clipping, o texto da matéria é lido e conferido; quando não dá para
@@ -255,26 +264,45 @@ PASTA = Path(__file__).parent / "dados"
 JSON_PATH, CSV_PATH = PASTA / "clipping.json", PASTA / "clipping.csv"
 CACHE_PATH, RESUMO_PATH = PASTA / "cache_textos.json", PASTA / "ultima_coleta.json"
 VEICULOS_PATH, REVISOES_PATH = PASTA / "veiculos_sem_nome.json", PASTA / "revisoes.json"
+RESULTADOS_PATH = PASTA / "ultima_coleta_resultados.json"
+USO_APIS_PATH = PASTA / "consumo_apis.json"
 UA = "Mozilla/5.0 (compatible; ClippingASCOM/1.0)"
 
 
-def baixar(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
-    for tentativa in range(2):
+def espera_retentativa(valor, tentativa):
+    """Interpreta Retry-After sem esperar indefinidamente; o fallback cresce até 30 segundos."""
+    if valor:
+        try:
+            segundos = float(valor)
+        except ValueError:
+            try:
+                limite = parsedate_to_datetime(valor)
+                if limite.tzinfo is None:
+                    limite = limite.replace(tzinfo=timezone.utc)
+                segundos = (limite - datetime.now(timezone.utc)).total_seconds()
+            except (TypeError, ValueError, OverflowError):
+                segundos = None
+        if segundos is not None:
+            return max(0, segundos) if segundos <= 60 else None
+    return min(5 * (2 ** tentativa), 30)
+
+
+def baixar(url, cabecalhos=None):
+    headers = {"User-Agent": UA, "Accept-Encoding": "identity"}
+    headers.update(cabecalhos or {})
+    req = urllib.request.Request(url, headers=headers)
+    for tentativa in range(3):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return descompactar(r.read())
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 503) or tentativa == 1:
+            if e.code not in (429, 503) or tentativa == 2:
                 raise
             espera = e.headers.get("Retry-After", "") if e.headers else ""
-            # Respeita uma espera explícita; não insiste se o servidor pede uma pausa longa.
-            if espera:
-                if not espera.isdigit() or int(espera) > 60:
-                    raise
-                time.sleep(max(5, int(espera)))
-            else:
-                time.sleep(10)
+            segundos = espera_retentativa(espera, tentativa)
+            if segundos is None:
+                raise
+            time.sleep(segundos)
 
 def descompactar(dados):
     """Alguns servidores mandam a página compactada mesmo sem ser pedido (foi o caso do Metrópoles).
@@ -305,6 +333,18 @@ def data_rfc(txt):
     try:
         return parsedate_to_datetime(txt).date().isoformat()
     except Exception:
+        return ""
+
+
+def data_api(txt):
+    try:
+        valor = str(txt or "").strip()
+        if not valor:
+            return ""
+        if len(valor) == 10:
+            return date.fromisoformat(valor).isoformat()
+        return datetime.fromisoformat(valor.replace("Z", "+00:00")).date().isoformat()
+    except (TypeError, ValueError, OverflowError):
         return ""
 
 
@@ -395,13 +435,21 @@ def consulta_gdelt(termo, ini, fim, baixar_fn=baixar):
         "query": q, "mode": "artlist", "format": "json", "maxrecords": LIMITE_GDELT, "sort": "datedesc",
         "startdatetime": ini.strftime("%Y%m%d") + "000000",
         "enddatetime": (fim - timedelta(days=1)).strftime("%Y%m%d") + "235959"})
-    corpo = baixar_fn(url).decode("utf-8", "ignore").strip()
-    if corpo.startswith("Please limit") or corpo.startswith("<"):   # limite de consultas por segundo
-        time.sleep(PAUSA_GDELT if baixar_fn is baixar else 0)
+    corpo = ""
+    for tentativa in range(4):
         corpo = baixar_fn(url).decode("utf-8", "ignore").strip()
+        if not corpo.lower().startswith(("please limit", "<")):
+            break
+        if tentativa == 3:
+            raise RuntimeError("GDELT: resposta de limite/indisponibilidade após backoff")
+        if baixar_fn is baixar:
+            time.sleep(min(PAUSA_GDELT * (2 ** tentativa), 30))
     if not corpo:
         return []
-    dados = json.loads(corpo)
+    try:
+        dados = json.loads(corpo)
+    except json.JSONDecodeError:
+        raise RuntimeError("GDELT: resposta não é JSON") from None
     itens = []
     for a in dados.get("articles", []):
         sd = a.get("seendate", "")
@@ -418,6 +466,9 @@ def coletar_gdelt(termo, ini, fim, baixar_fn, avisos):
         meio = ini + timedelta(days=(fim - ini).days // 2)
         return (coletar_gdelt(termo, ini, meio, baixar_fn, avisos)
                 + coletar_gdelt(termo, meio, fim, baixar_fn, avisos))
+    if len(itens) >= LIMITE_GDELT:
+        avisos.append(f"GDELT: limite de {LIMITE_GDELT} artigos atingido em {br(ini)}; "
+                      "a resposta pode estar truncada.")
     return itens
 
 
@@ -853,11 +904,7 @@ def verificar(it, baixar_fn=baixar):
     if n_pista and not r["ok"]:
         return "?", dict(r, m=n_pista)
     if not r["ok"]:
-        # A busca (sobretudo Google e GDELT) às vezes devolve matéria que não fala da universidade,
-        # mesmo com o termo entre aspas. Sem conseguir ler o texto para confirmar e sem nenhuma pista
-        # no título ou no resumo que a própria busca já trouxe, é mais seguro descartar (dá para
-        # restaurar na página) do que deixar "a classificar" para sempre.
-        return "nao", r
+        return "?", r
     if r["m"]:
         # Quando a única menção no texto é a credencial de quem assina (ex.: coluna de opinião que
         # termina com "bacharel pela Unifesspa"), não conta como cobertura da universidade.
@@ -979,8 +1026,8 @@ def higienizar_registros(regs):
 def aplicar_verificacao(reg, baixar_fn=baixar):
     """Confere a matéria e aproveita a leitura para guardar o endereço real (no lugar do redirecionamento
     do Google), a data que o site declara e o começo do texto. Descarta quando leu a matéria e a
-    universidade não aparece, quando não há como ler e nem o título nem o resumo dão pista de que
-    cite, quando é menção de passagem em lista de locais de votação e agenda, quando a única menção
+    universidade não aparece, quando é menção de passagem em lista de locais de votação e agenda,
+    quando a única menção
     é a credencial de quem assina o texto, ou quando é link de rede social (Instagram, Facebook,
     YouTube etc.: não é imprensa)."""
     if reg.get("descarte_auditado") and reg.get("descartada"):
@@ -1036,9 +1083,8 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
                               "ou vínculo), não no assunto da matéria.")
         elif r["ok"]:
             reg["motivo"] = "O texto da matéria não cita a Unifesspa."
-        else:
-            reg["motivo"] = ("Não foi possível ler a matéria, e nem o título nem o resumo (o que a "
-                              "busca já trouxe) citam a Unifesspa.")
+    elif situacao == "?":
+        reg["motivo"] = "Leitura inconclusiva; aguarda revisão editorial."
     elif situacao == "sim" and PADRAO_INCIDENTAL.search(norm(reg["titulo"])) \
             and not cita(norm(reg["titulo"])):
         reg["descartada"] = True
@@ -1120,6 +1166,20 @@ def situacao_editorial(reg):
     if dom == "gov.br" or dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
         return "institucional"
     return "valida"
+
+
+def resultado_coleta(reg, fonte, consulta, resultado, motivo=""):
+    """Metadados de auditoria sem texto integral de matérias nem credenciais de APIs."""
+    return {
+        "fonte": fonte,
+        "consulta": consulta,
+        "data": str(reg.get("data") or "")[:10],
+        "veiculo": (reg.get("veiculo") or "")[:120],
+        "titulo": (reg.get("titulo") or "")[:500],
+        "url": limpar_url(reg.get("link") or ""),
+        "resultado": resultado,
+        "motivo": (motivo or "")[:240],
+    }
 
 
 def salvar(regs):
@@ -1271,8 +1331,154 @@ def consulta_mediacloud(ini, fim):
             vistos.add(cursor)
         raise ValueError("limite de paginação atingido")
     except Exception as exc:
-        # Não registrar mensagens externas que possam conter credenciais.
-        raise RuntimeError("Media Cloud: " + type(exc).__name__) from None
+        # Registra somente tipo e status HTTP; mensagens do SDK podem conter dados sensíveis.
+        raise RuntimeError("Media Cloud: " + diagnostico_erro(exc)) from None
+
+
+def diagnostico_erro(exc):
+    status = getattr(exc, "code", None)
+    resposta = getattr(exc, "response", None)
+    if not isinstance(status, int):
+        status = getattr(resposta, "status_code", None) or getattr(resposta, "status", None)
+    if not isinstance(status, int):
+        achado = re.search(r"\bHTTP[ _](\d{3})\b", str(exc))
+        status = int(achado.group(1)) if achado else None
+    return type(exc).__name__ + (f" HTTP {status}" if isinstance(status, int) else "")
+
+
+def _baixar_json_api(fonte, url, cabecalhos, baixar_fn, avisos):
+    limite = LIMITES_REQUISICOES_API[fonte]
+    if USO_APIS_ATIVO and not USO_APIS_VALIDO:
+        aviso = "Contador diário de APIs inválido; chamadas autenticadas bloqueadas para proteger as cotas."
+        if aviso not in avisos:
+            avisos.append(aviso)
+        return None
+    data_utc = datetime.now(timezone.utc).date().isoformat()
+    if USO_APIS_ATIVO and USO_APIS.get("utc_date") != data_utc:
+        USO_APIS.clear()
+        USO_APIS.update({"utc_date": data_utc, "requests": {}})
+    requests_hoje = USO_APIS.get("requests", {}) if USO_APIS_ATIVO else {}
+    usadas = requests_hoje.get(fonte, 0) if USO_APIS_ATIVO else REQUISICOES_API.get(fonte, 0)
+    if usadas >= limite:
+        aviso = f"{fonte}: teto diário de {limite} requisições atingido; resultados restantes não consultados."
+        if aviso not in avisos:
+            avisos.append(aviso)
+        return None
+    REQUISICOES_API[fonte] = REQUISICOES_API.get(fonte, 0) + 1
+    if USO_APIS_ATIVO:
+        requests_hoje[fonte] = requests_hoje.get(fonte, 0) + 1
+        USO_APIS["requests"] = requests_hoje
+        USO_APIS_PATH.write_text(json.dumps(USO_APIS, ensure_ascii=False, indent=1), encoding="utf-8")
+    if baixar_fn is baixar:
+        time.sleep(1)
+        bruto = baixar_fn(url, cabecalhos)
+    else:
+        bruto = baixar_fn(url)
+    try:
+        return json.loads(bruto.decode("utf-8", "ignore"))
+    except (UnicodeDecodeError, json.JSONDecodeError):
+        raise RuntimeError(f"{fonte}: resposta JSON inválida") from None
+
+
+def carregar_consumo_apis():
+    hoje_utc = datetime.now(timezone.utc).date().isoformat()
+    if not USO_APIS_PATH.exists():
+        return {"utc_date": hoje_utc, "requests": {}}, True
+    try:
+        dados = json.loads(USO_APIS_PATH.read_text(encoding="utf-8"))
+        data_uso = date.fromisoformat(dados["utc_date"])
+        requests_uso = dados["requests"]
+        if not isinstance(requests_uso, dict) or any(
+                type(n) is not int or n < 0 for n in requests_uso.values()):
+            raise ValueError("contador inválido")
+        if data_uso > date.fromisoformat(hoje_utc):
+            raise ValueError("data futura no contador")
+        if data_uso.isoformat() != hoje_utc:
+            return {"utc_date": hoje_utc, "requests": {}}, True
+        return {"utc_date": hoje_utc, "requests": requests_uso}, True
+    except (OSError, KeyError, TypeError, ValueError, json.JSONDecodeError):
+        return {"utc_date": hoje_utc, "requests": {}}, False
+
+
+def _termo_exato_api(termo):
+    return termo if len(termo.split()) == 1 else f'"{termo}"'
+
+
+def consulta_currents(termo, ini, fim, baixar_fn=baixar, avisos=None):
+    """Pesquisa Currents em janelas de até sete dias, com limite gratuito por termo."""
+    avisos = avisos if avisos is not None else []
+    token = os.environ.get("NEWS_API_TOKEN")
+    if not token:
+        raise RuntimeError("Currents API: secret ausente")
+    itens = []
+    for pagina in range(1, LIMITE_PAGINAS_CURRENTS + 1):
+        parametros = {
+            "keywords": _termo_exato_api(termo),
+            "language": "pt",
+            "start_date": ini.strftime("%Y-%m-%dT00:00:00Z"),
+            "end_date": (fim - timedelta(days=1)).strftime("%Y-%m-%dT23:59:59Z"),
+            "page_number": pagina,
+            "page_size": 20,
+        }
+        url = "https://api.currentsapi.services/v1/search?" + urllib.parse.urlencode(parametros)
+        dados = _baixar_json_api("currents", url, {"Authorization": "Bearer " + token},
+                                 baixar_fn, avisos)
+        if dados is None:
+            break
+        noticias = dados.get("news")
+        if dados.get("status") != "ok" or not isinstance(noticias, list):
+            raise RuntimeError("Currents API: resposta inesperada")
+        for noticia in noticias:
+            link = noticia.get("url") or ""
+            itens.append(_item(noticia.get("title"), "", dominio_de(link),
+                               data_api(noticia.get("published")), link,
+                               noticia.get("description") or ""))
+        if len(noticias) < 20:
+            break
+        if pagina == LIMITE_PAGINAS_CURRENTS:
+            avisos.append(f"Currents API: limite de {LIMITE_PAGINAS_CURRENTS * 20} "
+                          f"resultados possivelmente truncou {termo}.")
+    return itens
+
+
+def consulta_gnews(termo, ini, fim, baixar_fn=baixar, avisos=None):
+    """Consulta GNews com janela gratuita, paginação limitada e token nunca registrado."""
+    avisos = avisos if avisos is not None else []
+    token = os.environ.get("GNEWS_API_TOKEN")
+    if not token:
+        raise RuntimeError("GNews: secret ausente")
+    itens = []
+    for pagina in range(1, LIMITE_PAGINAS_GNEWS + 1):
+        parametros = {
+            "q": _termo_exato_api(termo),
+            "lang": "pt",
+            "country": "br",
+            "from": ini.strftime("%Y-%m-%dT00:00:00Z"),
+            "to": (fim - timedelta(days=1)).strftime("%Y-%m-%dT23:59:59Z"),
+            "max": 10,
+            "page": pagina,
+            "token": token,
+        }
+        url = "https://gnews.io/api/v4/search?" + urllib.parse.urlencode(parametros)
+        dados = _baixar_json_api("gnews", url, {}, baixar_fn, avisos)
+        if dados is None:
+            break
+        artigos = dados.get("articles")
+        if not isinstance(artigos, list):
+            raise RuntimeError("GNews: resposta inesperada")
+        for artigo in artigos:
+            link = artigo.get("url") or ""
+            fonte = artigo.get("source") or {}
+            itens.append(_item(artigo.get("title"), fonte.get("name") if isinstance(fonte, dict) else "",
+                               dominio_de(link), data_api(artigo.get("publishedAt")), link,
+                               artigo.get("description") or ""))
+        total = dados.get("totalArticles")
+        if len(artigos) < 10 or (isinstance(total, int) and total <= pagina * 10):
+            break
+        if pagina == LIMITE_PAGINAS_GNEWS:
+            avisos.append(f"GNews: limite de {LIMITE_PAGINAS_GNEWS * 10} "
+                          f"resultados possivelmente truncou {termo}.")
+    return itens
 
 
 def tarefas(fontes, ini, fim, janela, hoje):
@@ -1302,6 +1508,27 @@ def tarefas(fontes, ini, fim, janela, hoje):
             for termo in TERMOS_BASE:
                 yield ("GDELT", f"{termo[:26]} {br(ini_gdelt)} a {br(fim)}",
                        lambda baixar_fn, avisos, termo=termo: coletar_gdelt(termo, ini_gdelt, fim + timedelta(days=1), baixar_fn, avisos), None, termo)
+    for fonte, nome, limite_dias, funcao in (
+        ("currents", "Currents API", 30, consulta_currents),
+        ("gnews", "GNews", 30, consulta_gnews),
+    ):
+        if fonte not in fontes:
+            continue
+        ini_fonte = max(ini, hoje - timedelta(days=limite_dias - 1))
+        if ini < ini_fonte:
+            print(f"Aviso: {nome} no plano gratuito só alcança os últimos {limite_dias} dias; "
+                  f"consultando de {br(ini_fonte)} em diante.")
+        if fim >= ini_fonte:
+            for termo in TERMOS_BASE:
+                for i, f in janelas(ini_fonte, fim, 7):
+                    if fonte == "currents":
+                        yield (nome, f"{termo[:26]} {br(i)} a {br(f - timedelta(days=1))}",
+                               lambda baixar_fn, avisos, t=termo, a=i, b=f, fn=funcao:
+                               fn(t, a, b, baixar_fn, avisos), None, termo)
+                    else:
+                        yield (nome, f"{termo[:26]} {br(i)} a {br(f - timedelta(days=1))}",
+                               lambda baixar_fn, avisos, t=termo, a=i, b=f, fn=funcao:
+                               fn(t, a, b, baixar_fn, avisos), None, termo)
     if "locais" in fontes:
         for site, nome in LOCAIS_WORDPRESS.items():
             for termo in TERMOS_BASE:
@@ -1381,8 +1608,14 @@ def registrar_resumo(numeros):
         linhas += [f"| {v['dominio']} | {v['materias']} | {', '.join(v['nomes'][:2])} |" for v in sem_nome[:10]]
         linhas += [""]
     if numeros.get("por_fonte"):
-        linhas += ["| Fonte | Novas |", "| --- | --- |"]
-        linhas += [f"| {k} | {v} |" for k, v in sorted(numeros["por_fonte"].items(), key=lambda x: -x[1]) if v]
+        linhas += ["| Fonte | Novas | Duplicadas | Falsos positivos | Pendentes |",
+                   "| --- | ---: | ---: | ---: | ---: |"]
+        linhas += [
+            f"| {k} | {v.get('novas', 0)} | {v.get('duplicadas', 0)} | "
+            f"{v.get('falsos_positivos', 0)} | {v.get('pendentes', 0)} |"
+            for k, v in sorted(numeros.get("saude_fontes", {}).items(),
+                               key=lambda x: -x[1].get("novas", 0))
+        ]
     try:
         with open(caminho, "a", encoding="utf-8") as f:
             f.write("\n".join(linhas) + "\n")
@@ -1391,6 +1624,7 @@ def registrar_resumo(numeros):
 
 
 def principal(argv=None, baixar_fn=baixar):
+    global USO_APIS_VALIDO, USO_APIS_ATIVO
     ap = argparse.ArgumentParser()
     ap.add_argument("--inicio"); ap.add_argument("--fim")
     ap.add_argument("--dias", type=int, help="coleta só os últimos N dias")
@@ -1400,8 +1634,9 @@ def principal(argv=None, baixar_fn=baixar):
                     help="não coleta nada: põe todo veículo com o mesmo nome e leva junto as revisões já feitas")
     ap.add_argument("--sem-verificacao", action="store_true", help="não lê o texto das matérias (como antes)")
     ap.add_argument("--janela", type=int, default=7, help="tamanho da janela em dias (padrão 7)")
-    ap.add_argument("--fontes", default=",".join(FONTES),
-                    help="fontes separadas por vírgula: " + ", ".join(FONTES) + " (padrão: todas)")
+    ap.add_argument("--fontes", default=",".join(FONTES_ROTINA),
+                    help="fontes separadas por vírgula: " + ", ".join(FONTES)
+                    + " (padrão: fontes da rotina, sem GNews)")
     a = ap.parse_args(argv)
     fontes = [f.strip() for f in a.fontes.split(",") if f.strip()]
     invalidas = [f for f in fontes if f not in FONTES]
@@ -1457,12 +1692,21 @@ def principal(argv=None, baixar_fn=baixar):
         return 0
     indice = Indice(regs)
     novos, avisos, falhas, total_consultas, descartadas = 0, [], 0, 0, 0
-    por_fonte = {}
+    por_fonte, resultados_auditoria = {}, []
     saude_fontes = {}
+    REQUISICOES_API.clear()
+    USO_APIS.clear()
+    estado_consumo, USO_APIS_VALIDO = carregar_consumo_apis()
+    USO_APIS.update(estado_consumo)
+    USO_APIS_ATIVO = True
     todas_tarefas = list(tarefas(fontes, ini, fim, a.janela, hoje)) + list(tarefas_extras(fontes, ini, fim, hoje))
     for fonte, desc, fn, nome, termo in todas_tarefas:
         total_consultas += 1
-        saude = saude_fontes.setdefault(fonte, {"consultas": 0, "falhas": 0, "novas": 0})
+        saude = saude_fontes.setdefault(fonte, {
+            "consultas": 0, "falhas": 0, "novas": 0, "resultados_brutos": 0,
+            "duplicadas": 0, "fora_intervalo": 0, "fora_escopo": 0,
+            "falsos_positivos": 0, "novas_validas": 0, "pendentes": 0,
+        })
         saude["consultas"] += 1
         inicio_avisos = len(avisos)
         try:
@@ -1470,21 +1714,36 @@ def principal(argv=None, baixar_fn=baixar):
         except Exception as e:
             falhas += 1
             saude["falhas"] += 1
-            print(f"  falha em {fonte} '{desc}': {e}", file=sys.stderr)
+            erro = diagnostico_erro(e)
+            saude.setdefault("erros", [])
+            if erro not in saude["erros"]:
+                saude["erros"].append(erro)
+            print(f"  falha em {fonte} '{desc}': {erro}", file=sys.stderr)
             continue
         if len(avisos) > inicio_avisos:
             saude["avisos"] = saude.get("avisos", 0) + len(avisos) - inicio_avisos
+        saude["resultados_brutos"] += len(itens)
         achou = 0
         for it in itens:
             if not it["titulo"] or not it["data"]:
+                resultados_auditoria.append(resultado_coleta(
+                    it, fonte, desc, "dados_incompletos", "Sem título ou data de publicação."))
                 continue
             if not (ini.isoformat() <= it["data"] <= fim.isoformat()):
+                saude["fora_intervalo"] += 1
+                resultados_auditoria.append(resultado_coleta(
+                    it, fonte, desc, "fora_intervalo", "Data fora do intervalo solicitado."))
                 continue
             it = padronizar(it, nome)
             if eh_proprio(it) or not eh_materia(it["link"]) or eh_rede_social(it["link"]):
+                saude["fora_escopo"] += 1
+                resultados_auditoria.append(resultado_coleta(
+                    it, fonte, desc, "fora_escopo", "Domínio não jornalístico, institucional ou rede social."))
                 continue
             existente = indice.achar(it)
             if existente:
+                saude["duplicadas"] += 1
+                resultados_auditoria.append(resultado_coleta(it, fonte, desc, "duplicada"))
                 if it["dominio"] and not existente.get("dominio"):
                     existente["dominio"] = it["dominio"]
                 fs = existente.setdefault("fontes", [])
@@ -1503,14 +1762,42 @@ def principal(argv=None, baixar_fn=baixar):
                 time.sleep(PAUSA_VERIFICACAO if baixar_fn is baixar else 0)
                 if reg.get("descartada"):
                     descartadas += 1
+                    saude["falsos_positivos"] += 1
             indice.add(reg); regs.append(reg); novos += 1; achou += 1
+            situacao = situacao_editorial(reg)
+            if situacao == "valida":
+                saude["novas_validas"] += 1
+            elif situacao == "pendente":
+                saude["pendentes"] += 1
+            resultados_auditoria.append(resultado_coleta(
+                reg, fonte, desc, "falso_positivo" if reg.get("descartada") else situacao,
+                reg.get("motivo", "")))
         por_fonte[fonte] = por_fonte.get(fonte, 0) + achou
         saude["novas"] += achou
         print(f"{fonte:18} {desc[:60]:60} {len(itens):4} itens, {achou} novos", flush=True)
+    for fonte_api, nome_fonte in (
+        ("currents", "Currents API"),
+        ("gnews", "GNews"),
+    ):
+        if nome_fonte in saude_fontes:
+            saude_fontes[nome_fonte]["requisicoes_api"] = REQUISICOES_API.get(fonte_api, 0)
+            saude_fontes[nome_fonte]["consumo_diario_utc"] = (
+                USO_APIS.get("requests", {}).get(fonte_api, 0) if USO_APIS_VALIDO else None)
+            saude_fontes[nome_fonte]["limite_diario"] = LIMITES_REQUISICOES_API[fonte_api]
     salvar(regs); salvar_cache()
+    PASTA.mkdir(exist_ok=True)
+    RESULTADOS_PATH.write_text(json.dumps({
+        "quando": datetime.now().isoformat(timespec="seconds"),
+        "inicio": ini.isoformat(),
+        "fim": fim.isoformat(),
+        "observacao": "Metadados de resultados; sem texto integral de matérias ou credenciais.",
+        "itens": resultados_auditoria,
+    }, ensure_ascii=False, indent=1), encoding="utf-8")
     registrar_resumo({"quando": datetime.now().isoformat(timespec="seconds"), "novas": novos,
                       "descartadas": descartadas, "total": len(regs), "consultas": total_consultas,
-                      "falhas": falhas, "por_fonte": por_fonte, "saude_fontes": saude_fontes, "avisos": avisos, "sem_nome": veiculos_sem_nome(regs)})
+                      "falhas": falhas, "por_fonte": por_fonte, "saude_fontes": saude_fontes,
+                      "avisos": avisos, "consumo_api_diario": USO_APIS if USO_APIS_VALIDO else None,
+                      "sem_nome": veiculos_sem_nome(regs)})
     print("\nNovas matérias por fonte:", ", ".join(f"{k} {v}" for k, v in por_fonte.items()) or "nenhuma")
     print(f"Descartadas pela verificação do texto: {descartadas}")
     print(f"Concluído: {novos} matérias novas, {len(regs)} no total. Consultas: {total_consultas}. Falhas: {falhas}.")
