@@ -1,13 +1,15 @@
 {
- "quando": "2026-12-05T18:09:19",
- "novas": 18,
- "descartadas": 1,
- "total": 1153,
- "consultas": 162,
- "falhas": 10,
+ "quando": "2026-12-06T18:32:37",
+ "novas": 35,
+ "descartadas": 20,
+ "total": 1274,
+ "consultas": 193,
+ "falhas": 8,
  "por_fonte": {
-  "Google": 6,
-  "Bing": 2,
+  "Media Cloud": 0,
+  "Google": 3,
+  "Bing": 1,
+  "GDELT": 0,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
   "Portal Canaã": 0,
@@ -16,15 +18,17 @@
   "Portal Debate Carajás": 0,
   "Pebinha de Açúcar": 0,
   "Fato Regional": 0,
-  "Portal Amazônia": 0,
+  "Portal Amazônia": 1,
   "Carajás O Jornal": 0,
   "Portal Infopebas": 0,
   "Portal Chocopeba": 0,
   "Sudeste Paraense": 0,
   "Canaã Notícias": 0,
+  "Jornal A Notícia (AN10)": 0,
+  "Jornal A Notícia (AN10) (Bing)": 0,
   "Gazeta Carajás": 0,
   "Gazeta Carajás (Bing)": 0,
-  "DOL Carajás": 0,
+  "DOL Carajás": 1,
   "DOL Carajás (Bing)": 0,
   "G1 Pará": 0,
   "G1 Pará (Bing)": 0,
@@ -48,12 +52,28 @@
   "Agência Pará (Bing)": 0,
   "O Liberal": 0,
   "O Liberal (Bing)": 0,
-  "Estado do Pará Online": 0,
+  "Estado do Pará Online": 15,
   "Estado do Pará Online (Bing)": 0,
   "Rede Brasil de Televisão": 0,
   "Rede Brasil de Televisão (Bing)": 0,
   "Diário do Pará": 0,
   "Diário do Pará (Bing)": 0,
+  "Você News": 0,
+  "Você News (Bing)": 0,
+  "Uruá-Tapera": 0,
+  "Uruá-Tapera (Bing)": 0,
+  "Portal Espia": 0,
+  "Portal Espia (Bing)": 0,
+  "Portal Avança Pará": 0,
+  "Portal Avança Pará (Bing)": 0,
+  "Portal Canaã Notícias": 0,
+  "Portal Canaã Notícias (Bing)": 0,
+  "AF Notícias": 0,
+  "AF Notícias (Bing)": 0,
+  "Berokan FM": 5,
+  "Berokan FM (Bing)": 0,
+  "A Gazeta do Tapajós": 0,
+  "A Gazeta do Tapajós (Bing)": 0,
   "Zé Dudu (feed)": 0,
   "Correio de Carajás (feed)": 0,
   "Portal Canaã (feed)": 0,
@@ -62,16 +82,460 @@
   "Portal Debate Carajás (feed)": 0,
   "Pebinha de Açúcar (feed)": 0,
   "Fato Regional (feed)": 0,
-  "Portal Amazônia (feed)": 0,
   "Carajás O Jornal (feed)": 0,
   "Portal Infopebas (feed)": 0,
   "Portal Chocopeba (feed)": 0,
-  "Jornal A Notícia (AN10) (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 10
+  "Alerta do Google": 9,
+  "Gazeta Carajás (sitemap)": 0
  },
+ "saude_fontes": {
+  "Media Cloud": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Google": {
+   "consultas": 12,
+   "falhas": 0,
+   "novas": 3
+  },
+  "Bing": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 1
+  },
+  "GDELT": {
+   "consultas": 4,
+   "falhas": 3,
+   "novas": 0
+  },
+  "Zé Dudu": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Correio de Carajás": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Canaã": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Pebão": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Blog do Hiroshi Bogéa": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Debate Carajás": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Pebinha de Açúcar": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Fato Regional": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Amazônia": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 1
+  },
+  "Carajás O Jornal": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Infopebas": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Chocopeba": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Sudeste Paraense": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Canaã Notícias": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Jornal A Notícia (AN10)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Jornal A Notícia (AN10) (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Gazeta Carajás": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Gazeta Carajás (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "DOL Carajás": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 1
+  },
+  "DOL Carajás (Bing)": {
+   "consultas": 2,
+   "falhas": 1,
+   "novas": 0
+  },
+  "G1 Pará": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "G1 Pará (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Rondon Notícias": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Rondon Notícias (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Sindtifes-PA": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Sindtifes-PA (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "ADUNIFESSPA": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "ADUNIFESSPA (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Blog do Branco": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Blog do Branco (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Carajás em Foco": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Carajás em Foco (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Xinguara Ativa": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Xinguara Ativa (Bing)": {
+   "consultas": 2,
+   "falhas": 1,
+   "novas": 0
+  },
+  "Plantão Canaã": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Plantão Canaã (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Roma News": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Roma News (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Agência Pará": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Agência Pará (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "O Liberal": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "O Liberal (Bing)": {
+   "consultas": 2,
+   "falhas": 1,
+   "novas": 0
+  },
+  "Estado do Pará Online": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 15
+  },
+  "Estado do Pará Online (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Rede Brasil de Televisão": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Rede Brasil de Televisão (Bing)": {
+   "consultas": 2,
+   "falhas": 1,
+   "novas": 0
+  },
+  "Diário do Pará": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Diário do Pará (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Você News": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Você News (Bing)": {
+   "consultas": 2,
+   "falhas": 1,
+   "novas": 0
+  },
+  "Uruá-Tapera": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Uruá-Tapera (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Espia": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Espia (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Avança Pará": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Avança Pará (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Canaã Notícias": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Canaã Notícias (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "AF Notícias": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "AF Notícias (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Berokan FM": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 5
+  },
+  "Berokan FM (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "A Gazeta do Tapajós": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "A Gazeta do Tapajós (Bing)": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Zé Dudu (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Correio de Carajás (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Canaã (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Pebão (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Blog do Hiroshi Bogéa (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Debate Carajás (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Pebinha de Açúcar (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Fato Regional (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Carajás O Jornal (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Infopebas (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Portal Chocopeba (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Sudeste Paraense (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Canaã Notícias (feed)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  },
+  "Alerta do Google": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 9
+  },
+  "Gazeta Carajás (sitemap)": {
+   "consultas": 1,
+   "falhas": 0,
+   "novas": 0
+  }
+ },
+ "avisos": [],
  "sem_nome": [
+  {
+   "dominio": "portalgurupi.com.br",
+   "materias": 7,
+   "nomes": [
+    "portalgurupi.com.br",
+    "Portal & TV Gurupi"
+   ],
+   "exemplo": "Professora Tem Notebook E Mochila Furtados De Carro Na Av. Rômulo Maiorana, Em B"
+  },
+  {
+   "dominio": "paraonline.com.br",
+   "materias": 7,
+   "nomes": [
+    "paraonline.com.br"
+   ],
+   "exemplo": "Jovem veterinário de 25 anos morre em acidente na BR-222, em Marabá"
+  },
+  {
+   "dominio": "news.folhadoprogresso.com.br",
+   "materias": 7,
+   "nomes": [
+    "news.folhadoprogresso",
+    "Jornal Folha do Progresso",
+    "folhadoprogresso.com.br"
+   ],
+   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
+  },
   {
    "dominio": "entretextosassessoria.com.br",
    "materias": 7,
@@ -81,13 +545,13 @@
    "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
   },
   {
-   "dominio": "pciconcursos.com.br",
+   "dominio": "opovo.com.br",
    "materias": 6,
    "nomes": [
-    "pciconcursos.com.br",
-    "PCI Concursos"
+    "opovo.com.br",
+    "O POVO"
    ],
-   "exemplo": "Concursos com vagas para Professor - Ciências e Agroecologia"
+   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
   },
   {
    "dominio": "portalpara24horas.com.br",
@@ -98,45 +562,20 @@
    "exemplo": "Estudantes de Jornalismo da Unifesspa levam seis prêmios em simpósio no Maranhão"
   },
   {
-   "dominio": "gov.br",
+   "dominio": "destakjornal.com.br",
    "materias": 4,
    "nomes": [
-    "gov.br",
-    "GOV.BR"
+    "destakjornal.com.br"
    ],
-   "exemplo": "Linha 3: Abrangência nacional - GOV.BR"
+   "exemplo": "Recursos para segurança e educação na Amazônia e melhorias em presídios federais"
   },
   {
-   "dominio": "cursosdoportal.com.br",
+   "dominio": "pontaporainforma.com.br",
    "materias": 4,
    "nomes": [
-    "cursosdoportal.com.br"
+    "pontaporainforma.com.br"
    ],
-   "exemplo": "Questão 2357796 de Veterinária - CEPS UFPA 2018 - Portal Concursos"
-  },
-  {
-   "dominio": "proceedings.science",
-   "materias": 4,
-   "nomes": [
-    "proceedings.science"
-   ],
-   "exemplo": "Paiá News e as discussões da COP30 no Pará: práticas de um jornalismo audiovisua"
-  },
-  {
-   "dominio": "studocu.com",
-   "materias": 3,
-   "nomes": [
-    "studocu.com"
-   ],
-   "exemplo": "Diagrama de Ishikawa: Análise de Falhas no Processo de Envase e Rotulagem - Stud"
-  },
-  {
-   "dominio": "atlaspublico.com.br",
-   "materias": 3,
-   "nomes": [
-    "atlaspublico"
-   ],
-   "exemplo": "Processo Seletivo Universidade Federal do Sul e Sudeste do Pará (Unifesspa) 2027"
+   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
   },
   {
    "dominio": "giromixnews.com.br",
@@ -145,14 +584,6 @@
     "giromixnews.com.br"
    ],
    "exemplo": "Unifesspa entrega título de Doutora Honoris Causa a Dilma Rousseff na China"
-  },
-  {
-   "dominio": "querolicitacao.com.br",
-   "materias": 3,
-   "nomes": [
-    "querolicitacao.com.br"
-   ],
-   "exemplo": "Registro de preços para a… · Pregão 8/2026 · Marabá/PA - Quero Licitação"
   },
   {
    "dominio": "www12.senado.leg.br",
@@ -164,6 +595,24 @@
    "exemplo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos"
   },
   {
+   "dominio": "metronews.com.br",
+   "materias": 3,
+   "nomes": [
+    "Metrô News Jornal",
+    "metronews.com.br"
+   ],
+   "exemplo": "Recursos adicionais para segurança e educação em presídios e na Amazônia"
+  },
+  {
+   "dominio": "gov.br",
+   "materias": 3,
+   "nomes": [
+    "gov.br",
+    "GOV.BR"
+   ],
+   "exemplo": "Ibama promove audiência pública sobre o Projeto Mina do Alemão, em Parauapebas ("
+  },
+  {
    "dominio": "revistaamazonia.com.br",
    "materias": 3,
    "nomes": [
@@ -173,37 +622,22 @@
    "exemplo": "Operários abriam terreno para uma ferrovia no Maranhão e acharam ossos gigantes:"
   },
   {
-   "dominio": "afnoticias.com.br",
+   "dominio": "conexaoto.com.br",
    "materias": 3,
    "nomes": [
-    "afnoticias.com.br",
-    "AF Notícias"
+    "Conexão Tocantins",
+    "conexaoto.com.br"
    ],
-   "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
+   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
   },
   {
-   "dominio": "even3.com.br",
-   "materias": 2,
+   "dominio": "terra.com.br",
+   "materias": 3,
    "nomes": [
-    "even3.com.br"
+    "Terra",
+    "terra.com.br"
    ],
-   "exemplo": "IX SEMANA ACADÊMICA DE ENGENHARIA CIVIL - UNIFESSPA | Hub Even3"
-  },
-  {
-   "dominio": "ojs.revistadcs.com",
-   "materias": 2,
-   "nomes": [
-    "ojs.revistadcs.com"
-   ],
-   "exemplo": "a mediação de um professor de matemática em uma escola do campo à luz da maiêuti"
-  },
-  {
-   "dominio": "govinfo.com.br",
-   "materias": 2,
-   "nomes": [
-    "govinfo.com.br"
-   ],
-   "exemplo": "Aquisição de material permanente de tecnologia da informação e comunic | GovInfo"
+   "exemplo": "MEC autoriza cursos de Inteligência Artificial e Ciência de Dados em federais"
   },
   {
    "dominio": "portalf5.com.br",
@@ -214,69 +648,12 @@
    "exemplo": "Seminário em Marabá debate igualdade racial e de gênero - Portal F5"
   },
   {
-   "dominio": "mapacultural.pa.gov.br",
-   "materias": 2,
-   "nomes": [
-    "mapacultural.pa.gov.br"
-   ],
-   "exemplo": "Henrique Sousa - Mapa cultural do Pará"
-  },
-  {
-   "dominio": "aluno.com.br",
-   "materias": 2,
-   "nomes": [
-    "aluno.com.br"
-   ],
-   "exemplo": "Química na UNIFESSPA: nota de corte 2025 | aluno.com.br"
-  },
-  {
-   "dominio": "notadecorte.ia.br",
-   "materias": 2,
-   "nomes": [
-    "notadecorte.ia.br"
-   ],
-   "exemplo": "Nota de corte da UNIFESSPA no SISU 2026: cursos da saúde"
-  },
-  {
    "dominio": "canaadoscarajas.pa.gov.br",
    "materias": 2,
    "nomes": [
     "canaadoscarajas.pa.gov.br"
    ],
    "exemplo": "IV Seminário da Educação Infantil promove troca de experiências e reflexão sobre"
-  },
-  {
-   "dominio": "news.folhadoprogresso.com.br",
-   "materias": 2,
-   "nomes": [
-    "news.folhadoprogresso",
-    "Jornal Folha do Progresso"
-   ],
-   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
-  },
-  {
-   "dominio": "portalgurupi.com.br",
-   "materias": 2,
-   "nomes": [
-    "Portal & TV Gurupi"
-   ],
-   "exemplo": "Jovem Veterinário Morre Em Trágico Acidente Na BR-222 Em Marabá"
-  },
-  {
-   "dominio": "uruatapera.com",
-   "materias": 2,
-   "nomes": [
-    "uruatapera.com"
-   ],
-   "exemplo": "Unifesspa firma acordo na China e entrega título honoris causa a Dilma Rousseff"
-  },
-  {
-   "dominio": "periodicos.fclar.unesp.br",
-   "materias": 2,
-   "nomes": [
-    "periodicos.fclar.unesp.br"
-   ],
-   "exemplo": "Avaliadores Ad hoc 2017-2018 | DOXA: Revista Brasileira de Psicologia e Educação"
   },
   {
    "dominio": "tribunadoagreste.com.br",
@@ -287,76 +664,12 @@
    "exemplo": "Tensões entre Argentina e Irã após classificação de forças como terroristas"
   },
   {
-   "dominio": "livrosabertos.abcd.usp.br",
-   "materias": 2,
-   "nomes": [
-    "livrosabertos.abcd.usp.br"
-   ],
-   "exemplo": "Por outras regiões, para outras amazônias: cidades, geopolítica da mineração e l"
-  },
-  {
-   "dominio": "docsity.com",
-   "materias": 2,
-   "nomes": [
-    "docsity.com"
-   ],
-   "exemplo": "resumo termico refri | Esquemas Mecânica - Docsity"
-  },
-  {
-   "dominio": "periodicos.uem.br",
-   "materias": 2,
-   "nomes": [
-    "periodicos.uem.br"
-   ],
-   "exemplo": "Vista do Desafios dos egressos da LEdoC/Unifesspa no enfrentamento de desigualda"
-  },
-  {
-   "dominio": "redeintegra.mec.gov.br",
-   "materias": 2,
-   "nomes": [
-    "redeintegra.mec.gov.br"
-   ],
-   "exemplo": "Leíldes Alves dos Santos Silva - Técnico Adm. - IFPA - Rede Integra MEC"
-  },
-  {
-   "dominio": "portalcanaanoticias.com.br",
-   "materias": 2,
-   "nomes": [
-    "portalcanaanoticias.com.br"
-   ],
-   "exemplo": "Unifesspa usa matemática prática para preparar alunos do Pará para o Enem"
-  },
-  {
    "dominio": "bico24horas.com.br",
    "materias": 2,
    "nomes": [
     "Bico 24 Horas"
    ],
    "exemplo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede"
-  },
-  {
-   "dominio": "periodicos.unespar.edu.br",
-   "materias": 2,
-   "nomes": [
-    "periodicos.unespar.edu.br"
-   ],
-   "exemplo": "formação continuada de professores especialistas em - Periódicos Unespar"
-  },
-  {
-   "dominio": "mondru.com",
-   "materias": 2,
-   "nomes": [
-    "mondru.com"
-   ],
-   "exemplo": "Quanto dura a eternidade - Mondru"
-  },
-  {
-   "dominio": "educacaotecnologica.com.br",
-   "materias": 2,
-   "nomes": [
-    "educacaotecnologica.com.br"
-   ],
-   "exemplo": "Lei nº 15.100/2025 e o Uso de Celulares nas Escolas: Percepções de Professores e"
   },
   {
    "dominio": "edestaquebrasilia.com.br",
@@ -375,44 +688,37 @@
    "exemplo": "Mapa das vagas do Sisu 2027: confira as instituições por estado"
   },
   {
-   "dominio": "jusbrasil.com.br",
+   "dominio": "oimpacto.com.br",
    "materias": 2,
    "nomes": [
-    "jusbrasil.com.br"
+    "O Impacto",
+    "Jornal O Impacto"
    ],
-   "exemplo": "Petição - TRF1 - Ação Ingresso no Curso Superior - Apelação Cível - contra Unive"
+   "exemplo": "UFOPA PROMOVE WORKSHOP SOBRE MINERAÇÃO E INOVAÇÃO EM SANTARÉM"
   },
   {
-   "dominio": "ocupabrasil.com.br",
-   "materias": 1,
+   "dominio": "correiobraziliense.com.br",
+   "materias": 2,
    "nomes": [
-    "ocupabrasil.com.br"
+    "correiobraziliense.com.br"
    ],
-   "exemplo": "Patricia Gomes Maciel · Função gratificada FG nível 1 · UNIFESSPA"
+   "exemplo": "Homero existiu? O mistÃ©rio por trÃ¡s do autor de 'A Odisseia'"
   },
   {
-   "dominio": "forproex.ufrj.br",
-   "materias": 1,
+   "dominio": "acessa.com",
+   "materias": 2,
    "nomes": [
-    "forproex.ufrj.br"
+    "acessa.com"
    ],
-   "exemplo": "Instituições Associadas - FORPROEX - UFRJ"
+   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
   },
   {
-   "dominio": "revistas.ufg.br",
+   "dominio": "acervomais.com.br",
    "materias": 1,
    "nomes": [
-    "revistas.ufg.br"
+    "acervomais.com.br"
    ],
-   "exemplo": "Is the Brazilian pork export market mature? An analysis of the persistence of sh"
-  },
-  {
-   "dominio": "radioberokanfm.com.br",
-   "materias": 1,
-   "nomes": [
-    "radioberokanfm.com.br"
-   ],
-   "exemplo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027 - berokan fm"
+   "exemplo": "Evidências de validade semântica da tradução para o português do software open h"
   },
   {
    "dominio": "jornaldosertao.com.br",
@@ -423,36 +729,12 @@
    "exemplo": "Gestores debatem interiorização das universidades em encontro na Ufob - Jornal d"
   },
   {
-   "dominio": "ceps.ufpa.br",
-   "materias": 1,
-   "nomes": [
-    "ceps.ufpa.br"
-   ],
-   "exemplo": "PSE UNIFESSPA 2016-1 - CEPS/UFPA"
-  },
-  {
-   "dominio": "_dc-mx.56a89b1d18e3.enanpege.com.br",
-   "materias": 1,
-   "nomes": [
-    "_dc-mx.56a89b1d18e3.enanpege.com.br"
-   ],
-   "exemplo": "o jogo da memória de geometria e a planificação das formas ge"
-  },
-  {
    "dominio": "agenciasertao.com",
    "materias": 1,
    "nomes": [
     "Agência Sertão"
    ],
    "exemplo": "Ufob sedia encontro de universidades federais em Barreiras a partir do dia 10"
-  },
-  {
-   "dominio": "stricto.social.br",
-   "materias": 1,
-   "nomes": [
-    "stricto.social.br"
-   ],
-   "exemplo": "Mestrados e doutorados no Pará (PA) - Stricto"
   },
   {
    "dominio": "redenoticiasdamazonia.com.br",
@@ -471,22 +753,6 @@
    "exemplo": "Estudantes de jornalismo ganham seis prêmios com produções experimentais ... - R"
   },
   {
-   "dominio": "periodicos.ufmg.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.ufmg.br"
-   ],
-   "exemplo": "Por que não chamar o fascismo de fascismo? A fragilidade em utilizar outras nome"
-  },
-  {
-   "dominio": "cms.stf.jus.br",
-   "materias": 1,
-   "nomes": [
-    "cms.stf.jus.br"
-   ],
-   "exemplo": "Regiões / Instituições - EDITAL PARA COLETA DE SUBSÍDIOS 02-2025 Tema: Autonomia"
-  },
-  {
    "dominio": "cnbb.org.br",
    "materias": 1,
    "nomes": [
@@ -501,38 +767,6 @@
     "ojeitocerto.com.br"
    ],
    "exemplo": "Arquitetura indígena brasileira: ocas, malocas e aldeias"
-  },
-  {
-   "dominio": "indigenascientistas.one",
-   "materias": 1,
-   "nomes": [
-    "indigenascientistas.one"
-   ],
-   "exemplo": "Amazônia Legal - Cientistas Indígenas"
-  },
-  {
-   "dominio": "scholar.google.fr",
-   "materias": 1,
-   "nomes": [
-    "scholar.google.fr"
-   ],
-   "exemplo": "‪Francisco Ribeiro da Costa‬ - ‪Google Scholar‬"
-  },
-  {
-   "dominio": "agazetadotapajos.com.br",
-   "materias": 1,
-   "nomes": [
-    "agazetadotapajos.com.br"
-   ],
-   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
-  },
-  {
-   "dominio": "somos.ufmg.br",
-   "materias": 1,
-   "nomes": [
-    "somos.ufmg.br"
-   ],
-   "exemplo": "LETRAS - Somos UFMG"
   },
   {
    "dominio": "zecanews.com.br",
@@ -551,14 +785,6 @@
    "exemplo": "Canaã dos Carajás cria por lei a Cidade Universitária Multicampi - Thiago Public"
   },
   {
-   "dominio": "preprints.scielo.org",
-   "materias": 1,
-   "nomes": [
-    "preprints.scielo.org"
-   ],
-   "exemplo": "A CRIAÇÃO DA UNIVERSIDADE FEDERAL DO MARAJÓ OCIDENTAL - SciELO Preprints"
-  },
-  {
    "dominio": "farmaciafarmanato.com",
    "materias": 1,
    "nomes": [
@@ -575,36 +801,12 @@
    "exemplo": "Controle da venda de antibióticos avançou, mas uso inadequado ainda desafia o Br"
   },
   {
-   "dominio": "seeklogo.com",
-   "materias": 1,
-   "nomes": [
-    "seeklogo.com"
-   ],
-   "exemplo": "Universidade Federal do Sul e Sudeste do Pará Logo PNG Vector - Seeklogo"
-  },
-  {
-   "dominio": "ojs.veredasjournal.com",
-   "materias": 1,
-   "nomes": [
-    "ojs.veredasjournal.com"
-   ],
-   "exemplo": "challenges and opportunities for the ethical, critical, and responsible use of g"
-  },
-  {
    "dominio": "xinguara.pa.gov.br",
    "materias": 1,
    "nomes": [
     "xinguara.pa.gov.br"
    ],
    "exemplo": "Campanha Mamas Protegidas oferece atendimento gratuito para cães e gatos em Xing"
-  },
-  {
-   "dominio": "empresas.listapa.com.br",
-   "materias": 1,
-   "nomes": [
-    "empresas.listapa.com.br"
-   ],
-   "exemplo": "Unifesspa - Campus de Xinguara em Xinguara-PA - Listapa"
   },
   {
    "dominio": "18horas.com.br",
@@ -615,28 +817,12 @@
    "exemplo": "Governo federal promete mais recursos para combate ao crime na Amazônia e obras "
   },
   {
-   "dominio": "mapadoacerto.com.br",
-   "materias": 1,
-   "nomes": [
-    "mapadoacerto.com.br"
-   ],
-   "exemplo": "Questão de Contabilidade Pública · 2020 · FADESP · Consideram-se as… | Mapa do A"
-  },
-  {
    "dominio": "conectadoaopoder.com.br",
    "materias": 1,
    "nomes": [
     "conectadoaopoder.com.br"
    ],
    "exemplo": "Presidência sanciona três leis que destinam R$ 141,6 milhões a áreas públicas"
-  },
-  {
-   "dominio": "latindex.org",
-   "materias": 1,
-   "nomes": [
-    "latindex.org"
-   ],
-   "exemplo": "Sistema regional de información en línea para Revistas científicas de América .."
   },
   {
    "dominio": "brasilemfolhas.com.br",
@@ -655,22 +841,6 @@
    "exemplo": "Inteligência artificial pode gerar economia de até 30% nas prefeituras, acredita"
   },
   {
-   "dominio": "vouprafaculdade.com.br",
-   "materias": 1,
-   "nomes": [
-    "vouprafaculdade.com.br"
-   ],
-   "exemplo": "Faculdades e Universidades Federais no Brasil"
-  },
-  {
-   "dominio": "sitedoenem.com.br",
-   "materias": 1,
-   "nomes": [
-    "sitedoenem.com.br"
-   ],
-   "exemplo": "Universidades e faculdades em Pará (PA) | Sitedoenem"
-  },
-  {
    "dominio": "deolhonosertao.com.br",
    "materias": 1,
    "nomes": [
@@ -685,46 +855,6 @@
     "bra1.com.br"
    ],
    "exemplo": "Lei 15.535 abre crédito de R$ 11,5 milhões para Educação e Segurança Pública"
-  },
-  {
-   "dominio": "metronews.com.br",
-   "materias": 1,
-   "nomes": [
-    "Metrô News Jornal"
-   ],
-   "exemplo": "Recursos adicionais para segurança e educação em presídios e na Amazônia"
-  },
-  {
-   "dominio": "periodicos.ufsc.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.ufsc.br"
-   ],
-   "exemplo": ". | Ilha do Desterro A Journal of English Language, Literatures in English and C"
-  },
-  {
-   "dominio": "periodicos.ifg.edu.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.ifg.edu.br"
-   ],
-   "exemplo": "HOMENS DE ARMAS, CORPOS VIGIADOS: masculinidade e sodomia | Convergências"
-  },
-  {
-   "dominio": "comperve.ufrn.br",
-   "materias": 1,
-   "nomes": [
-    "comperve.ufrn.br"
-   ],
-   "exemplo": "PROFLETRAS 02.2025 - Resultado da validação PCD - Comperve"
-  },
-  {
-   "dominio": "ubi.pt",
-   "materias": 1,
-   "nomes": [
-    "ubi.pt"
-   ],
-   "exemplo": "Fernando Jesus da Rocha - UBI"
   },
   {
    "dominio": "sindjuf-paap.org.br",
@@ -751,36 +881,12 @@
    "exemplo": "LaQuiProN marca presença em dois importantes congressos científicos nacionais co"
   },
   {
-   "dominio": "periodicos.unifesp.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.unifesp.br"
-   ],
-   "exemplo": "Equipe Editorial | Revista Internacional de Debates da Administração & Públicas "
-  },
-  {
-   "dominio": "periodicos.ufal.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.ufal.br"
-   ],
-   "exemplo": "Ensino de Educação Moral e Cívica no Brasil: a pesquisa acadêmica sobre livros d"
-  },
-  {
    "dominio": "infomoney.com.br",
    "materias": 1,
    "nomes": [
     "infomoney.com.br"
    ],
    "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
-  },
-  {
-   "dominio": "hubpolitico.com.br",
-   "materias": 1,
-   "nomes": [
-    "hubpolitico.com.br"
-   ],
-   "exemplo": "PLN 10/2026: Abre ao Orçamento Fiscal da União | Senado"
   },
   {
    "dominio": "spacemoney.com.br",
@@ -791,22 +897,6 @@
    "exemplo": "Congresso aprova 25 PLNs e R$ 152 bi em créditos suplementares para 2026"
   },
   {
-   "dominio": "researchgate.net",
-   "materias": 1,
-   "nomes": [
-    "researchgate.net"
-   ],
-   "exemplo": "UMA PROPOSTA DE VOCABULÁRIO REGIONAL DO ESCRITOR MARABAENSE ADEMIR BRAZ"
-  },
-  {
-   "dominio": "portal.amelica.org",
-   "materias": 1,
-   "nomes": [
-    "portal.amelica.org"
-   ],
-   "exemplo": "Búsqueda de autores - AmeliCA"
-  },
-  {
    "dominio": "anpur.org.br",
    "materias": 1,
    "nomes": [
@@ -815,44 +905,12 @@
    "exemplo": "Seleção para mestrado em Planejamento e Desenvolvimento Regional e Urbano na ..."
   },
   {
-   "dominio": "pubs.acs.org",
-   "materias": 1,
-   "nomes": [
-    "pubs.acs.org"
-   ],
-   "exemplo": "Observation and Analysis of Incoherent Second-Harmonic Generation in Gold Nanocl"
-  },
-  {
-   "dominio": "periodicos.ufrn.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.ufrn.br"
-   ],
-   "exemplo": "contribuições para consultorias em inovação no Judiciário e para elaboração de c"
-  },
-  {
-   "dominio": "hotmart.com",
-   "materias": 1,
-   "nomes": [
-    "hotmart.com"
-   ],
-   "exemplo": "Demétrius Araújo na Hotmart"
-  },
-  {
    "dominio": "racismoambiental.net.br",
    "materias": 1,
    "nomes": [
     "Combate Racismo Ambiental"
    ],
    "exemplo": "Mexilhão-dourado avança na Amazônia e ameaça o sustento de pescadores"
-  },
-  {
-   "dominio": "wfkadvogados.com",
-   "materias": 1,
-   "nomes": [
-    "wfkadvogados.com"
-   ],
-   "exemplo": "Sócios e Advogados - WFK ADVOGADOS"
   },
   {
    "dominio": "paramais.com.br",
@@ -877,14 +935,6 @@
     "abde.org.br"
    ],
    "exemplo": "Prêmio ABDE-BID divulga vencedores da 12ª edição"
-  },
-  {
-   "dominio": "revistaaposta.com",
-   "materias": 1,
-   "nomes": [
-    "revistaaposta.com"
-   ],
-   "exemplo": "View of GOVERNANÇA PATRIMONIAL MUNICIPAL E ARTICULAÇÃO NORMATIVA NO ..."
   },
   {
    "dominio": "ufnt.edu.br",
@@ -919,14 +969,6 @@
    "exemplo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na"
   },
   {
-   "dominio": "seletivo.profei.com.br",
-   "materias": 1,
-   "nomes": [
-    "seletivo.profei.com.br"
-   ],
-   "exemplo": "PROGRAMA DE PÓS-GRADUAÇÃO EDUCAÇÃO INCLUSIVA - Processo Seletivo PROFEI 2027"
-  },
-  {
    "dominio": "brasil.mongabay.com",
    "materias": 1,
    "nomes": [
@@ -951,46 +993,6 @@
    "exemplo": "Mapa das vagas do Sisu 2027: veja universidades e institutos por região"
   },
   {
-   "dominio": "revista.rbc.org.br",
-   "materias": 1,
-   "nomes": [
-    "revista.rbc.org.br"
-   ],
-   "exemplo": "estudo de caso com dados do PRODES e imagens do satélite Sentinel"
-  },
-  {
-   "dominio": "gabaritopro.com",
-   "materias": 1,
-   "nomes": [
-    "gabaritopro.com"
-   ],
-   "exemplo": "Nota de Corte do Sisu 2025: Ciências Naturais | GabaritoPRO"
-  },
-  {
-   "dominio": "fotto.com.br",
-   "materias": 1,
-   "nomes": [
-    "fotto.com.br"
-   ],
-   "exemplo": "Fotos - CORRIDA UNIFESSPA - Fotto"
-  },
-  {
-   "dominio": "concursos.estrategia.com",
-   "materias": 1,
-   "nomes": [
-    "concursos.estrategia.com"
-   ],
-   "exemplo": "Questão No ensaio de resistência à compressão axial de um corpo de prova cilíndr"
-  },
-  {
-   "dominio": "collegematcher.com",
-   "materias": 1,
-   "nomes": [
-    "collegematcher.com"
-   ],
-   "exemplo": "Universities in Pará, Brazil — All 76 Institutions | CollegeMatcher"
-  },
-  {
    "dominio": "expresso222.com.br",
    "materias": 1,
    "nomes": [
@@ -999,52 +1001,12 @@
    "exemplo": "IT Forum Mulheres: de Eldorado do Carajás ao doutorado, Léia Sousa “hackeou” o s"
   },
   {
-   "dominio": "sisusimulator.com.br",
-   "materias": 1,
-   "nomes": [
-    "sisusimulator.com.br"
-   ],
-   "exemplo": "FÍSICA (UNIFESSPA - CAMPUS DE MARABÁ - UNIDADE III) - SiSU Simulator"
-  },
-  {
-   "dominio": "www2.mppa.mp.br",
-   "materias": 1,
-   "nomes": [
-    "www2.mppa.mp.br"
-   ],
-   "exemplo": "Estágio de nível superior | Portal MPPA"
-  },
-  {
-   "dominio": "opovo.com.br",
-   "materias": 1,
-   "nomes": [
-    "O POVO"
-   ],
-   "exemplo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas às mudanças climática"
-  },
-  {
-   "dominio": "periodicos.newsciencepubl.com",
-   "materias": 1,
-   "nomes": [
-    "periodicos.newsciencepubl.com"
-   ],
-   "exemplo": "INTENÇÃO EMPREENDEDORA EM UNIVERSITÁRIOS UMA ANÁLISE DESCRITIVA DO ..."
-  },
-  {
    "dominio": "portalpne.com",
    "materias": 1,
    "nomes": [
     "Portal PNE"
    ],
    "exemplo": "Mapa das vagas do Sisu 2027"
-  },
-  {
-   "dominio": "revistaedugeo.com.br",
-   "materias": 1,
-   "nomes": [
-    "revistaedugeo.com.br"
-   ],
-   "exemplo": "Visualização de Educação em tempos de Covid-19: - Revista Brasileira de Educação"
   },
   {
    "dominio": "jornalinfoco.com",
@@ -1063,22 +1025,6 @@
    "exemplo": "Pesquisador ligado à UFNT ganha prêmio da Unicamp por estudos sobre memória e .."
   },
   {
-   "dominio": "periodicos.ufpel.edu.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.ufpel.edu.br"
-   ],
-   "exemplo": "Literatura sem-lugar nos anos finais | Revista Linguagem & Ensino"
-  },
-  {
-   "dominio": "periodicorease.pro.br",
-   "materias": 1,
-   "nomes": [
-    "periodicorease.pro.br"
-   ],
-   "exemplo": "uma análise interseccional à luz da história da educação e da legislação brasile"
-  },
-  {
    "dominio": "comprerural.com",
    "materias": 1,
    "nomes": [
@@ -1093,14 +1039,6 @@
     "A Voz de Santa Quitéria"
    ],
    "exemplo": "Uece aprova pesquisa para tornar criação de ovinos e caprinos mais resistente às"
-  },
-  {
-   "dominio": "recima21.com.br",
-   "materias": 1,
-   "nomes": [
-    "recima21.com.br"
-   ],
-   "exemplo": "ESTUDO DE CASO EM UMA MINA DE FERRO A CÉU ABERTO NO SUDESTE DO PARÁ"
   },
   {
    "dominio": "gcmais.com.br",
@@ -1159,38 +1097,6 @@
    "exemplo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas ao clima - Portal Jij"
   },
   {
-   "dominio": "embrapa.br",
-   "materias": 1,
-   "nomes": [
-    "embrapa.br"
-   ],
-   "exemplo": "Anaiane Pereira Souza - Equipe - Portal Embrapa"
-  },
-  {
-   "dominio": "asmecbeneficios.com",
-   "materias": 1,
-   "nomes": [
-    "asmecbeneficios.com"
-   ],
-   "exemplo": "Entidades Vinculadas ao MEC | Quem Pode Participar | ASMEC"
-  },
-  {
-   "dominio": "ufpi.br",
-   "materias": 1,
-   "nomes": [
-    "ufpi.br"
-   ],
-   "exemplo": "Conversas entre Meninas e Engenheiras: Construindo Redes - UFPI"
-  },
-  {
-   "dominio": "enemhub.com.br",
-   "materias": 1,
-   "nomes": [
-    "enemhub.com.br"
-   ],
-   "exemplo": "Nota de corte Administração UNIFESSPA (SISU 2026) - EnemHub"
-  },
-  {
    "dominio": "midianinja.org",
    "materias": 1,
    "nomes": [
@@ -1199,12 +1105,12 @@
    "exemplo": "Prouni abre caminhos para estudantes que enfrentam barreiras para chegar à unive"
   },
   {
-   "dominio": "guiadeguarnicoes.com",
+   "dominio": "atlaspublico.com.br",
    "materias": 1,
    "nomes": [
-    "guiadeguarnicoes.com"
+    "atlaspublico"
    ],
-   "exemplo": "Morar em Marabá-PA: guia da guarnição para militares e famílias"
+   "exemplo": "Ibama convoca audiência pública sobre projeto de cobre e ouro da Vale na Flona d"
   },
   {
    "dominio": "plural.jor.br",
@@ -1221,22 +1127,6 @@
     "Blog de Rocha"
    ],
    "exemplo": "Unifap: inscrições abertas para doutorado em educação na Amazônia"
-  },
-  {
-   "dominio": "superprof.co.mz",
-   "materias": 1,
-   "nomes": [
-    "superprof.co.mz"
-   ],
-   "exemplo": "Wasley - Prof de direito dos negócios - 509 MZN/h"
-  },
-  {
-   "dominio": "periodicos.ufsm.br",
-   "materias": 1,
-   "nomes": [
-    "periodicos.ufsm.br"
-   ],
-   "exemplo": "NOTICING, MEDIAÇÃO E LETRAMENTO NA ESCRITA EM LÍNGUA INGLESA - Periódicos UFSM"
   },
   {
    "dominio": "portalolavodutra.com.br",
@@ -1287,14 +1177,6 @@
    "exemplo": "Brasil ganhou mais de 1200 novas vagas de medicina em 2026 - Resmedica"
   },
   {
-   "dominio": "educa.fcc.org.br",
-   "materias": 1,
-   "nomes": [
-    "educa.fcc.org.br"
-   ],
-   "exemplo": "Agradecimentos - Educ@"
-  },
-  {
    "dominio": "valorinternational.globo.com",
    "materias": 1,
    "nomes": [
@@ -1311,28 +1193,12 @@
    "exemplo": "SRInter-UFSCar promove, em 27/08, primeiro workshop sobre gestão de relações ..."
   },
   {
-   "dominio": "reeleito.com.br",
-   "materias": 1,
-   "nomes": [
-    "reeleito.com.br"
-   ],
-   "exemplo": "Prefeito em Rondon do Pará (PA) 2020: votos por bairro e local · Reeleito"
-  },
-  {
    "dominio": "grafittinews.com.br",
    "materias": 1,
    "nomes": [
     "Grafitti News"
    ],
    "exemplo": "Ex-reitores de universidades públicas divulgam manifesto em apoio à reeleição de"
-  },
-  {
-   "dominio": "plataformaassaad.com.br",
-   "materias": 1,
-   "nomes": [
-    "plataformaassaad.com.br"
-   ],
-   "exemplo": "Depoimento de Eryson Sampaio: Engenharia Civil na UNIFESSPA - Plataforma Assaad"
   },
   {
    "dominio": "viva.com.br",
@@ -1375,6 +1241,14 @@
    "exemplo": "Cinco pesquisas recebem um total de R$ 2,5 milhões para transformar dados climát"
   },
   {
+   "dominio": "sonoticias.com.br",
+   "materias": 1,
+   "nomes": [
+    "sonoticias.com.br"
+   ],
+   "exemplo": "UFMT realiza evento para discutir expansão do agronegócio e conflitos socioambie"
+  },
+  {
    "dominio": "vaticannews.va",
    "materias": 1,
    "nomes": [
@@ -1389,6 +1263,30 @@
     "Arquidiocese de São Sebastião do Rio de Janeiro"
    ],
    "exemplo": "Departamento de Teologia da PUC-Rio promove XVII Semana da Cultura Religiosa sob"
+  },
+  {
+   "dominio": "tvbrasil.ebc.com.br",
+   "materias": 1,
+   "nomes": [
+    "TV Brasil |"
+   ],
+   "exemplo": "Estudantes aprendem sobre sustentabilidade com povos indígenas"
+  },
+  {
+   "dominio": "folhabv.com.br",
+   "materias": 1,
+   "nomes": [
+    "folhabv.com.br"
+   ],
+   "exemplo": "UFRR abre 10 vagas para doutorado em Educação na Amazônia"
+  },
+  {
+   "dominio": "acritica.com",
+   "materias": 1,
+   "nomes": [
+    "A Crítica"
+   ],
+   "exemplo": "Finep destina R$ 148 milhões para infraestrutura de pesquisa na Amazônia Legal"
   },
   {
    "dominio": "portaldozacarias.com.br",
@@ -1415,14 +1313,6 @@
    "exemplo": "STEM Women Congress 2026 reúne mulheres do setor de tecnologia em São Paulo"
   },
   {
-   "dominio": "conexaoto.com.br",
-   "materias": 1,
-   "nomes": [
-    "Conexão Tocantins"
-   ],
-   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
-  },
-  {
    "dominio": "vestibulandoweb.com.br",
    "materias": 1,
    "nomes": [
@@ -1437,6 +1327,14 @@
     "PORVIR"
    ],
    "exemplo": "Mestrado em Ensino de Computação oferece 340 vagas em 16 instituições públicas"
+  },
+  {
+   "dominio": "jornalopiniao.net",
+   "materias": 1,
+   "nomes": [
+    "jornalopiniao.net"
+   ],
+   "exemplo": "Homero existiu? O mistério por trás do autor de 'A Odisseia'"
   },
   {
    "dominio": "ihu.unisinos.br",
@@ -1463,6 +1361,14 @@
    "exemplo": "Pela Curva do S"
   },
   {
+   "dominio": "acritica.net",
+   "materias": 1,
+   "nomes": [
+    "acritica.net"
+   ],
+   "exemplo": "Comissão analisa crédito de R$ 24,9 milhões para AGU, segurança na Amazônia e ed"
+  },
+  {
    "dominio": "seculodiario.com.br",
    "materias": 1,
    "nomes": [
@@ -1471,12 +1377,12 @@
    "exemplo": "Conselho da Ufes aprova criação de cotas trans na Ufes a partir do Sisu de 2027"
   },
   {
-   "dominio": "terra.com.br",
+   "dominio": "ojoioeotrigo.com.br",
    "materias": 1,
    "nomes": [
-    "Terra"
+    "O Joio e O Trigo"
    ],
-   "exemplo": "MEC autoriza cursos de Inteligência Artificial e Ciência de Dados em federais"
+   "exemplo": "Na fartura da Amazônia, avanço do agro ameaça comida, rios e modos de vida"
   },
   {
    "dominio": "cfn.org.br",
@@ -1485,6 +1391,14 @@
     "CFN - Conselho Federal de Nutrição"
    ],
    "exemplo": "CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alim"
+  },
+  {
+   "dominio": "leiagora.com.br",
+   "materias": 1,
+   "nomes": [
+    "leiagora.com.br"
+   ],
+   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
   },
   {
    "dominio": "sul21.com.br",
@@ -1535,6 +1449,30 @@
    "exemplo": "Projeto libera recursos no Orçamento para direitos humanos, educação e segurança"
   },
   {
+   "dominio": "alagoas24horas.com.br",
+   "materias": 1,
+   "nomes": [
+    "alagoas24horas.com.br"
+   ],
+   "exemplo": "Conheça o \"Jesus Grego\" que a história tentou apagar"
+  },
+  {
+   "dominio": "vozdobico.com.br",
+   "materias": 1,
+   "nomes": [
+    "vozdobico.com.br"
+   ],
+   "exemplo": "Servidores da UFPA fecham portões da universidade em Belém em protesto nacional"
+  },
+  {
+   "dominio": "agazeta.com.br",
+   "materias": 1,
+   "nomes": [
+    "agazeta.com.br"
+   ],
+   "exemplo": "Quem foi Apolônio, o 'Jesus grego' que foi cancelado pelo cristianismo"
+  },
+  {
    "dominio": "ac24horas.com",
    "materias": 1,
    "nomes": [
@@ -1557,6 +1495,14 @@
     "Qconcursos Folha Dirigida"
    ],
    "exemplo": "Unifesspa PA abre processo seletivo com 34 vagas para professores"
+  },
+  {
+   "dominio": "pciconcursos.com.br",
+   "materias": 1,
+   "nomes": [
+    "PCI Concursos"
+   ],
+   "exemplo": "Unifesspa - PA abre seleção com vagas para professores substitutos"
   },
   {
    "dominio": "news.google.com",
@@ -1591,14 +1537,6 @@
    "exemplo": "Eliana comanda o ‘Especial LED Globo’ nesta quarta-feira, 1º"
   },
   {
-   "dominio": "oimpacto.com.br",
-   "materias": 1,
-   "nomes": [
-    "Jornal O Impacto"
-   ],
-   "exemplo": "WORKSHOP INTERNACIONAL OFERECE VAGAS PARA DISCUTIR FUTURO DA AMAZÔNIA EM SANTARÉ"
-  },
-  {
    "dominio": "tribunadoplanalto.com.br",
    "materias": 1,
    "nomes": [
@@ -1613,6 +1551,14 @@
     "Agência FAPESP"
    ],
    "exemplo": "Novo dinossauro pescoçudo encontrado no Maranhão era parente próximo de espécie "
+  },
+  {
+   "dominio": "agenciabrasil.ebc.com.br",
+   "materias": 1,
+   "nomes": [
+    "Agência Brasil"
+   ],
+   "exemplo": "Projeto incentiva mulheres na tecnologia no Pará"
   },
   {
    "dominio": "ndmais.com.br",
@@ -1653,6 +1599,14 @@
     "Universidade Federal do Maranhão"
    ],
    "exemplo": "Pesquisador da UFMA integra equipe que descreve novo dinossauro brasileiro — Uni"
+  },
+  {
+   "dominio": "portal6.com.br",
+   "materias": 1,
+   "nomes": [
+    "portal6.com.br"
+   ],
+   "exemplo": "Fóssil de dinossauro pescoçudo com mais de 20 metros de comprimento é descoberto"
   },
   {
    "dominio": "ne9.com.br",
@@ -1711,6 +1665,14 @@
    "exemplo": "Naufrágio no Amazonas gera alerta sobre segurança fluvial na Região Norte; país "
   },
   {
+   "dominio": "cbnrecife.com",
+   "materias": 1,
+   "nomes": [
+    "Portal CBN Recife"
+   ],
+   "exemplo": "Memorial da Democracia de Pernambuco: guardião da memória viva de um povo"
+  },
+  {
    "dominio": "fiibrasil.com",
    "materias": 1,
    "nomes": [
@@ -1749,30 +1711,6 @@
     "unifap.br"
    ],
    "exemplo": "Inscrições abertas para doutorado em educação na Amazônia - UNIFAP"
-  },
-  {
-   "dominio": "dialogosmediterranicos.com.br",
-   "materias": 1,
-   "nomes": [
-    "dialogosmediterranicos.com.br"
-   ],
-   "exemplo": "Memórias e Materialidades do Tempo: Um Estudo Comparativo entre Documentos Textu"
-  },
-  {
-   "dominio": "jaderbarbalho.com.br",
-   "materias": 1,
-   "nomes": [
-    "jaderbarbalho.com.br"
-   ],
-   "exemplo": "NOTÍCIAS - Jader Barbalho"
-  },
-  {
-   "dominio": "questoes.grancursosonline.com.br",
-   "materias": 1,
-   "nomes": [
-    "questoes.grancursosonline.com.br"
-   ],
-   "exemplo": "Prova comentada para UNIFESSPA de Bibliotecário Documentalista - 2014"
   }
  ]
 }
