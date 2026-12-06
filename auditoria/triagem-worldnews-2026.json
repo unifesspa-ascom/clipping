@@ -1,0 +1,490 @@
+{
+  "total": 20,
+  "resultados": {
+    "pendente": 20
+  },
+  "nota": "Confirmação automatizada, não revisão humana. Acervo intacto.",
+  "itens": [
+    {
+      "url_original": "https://www1.folha.uol.com.br/ilustrissima/2026/11/brasilianista-progressista-amigo-de-hobsbawm-lembra-como-perdeu-apoio-do-pt.shtml",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Brasilianista progressista, amigo de Hobsbawm, lembra como perdeu apoio do PT",
+        "veiculo": "Folha de S.Paulo",
+        "dominio": "www1.folha.uol.com.br",
+        "data": "2026-11-07",
+        "link": "https://www1.folha.uol.com.br/ilustrissima/2026/11/brasilianista-progressista-amigo-de-hobsbawm-lembra-como-perdeu-apoio-do-pt.shtml",
+        "resumo": "[RESUMO] O britânico Leslie Bethell, um dos mais importantes pesquisadores da história do Brasil, completa 90 anos em fevereiro. Morador do Rio há quase duas décadas, ele relembra sua origem operária, a formação intelectual e os vínculos...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "data_feed": "2026-11-08",
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://revistaconsciencia.com/de-onde-vem-o-odio-a-lula",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "De onde vem o ódio a Lula?",
+        "veiculo": "revistaconsciencia.com",
+        "dominio": "revistaconsciencia.com",
+        "data": "2026-11-09",
+        "link": "https://revistaconsciencia.com/de-onde-vem-o-odio-a-lula",
+        "resumo": "Há três matrizes: do rancor grotesco contra as domésticas que viajam de avião até as ideias mais perversas, contra o esforço do Estado para democratizar serviços e Proteção Social. Imagine se o presidente enfrentar a cartilha rentista. De...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://revistaconsciencia.com/escravidao-no-brasil-um-genocidio-singular",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Escravidão no Brasil: Um genocídio singular",
+        "veiculo": "revistaconsciencia.com",
+        "dominio": "revistaconsciencia.com",
+        "data": "2026-11-10",
+        "link": "https://revistaconsciencia.com/escravidao-no-brasil-um-genocidio-singular",
+        "resumo": "© MAB/Divulgação “[…] tráfico internacional de escravos […] fornecia regularmente uma força de trabalho quase que literalmente dizimada a cada ano pela doença e por maus tratos […].” Robert E. Conrad. Tumbeiros: o tráfico escravista para o...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://entretenimento.r7.com/vivaavida/prisma/passaporte-para-o-mundo/amazonia-abriga-reserva-gigantesca-de-agua-doce-mas-pesquisa-revela-alerta-sobre-aquiferos-brasileiros-12112026",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Amazônia abriga reserva gigantesca de água doce, mas pesquisa revela alerta sobre aquíferos brasileiros",
+        "veiculo": "entretenimento.r7.com",
+        "dominio": "entretenimento.r7.com",
+        "data": "2026-11-11",
+        "link": "https://entretenimento.r7.com/vivaavida/prisma/passaporte-para-o-mundo/amazonia-abriga-reserva-gigantesca-de-agua-doce-mas-pesquisa-revela-alerta-sobre-aquiferos-brasileiros-12112026",
+        "resumo": "Floresta Amazônica, riqueza natural que vai muito além dos rios e da biodiversidade. Foto de Magnific/@wirestock A Floresta Amazônica guarda uma riqueza natural que vai muito além dos rios e da biodiversidade. Sob o solo da região existe...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.metropoles.com/brasil/el-nino-muito-forte-ate-2027-acende-alerta-de-seca-e-cheias-no-brasil",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "El Niño \"muito forte\" até 2027 acende alerta de seca e cheias no Brasil",
+        "veiculo": "metropoles.com",
+        "dominio": "metropoles.com",
+        "data": "2026-11-14",
+        "link": "https://www.metropoles.com/brasil/el-nino-muito-forte-ate-2027-acende-alerta-de-seca-e-cheias-no-brasil",
+        "resumo": "Brasil El Niño \"muito forte\" até 2027 acende alerta de seca e cheias no Brasil Com a previsão de um El Niño forte até o início de 2027, existe risco de agravamento da disponibilidade de água nos próximos meses Caio Ramos 14/11/2026 04:30...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://revistaconsciencia.com/nordeste-nao-aceita-mais-ser-subalterno-e-isso-irrita-diz-professor-sobre-novela",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Nordeste não aceita mais ser subalterno e isso irrita, diz professor sobre novela",
+        "veiculo": "revistaconsciencia.com",
+        "dominio": "revistaconsciencia.com",
+        "data": "2026-11-15",
+        "link": "https://revistaconsciencia.com/nordeste-nao-aceita-mais-ser-subalterno-e-isso-irrita-diz-professor-sobre-novela",
+        "resumo": "Da Agência Pública Durval Muniz de Albuquerque Jr avalia que obra da Globo ignora transformação da região e atende a elites Da Agência Pública | Por Bruno Fonseca | 14 de novembro de 2026 04:00 Gerou ultraje. A nova novela da Rede Globo Lá...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.metropoles.com/brasil/enem-2026-veja-o-que-levar-e-a-previsao-do-tempo-para-domingo-15-11",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Enem 2026: veja o que levar e a previsão do tempo para domingo (15/11)",
+        "veiculo": "metropoles.com",
+        "dominio": "metropoles.com",
+        "data": "2026-11-15",
+        "link": "https://www.metropoles.com/brasil/enem-2026-veja-o-que-levar-e-a-previsao-do-tempo-para-domingo-15-11",
+        "resumo": "Brasil Enem 2026: veja o que levar e a previsão do tempo para domingo (15/11) Neste domingo, estudantes vão responder questões de Ciências da Natureza e suas Tecnologias e Matemática José Augusto Limão 15/11/2026 04:30 Gabriel...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.metropoles.com/mundo/na-asia-trump-se-prepara-para-encontro-inedito-com-putin-e-xi-jinping",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Na Ásia, Trump se prepara para encontro inédito com Putin e Xi Jinping",
+        "veiculo": "metropoles.com",
+        "dominio": "metropoles.com",
+        "data": "2026-11-17",
+        "link": "https://www.metropoles.com/mundo/na-asia-trump-se-prepara-para-encontro-inedito-com-putin-e-xi-jinping",
+        "resumo": "Mundo Na Ásia, Trump se prepara para encontro inédito com Putin e Xi Jinping Marcado para ocorrer na China, o encontro entre os presidentes das três maiores potenciais globais terá como tema central \"a paz mundial\" Carinne Souza 17/11/2026...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.correiobraziliense.com.br/brasil/2026/11/7539725-estudo-mostra-que-guerra-as-drogas-gastou-rs-145-bi-em-2024.html",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Estudo mostra que guerra às drogas gastou R$ 14,5 bi em 2024",
+        "veiculo": "correiobraziliense.com.br",
+        "dominio": "correiobraziliense.com.br",
+        "data": "2026-11-17",
+        "link": "https://www.correiobraziliense.com.br/brasil/2026/11/7539725-estudo-mostra-que-guerra-as-drogas-gastou-rs-145-bi-em-2024.html",
+        "resumo": "Estudo mostra que politica de combate as drogas destinou R$14,5 bilhões dos cofres publicos em 2024 - (crédito: Reprodução/ Magnific) Um relatório publicado pelo Centro de Estudos de Segurança e Cidadania (CESeC), em parceria com o Grupo...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.brasil247.com/blog/quem-manda-no-tempo-do-povo",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Quem manda no tempo do povo?",
+        "veiculo": "Brasil 247",
+        "dominio": "brasil247.com",
+        "data": "2026-11-21",
+        "link": "https://www.brasil247.com/blog/quem-manda-no-tempo-do-povo",
+        "resumo": "Do A Terra É Redonda 1. Nesta quinta-feira, 19 de novembro, saiu de Brasília uma notícia cujo endereço mais interessante é o quadro de horários de uma farmácia. Ali alguém escreve os nomes de quem abre a loja, de quem fica até o último...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.brasil247.com/blog/o-brasil-e-uma-invencao-do-nordeste-que-sofre-xenofobia-copa-do-mundo",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "O Brasil é uma invenção do Nordeste que sofre xenofobia copa do mundo",
+        "veiculo": "Brasil 247",
+        "dominio": "brasil247.com",
+        "data": "2026-11-22",
+        "link": "https://www.brasil247.com/blog/o-brasil-e-uma-invencao-do-nordeste-que-sofre-xenofobia-copa-do-mundo",
+        "resumo": "Por Francisco Bezerra – “Apesar de toda a arrogância, toda a prepotência da academia paulista, nunca eles produziram intelectuais de trânsito mundial, feito Paulo Freire, Celso Furtado e Josué de Castro.” (Do saudoso jornalista Paulo...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.metropoles.com/ciencia/supercelula-tempestade-que-matou-5-pessoas-no-rs-causa-ventos-destrutivos",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Supercélula: tempestade que matou 5 pessoas no RS causa ventos destrutivos",
+        "veiculo": "metropoles.com",
+        "dominio": "metropoles.com",
+        "data": "2026-11-23",
+        "link": "https://www.metropoles.com/ciencia/supercelula-tempestade-que-matou-5-pessoas-no-rs-causa-ventos-destrutivos",
+        "resumo": "Ciência Supercélula: tempestade que matou 5 pessoas no RS causa ventos destrutivos Além dos cinco mortos, supercélula em Tupanciretã, um município do Rio Grande do Sul, deixou 265 feridos e desabrigou 248 pessoas Jorge Agle 23/11/2026...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www1.folha.uol.com.br/poder/2026/11/nao-sou-identitaria-sou-uma-pessoa-universal-diz-1a-senadora-do-pt-eleita-em-mg.shtml",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Não sou identitária, sou uma pessoa universal, diz 1ª senadora do PT eleita em MG",
+        "veiculo": "Folha de S.Paulo",
+        "dominio": "www1.folha.uol.com.br",
+        "data": "2026-11-23",
+        "link": "https://www1.folha.uol.com.br/poder/2026/11/nao-sou-identitaria-sou-uma-pessoa-universal-diz-1a-senadora-do-pt-eleita-em-mg.shtml",
+        "resumo": "A primeira vitória do PT na história do Senado em Minas Gerais se deu com uma política, Marília Campos, conhecida por ser uma \"fura-bolha\" que rejeita o discurso de polarização entre o partido e o bolsonarismo e diz não ser identitária. À...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "data_feed": "2026-11-24",
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.em.com.br/politica/2026/11/7543218-nao-sou-monotematica-a-senadora-que-faz-o-pt-dialogar-com-a-direita.html",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "'Não sou monotemática': a senadora que faz o PT dialogar com a direita",
+        "veiculo": "em.com.br",
+        "dominio": "em.com.br",
+        "data": "2026-11-24",
+        "link": "https://www.em.com.br/politica/2026/11/7543218-nao-sou-monotematica-a-senadora-que-faz-o-pt-dialogar-com-a-direita.html",
+        "resumo": "MINAS GERAIS 'Não sou monotemática': a senadora que faz o PT dialogar com a direita Conheça a política que recusou pedido de Lula, uniu-se a Cleitinho e quebra tabus ao pregar o fim do vitaliciedade para ministros do Supremo Tribunal...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "sem_bloco_editorial",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0
+      }
+    },
+    {
+      "url_original": "https://www.brasil247.com/geral/127-bandas-neonazistas-sao-identificadas-no-brasil",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "127 bandas neonazistas são identificadas no Brasil",
+        "veiculo": "Brasil 247",
+        "dominio": "brasil247.com",
+        "data": "2026-11-26",
+        "link": "https://www.brasil247.com/geral/127-bandas-neonazistas-sao-identificadas-no-brasil",
+        "resumo": "247 – Pelo menos 127 bandas brasileiras ligadas ao neonazismo e à supremacia branca foram identificadas em um levantamento da ONG Stop Hate Brasil. O estudo, intitulado “Sons do Ódio”, aponta a utilização de vertentes do black metal como...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://sbtnews.sbt.com.br/noticia/politica/alckmin-tera-de-enfrentar-crime-transnacional-diz-professor",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Alckmin terá de enfrentar crime transnacional, diz professor",
+        "veiculo": "sbtnews.sbt.com.br",
+        "dominio": "sbtnews.sbt.com.br",
+        "data": "2026-12-01",
+        "link": "https://sbtnews.sbt.com.br/noticia/politica/alckmin-tera-de-enfrentar-crime-transnacional-diz-professor",
+        "resumo": "Política Alckmin terá de enfrentar crime transnacional, diz professor Para especialista, experiência como ex-governador de SP dá \"esperança\" de avanço no enfrentamento a facções e ampliação de acordos internacionais F Por Felipe Moraes, do...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://revistaconsciencia.com/vencemos-a-batalha-mas-nao-a-guerra",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Vencemos a batalha, mas não a guerra",
+        "veiculo": "revistaconsciencia.com",
+        "dominio": "revistaconsciencia.com",
+        "data": "2026-12-02",
+        "link": "https://revistaconsciencia.com/vencemos-a-batalha-mas-nao-a-guerra",
+        "resumo": "Imagem: Yzdn Jafari (via A Terra é Redonda ) Impulsionada pela mobilização popular nas ruas e nas redes, a virada eleitoral barra o autoritarismo, mas inaugura uma disputa prolongada contra o mercado e a extrema direita Por André Flores*...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.metropoles.com/ciencia/dna-revela-nova-especie-de-morcego-cara-de-cachorro-na-mata-atlantica",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "DNA revela nova espécie de morcego-cara-de-cachorro na Mata Atlântica",
+        "veiculo": "metropoles.com",
+        "dominio": "metropoles.com",
+        "data": "2026-12-03",
+        "link": "https://www.metropoles.com/ciencia/dna-revela-nova-especie-de-morcego-cara-de-cachorro-na-mata-atlantica",
+        "resumo": "Ciência DNA revela nova espécie de morcego-cara-de-cachorro na Mata Atlântica Diferenças no DNA, na pelagem e no crânio separam Molossops olrogi, registrado no Brasil e na Argentina, de seu parente amazônico Isabella França 03/12/2026...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www1.folha.uol.com.br/poder/2026/12/politicos-das-cinco-regioes-do-brasil-gastam-com-reveillon-mesmo-com-problemas-financeiros.shtml",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Políticos das cinco regiões do Brasil gastam com Réveillon mesmo com problemas financeiros",
+        "veiculo": "Folha de S.Paulo",
+        "dominio": "www1.folha.uol.com.br",
+        "data": "2026-12-04",
+        "link": "https://www1.folha.uol.com.br/poder/2026/12/politicos-das-cinco-regioes-do-brasil-gastam-com-reveillon-mesmo-com-problemas-financeiros.shtml",
+        "resumo": "Prefeitos de municípios das cinco regiões do Brasil preveem gastos com shows e festas de Réveillon , apesar do diagnóstico ruim na saúde fiscal. As cidades de Coari (AM), Fortim (CE) e Goiás (GO) contrataram shows para o fim de ano com...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    },
+    {
+      "url_original": "https://www.correiobraziliense.com.br/euestudante/concursos/2026/12/7549529-confira-lista-com-56-concursos-abertos-e-23-025-vagas-em-todo-o-pais.html",
+      "resultado": "pendente",
+      "registro": {
+        "titulo": "Confira lista com 56 concursos abertos e 23.025 vagas em todo o país",
+        "veiculo": "correiobraziliense.com.br",
+        "dominio": "correiobraziliense.com.br",
+        "data": "2026-12-06",
+        "link": "https://www.correiobraziliense.com.br/euestudante/concursos/2026/12/7549529-confira-lista-com-56-concursos-abertos-e-23-025-vagas-em-todo-o-pais.html",
+        "resumo": "E EuEstudante postado em 06/12/2026 06:00 / atualizado em 06/12/2026 06:00 . - (crédito: EuEstudante) Nesta semana, o caderno Trabalho & Formação Profissional preparou lista com 56 concursos e 23.025 vagas, além de cadastro reserva. No...",
+        "termos": [
+          "Unifesspa",
+          "Universidade Federal do Sul e Sudeste do Pará"
+        ],
+        "fontes": [
+          "World News API"
+        ],
+        "diagnostico_leitura": "corpo_identificado",
+        "verificada": false,
+        "evidencia_corpo": false,
+        "mencoes": 0,
+        "motivo": "O texto da matéria não cita a Unifesspa."
+      }
+    }
+  ]
+}
