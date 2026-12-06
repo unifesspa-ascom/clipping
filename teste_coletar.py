@@ -630,5 +630,22 @@ class TestEvidenciaEditorial(Base):
             self.assertTrue(c.motivo_nao_jornalistico(materia("Unifesspa", url)))
         self.assertFalse(c.motivo_nao_jornalistico(materia("Unifesspa publica edital", "https://correiodecarajas.com.br/unifesspa-publica-edital")))
 
+class TestElementorEditorial(unittest.TestCase):
+    def test_widget_editorial_nao_e_descartado(self):
+        for classe in ("entry-content", "elementor-widget-theme-post-content", "td-post-content"):
+            with self.subTest(classe=classe):
+                pag = '<html><head><title>Unifesspa no título</title></head><body><div class="elementor-widget-wrap"><div class="elementor-widget ' + classe + '"><p>A Unifesspa inaugurou laboratório. ' + ENCHE + '</p></div></div><article class="elementor-post">Outra notícia ' + ENCHE + '</article></body></html>'
+                corpo, ok = c.extrair_editorial(pag)
+                self.assertTrue(ok)
+                self.assertIn("inaugurou laboratório", corpo)
+                self.assertNotIn("Outra notícia", corpo)
+                self.assertNotIn("no título", corpo)
+
+    def test_recomendacao_elementor_nao_confirma_mencao(self):
+        pag = '<body><div class="elementor-widget-theme-post-content"><p>Futebol regional. ' + ENCHE + '</p><div class="elementor-widget-posts"><article class="elementor-post">Unifesspa abre curso.</article></div></div></body>'
+        corpo, ok = c.extrair_editorial(pag)
+        self.assertTrue(ok)
+        self.assertNotIn("Unifesspa", corpo)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
