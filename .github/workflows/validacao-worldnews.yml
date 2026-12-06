@@ -1,0 +1,35 @@
+name: Validacao World News API
+on:
+  workflow_dispatch:
+  push:
+    branches: [recuperacao-worldnews]
+    paths:
+      - 'auditoria/validar_worldnews.py'
+      - '.github/workflows/validacao-worldnews.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          name: recuperacao-worldnews
+          run-id: 47673516220
+          github-token: ${{ github.token }}
+          path: entrada
+      - run: python -m unittest teste_coletar
+      - run: python auditoria/validar_worldnews.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: triagem-worldnews
+          path: triagem-worldnews.json
+          if-no-files-found: warn
+          retention-days: 30
