@@ -43,11 +43,17 @@ def search(source, token, start, end):
                 raise ValueError("Resposta inesperada")
             yield from data["news"]
     else:
-        from mediacloud.api import SearchApi
+        from mediacloud.api import SearchApi, DirectoryApi
+        directory = DirectoryApi(token)
+        collections = directory.collection_list(name='Brazil', limit=100).get('results', [])
+        ids = sorted({int(x['id']) for x in collections if 'brazil' in str(x.get('name','')).lower()})
+        if not ids:
+            raise ValueError('Colecoes brasileiras nao encontradas')
+        print('mediacloud colecoes brasileiras:', len(ids))
         client = SearchApi(token)
         stories, next_page = client.story_list(
             'Unifesspa OR "Universidade Federal do Sul e Sudeste do Pará"',
-            start_date=start, end_date=end)
+            start_date=start, end_date=end, collection_ids=ids, page_size=20)
         yield from stories
 
 def summarize(items, known):
@@ -81,7 +87,9 @@ def main():
                 status = "HTTP_"+str(exc.code)
             except Exception as exc:
                 # Nunca imprimir mensagens de exceção: podem conter credenciais.
-                status = "erro_"+type(exc).__name__
+                response = getattr(exc, "response", None)
+                code = getattr(response, "status_code", None)
+                status = "erro_"+type(exc).__name__ + ("_HTTP_"+str(code) if isinstance(code,int) else "")
         items = summarize(rows,known)
         report["fontes"][source] = {"status":status,"retornos":len(rows),"urls_distintas":len(items),
             "novas_por_url":sum(not x["ja_na_base"] for x in items),"itens":items}
