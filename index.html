@@ -162,6 +162,29 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
 }
 :focus-visible{outline:3px solid var(--fg);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}
+/* Ajustes de acessibilidade: preservam as cores e a tipografia institucionais. */
+a{color:var(--accent-ink)}
+.t-Positivo,.t-Neutro,.t-Pendente,.tomctl button.on.Positivo,.tomctl button.on.Neutro,.lotebtn button.p,.lotebtn button.n,.notice{color:var(--fg)}
+.item.off{opacity:1}
+.item.off h3{text-decoration:line-through}
+@media(prefers-color-scheme:dark){.btn.primary{color:var(--bg)}.btn.primary:hover{color:var(--bg)}}
+.tomctl button:focus-visible{outline-offset:-3px}
+.layout>section,.panel,.rep section,.kpi{min-width:0;overflow-wrap:anywhere}
+.panel table,.rep table{max-width:100%}
+.table-scroll{max-width:100%;overflow-x:auto}
+@media(max-width:560px){
+  .brand{min-width:0;flex-wrap:wrap}
+  .brand img{max-width:100%;object-fit:contain}
+  .tabs{flex-wrap:wrap}
+  .periodbar select,.periodbar input{max-width:100%}
+  #custom{flex-wrap:wrap;max-width:100%}
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .kpis{grid-template-columns:minmax(0,1fr)}
+  .tomctl{flex-wrap:wrap;max-width:100%}
+  .lotebtn{grid-template-columns:1fr}
+  .rep section{padding:14px}
+  .repbig{grid-template-columns:minmax(0,1fr)}
+}
 </style>
 </head>
 <body>
@@ -177,7 +200,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
         <button class="btn primary" id="btnBol" type="button"><span>Boletim (<span id="bolN">0</span>)</span></button>
       </div>
     </div>
-    <div class="tabs" role="tablist">
+    <div class="tabs" role="tablist" aria-label="Seções do clipping">
       <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel">Painel</button>
       <button class="tab" role="tab" id="tabNoticias" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="noticias">Notícias</button>
       <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio">Relatório</button>
@@ -593,8 +616,8 @@ function evolucao(its,f){
   var bk={}; keys.forEach(function(k){bk[k]={Positivo:0,Neutro:0,Negativo:0,Pendente:0,n:0};});
   its.forEach(function(r){ if(!r.data) return; var k=modo==='dia'?r.data:modo==='mes'?r.data.slice(0,7):String(Math.floor(Math.round((new Date(r.data+'T00:00:00')-d0)/864e5)/7)); if(bk[k]){bk[k][r.tom]++;bk[k].n++;} });
   var maior=Math.max(0,...keys.map(function(k){return bk[k].n;})), mx=maior||1, step=Math.ceil(keys.length/12);
-  var h='<div class="evo">'+keys.map(function(k,i){var o=bk[k];return '<div class="col" title="'+rot[k]+(modo==='semana'?' (semana)':'')+': '+o.n+' matéria'+(o.n===1?'':'s')+'"><div class="bars">'+['Positivo','Neutro','Negativo','Pendente'].map(function(t){return o[t]?'<i style="height:'+(o[t]/mx*110)+'px;background:'+COR[t]+'"></i>':'';}).join('')+'</div><div class="l">'+(i%step===0?rot[k]:'&nbsp;')+'</div></div>';}).join('')+'</div>';
-  var tabela='<details class="meta"><summary>Dados do gráfico em tabela</summary><table><thead><tr><th scope="col">Período</th><th scope="col">Positivas</th><th scope="col">Neutras</th><th scope="col">Negativas</th><th scope="col">A classificar</th><th scope="col">Total</th></tr></thead><tbody>'+keys.map(function(k){var o=bk[k];return '<tr><th scope="row">'+rot[k]+'</th><td>'+o.Positivo+'</td><td>'+o.Neutro+'</td><td>'+o.Negativo+'</td><td>'+o.Pendente+'</td><td>'+o.n+'</td></tr>';}).join('')+'</tbody></table></details>';
+  var h='<div class="evo" aria-hidden="true">'+keys.map(function(k,i){var o=bk[k];return '<div class="col" title="'+rot[k]+(modo==='semana'?' (semana)':'')+': '+o.n+' matéria'+(o.n===1?'':'s')+'"><div class="bars">'+['Positivo','Neutro','Negativo','Pendente'].map(function(t){return o[t]?'<i style="height:'+(o[t]/mx*110)+'px;background:'+COR[t]+'"></i>':'';}).join('')+'</div><div class="l">'+(i%step===0?rot[k]:'&nbsp;')+'</div></div>';}).join('')+'</div>';
+  var tabela='<details class="meta"><summary>Dados do gráfico em tabela</summary><div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de evolução da cobertura"><table><thead><tr><th scope="col">Período</th><th scope="col">Positivas</th><th scope="col">Neutras</th><th scope="col">Negativas</th><th scope="col">A classificar</th><th scope="col">Total</th></tr></thead><tbody>'+keys.map(function(k){var o=bk[k];return '<tr><th scope="row">'+rot[k]+'</th><td>'+o.Positivo+'</td><td>'+o.Neutro+'</td><td>'+o.Negativo+'</td><td>'+o.Pendente+'</td><td>'+o.n+'</td></tr>';}).join('')+'</tbody></table></div></details>';
   return {html:h+tabela,modo:modo,max:maior};
 }
 function painelEvo(){
