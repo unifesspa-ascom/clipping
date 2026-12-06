@@ -436,7 +436,7 @@ def consulta_wordpress(site, nome, termo, ini, baixar_fn=baixar):
         try:
             raiz = ET.fromstring(baixar_fn(url))
         except urllib.error.HTTPError as e:
-            if e.code == 404:          # página além do fim dos resultados
+            if e.code == 404 and pag > 1:  # página além do fim dos resultados
                 break
             raise
         pagina = []
@@ -457,7 +457,7 @@ def consulta_wordpress(site, nome, termo, ini, baixar_fn=baixar):
 
 
 # ---- Fonte 4b: API de busca do WordPress ------------------------------------
-def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar):
+def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar, avisos=None):
     """Busca pela API do WordPress (/wp-json), mais confiável que o feed da pesquisa e já paginada.
     Devolve [] quando o site não tem a API aberta, e aí vale a busca antiga."""
     base = termo.strip('"')
@@ -468,9 +468,15 @@ def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar):
              "_fields": "link,title,date,excerpt"})
         try:
             dados = json.loads(baixar_fn(url).decode("utf-8", "ignore"))
-        except Exception:
+        except Exception as exc:
+            if avisos is not None:
+                avisos.append(f'{nome}: WordPress API indisponível na página {pag} ({type(exc).__name__})')
             break
-        if not isinstance(dados, list) or not dados:
+        if not isinstance(dados, list):
+            if avisos is not None:
+                avisos.append(f'{nome}: resposta WordPress inválida na página {pag}')
+            break
+        if not dados:
             break
         antes = len(itens)
         for a in dados:
@@ -489,14 +495,14 @@ def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar):
     return itens
 
 
-def consulta_local(site, nome, termo, ini, baixar_fn=baixar):
+def consulta_local(site, nome, termo, ini, baixar_fn=baixar, avisos=None):
     """Busca no próprio veículo: tenta a API do WordPress e, se não houver, o feed da pesquisa."""
-    itens = consulta_wp_rest(site, nome, termo, ini, baixar_fn)
+    itens = consulta_wp_rest(site, nome, termo, ini, baixar_fn, avisos)
     return itens if itens else consulta_wordpress(site, nome, termo, ini, baixar_fn)
 
 
 # ---- Fonte 6: feed geral dos veículos locais --------------------------------
-def consulta_feed(site, nome, ini, baixar_fn=baixar):
+def consulta_feed(site, nome, ini, baixar_fn=baixar, avisos=None):
     """Tudo o que o veículo publicou recentemente (feed geral), filtrado aqui dentro. Não depende da
     busca do site nem de o Google ter indexado a matéria."""
     itens, vistos = [], set()
@@ -504,7 +510,17 @@ def consulta_feed(site, nome, ini, baixar_fn=baixar):
         url = f"{site}/feed/" + (f"?paged={pag}" if pag > 1 else "")
         try:
             raiz = ET.fromstring(baixar_fn(url))
-        except Exception:
+        except Exception as exc:
+            if pag == 1:
+                raise RuntimeError(f'{nome}: feed indisponível ({type(exc).__name__})') from None
+            if avisos is not None:
+                avisos.append(f'{nome}: feed interrompido na página {pag} ({type(exc).__name__})')
+            break
+        if raiz.tag != 'rss' or raiz.find('channel') is None:
+            if pag == 1:
+                raise ValueError(f'{nome}: formato RSS inválido')
+            if avisos is not None:
+                avisos.append(f'{nome}: formato RSS inválido na página {pag}')
             break
         pagina = [_item((it.findtext("title") or "").strip(), nome, it.findtext("link"),
                         data_rfc(it.findtext("pubDate")), it.findtext("link"),
@@ -1290,7 +1306,7 @@ def tarefas(fontes, ini, fim, janela, hoje):
         for site, nome in LOCAIS_WORDPRESS.items():
             for termo in TERMOS_BASE:
                 yield (nome, termo[:40],
-                       lambda baixar_fn, avisos, site=site, nome=nome, termo=termo: consulta_local(site, nome, termo, ini, baixar_fn), nome, termo)
+                       lambda baixar_fn, avisos, site=site, nome=nome, termo=termo: consulta_local(site, nome, termo, ini, baixar_fn, avisos), nome, termo)
     if "sites" in fontes:
         for site, nome in LOCAIS_SEM_FEED.items():
             for termo in TERMOS_SITES:
@@ -1308,7 +1324,7 @@ def tarefas_extras(fontes, ini, fim, hoje):
     if "feeds" in fontes:
         for site, nome in LOCAIS_WORDPRESS.items():
             yield (nome + " (feed)", "últimas publicadas",
-                   lambda baixar_fn, avisos, site=site, nome=nome: consulta_feed(site, nome, ini, baixar_fn),
+                   lambda baixar_fn, avisos, site=site, nome=nome: consulta_feed(site, nome, ini, baixar_fn, avisos),
                    nome, "Feed do veículo")
     if "alertas" in fontes:
         for endereco, termo in ALERTAS_RSS.items():
@@ -1446,6 +1462,7 @@ def principal(argv=None, baixar_fn=baixar):
         total_consultas += 1
         saude = saude_fontes.setdefault(fonte, {"consultas": 0, "falhas": 0, "novas": 0})
         saude["consultas"] += 1
+        inicio_avisos = len(avisos)
         try:
             itens = fn(baixar_fn, avisos)
         except Exception as e:
@@ -1453,6 +1470,8 @@ def principal(argv=None, baixar_fn=baixar):
             saude["falhas"] += 1
             print(f"  falha em {fonte} '{desc}': {e}", file=sys.stderr)
             continue
+        if len(avisos) > inicio_avisos:
+            saude["avisos"] = saude.get("avisos", 0) + len(avisos) - inicio_avisos
         achou = 0
         for it in itens:
             if not it["titulo"] or not it["data"]:
@@ -1489,7 +1508,7 @@ def principal(argv=None, baixar_fn=baixar):
     salvar(regs); salvar_cache()
     registrar_resumo({"quando": datetime.now().isoformat(timespec="seconds"), "novas": novos,
                       "descartadas": descartadas, "total": len(regs), "consultas": total_consultas,
-                      "falhas": falhas, "por_fonte": por_fonte, "saude_fontes": saude_fontes, "sem_nome": veiculos_sem_nome(regs)})
+                      "falhas": falhas, "por_fonte": por_fonte, "saude_fontes": saude_fontes, "avisos": avisos, "sem_nome": veiculos_sem_nome(regs)})
     print("\nNovas matérias por fonte:", ", ".join(f"{k} {v}" for k, v in por_fonte.items()) or "nenhuma")
     print(f"Descartadas pela verificação do texto: {descartadas}")
     print(f"Concluído: {novos} matérias novas, {len(regs)} no total. Consultas: {total_consultas}. Falhas: {falhas}.")

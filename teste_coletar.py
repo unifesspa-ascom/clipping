@@ -330,6 +330,36 @@ class TestFontes(Base):
         itens = c.consulta_feed("https://v.com", "Veículo", date(2026, 9, 1), self.baixar)
         self.assertEqual(sorted(x["titulo"] for x in itens), ["Congresso na Unifesspa", "Obra em Marabá"])
 
+    def test_feed_indisponivel_registra_falha(self):
+        with self.assertRaisesRegex(RuntimeError, "feed indisponível"):
+            c.consulta_feed("https://v.com", "Veículo", date.today(), self.baixar)
+
+    def test_feed_html_nao_e_rss(self):
+        self.paginas["/feed/"] = "<html><body>Bloqueado</body></html>"
+        with self.assertRaisesRegex(ValueError, "formato RSS inválido"):
+            c.consulta_feed("https://v.com", "Veículo", date.today(), self.baixar)
+
+    def test_feed_valido_vazio(self):
+        self.paginas["/feed/"] = "<rss><channel></channel></rss>"
+        self.assertEqual(c.consulta_feed("https://v.com", "Veículo", date.today(), self.baixar), [])
+
+    def test_api_indisponivel_avisa_e_busca_feed(self):
+        self.paginas["feed=rss2"] = "<rss><channel></channel></rss>"
+        avisos = []
+        self.assertEqual(c.consulta_local("https://v.com", "Veículo", "Unifesspa", date.today(), self.baixar, avisos), [])
+        self.assertEqual(len(avisos), 1)
+        self.assertIn("WordPress API indisponível", avisos[0])
+
+    def test_feed_parcial_preserva_resultados(self):
+        def baixar(url):
+            if "paged=2" in url:
+                raise RuntimeError("falha simulada")
+            return b'<rss><channel><item><title>Unifesspa</title><link>https://v.com/a</link><pubDate>Mon, 28 Sep 2026 10:00:00 GMT</pubDate></item></channel></rss>'
+        avisos = []
+        itens = c.consulta_feed("https://v.com", "Veículo", date(2026,9,1), baixar, avisos)
+        self.assertEqual(len(itens), 1)
+        self.assertIn("interrompido", avisos[0])
+
     def test_feed_respeita_o_limite_de_leituras(self):
         itens = [c._item(f"Matéria {i}", "V", f"https://v.com/{i}", HOJE, f"https://v.com/{i}")
                  for i in range(10)]
