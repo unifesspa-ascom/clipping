@@ -11,6 +11,7 @@ from pathlib import Path
 from unittest.mock import MagicMock, Mock, patch
 
 import coletar as c
+from auditoria import auditar_pendentes
 
 HOJE = date.today().isoformat()
 ENCHE = "Este é o corpo da matéria com texto suficiente para a verificação levar a sério. " * 8
@@ -37,6 +38,36 @@ class TestTermosInstitucionais(unittest.TestCase):
             ["google", "bing", "gdelt", "currents", "gnews", "locais", "sites"],
             hoje, hoje, 7, hoje))
         self.assertEqual({t[-1] for t in tarefas}, esperados)
+
+
+class TestAuditoriaPendentes(unittest.TestCase):
+    def test_releitura_nao_altera_situacao_editorial(self):
+        reg = {"data": "2026-12-01", "veiculo": "Jornal", "titulo": "Matéria",
+               "link": "https://jornal.example/materia", "verificada": False}
+        original = dict(reg)
+        with patch.object(c, "verificar", return_value=("nao", {
+                "ok": True, "m": 0, "corpo_confirmado": True,
+                "diagnostico_leitura": "corpo_identificado"})):
+            report = auditar_pendentes.auditar([reg], baixar_fn=lambda _url: b"", pausa=0)
+        self.assertEqual(reg, original)
+        item = report["itens"][0]
+        self.assertEqual(item["situacao_preservada"], "pendente")
+        self.assertEqual(item["motivo_pendencia"], "conteudo_nao_confirmado")
+        self.assertEqual(item["resultado_evidencia"], "texto_legivel_sem_mencao_institucional")
+        self.assertFalse(item["decisao_automatica"])
+
+    def test_pendencia_editorial_preexistente_nao_rele_envia_pagina(self):
+        reg = {"data": "2026-12-01", "veiculo": "Jornal", "titulo": "Matéria",
+               "link": "https://jornal.example/materia", "verificada": True,
+               "situacao_editorial": "pendente"}
+        downloader = Mock(side_effect=AssertionError("não deve requisitar"))
+        report = auditar_pendentes.auditar([reg], baixar_fn=downloader)
+        self.assertEqual(downloader.call_count, 0)
+        self.assertEqual(report["resumo"]["revisao_editorial_preexistente"], 1)
+        self.assertEqual(report["itens"][0]["resultado_evidencia"],
+                         "classificacao_editorial_ja_exige_revisao")
+        self.assertEqual(report["itens"][0]["motivo_pendencia"],
+                         "situacao_pendente_registrada_sem_justificativa")
 
 
 class Base(unittest.TestCase):

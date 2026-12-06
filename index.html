@@ -577,6 +577,14 @@ function similaridadePauta(a,b){
 }
 function diaPauta(d){return Date.parse(d+'T00:00:00Z')/86400000;}
 function veiculoPauta(r){return String(r.dominio||r.veiculo||'').toLowerCase().replace(/^www\./,'').trim();}
+function urlPauta(r){
+  try{
+    var u=new URL(r.link);u.hash='';
+    Array.from(u.searchParams.keys()).forEach(function(k){if(/^(utm_|fbclid$|gclid$|amp$)/i.test(k))u.searchParams.delete(k);});
+    u.pathname=u.pathname.replace(/\/+$/,'')||'/';
+    return u.href;
+  }catch(_){return String(r.link||'').trim();}
+}
 function gruposRepercussao(its){
   var artigos=its.filter(function(r){return r.data&&r.titulo&&veiculoPauta(r);}).map(function(r){return {r:r,t:termosPauta(r.titulo),s:termosPauta(r.resumo),d:diaPauta(r.data),v:veiculoPauta(r)};}).sort(function(a,b){return a.d-b.d||a.r.titulo.localeCompare(b.r.titulo,'pt')||a.v.localeCompare(b.v);});
   var grupos=[];
@@ -589,7 +597,12 @@ function gruposRepercussao(its){
     var g=grupos.find(function(g){return g.every(function(b){return combina(a,b);});});
     if(g)g.push(a);else grupos.push([a]);
   });
-  return grupos.map(function(g){return {titulo:g[0].r.titulo,registros:g.map(function(x){return x.r;}),veiculos:new Set(g.map(function(x){return x.v;})).size};}).filter(function(g){return g.veiculos>=2;}).sort(function(a,b){return b.veiculos-a.veiculos||b.registros.length-a.registros.length||a.titulo.localeCompare(b.titulo,'pt');});
+  return grupos.map(function(g){
+    var unicos=new Map();
+    g.forEach(function(x){var k=urlPauta(x.r)||[x.v,x.r.data,x.r.titulo].join('|');if(!unicos.has(k))unicos.set(k,x);});
+    var artigosUnicos=Array.from(unicos.values());
+    return {titulo:g[0].r.titulo,registros:artigosUnicos.map(function(x){return x.r;}),veiculos:new Set(artigosUnicos.map(function(x){return x.v;})).size};
+  }).filter(function(g){return g.veiculos>=2;}).sort(function(a,b){return b.veiculos-a.veiculos||b.registros.length-a.registros.length||a.titulo.localeCompare(b.titulo,'pt');});
 }
 function htmlRepercussao(its){
   var grupos=gruposRepercussao(its);
