@@ -31,7 +31,7 @@ const server=http.createServer((req,res)=>{
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
- await page.locator('.item').first().waitFor();
+ await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
  assert.equal(await page.locator('#anoPeriodo option[value="2025"]').count(),0);
  assert.equal(await page.locator('#periodo option[value^="q:"]').count(),0);
  await page.locator('#tipoPeriodo').selectOption('t');
@@ -47,7 +47,7 @@ const server=http.createServer((req,res)=>{
  await page.emulateMedia({media:'print'});
  assert.equal(await page.getByText('2 matérias ainda sem classificação.',{exact:true}).isVisible(),true);
  await page.emulateMedia({media:'screen'});
- await page.locator('[data-tab="painel"]').click();
+ await page.locator('[data-tab="noticias"]').click();
  await page.locator('.item').filter({hasText:'Pesquisa da Unifesspa'}).locator('[data-v="Positivo"]').click();
  await page.locator('#btnLote').click();
  assert.equal(await page.getByRole('link',{name:'Ler matéria original ↗'}).count(),1);
@@ -57,7 +57,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Neutro').length),1);
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/50%/);
- await page.locator('[data-tab="painel"]').click();
+ await page.locator('[data-tab="noticias"]').click();
  await page.locator('#fEditorial').selectOption('pendente');
  assert.equal(await page.locator('.item').count(),1);
  assert.match(await page.locator('.item').innerText(),/Notícia pendente/);
@@ -79,11 +79,26 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),0);
  await page.locator('#inputRev').setInputFiles({name:'revisoes.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(exported))});
  await page.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
- await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('.item').first().waitFor();
+ await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  await page.locator('#inputRev').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({over:{},veiculos:{},manuais:[{id:'bad\"',titulo:'Teste',veiculo:'Jornal',data:'2026-11-01'}]}))});
  await page.waitForTimeout(200);
  assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
+ await page.locator('[data-tab="painel"]').click();
+ assert.equal(await page.locator('#repercussaoPanel').isVisible(),true);
+ assert.equal(await page.locator('#viewNoticias').isVisible(),false);
+ const grupos=await page.evaluate(()=>{
+   const fixture=[
+     {titulo:'Unifesspa anuncia seleção própria com 1360 vagas',data:'2026-12-04',veiculo:'Jornal A'},
+     {titulo:'Unifesspa anuncia seleção própria com 1360 vagas',data:'2026-12-05',veiculo:'Jornal B'},
+     {titulo:'Unifesspa anuncia seleção própria com 1360 vagas',data:'2026-11-01',veiculo:'Jornal C'},
+     {titulo:'Unifesspa inaugura laboratório de química',data:'2026-12-05',veiculo:'Jornal D'}
+   ];
+   return window.__clip.gruposRepercussao(fixture).map(g=>({n:g.registros.length,v:g.veiculos}));
+ });
+ assert.deepEqual(grupos,[{n:2,v:2}]);
+ await page.locator('[data-tab="relatorio"]').click();
+ assert.match(await page.locator('#viewRelatorio').innerText(),/Notícias de maior repercussão/);
  assert.deepEqual(errors,[]);
  console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, backup, importação, persistência e rejeição de ID inválido.');
  }finally{if(browser)await browser.close();server.close();}
