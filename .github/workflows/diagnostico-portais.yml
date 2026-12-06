@@ -24,3 +24,5 @@ jobs:
           retention-days: 30
 
 # Reexecuta amostra após correção dos seletores editoriais.
+
+# Repete a mesma amostra após correção do layout Astra.
