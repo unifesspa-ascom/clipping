@@ -21,8 +21,25 @@ class Estrutura(HTMLParser):
         if tag=="meta" and (a.get("property") or a.get("name") or a.get("itemprop")):
             self.metadados.append(a.get("property") or a.get("name") or a.get("itemprop"))
 
+class Rastro(c.ExtratorEditorial):
+    def __init__(self):
+        super().__init__()
+        self.atributos=[]
+        self.achados=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if "entry-content" in (a.get("class") or "").split():
+            self.achados.append({"ancestrais":[{"tag":t,"bloqueado":b,"classe":v} for (t,b,_),v in zip(self.pilha,self.atributos)],"alvo":a.get("class")})
+        n=len(self.pilha)
+        super().handle_starttag(tag,attrs)
+        if len(self.pilha)>n:
+            self.atributos.append((a.get("class") or "")+" "+(a.get("id") or "")+" "+(a.get("aria-label") or "")+" aria-hidden="+str(a.get("aria-hidden")))
+    def handle_endtag(self,tag):
+        super().handle_endtag(tag)
+        self.atributos=self.atributos[:len(self.pilha)]
+
 base=json.loads(Path("dados/clipping.json").read_text(encoding="utf-8"))
-dominios=["correiodecarajas.com.br","debatecarajas.com.br","zedudu.com.br","carajasojornal.com.br","portalcanaa.com.br"]
+dominios=["correiodecarajas.com.br"]
 out=[]
 for dom in dominios:
     itens=[r for r in base if r.get("dominio")==dom and not r.get("descartada") and "unifesspa" in c.norm(r["titulo"]) and c.dominio_de(r["link"])==dom]
@@ -32,6 +49,9 @@ for dom in dominios:
             p=Estrutura()
             p.feed(pag)
             corpo,confirmado=c.extrair_editorial(pag)
+            rast=Rastro()
+            rast.feed(pag)
+            print("RASTRO",json.dumps(rast.achados,ensure_ascii=False),flush=True)
             dado={"dominio":dom,"link":r["link"],"titulo":r["titulo"],"tamanho_html":len(pag),"tags":dict(p.tags),"classes":[[list(k),v] for k,v in p.classes.most_common(150)],"metadados":p.metadados,"corpo_tamanho":len(corpo),"confirmado":confirmado,"jsonld_articlebody":bool(re.search(r'"articleBody"\s*:',pag)),"amostra_corpo":corpo[:450]}
             out.append(dado)
             print(json.dumps(dado,ensure_ascii=False),flush=True)
