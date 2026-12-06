@@ -112,6 +112,26 @@ const server=http.createServer((req,res)=>{
  await page.locator('#cIni').fill('30112026');
  await page.locator('#cFim').fill('01112026');
  assert.match(await page.locator('#periodoStatus').innerText(),/Data inicial posterior/);
+ await page.locator('#tipoPeriodo').selectOption('m');
+ await page.locator('#periodo').selectOption('m:2026-11');
+ await page.locator('[data-tab="painel"]').focus();
+ await page.keyboard.press('ArrowRight');
+ assert.equal(await page.locator('[data-tab="noticias"]').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#viewNoticias').isVisible(),true);
+ await page.keyboard.press('End');
+ assert.equal(await page.locator('[data-tab="relatorio"]').getAttribute('aria-selected'),'true');
+ await page.keyboard.press('Home');
+ assert.equal(await page.locator('[data-tab="painel"]').getAttribute('aria-selected'),'true');
+ for(const width of [320,390,768,1280]){
+   await page.setViewportSize({width,height:900});
+   for(const tab of ['painel','noticias','relatorio']){
+     await page.locator('[data-tab="'+tab+'"]').click();
+     const size=await page.evaluate(()=>({w:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
+     assert(size.scroll<=size.w+1,'Overflow '+width+'px '+tab+': '+JSON.stringify(size));
+   }
+ }
+ await page.emulateMedia({colorScheme:'dark'});
+ assert.equal(await page.locator('#btnBol').evaluate(el=>getComputedStyle(el).color), 'rgb(16, 20, 15)');
  assert.deepEqual(errors,[]);
  console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, backup, importação, persistência e rejeição de ID inválido.');
  }finally{if(browser)await browser.close();server.close();}
