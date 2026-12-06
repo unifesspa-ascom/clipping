@@ -310,12 +310,23 @@ function lastDay(y,m){return new Date(y,m,0).getDate();}
 
 /* ---------- dados ---------- */
 function veicAlcance(v){ return local.veiculos[v]||repoRev.veiculos[v]||repoVeic[v]||VEIC_PADRAO[v]||''; }
+// Corrige somente sequências de bytes UTF-8 interpretados como Windows-1252.
+// O ID continua derivado do título original, antes da correção de exibição.
+function corrigirTexto(s){
+  if(typeof s!=='string'||!/[ÃÂâ]/.test(s))return s;
+  var cp='€\u0081‚ƒ„…†‡ˆ‰Š‹Œ\u008dŽ\u008f\u0090‘’“”•–—˜™š›œ\u009džŸ';
+  return s.replace(/(?:[ÃÂ][\u0080-\u00bf€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]|â[\u0080-\u00bf€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]{2})/g,function(m){
+    try{var bytes=Array.from(m,function(ch){var n=ch.charCodeAt(0);if(n<=255)return n;var p=cp.indexOf(ch);if(p<0)throw Error();return 128+p;});return new TextDecoder('utf-8',{fatal:true}).decode(new Uint8Array(bytes));}catch(e){return m;}
+  });
+}
 function todas(){
+  var hoje=hojeLocal();
   var manuais=(repoRev.manuais||[]).filter(function(m){return !(local.manuais||[]).some(function(x){return x.id===m.id;});}).concat(local.manuais||[]);
   var arr=base.map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
-  return arr.filter(function(r){return typeof r.data==='string'&&r.data>=INICIO_CLIPPING&&r.data<=hojeLocal();}).map(function(r){
+  return arr.filter(function(r){return typeof r.data==='string'&&r.data>=INICIO_CLIPPING&&r.data<=hoje;}).map(function(r){
     var o=Object.assign({},repoRev.over[r.id],local.over[r.id]);
     var it=Object.assign({},r,o);
+    it.titulo=corrigirTexto(it.titulo);it.resumo=corrigirTexto(it.resumo);
     it.tom=TONS.indexOf(it.tom)>=0?it.tom:'Pendente';
     it.alcance=it.alcance||veicAlcance(it.veiculo);
     return it;
@@ -335,7 +346,8 @@ function avisar(){
 
 /* ---------- período ---------- */
 var INICIO_CLIPPING='2026-01-01', periodoKey='', anoPeriodo='', tipoPeriodo='t';
-function hojeLocal(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Belem',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
+var formatoLocal=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Belem',year:'numeric',month:'2-digit',day:'2-digit'});
+function hojeLocal(){return formatoLocal.format(new Date());}
 function montarPeriodos(){
   var hoje=hojeLocal(), anos={}, yAtual=+hoje.slice(0,4), mAtual=+hoje.slice(5,7);
   for(var y=2026;y<=yAtual;y++)anos[y]=1;
@@ -569,9 +581,9 @@ function painelRepercussao(){
 
 /* ---------- relatório ---------- */
 function barras(pares,total,cor){ return pares.map(function(p){return '<div class="bar"><span class="lab" title="'+esc(p[0])+'">'+esc(p[0])+'</span><span class="tr"><i style="width:'+pct(p[1],total)+'%;background:'+(cor||'var(--accent)')+'"></i></span><span class="val">'+p[1]+' · '+pct1(p[1],total)+'</span></div>';}).join('')||'<div class="meta">Sem dados.</div>'; }
-function evolucao(its){
-  if(!its.length) return {html:'<div class="meta">Sem matérias neste período.</div>',modo:''};
-  var ds=its.map(function(r){return r.data;}).filter(Boolean).sort(), min=ds[0], max=ds[ds.length-1];
+function evolucao(its,f){
+  if(!f||f.ini>f.fim) return {html:'<div class="meta">Período inválido.</div>',modo:''};
+  var min=f.ini,max=f.fim;
   var d0=new Date(min+'T00:00:00'), d1=new Date(max+'T00:00:00'), span=Math.round((d1-d0)/864e5);
   var modo=span<=35?'dia':span<=150?'semana':'mes', keys=[], rot={};
   function dia(dt){return dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate());}
@@ -580,18 +592,19 @@ function evolucao(its){
   else { var y=d0.getFullYear(),m=d0.getMonth(); while(y<d1.getFullYear()||(y===d1.getFullYear()&&m<=d1.getMonth())){var k2=y+'-'+pad(m+1);keys.push(k2);rot[k2]=MESES[m].slice(0,3)+'/'+String(y).slice(2);m++;if(m>11){m=0;y++;}} }
   var bk={}; keys.forEach(function(k){bk[k]={Positivo:0,Neutro:0,Negativo:0,Pendente:0,n:0};});
   its.forEach(function(r){ if(!r.data) return; var k=modo==='dia'?r.data:modo==='mes'?r.data.slice(0,7):String(Math.floor(Math.round((new Date(r.data+'T00:00:00')-d0)/864e5)/7)); if(bk[k]){bk[k][r.tom]++;bk[k].n++;} });
-  var mx=Math.max.apply(null,keys.map(function(k){return bk[k].n;}))||1, step=Math.ceil(keys.length/12);
+  var maior=Math.max(0,...keys.map(function(k){return bk[k].n;})), mx=maior||1, step=Math.ceil(keys.length/12);
   var h='<div class="evo">'+keys.map(function(k,i){var o=bk[k];return '<div class="col" title="'+rot[k]+(modo==='semana'?' (semana)':'')+': '+o.n+' matéria'+(o.n===1?'':'s')+'"><div class="bars">'+['Positivo','Neutro','Negativo','Pendente'].map(function(t){return o[t]?'<i style="height:'+(o[t]/mx*110)+'px;background:'+COR[t]+'"></i>':'';}).join('')+'</div><div class="l">'+(i%step===0?rot[k]:'&nbsp;')+'</div></div>';}).join('')+'</div>';
-  return {html:h,modo:modo,max:mx};
+  var tabela='<details class="meta"><summary>Dados do gráfico em tabela</summary><table><thead><tr><th scope="col">Período</th><th scope="col">Positivas</th><th scope="col">Neutras</th><th scope="col">Negativas</th><th scope="col">A classificar</th><th scope="col">Total</th></tr></thead><tbody>'+keys.map(function(k){var o=bk[k];return '<tr><th scope="row">'+rot[k]+'</th><td>'+o.Positivo+'</td><td>'+o.Neutro+'</td><td>'+o.Negativo+'</td><td>'+o.Pendente+'</td><td>'+o.n+'</td></tr>';}).join('')+'</tbody></table></details>';
+  return {html:h+tabela,modo:modo,max:maior};
 }
 function painelEvo(){
-  var f=faixa(periodoKey), its=ativas(noPeriodo(todas(),f)), ev=evolucao(its);
+  var f=faixa(periodoKey), its=ativas(noPeriodo(todas(),f)), ev=evolucao(its,f);
   var tit={dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo];
   $('evoPanel').innerHTML='<h3>Evolução das matérias '+tit+'</h3><div class="meta">'+(ev.max?'Maior movimento: '+ev.max+' matéria'+(ev.max===1?'':'s')+' em um '+({dia:'dia',semana:'período de 7 dias',mes:'mês'}[ev.modo])+'. ':'')+'Cores: verde positivas, cinza neutras, vermelho negativas, claro a classificar.</div>'+ev.html;
 }
 function mesesEntre(ini,fim){
   var out=[], y=+ini.slice(0,4), m=+ini.slice(5,7), yf=+fim.slice(0,4), mf=+fim.slice(5,7);
-  while((y<yf||(y===yf&&m<=mf))&&out.length<24){ out.push(y+'-'+pad(m)); m++; if(m>12){m=1;y++;} }
+  while((y<yf||(y===yf&&m<=mf))){ out.push(y+'-'+pad(m)); m++; if(m>12){m=1;y++;} }
   return out;
 }
 function variacao(a,b){
@@ -674,7 +687,7 @@ function relatorio(){
 
   h+='<section><h2>Inserções por mês</h2>'+tabelaMeses(its,f)+'</section>';
 
-  var ev=evolucao(its); h+='<section><h2>Evolução '+({dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo])+'</h2><p>Inserções ao longo do período, divididas por tom (verde positivas, cinza neutras, vermelho negativas, claro a classificar).</p>'+ev.html+'</section>';
+  var ev=evolucao(its,f); h+='<section><h2>Evolução '+({dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo])+'</h2><p>Inserções ao longo do período, divididas por tom (verde positivas, cinza neutras, vermelho negativas, claro a classificar).</p>'+ev.html+'</section>';
 
   h+='<section><h2>Abrangência dos veículos</h2><p>Classificação geográfica dos veículos, não audiência medida.</p>'+blocoAlcance(its,t)+'</section>';
   h+='<section><h2>Ranking de veículos</h2><p>Quem mais citou a universidade no período.</p>'+tabelaVeiculos(its,t)+'</section>';
@@ -783,7 +796,7 @@ mascara($('nData'));
 ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem','fDesc','fEditorial'].forEach(function(id){$(id).addEventListener('input',function(){lista();});$(id).addEventListener('change',function(){lista();});});
 $('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;$('fEditorial').value='valida';lista();};
 
-function atualizar(){ montarFiltros(); kpis(); painelEvo(); painelRepercussao(); lista(); if($('viewRelatorio').style.display!=='none') relatorio(); avisar(); }
+function atualizar(){ montarFiltros(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar(); }
 
 document.querySelector('.tabs').addEventListener('keydown',function(e){
   if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
@@ -831,7 +844,7 @@ Promise.all([
   montarPeriodos(); atualizar();
   if(!r[0]&&!todas().length) $('lista').innerHTML='<div class="empty">Ainda não há dados. Rode a coleta (aba Actions do repositório) e recarregue a página.</div>';
 });
-window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao};
+window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao};
 })();
 </script>
 </body>
