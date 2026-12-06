@@ -1,0 +1,31 @@
+name: Recuperacao World News API
+on:
+  workflow_dispatch:
+  push:
+    branches: [recuperacao-worldnews]
+    paths:
+      - 'auditoria/recuperar_worldnews.py'
+      - '.github/workflows/recuperacao-worldnews.yml'
+permissions:
+  contents: read
+jobs:
+  recuperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest teste_coletar
+      - name: Recuperar noticias
+        env:
+          WORLDNEWS_API_TOKEN: ${{ secrets.WORLDNEWS_API_TOKEN }}
+        run: python auditoria/recuperar_worldnews.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recuperacao-worldnews
+          path: recuperacao-worldnews.json
+          if-no-files-found: warn
+          retention-days: 30
