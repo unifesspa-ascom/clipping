@@ -99,6 +99,19 @@ const server=http.createServer((req,res)=>{
  assert.deepEqual(grupos,[{n:2,v:2}]);
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/Notícias de maior repercussão/);
+ assert.equal(await page.evaluate(()=>window.__clip.corrigirTexto("mistÃ©rio por trÃ¡s de ApolÃ´nio")),"mistério por trás de Apolônio");
+ assert.equal(await page.evaluate(()=>window.__clip.corrigirTexto("SÃO PAULO e ciência")),"SÃO PAULO e ciência");
+ const evo=await page.evaluate(()=>window.__clip.evolucao([{data:'2026-11-02',tom:'Positivo'}],{ini:'2026-11-01',fim:'2026-11-30'}));
+ assert.equal(evo.modo,'dia');
+ assert.equal(evo.max,1);
+ assert.match(evo.html,/01\/11: 0 matéria/);
+ assert.match(evo.html,/30\/11: 0 matéria/);
+ assert.match(evo.html,/Dados do gráfico em tabela/);
+ await page.locator('[data-tab="painel"]').click();
+ await page.locator('#tipoPeriodo').selectOption('c');
+ await page.locator('#cIni').fill('30112026');
+ await page.locator('#cFim').fill('01112026');
+ assert.match(await page.locator('#periodoStatus').innerText(),/Data inicial posterior/);
  assert.deepEqual(errors,[]);
  console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, backup, importação, persistência e rejeição de ID inválido.');
  }finally{if(browser)await browser.close();server.close();}
