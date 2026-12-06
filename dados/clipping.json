@@ -7341,6 +7341,25 @@
   "situacao_editorial": "valida"
  },
  {
+  "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+  "veiculo": "terra.com.br",
+  "dominio": "terra.com.br",
+  "data": "2026-11-12",
+  "link": "https://www.terra.com.br/economia/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado,2638828aa95e9a98bdeed93ff42403cet3bywcjl.html",
+  "resumo": "(…) Amazônia Mais Segura. O restante financia contribuições internacionais do Ministério do Planejamento, do INPI e da Universidade Federal do Sul e Sudeste do Pará; PLN 26/2026 - R$ 4,85 milhões: cria dotações para pagamento de...",
+  "termos": [
+   "Unifesspa"
+  ],
+  "fontes": [
+   "newsapi_ai"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-11-12",
   "veiculo": "portalpara24horas.com.br",
   "titulo": "Mestrado em planejamento urbano na Unifesspa abre 16 vagas para turma de 2027",
@@ -7415,6 +7434,25 @@
   "origem_validacao": "Media Cloud: confirmação automatizada do corpo"
  },
  {
+  "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado - Economia | Portal do Holanda",
+  "veiculo": "novo2026.portaldoholanda.com.br",
+  "dominio": "novo2026.portaldoholanda.com.br",
+  "data": "2026-11-12",
+  "link": "https://novo2026.portaldoholanda.com.br/economia/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado",
+  "resumo": "(…) Amazônia Mais Segura. O restante financia contribuições internacionais do Ministério do Planejamento, do INPI e da Universidade Federal do Sul e Sudeste do Pará; - PLN 26/2026 - R$ 4,85 milhões: cria dotações para pagamento de...",
+  "termos": [
+   "Unifesspa"
+  ],
+  "fontes": [
+   "newsapi_ai"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-11-12",
   "veiculo": "infomoney.com.br",
   "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
@@ -7450,6 +7488,25 @@
   "descartada": true,
   "descarte_auditado": true,
   "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
+ },
+ {
+  "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário -- Senado Notícias",
+  "veiculo": "f5noticias.com.br",
+  "dominio": "f5noticias.com.br",
+  "data": "2026-11-12",
+  "link": "https://f5noticias.com.br/politica/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario-senado-noticias",
+  "resumo": "(…) para a construção e reajuste das obras em andamento. No Ministério da Educação (0,09% dos recursos) – no âmbito da Universidade Federal do Sul e Sudeste do Pará, para o pagamento de Contribuição à Associação Grupo de Tordesilhas de...",
+  "termos": [
+   "Unifesspa"
+  ],
+  "fontes": [
+   "newsapi_ai"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
  },
  {
   "titulo": "Congresso Nacional aprova liberação de R$ 2 bilhões para ministérios e Judiciário",
