@@ -28,7 +28,6 @@ jobs:
         env:
           NEWS_API_TOKEN: ${{ secrets.NEWS_API_TOKEN }}
           MEDIACLOUD_API_TOKEN: ${{ secrets.MEDIACLOUD_API_TOKEN }}
-          WORLDNEWS_API_TOKEN: ${{ secrets.WORLDNEWS_API_TOKEN }}
         run: python auditoria/diagnosticar_apis.py
       - name: Guardar diagnostico
         if: always()

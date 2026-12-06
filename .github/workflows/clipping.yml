@@ -12,7 +12,7 @@ on:
         description: "Data final (AAAA-MM-DD). Vazio = hoje."
         required: false
       fontes:
-        description: "Fontes, separadas por vírgula: google, bing, gdelt, locais, sites, feeds, sitemaps, alertas, mediacloud. Vazio = todas."
+        description: "Fontes, separadas por vírgula: google, bing, gdelt, currents, locais, sites, feeds, sitemaps, alertas, mediacloud. GNews não está habilitado no workflow; vazio = fontes da rotina."
         required: false
       renomear:
         description: "Marque (true) para padronizar o nome dos veículos nas matérias já salvas, levando junto as revisões. Não coleta nada novo."
@@ -46,19 +46,29 @@ jobs:
       - name: Coletar
         env:
           MEDIACLOUD_API_TOKEN: ${{ secrets.MEDIACLOUD_API_TOKEN }}
+          NEWS_API_TOKEN: ${{ secrets.NEWS_API_TOKEN }}
+          CLIP_INICIO: ${{ github.event.inputs.inicio }}
+          CLIP_FIM: ${{ github.event.inputs.fim }}
+          CLIP_FONTES: ${{ github.event.inputs.fontes }}
+          CLIP_RENOMEAR: ${{ github.event.inputs.renomear }}
+          CLIP_REVERIFICAR: ${{ github.event.inputs.reverificar }}
+        shell: bash
         run: |
-          FONTES=""
-          if [ -n "${{ github.event.inputs.fontes }}" ]; then
-            FONTES="--fontes ${{ github.event.inputs.fontes }}"
+          ARGS=()
+          if [ -n "$CLIP_FONTES" ]; then
+            ARGS+=(--fontes "$CLIP_FONTES")
           fi
-          if [ "${{ github.event.inputs.renomear }}" = "true" ]; then
+          if [ "$CLIP_RENOMEAR" = "true" ]; then
             python coletar.py --renomear
-          elif [ "${{ github.event.inputs.reverificar }}" = "true" ]; then
+          elif [ "$CLIP_REVERIFICAR" = "true" ]; then
             python coletar.py --reverificar
-          elif [ -n "${{ github.event.inputs.inicio }}" ]; then
-            python coletar.py --inicio "${{ github.event.inputs.inicio }}" ${{ github.event.inputs.fim && format('--fim "{0}"', github.event.inputs.fim) || '' }} $FONTES
+          elif [ -n "$CLIP_INICIO" ]; then
+            ARGS+=(--inicio "$CLIP_INICIO")
+            if [ -n "$CLIP_FIM" ]; then ARGS+=(--fim "$CLIP_FIM"); fi
+            python coletar.py "${ARGS[@]}"
           else
-            python coletar.py --dias 7 $FONTES
+            ARGS+=(--dias 7)
+            python coletar.py "${ARGS[@]}"
           fi
       - name: Salvar resultados
         run: |
