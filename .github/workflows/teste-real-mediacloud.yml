@@ -1,0 +1,35 @@
+name: Teste real Media Cloud
+on:
+  push:
+    branches: [integracao-apis-diarias]
+    paths: ['.github/workflows/teste-real-mediacloud.yml','coletar.py','teste_coletar.py']
+permissions:
+  contents: read
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install mediacloud==5.2.0
+      - run: python -m unittest teste_coletar
+      - name: Coleta isolada sem publicar
+        env:
+          MEDIACLOUD_API_TOKEN: ${{ secrets.MEDIACLOUD_API_TOKEN }}
+        run: |
+          python coletar.py --dias 7 --fontes mediacloud
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path('dados/ultima_coleta.json').read_text())
+          print({k:r[k] for k in ('consultas','falhas','novas','total','saude_fontes')})
+          assert r['consultas']==1 and r['falhas']==0
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: teste-real-mediacloud
+          path: dados/ultima_coleta.json
+          retention-days: 7

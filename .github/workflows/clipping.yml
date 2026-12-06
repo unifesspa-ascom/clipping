@@ -12,7 +12,7 @@ on:
         description: "Data final (AAAA-MM-DD). Vazio = hoje."
         required: false
       fontes:
-        description: "Fontes, separadas por vírgula: google, bing, gdelt, locais, sites, feeds, sitemaps, alertas. Vazio = todas."
+        description: "Fontes, separadas por vírgula: google, bing, gdelt, locais, sites, feeds, sitemaps, alertas, mediacloud. Vazio = todas."
         required: false
       renomear:
         description: "Marque (true) para padronizar o nome dos veículos nas matérias já salvas, levando junto as revisões. Não coleta nada novo."
@@ -39,9 +39,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Instalar cliente Media Cloud
+        run: pip install mediacloud==5.2.0
       - name: Testar
         run: python teste_coletar.py
       - name: Coletar
+        env:
+          MEDIACLOUD_API_TOKEN: ${{ secrets.MEDIACLOUD_API_TOKEN }}
         run: |
           FONTES=""
           if [ -n "${{ github.event.inputs.fontes }}" ]; then

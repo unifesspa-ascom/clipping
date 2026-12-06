@@ -656,5 +656,41 @@ class TestAstraEditorial(unittest.TestCase):
         self.assertNotIn("Outra notícia", corpo)
         self.assertNotIn("Recomendação indevida", corpo)
 
+class TestMediaCloud(unittest.TestCase):
+    def test_secret_ausente_e_fonte_visivel(self):
+        from unittest.mock import patch
+        with patch.dict(c.os.environ, {}, clear=True):
+            self.assertEqual(len(list(c.tarefas(["mediacloud"],date.today(),date.today(),7,date.today()))),1)
+            with self.assertRaisesRegex(RuntimeError,"secret ausente"):
+                c.consulta_mediacloud(date.today(),date.today())
+
+    def test_paginacao_e_metadados(self):
+        from unittest.mock import patch, Mock
+        import types
+        client=Mock()
+        client.story_list.side_effect=[([{"title":"Unifesspa","url":"https://exemplo.com/noticia","publish_date":"2026-12-01","media_name":"Exemplo"}],"cursor"),([],None)]
+        api=types.ModuleType("mediacloud.api")
+        api.SearchApi=Mock(return_value=client)
+        package=types.ModuleType("mediacloud")
+        package.api=api
+        with patch.dict(c.os.environ,{"MEDIACLOUD_API_TOKEN":"fake"}), patch.dict(c.sys.modules,{"mediacloud":package,"mediacloud.api":api}):
+            items=c.consulta_mediacloud(date(2026,12,1),date(2026,12,5))
+        self.assertEqual(len(items),1)
+        self.assertEqual(items[0]["data"],"2026-12-01")
+        self.assertEqual(client.story_list.call_args.kwargs["pagination_token"],"cursor")
+        self.assertEqual(client.story_list.call_args.kwargs["collection_ids"],[38379286,38379250,34412257])
+
+    def test_erro_nao_expoe_token(self):
+        from unittest.mock import patch, Mock
+        import types
+        api=types.ModuleType("mediacloud.api")
+        api.SearchApi=Mock(side_effect=ValueError("TOKEN_SECRETO"))
+        package=types.ModuleType("mediacloud")
+        package.api=api
+        with patch.dict(c.os.environ,{"MEDIACLOUD_API_TOKEN":"TOKEN_SECRETO"}), patch.dict(c.sys.modules,{"mediacloud":package,"mediacloud.api":api}):
+            with self.assertRaisesRegex(RuntimeError,"^Media Cloud: ValueError$"):
+                c.consulta_mediacloud(date.today(),date.today())
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -202,7 +202,7 @@ MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
 CACHE_VERSAO = 7           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
-FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas"]
+FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas", "mediacloud"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
 # universidade. Antes de entrar no clipping, o texto da matéria é lido e conferido; quando não dá para
@@ -1226,8 +1226,45 @@ def renomear_veiculos(regs, revisoes=None):
     return sorted(([a, b, n] for (a, b), n in mudancas.items()), key=lambda x: -x[2])
 
 
+def consulta_mediacloud(ini, fim):
+    """Fonte autenticada; somente metadados, com verificação editorial pelo coletor."""
+    token = os.environ.get("MEDIACLOUD_API_TOKEN")
+    if not token:
+        raise RuntimeError("Media Cloud: secret ausente")
+    try:
+        from mediacloud.api import SearchApi
+        client = SearchApi(token)
+        cursor = None
+        vistos = set()
+        itens = []
+        for _ in range(20):
+            page, cursor = client.story_list(
+                'Unifesspa OR "Universidade Federal do Sul e Sudeste do Pará"',
+                start_date=ini, end_date=fim,
+                collection_ids=[38379286,38379250,34412257],
+                platform="onlinenews-mediacloud", page_size=50, pagination_token=cursor)
+            for item in page:
+                url = item.get("url") or ""
+                if not url.startswith(("http://","https://")):
+                    continue
+                itens.append(_item(item.get("title"), item.get("media_name"),
+                    dominio_de(url), str(item.get("publish_date") or "")[:10], url))
+            if cursor is None:
+                return itens
+            if cursor in vistos:
+                raise ValueError("cursor repetido")
+            vistos.add(cursor)
+        raise ValueError("limite de paginação atingido")
+    except Exception as exc:
+        # Não registrar mensagens externas que possam conter credenciais.
+        raise RuntimeError("Media Cloud: " + type(exc).__name__) from None
+
+
 def tarefas(fontes, ini, fim, janela, hoje):
     """Gera (fonte, descrição, função que devolve a lista de itens, nome forçado do veículo)."""
+    if "mediacloud" in fontes:
+        yield ("Media Cloud", f"{br(ini)} a {br(fim)}",
+               lambda baixar_fn, avisos: consulta_mediacloud(ini, fim), None, "Unifesspa")
     ini_bing = max(ini, hoje - timedelta(days=DIAS_BING))
     ini_gdelt = max(ini, hoje - timedelta(days=DIAS_GDELT))
     if "google" in fontes:
