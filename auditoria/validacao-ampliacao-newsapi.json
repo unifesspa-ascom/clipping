@@ -1,0 +1,80 @@
+{
+  "originais": 1276,
+  "novas": 3,
+  "total": 1279,
+  "resultados": {
+    "duplicada": 1,
+    "data_fora_escopo": 1,
+    "pendente": 4,
+    "incorporada": 3
+  },
+  "candidatas": [
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Sem atendimento, pessoas trans recorrem a hormônios veterinários em Marabá",
+      "url": "https://ac24horas.com/2026/11/17/sem-atendimento-pessoas-trans-recorrem-a-hormonios-veterinarios-em-maraba/",
+      "data": "2026-11-17",
+      "resultado": "duplicada"
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Mariana: desastres viram chance de ganhar dinheiro sobre o sofrimento - Envolverde",
+      "url": "https://envolverde.com.br/noticia/mariana-desastres-viram-chance-de-ganhar-dinheiro-sobre-o-sofrimento",
+      "data": "2026-11-13",
+      "resultado": "data_fora_escopo"
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado | Jornal do Comércio",
+      "url": "https://www.jornaldocomercio.com/economia/2026/11/1270307-congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado.html",
+      "data": "2026-11-12",
+      "resultado": "pendente",
+      "motivo": ""
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado - Economia | Portal do Holanda",
+      "url": "https://novo2026.portaldoholanda.com.br/economia/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado",
+      "data": "2026-11-12",
+      "resultado": "incorporada"
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário -- Senado Notícias",
+      "url": "https://f5noticias.com.br/politica/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario-senado-noticias/",
+      "data": "2026-11-12",
+      "resultado": "incorporada"
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado | Tribuna de Petrópolis",
+      "url": "https://tribunadepetropolis.com.br/noticias/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado?news=congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado&post_type=news&name=congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado",
+      "data": "2026-11-12",
+      "resultado": "pendente",
+      "motivo": ""
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+      "url": "https://www.estadao.com.br/economia/congresso-aval-creditos-suplementares-especiais-veja-o-que-foi-aprovado/",
+      "data": "2026-11-12",
+      "resultado": "pendente",
+      "motivo": ""
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+      "url": "https://www.dgabc.com.br/Noticia/4368412/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado",
+      "data": "2026-11-12",
+      "resultado": "pendente",
+      "motivo": ""
+    },
+    {
+      "fonte": "newsapi_ai",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+      "url": "https://www.terra.com.br/economia/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado,2638828aa95e9a98bdeed93ff42403cet3bywcjl.html",
+      "data": "2026-11-12",
+      "resultado": "incorporada"
+    }
+  ]
+}
