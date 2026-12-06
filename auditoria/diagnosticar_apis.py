@@ -43,13 +43,10 @@ def search(source, token, start, end):
                 raise ValueError("Resposta inesperada")
             yield from data["news"]
     else:
-        from mediacloud.api import SearchApi, DirectoryApi
-        directory = DirectoryApi(token)
-        collections = directory.collection_list(name='Brazil', limit=100).get('results', [])
-        ids = sorted({int(x['id']) for x in collections if 'brazil' in str(x.get('name','')).lower()})
-        if not ids:
-            raise ValueError('Colecoes brasileiras nao encontradas')
-        print('mediacloud colecoes brasileiras:', len(ids))
+        from mediacloud.api import SearchApi
+        # Colecoes selecionadas na pesquisa manual da ASCOM.
+        ids = [38379286, 38379250, 34412257]
+        print('mediacloud colecoes configuradas:', len(ids))
         client = SearchApi(token)
         stories, next_page = client.story_list(
             'Unifesspa OR "Universidade Federal do Sul e Sudeste do Pará"',
