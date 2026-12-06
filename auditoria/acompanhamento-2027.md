@@ -1,101 +1,129 @@
 # Acompanhamento do clipping 2027
 
-Atualizado em 2026-12-06. Esta é a trilha de retomada da auditoria; não substitui os relatórios imutáveis das execuções anteriores.
+Atualizado em 06/12/2026. Esta página começa pelo estado atual; as seções seguintes preservam evidências históricas identificadas como tal. Os relatórios de execução permanecem em seus arquivos de origem.
 
-## Encerramento da etapa anterior — preparação técnica
+## Situação atual — revisão final
 
-- PR #15 foi integrado em `main` pelo commit `a09f347ddeaffe2510ceaf389e49ee469fe2e765`.
-- O workflow remoto `Testes do clipping` passou na branch e novamente em `main` (87 testes Python e teste Playwright).
-- As implantações do GitHub Pages após o merge e após finalizar este relatório concluíram com sucesso; a API de Pages informa estado `built` para a publicação mais recente em `main`.
-- A verificação HTTP direta de `https://unifesspa-ascom.github.io/clipping/` foi bloqueada por falha de resolução DNS deste ambiente. A API do GitHub confirmou que o JSON publicado em `main` tem o mesmo hash do arquivo validado localmente.
-- Nenhuma API ou credencial foi chamada nesta etapa. Não foram consumidos créditos nesta execução.
-- Nenhum registro foi acrescentado, removido ou consolidado nesta etapa. JSON e CSV foram regenerados após reclassificar como pendentes os 66 itens cujo conteúdo não pôde ser lido.
-- As revisões manuais (`dados/revisoes.json`) foram preservadas.
-- Notícias novas válidas, pendentes ou descartadas incorporadas nesta etapa: zero; buscas não foram repetidas.
+### Acervo e decisões editoriais
 
-## Referência do acervo
+O acervo continua com 1.279 registros. A revisão editorial individual das 25 matérias legíveis alterou apenas a situação e o motivo desses registros; não alterou títulos, veículos, URLs, datas ou identificadores, e `dados/revisoes.json` permaneceu intacto.
 
-Os números iniciais foram calculados a partir de `main:dados/clipping.json`; os atuais usam `situacao_editorial` do coletor. O deslocamento entre estados é exclusivamente a reclassificação dos 66 casos não legíveis.
-
-| Estado editorial | Inicial | Atual |
+| Situação editorial | Antes desta revisão | Atual |
 | --- | ---: | ---: |
 | Válida | 660 | 660 |
-| Pendente | 79 | 145 |
-| Institucional externa | 49 | 49 |
-| Descartada | 491 | 425 |
-| **Total no JSON** | **1.279** | **1.279** |
+| Pendente | 145 | 126 |
+| Comunicação institucional externa | 49 | 49 |
+| Descartada | 425 | 444 |
+| **Total** | **1.279** | **1.279** |
 
-| Ano da publicação | Registros |
+O CSV contém 835 matérias não descartadas (antes: 854). As 19 matérias legíveis sem menção institucional foram descartadas individualmente por não apresentarem vínculo com a Unifesspa; as seis com menção confirmada no corpo continuam pendentes, pois a evidência disponível não esclarece se a universidade teve participação substantiva. As outras 120 pendências não foram alteradas.
+
+#### Dezenove textos legíveis sem menção institucional
+
+Em todos os casos, a auditoria anterior confirmou o corpo editorial legível e zero ocorrências dos termos de pesquisa autorizados. Os títulos e assuntos abaixo foram verificados individualmente; não há indicação de participação, pesquisa, ação ou impacto institucional da Unifesspa.
+
+| Data | Veículo | Matéria | Resultado |
+| --- | --- | --- | --- |
+| 05/12/2026 | Berokan FM | Forças de segurança do Pará identificam três pessoas em ocorrências de incêndios nas últimas 24 horas | Descartada: relato de segurança pública sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Última semana para se inscrever no estágio da Vale Metais Básicos | Descartada: programa de estágio da Vale sem participação da universidade. |
+| 10/11/2026 | Gazeta Carajás | Por 12 a 1, Domingos do Açaí é reeleito presidente da Câmara de Itupiranga | Descartada: eleição legislativa municipal sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Polícia intercepta van e prende passageiro com cocaína e crack em São Geraldo do Araguaia | Descartada: ocorrência policial local sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Parauapebas discute estratégias para avançar na avaliação dos indicadores do Selo Unicef | Descartada: agenda municipal do Selo Unicef sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Pai é preso em Belém suspeito de manter filho de 14 anos em cárcere privado | Descartada: ocorrência policial em Belém sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | PF resgata 7 mulheres escravizadas em Novo Progresso | Descartada: operação policial e trabalhista sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | PF apreende quatro toneladas de barbatanas de tubarão em Belém | Descartada: fiscalização ambiental sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Motorista foge após causar acidente com três carros em São Luís | Descartada: ocorrência de trânsito sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Monstro é preso por estuprar de criança de 13 anos em Ananindeua | Descartada: ocorrência policial sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Homem é preso após dupla se passar por policiais e agredir vítima em Tailândia | Descartada: ocorrência policial sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Homem morre após ser encontrado desacordado em poço no MA | Descartada: ocorrência no Maranhão sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Governo pede retirada de 348 perfis de influenciadores que divulgam bets ilegais | Descartada: ação nacional contra publicidade de apostas sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Exportações de minérios de metais preciosos disparam 900% e as de ferro caem 27% | Descartada: indicador econômico sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Dom Eliseu terá R$ 514 mil para ações de emergência após temporais | Descartada: repasse municipal sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | BR-155 entre Marabá e Redenção é o 9º pior trecho rodoviário do Brasil | Descartada: avaliação rodoviária sem vínculo institucional demonstrado. |
+| 10/11/2026 | Gazeta Carajás | Adolescente de 14 anos é resgatado de banheiro trancado e pai é preso em Belém | Descartada: ocorrência policial sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Adolescente de 13 anos morre em acidente de moto em Novo Repartimento | Descartada: ocorrência de trânsito sem relação institucional. |
+| 10/11/2026 | Gazeta Carajás | Acidente na Bulgária: engavetamento com 50 veículos deixa 11 mortos | Descartada: acidente internacional sem relação institucional. |
+
+#### Seis menções confirmadas no corpo — mantidas pendentes
+
+| Data | Veículo | Matéria | Motivo para manter pendente |
+| --- | --- | --- | --- |
+| 27/11/2026 | Ufopa | Estudantes da Ufopa compartilham saberes da língua Wai Wai e da Libras | Três menções no corpo; não ficou claro se a Unifesspa participa ou coorganiza a atividade ou se é referência contextual. |
+| 26/11/2026 | CNPq/GOV.BR | Chamada de apoio a eventos de empreendedorismo e inovação apoiará 11 ações no 1º semestre de 2027 | Uma menção; não foi possível confirmar se a universidade é proponente ou organizadora de algum evento selecionado. |
+| 19/11/2026 | Jornal de Uberaba | Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos | Uma menção; não há evidência de destinação de recursos ou ação à Unifesspa. |
+| 12/11/2026 | Jornal de Uberaba | Congresso aprova reforço orçamentário para ministérios e Judiciário | Uma menção; não há evidência de destinação orçamentária à Unifesspa. |
+| 07/11/2026 | Surgiu | UFNT inicia articulação para levar doutorado em Educação a Tocantinópolis | Duas menções em contexto regional; não foi confirmada participação direta da Unifesspa na proposta de doutorado. |
+| 05/11/2026 | Correio de Carajás | Feira literária promove valorização da literatura negra em Marabá | Três menções; a evidência não esclarece se a Unifesspa organiza/participa do evento ou apenas cede o espaço. |
+
+A tentativa de reler diretamente essas seis páginas nesta revisão foi bloqueada por falha de resolução DNS do ambiente. Não houve tentativa de contornar bloqueios; os seis casos permanecem pendentes para decisão editorial humana. A evidência da releitura anterior está em `auditoria/auditoria-pendencias-2026-12-06.json`.
+
+### Interface de revisão
+
+O cartão da notícia agora exibe o motivo da pendência, quando registrado. Quando não há motivo específico, informa se o texto não pôde ser confirmado ou quais pontos editoriais ainda devem ser verificados. A situação continua editável pela jornalista; nenhuma matéria foi validada ou teve tom atribuído automaticamente.
+
+### Validação desta revisão
+
+- 89 testes Python aprovados (`python -m unittest -v teste_coletar`).
+- Teste Playwright aprovado, incluindo a exibição do motivo específico e a mensagem de fallback para matéria pendente.
+- Integridade conferida contra `origin/main`: 1.279 identidades `(data, veículo, título, URL)` preservadas; exatamente 25 registros tiveram apenas situação/motivo/verificação alterados; 835 linhas de notícias no CSV; `dados/revisoes.json` permaneceu idêntico byte a byte.
+
+### Coleta e automações
+
+| Execução | Resultado comprovado |
+| --- | --- |
+| Coleta manual 47706033010, 06/12/2026 | 157 consultas, 0 falhas, 0 notícias novas; acervo de 1.279. Não houve nova busca histórica. |
+| Coleta agendada 47681568955, 06/12/2026 | A coleta terminou, mas a gravação falhou porque o `git push` foi rejeitado como non-fast-forward após avanço de `main`. O run anterior chegou a produzir 35 registros novos no checkout de 1.274 registros; essa gravação não foi publicada. |
+| Workflow atual em `main` | O passo de gravação agora busca `origin/main`, reaplica o commit da coleta com rebase e só então envia; essa proteção não existia no commit executado pelo run agendado que falhou. |
+
+Na execução manual bem-sucedida, Media Cloud consultou uma vez e retornou seis duplicatas; Currents fez quatro chamadas (4/200 do teto diário configurado) sem resultados; GDELT fez duas consultas sem resultados ou HTTP 429; Google fez quatro consultas/21 duplicatas; Bing fez duas/14 duplicatas. A referência anterior era 193 consultas e oito falhas, em janela/estado diferentes, portanto não é uma comparação controlada. O teste de retentativa do GDELT não substitui uma resposta 429 real.
+
+O workflow está agendado diariamente às 09:17 UTC. Às 22:09 UTC de 06/12/2026, ainda não havia execução agendada posterior disponível para verificar; não foi disparada uma nova coleta. A próxima execução esperada é 07/12/2026 às 09:17 UTC.
+
+## Evidências históricas
+
+### Referência anterior à revisão editorial final
+
+No acervo com 1.279 registros, antes desta revisão, havia 660 válidas, 145 pendentes, 49 de comunicação institucional externa e 425 descartadas; o CSV tinha 854 matérias não descartadas. Distribuição por ano: 2026: 1.271; 2025: 1; 2024: 2; 2023: 1; 2019: 2; 2014: 2.
+
+As fontes podem se repetir por matéria, portanto as contagens abaixo não são aditivas. Fontes mais frequentes: Google 424, Alertas do Google 303, Correio de Carajás 168, Diário do Pará 158, Bing 104, Media Cloud 80, Portal Debate Carajás 62, Zé Dudu 46, Correio de Carajás (feed) 43 e Portal Amazônia 34. Veículos mais frequentes: Correio de Carajás 198, Diário do Pará 162, Portal Debate Carajás 62, Zé Dudu 51, Portal Amazônia 38, O Liberal 38, Gazeta Carajás 35, Carajás em Foco 29, Carajás O Jornal 29 e DOL Carajás 25.
+
+Um grupo de identidade duplicada já existia no acervo inicial (mesmo título, veículo, URL e data; ambos descartados). Foi preservado, sem consolidação.
+
+### Auditoria original das 145 pendências
+
+O workflow `Auditar pendências editoriais`, run `47706795797`, releu 100 itens e encontrou 45 já verificados que ainda exigiam decisão editorial. O resultado por item está em `auditoria/auditoria-pendencias-2026-12-06.json`.
+
+| Resultado da releitura | Itens originais |
 | --- | ---: |
-| 2026 | 1.271 |
-| 2025 | 1 |
-| 2024 | 2 |
-| 2023 | 1 |
-| 2019 | 2 |
-| 2014 | 2 |
+| Texto legível sem menção institucional | 19 |
+| Menção confirmada no corpo | 6 |
+| Menção detectada, estrutura editorial inconclusiva | 12 |
+| Menção fora do corpo editorial | 6 |
+| Conteúdo inconclusivo | 21 |
+| Página indisponível ou insuficiente | 36 |
+| Classificação editorial já exige revisão | 45 |
+| **Total** | **145** |
 
-O CSV contém as 854 matérias não descartadas. As referências de fonte podem se repetir por matéria; portanto, a contagem abaixo não é aditiva. Principais fontes por quantidade de vínculos: Google 424, Alertas do Google 303, Correio de Carajás 168, Diário do Pará 158, Bing 104, Media Cloud 80, Portal Debate Carajás 62, Zé Dudu 46, Correio de Carajás (feed) 43 e Portal Amazônia 34. Principais veículos: Correio de Carajás 198, Diário do Pará 162, Portal Debate Carajás 62, Zé Dudu 51, Portal Amazônia 38, O Liberal 38, Gazeta Carajás 35, Carajás em Foco 29, Carajás O Jornal 29 e DOL Carajás 25.
+As 36 páginas indisponíveis/insuficientes incluíram 24 respostas HTTP 403, uma 404, uma 429, um erro de URL/rede, dois erros de leitura/valor e sete páginas insuficientes/incompatíveis. Nenhum paywall, bloqueio ou rate limit foi contornado. As 19 matérias sem menção foram resolvidas nesta revisão; as seis com menção confirmada e as demais 120 seguem pendentes. Menção textual isolada não foi tratada como prova de vínculo.
 
-Há um grupo de identidade duplicada já presente no acervo inicial (mesmo título, veículo, URL e data; ambos descartados). Foi mantido, sem consolidação, para não remover registros legados; nenhuma duplicidade nova foi introduzida nesta etapa.
+### Recuperação retrospectiva e reconciliação Media Cloud
 
-O diagnóstico anterior a esta etapa registrava 1.274 registros naquele momento, 193 consultas, 8 falhas e 35 matérias novas; esses valores são a referência histórica, não a coleta mais recente. A coleta real descrita abaixo atualizou `dados/ultima_coleta.json` e `dados/ultima_coleta_resultados.json` no commit `3ec5e22`, sem acrescentar registros.
+A recuperação anual do Media Cloud consultou seis páginas para 01/01/2026–05/12/2026 e retornou 268 URLs distintas. Antes da triagem, 151 já existiam no acervo; das outras 117, 76 foram validadas e incorporadas, 31 ficaram pendentes, nove foram duplicatas do mesmo veículo e uma ficou fora de escopo. Assim, 227 URLs constam do acervo atual (151 preexistentes + 76 validadas); as outras 41 têm disposição conhecida. Nenhuma URL ficou sem análise. O detalhamento está em `auditoria/reconciliacao-mediacloud-2026.json`.
 
-## Cobertura histórica e eficiência das fontes
+Não houve nova recuperação histórica nesta etapa. As consultas anteriores foram aproveitadas; lacunas além da janela permitida pelas fontes gratuitas permanecem sem cobertura certificada.
 
-| Fonte | Intervalo/evidência existente | Resultado e decisão |
-| --- | --- | --- |
-| Media Cloud | Recuperação anual paginada de 01/01/2026 a 05/12/2026: 6 páginas e 268 URLs distintas; 151 já existiam, 117 foram triadas (76 confirmadas, 31 pendentes, 9 duplicatas do mesmo veículo, 1 fora de escopo). | Reconciliação completa em `auditoria/reconciliacao-mediacloud-2026.json`: 227 URLs no acervo atual (151 preexistentes + 76 validadas), 41 não incorporadas com disposição conhecida e nenhuma nova sem análise. A coleta diária fez uma consulta real, retornou 6 duplicatas e não falhou. |
-| GDELT | Janela histórica disponível documentada no coletor: 90 dias; coleta real de 06/12/2026 consultou dois termos/janelas na janela recente e recebeu zero itens/zero falhas. | A execução anterior teve 3/4 consultas com HTTP 429; esta não recebeu 429, portanto não exercitou a retentativa em produção. O teste automatizado confirma `Retry-After`, espera limitada, detecção de mensagem de limite e aviso de truncamento. |
-| Currents | Teste de controle anterior confirmou funcionamento; coleta real de 06/12/2026 executou quatro requisições com sucesso e zero resultados. | Integração real confirmada; consumo foi 4/200 do teto diário UTC. Resultado zero nesta janela não foi tratado como falha nem usado para excluir a fonte. |
-| GNews | Amostra anterior sem resultado; histórico gratuito limitado a 30 dias e plano sujeito a restrição acadêmica/não comercial. | Código mantido para diagnóstico local, mas removido da rotina automática e do workflow enquanto a elegibilidade institucional não estiver confirmada. Limite de 40 chamadas/dia UTC se usado localmente. |
-| NewsAPI.ai / Event Registry | Artefatos anteriores documentam busca de 2026-01-01 a 2026-12-06; créditos gratuitos não renováveis. | Sem novas chamadas ou consumo nesta etapa; não integrado à rotina diária. |
-| The News API | Erro HTTP 403 anterior; corpo não preservado. | Não é possível distinguir autenticação, parâmetro ou restrição de plano. Sem nova tentativa até confirmar endpoint permitido. |
-| NewsData.io | Plano gratuito anterior documentado com histórico de 48 horas e uso limitado a testes/projetos pessoais. | Não atende à recuperação anual nem a uso institucional contínuo; não integrado. |
-| World News API | Diagnóstico anterior gerou candidatos que foram removidos do relatório corrente. | Não integrado: termos não permitem armazenar/copiar/transformar resultados sem autorização escrita. O histórico Git não foi reescrito e ainda pode conter os dados antigos. |
-| Google, Bing e veículos locais | Execução diária de 06/12/2026: Google 3 novas, Bing 1; Portal Amazônia 1, DOL Carajás 1, Estado do Pará Online 15 e Berokan FM 5. | Mantidos. Bing é limitado a 30 dias; a rotina diária reaproveita janela recente e não representa cobertura histórica completa. |
+### Coletas e eficiência histórica das fontes
 
-Não houve nova recuperação histórica desde 01/01/2026 nesta etapa: os artefatos disponíveis foram examinados e não foram repetidas consultas já realizadas. O arquivo `auditoria/validacao-retrospectiva-apis.json` é um instantâneo antigo de 1.274 registros/1.276 após sua própria validação; não deve ser interpretado como o acervo atual de 1.279.
-
-Não há medidor de créditos nos artefatos históricos; o consumo anterior de NewsAPI.ai e dos planos de teste não pode ser quantificado com segurança. Nesta etapa não houve chamadas a provedores nem novos créditos consumidos.
-
-## Implementação e validação
-
-- Termos ativos de busca permanecem somente `Unifesspa` e `Universidade Federal do Sul e Sudeste do Pará`; nenhum nome de gestor foi incluído.
-- Falhas de leitura agora deixam o registro pendente, em vez de descartá-lo automaticamente. Tom editorial continua manual.
-- A auditoria da coleta guarda metadados, nunca texto integral ou tokens. Os contadores diários de Currents/GNews são persistidos antes das chamadas; estado inválido bloqueia APIs autenticadas e não interrompe fontes abertas.
-- Inputs do workflow são passados ao shell por variáveis de ambiente e argumentos Bash em array, não interpolados como código de shell.
-- World News foi removido da coleta/diagnóstico e os dados derivados foram removidos do relatório corrente. Não houve reescrita do histórico Git.
-- Testes offline do coletor: 87 aprovados. Teste de interface Playwright aprovado para contagens, classificação, relatórios, exportações, persistência, navegação por teclado e larguras de 320–1.280 px; workflow YAML válido; JSON/CSV e preservação do acervo/revisões conferidos.
-- O site permanece responsivo e sem redesign; os testes visuais existentes passaram.
-
-## Operação após a integração
-
-1. Na próxima coleta diária, conferir `dados/consumo_apis.json`, `dados/ultima_coleta.json` e `dados/ultima_coleta_resultados.json`; diferenciar limite/falha de zero resultados.
-2. Não repetir a recuperação anual já registrada. Reabrir apenas lacunas históricas justificadas e anotar intervalo, paginação, truncamento e créditos antes de consultar.
-3. Manter GNews fora da rotina até confirmar a elegibilidade institucional nos termos vigentes; não persistir resultados de World News sem autorização escrita.
-4. Conferir a URL pública quando a resolução DNS estiver disponível neste ambiente.
-
-## Segunda etapa operacional — resultados comprovados
-
-Atualizado em 06/12/2026. A coleta real foi executada pelo workflow diário `Clipping`, run `47706033010`, usando a configuração ativa e os secrets apenas no runner. A janela foi 29/11/2026–06/12/2026. Nenhuma API histórica foi repetida.
-
-### Integridade e reconciliação
-
-- O acervo permaneceu com 1.279 registros; CSV com 854 linhas de notícias não descartadas; revisões manuais permaneceram idênticas. Os multiconjuntos de `(data, veículo, título, URL)` antes/depois são iguais. Dois registros existentes apenas receberam fontes de descoberta adicionais (`Media Cloud` e/ou `DOL Carajás (Bing)`); nenhuma classificação editorial mudou.
-- A recuperação anual do Media Cloud teve 268 URLs distintas: 151 já estavam no acervo antes da triagem; das 117 restantes, 76 foram validadas e incorporadas; 31 continuam pendentes, 9 são duplicatas confirmadas do mesmo veículo e 1 foi descartada por estar fora do escopo. As 76 validadas constam do acervo atual. Todas as 268 URLs estão reconciliadas e zero permanecem sem análise.
-
-### Coleta real e fontes
-
-| Métrica | Execução de referência | Execução real 06/12 |
+| Métrica | Referência anterior | Coleta real de 06/12/2026 |
 | --- | ---: | ---: |
 | Consultas | 193 | 157 |
 | Falhas | 8 | 0 |
 | Notícias novas | 35 | 0 |
-| Registros no acervo ao final | 1.274 | 1.279 |
+| Registros no acervo ao fim | 1.274 | 1.279 |
 
-A referência anterior é de outro instantâneo de coleta, portanto não representa uma comparação controlada de idêntica janela. Na nova execução, os 557 retornos brutos foram contabilizados como 102 duplicados, 446 fora do intervalo e 9 retornos fora de escopo; estes nove eram links de redes sociais ou conteúdos institucionais/dados. Nenhum resultado novo válido ou pendente foi produzido. As métricas individualizadas das 84 entradas de fonte estão em `dados/ultima_coleta.json`; os metadados dos 557 resultados estão em `dados/ultima_coleta_resultados.json`.
+A referência e a coleta atual têm janelas/estados diferentes. Na coleta real, 557 retornos brutos foram contabilizados como 102 duplicados, 446 fora do intervalo e nove fora de escopo (redes sociais ou conteúdo institucional/dados). Nenhuma notícia nova válida ou pendente foi produzida. Duas matérias existentes receberam apenas fontes de descoberta adicionais; nenhuma classificação editorial foi alterada. O detalhamento das 84 entradas de fonte está em `dados/ultima_coleta.json`, e os metadados dos resultados em `dados/ultima_coleta_resultados.json`.
 
-| Fonte ativa | Consultas | Resultados brutos | Duplicados | Fora do intervalo/escopo | Falhas | Novas válidas |
+| Fonte | Consultas | Brutos | Duplicados | Fora do intervalo/escopo | Falhas | Novas válidas |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | Media Cloud | 1 | 6 | 6 | 0 | 0 | 0 |
 | Google Notícias | 4 | 21 | 21 | 0 | 0 | 0 |
@@ -104,18 +132,37 @@ A referência anterior é de outro instantâneo de coleta, portanto não represe
 | Currents API | 4 | 0 | 0 | 0 | 0 | 0 |
 | Alertas do Google | 2 | 15 | 6 | 9 fora de escopo | 0 | 0 |
 
-Currents realizou 4 de até 200 requisições diárias e confirmou sua operação real, embora sem retorno nessa janela. GDELT não recebeu HTTP 429 nesta execução; a retentativa com `Retry-After`, backoff limitado, detecção de bloqueio e truncamento foi conferida pelo conjunto automatizado (89 testes Python aprovados). As demais entradas de fontes locais, feeds e sitemaps também não tiveram falhas; grande parte dos resultados de feed ficou fora do intervalo de sete dias. GNews, NewsData.io, NewsAPI.ai/Event Registry, The News API e World News API não foram chamados: continuam fora da coleta diária por restrições ou sustentabilidade já documentadas.
+Currents confirmou funcionamento real, embora sem retorno nessa janela; o consumo foi 4/200 chamadas do limite diário do coletor. GDELT não recebeu HTTP 429 nessa coleta; `Retry-After`, backoff limitado, bloqueios e truncamento foram verificados por testes automatizados. As demais fontes locais, feeds e sitemaps não apresentaram falhas nesta execução; muitos itens estavam fora da janela recente. GNews, NewsData.io, NewsAPI.ai/Event Registry, The News API e World News API não foram chamados.
 
-### Lacunas históricas
+### Fontes e limites documentados
 
-- Não foi repetida a recuperação anual já executada pelo Media Cloud. Ela terminou em 05/12/2026, foi paginada em seis páginas e as 268 URLs estão reconciliadas; 31 das novas candidatas ainda dependem de validação editorial.
-- GDELT tem janela documentada de aproximadamente 90 dias; Bing e Currents têm janelas gratuitas mais curtas. NewsData.io oferece 48 horas, NewsAPI.ai/Event Registry depende de créditos não renováveis, GNews tem restrição de uso e World News não autoriza armazenamento sem permissão. Essas fontes não fecham, de forma permanente e autorizada, as lacunas dos meses mais antigos.
-- As buscas locais, RSS e sitemaps disponíveis já foram exercitados nas recuperações anteriores e não oferecem garantia de arquivo completo. Como as consultas históricas já realizadas não apresentaram novo intervalo justificável, não houve nova chamada. A cobertura segue não exaustiva e as lacunas não podem ser quantificadas como “zero notícias ausentes”.
+| Fonte | Janela/condição observada | Decisão operacional |
+| --- | --- | --- |
+| Currents API | Plano gratuito indica 250 requisições/dia, até 20 resultados por chamada e até 30 dias de histórico; rotina limitada a 200 chamadas/dia UTC e consulta recente de sete dias. | Ativa na coleta diária; contadores persistidos antes da chamada. |
+| GDELT | Aproximadamente 90 dias; sem credencial. | Ativo; erro 429 é falha, nunca ausência de notícia. |
+| Bing | Histórico gratuito documentado de até 30 dias. | Ativo para janela recente; não cobre o ano inteiro. |
+| Media Cloud | Recuperação anual paginada concluída em 268 URLs. | Ativo em uso diário conservador; sem repetição histórica redundante. |
+| GNews | Plano gratuito restrito a uso acadêmico/não comercial; elegibilidade institucional não confirmada. | Código diagnóstico, fora do workflow; teto interno de 40 chamadas/dia se usado localmente. |
+| NewsData.io | Histórico gratuito de 48 horas e uso limitado a testes/projetos pessoais. | Não atende à recuperação anual nem ao uso institucional contínuo. |
+| NewsAPI.ai / Event Registry | Créditos gratuitos não renováveis; recuperação anterior documentada até 06/12/2026. | Não integrada à rotina diária; consumo histórico não quantificável pelos artefatos preservados. |
+| The News API | HTTP 403 anterior; corpo do erro não preservado. | Não repetir até confirmar endpoint permitido e causa do erro na conta. |
+| World News API | Termos não permitem armazenar/copiar/transformar resultados sem autorização escrita. | Não integrada; dados derivados foram removidos do relatório corrente, sem reescrever histórico Git. |
+| Google Alerts e fontes locais | Buscas, RSS, sitemaps e APIs WordPress exercitados conforme disponibilidade. | Ativos; não garantem arquivo histórico completo. |
 
-### Pendências editoriais, repercussão e workflows
+Os termos ativos de pesquisa permanecem exclusivamente `Unifesspa` e `Universidade Federal do Sul e Sudeste do Pará`. Nenhum nome de gestor foi incluído. A coleta diária não inclui publicações de redes sociais; falsos positivos e respostas incompletas continuam possíveis.
 
-- A releitura real das 145 pendências foi executada pelo workflow `Auditar pendências editoriais`, run `47706795797`; o detalhamento por registro está em `auditoria/auditoria-pendencias-2026-12-06.json`. Foram relidas 100 páginas não verificadas; 45 registros já estavam verificados e permaneceram encaminhados à revisão editorial.
-- Entre as 100 releituras: 19 páginas legíveis sem menção institucional; 6 com menção confirmada no corpo; 12 com menção detectada, mas estrutura editorial inconclusiva; 6 menções fora do corpo editorial; 21 conteúdos inconclusivos; e 36 páginas indisponíveis ou insuficientes para leitura. As 36 últimas se distribuem em 24 HTTP 403, 1 HTTP 404, 1 HTTP 429, 1 erro de URL/rede, 2 erros de leitura/valor e 7 páginas insuficientes/incompatíveis. Nenhum paywall, bloqueio ou rate limit foi contornado.
-- Das 45 já verificadas que continuam pendentes, 6 têm domínio que exige classificação editorial e 39 têm situação pendente registrada sem justificativa mais específica no acervo. As 145 mantiveram a situação `pendente`; o relatório registra zero decisões automáticas. As leituras de menção não foram tratadas como aprovação: data, vínculo e natureza jornalística continuam sujeitos a decisão editorial.
-- A função real de agrupamento, executada sobre as 660 notícias válidas, encontrou 83 grupos em toda a janela disponível. No exemplo “Unifesspa terá vestibular próprio para ingresso em 2027”, o acervo contém quatro registros mas apenas três URLs distintas e três veículos (Correio de Carajás, Portal Canaã Notícias e Berokan FM). O indicador agora conta três inserções e três veículos, sem remover nem alterar os quatro registros originais.
-- Execuções automáticas de teste inicialmente concluíram com `action_required` e sem jobs. Reexecuções autorizadas dos workflows de `push` e da PR concluíram com sucesso; a fila atual de `action_required` ficou vazia. Nenhuma permissão foi ampliada. As configurações administrativas de Actions não puderam ser lidas pelo token (HTTP 403), então a evidência aponta para uma liberação prévia do workflow, mas não permite identificar a configuração exata nem impedir recorrência futura sem acesso administrativo.
+### Repercussão, qualidade e publicação
+
+O agrupamento automático identifica repercussão entre veículos sem consolidar inserções distintas. No exemplo “Unifesspa terá vestibular próprio para ingresso em 2027”, havia quatro registros, mas três URLs distintas e três veículos (Correio de Carajás, Portal Canaã Notícias e Berokan FM); o indicador corrigido reportou três inserções e três veículos, preservando todos os quatro registros originais. A execução de referência encontrou 83 grupos na janela válida.
+
+PR #15 integrou a preparação técnica, com 87 testes Python e teste Playwright aprovados à época. PR #16 integrou a etapa operacional e os ajustes de repercussão; os workflows de teste e GitHub Pages concluíram para o merge `ddf4a82`. Runs de teste inicialmente em `action_required` foram reexecutados com sucesso sem ampliar permissões; as configurações administrativas específicas não puderam ser lidas por HTTP 403. A publicação mais recente foi confirmada pela API do Pages como `built`; o acesso HTTP ao site e às páginas externas permaneceu limitado por falha de DNS neste ambiente.
+
+O arquivo `auditoria/validacao-retrospectiva-apis.json` é um instantâneo anterior, de 1.274 registros/1.276 após sua validação, e não representa o acervo atual. O coletor não persiste texto integral das matérias nem respostas que possam conter credenciais.
+
+## Manutenção e retomada
+
+1. Conferir o run agendado seguinte no GitHub Actions e os arquivos `dados/consumo_apis.json`, `dados/ultima_coleta.json` e `dados/ultima_coleta_resultados.json`; diferenciar zero resultados, falha de fonte e falha de publicação.
+2. Não repetir a recuperação anual do Media Cloud nem outras consultas históricas já concluídas sem justificativa documentada de intervalo, paginação, truncamento e cota.
+3. Manter GNews fora da rotina até confirmar elegibilidade institucional; não persistir resultados de World News sem autorização escrita.
+4. Antes de alterar o acervo, preservar JSON, CSV e revisões, trabalhar em branch separada e comparar os registros por título, veículo e URL.
+5. A arquitetura compartilhada com OIDC/SSO, API autorizada, banco institucional e trilha de auditoria é uma etapa futura com a CTIC; não faz parte desta revisão.

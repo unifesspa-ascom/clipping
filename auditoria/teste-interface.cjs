@@ -6,7 +6,7 @@ const fixture = [
  {titulo:'Registro antigo fora do marco',veiculo:'Jornal antigo',data:'2025-12-31',link:'https://example.org/antiga',termos:['Unifesspa'],verificada:true},
  {titulo:'Pesquisa da Unifesspa',veiculo:'Jornal A',data:'2026-11-01',link:'https://example.org/a',termos:['Unifesspa'],verificada:true},
  {titulo:'Calendário da Unifesspa',veiculo:'Jornal B',data:'2026-11-02',link:'https://example.org/b',termos:['Unifesspa'],verificada:true},
- {titulo:'Notícia pendente',veiculo:'Jornal C',data:'2026-11-04',link:'https://example.org/d',termos:['Unifesspa'],verificada:false},
+ {titulo:'Notícia pendente',veiculo:'Jornal C',data:'2026-11-04',link:'https://example.org/d',termos:['Unifesspa'],verificada:false,motivo:'Página indisponível; vínculo institucional não confirmado.'},
  {titulo:'Comunicado institucional',veiculo:'Prefeitura',data:'2026-11-05',link:'https://example.org/e',termos:['Unifesspa'],verificada:true,situacao_editorial:'institucional'},
  {titulo:'Conteúdo fora do escopo',veiculo:'Diretório',data:'2026-11-03',link:'https://example.org/c',termos:['Unifesspa'],descartada:true,motivo:'Não jornalístico'}
 ];
@@ -67,6 +67,16 @@ const server=http.createServer((req,res)=>{
  await page.locator('#fEditorial').selectOption('pendente');
  assert.equal(await page.locator('.item').count(),1);
  assert.match(await page.locator('.item').innerText(),/Notícia pendente/);
+ assert.match(await page.locator('.item').innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
+ delete fixture.find(r=>r.titulo==='Notícia pendente').motivo;
+ await page.reload();
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});
+ await page.locator('#anoPeriodo').selectOption('2026');
+ await page.locator('#tipoPeriodo').selectOption('m');
+ await page.locator('#periodo').selectOption('m:2026-11');
+ await page.locator('[data-tab="noticias"]').click();
+ await page.locator('#fEditorial').selectOption('pendente');
+ assert.match(await page.locator('.item').innerText(),/O conteúdo da página não foi confirmado/);
  await page.locator('#fEditorial').selectOption('institucional');
  assert.equal(await page.locator('.item').count(),1);
  await page.locator('#fEditorial').selectOption('descartada');
