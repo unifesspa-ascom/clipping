@@ -35,16 +35,10 @@ from pathlib import Path
 TERMOS = [
     "Unifesspa",
     "Universidade Federal do Sul e Sudeste do Pará",
-    "Francisco Ribeiro da Costa",
-    "Lucélia Cardoso Cavalcante",
-    # Variações como a imprensa costuma citar (nome curto + cargo/universidade, para não trazer homônimos):
-    '"Francisco Ribeiro" reitor Unifesspa',
-    '"Lucélia Cavalcante" Unifesspa',
 ]
-# Termos usados nas fontes que aceitam poucas consultas (Bing, GDELT, sites locais).
-TERMOS_BASE = TERMOS[:4]
-# Termos usados na busca restrita a sites sem feed.
-TERMOS_SITES = TERMOS[:2]
+# Todas as buscas institucionais usam os mesmos dois termos.
+TERMOS_BASE = TERMOS[:]
+TERMOS_SITES = TERMOS[:]
 
 # Veículos locais com busca própria do WordPress (endereço do site -> nome no clipping).
 # Para incluir outro veículo que use WordPress, acrescente uma linha.
