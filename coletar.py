@@ -201,7 +201,7 @@ DIAS_BING = 30           # janela que o Bing Notícias consegue consultar
 MAX_PAGINAS_FEED = 2       # páginas do feed geral de cada veículo local
 LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para decidir se citam a universidade
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
-CACHE_VERSAO = 5           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
+CACHE_VERSAO = 6           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "locais", "sites", "feeds", "sitemaps", "alertas"]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
@@ -648,8 +648,8 @@ def texto_do_html(pag, estrito=True):
 class ExtratorEditorial(HTMLParser):
     """Extrai blocos semânticos, ignorando recomendações e elementos acessórios."""
     VAZIOS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
-    BLOQUEADOS = {"script", "style", "noscript", "svg", "nav", "footer", "form", "aside"}
-    ACESSORIOS = re.compile(r"(?:^|[\s_-])(?:related|recommendations?|recommended|recommendation|recirculation|sidebar|widget|share|social|comments?|newsletter|advertisement|publicidade|leia[-_ ]tambem|veja[-_ ]tambem|noticias[-_ ]relacionadas|mais[-_ ]noticias)(?:$|[\s_-])", re.I)
+    BLOQUEADOS = {"head", "script", "style", "noscript", "svg", "nav", "footer", "form", "aside"}
+    ACESSORIOS = re.compile(r"(?:^|[\s_-])(?:related|recommendations?|recommended|recommendation|recirculation|sidebar|share|social|comments?|newsletter|advertisement|publicidade|leia[-_ ]tambem|veja[-_ ]tambem|noticias[-_ ]relacionadas|mais[-_ ]noticias)(?:$|[\s_-])", re.I)
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
@@ -660,10 +660,14 @@ class ExtratorEditorial(HTMLParser):
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         classes = " ".join(str(a.get(k) or "") for k in ("class", "id", "aria-label"))
-        bloqueio = tag in self.BLOQUEADOS or bool(self.ACESSORIOS.search(classes)) or a.get("aria-hidden") == "true"
+        tokens = set((a.get("class") or "").split())
+        bloqueio = (tag in self.BLOQUEADOS or bool(self.ACESSORIOS.search(classes)) or a.get("aria-hidden") == "true"
+                    or bool(tokens & {"elementor-post", "elementor-widget-posts", "elementor-widget-theme-post-excerpt", "elementor-widget-theme-post-title", "elementor-widget-theme-post-navigation", "elementor-widget-nav-menu", "cmplz-cookiebanner", "addtoany_content"}))
         bloco = None
         if not bloqueio and not any(x[1] for x in self.pilha):
-            if tag == "article":
+            if tokens & {"elementor-widget-theme-post-content", "td-post-content", "entry-content"}:
+                bloco = (5, [])
+            elif tag == "article":
                 bloco = (3, [])
             elif a.get("itemprop") == "articleBody" or re.search(r"(?:^|[\s_-])(?:article[-_]body|entry[-_]content|post[-_]content|materia[-_]texto|texto[-_]materia)(?:$|[\s_-])", classes, re.I):
                 bloco = (4, [])
