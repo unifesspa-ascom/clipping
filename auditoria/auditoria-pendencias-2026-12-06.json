@@ -1,0 +1,2700 @@
+{
+  "gerado_em_utc": "2026-12-06T21:58:53+00:00",
+  "nota": "A releitura não altera o acervo nem aprova ou descarta matérias. Evidências inconclusivas permanecem pendentes.",
+  "resumo": {
+    "pendentes_total": 145,
+    "releituras_executadas": 100,
+    "revisao_editorial_preexistente": 45,
+    "por_resultado": {
+      "mencao_detectada_estrutura_editorial_inconclusiva": 12,
+      "mencao_fora_do_corpo_editorial": 6,
+      "conteudo_inconclusivo": 21,
+      "pagina_indisponivel_ou_insuficiente": 36,
+      "classificacao_editorial_ja_exige_revisao": 45,
+      "texto_legivel_sem_mencao_institucional": 19,
+      "mencao_no_corpo_confirmado": 6
+    },
+    "por_diagnostico": {
+      "sem_bloco_editorial": 29,
+      "corpo_identificado": 35,
+      "pagina_insuficiente_ou_incompativel": 7,
+      "http_403": 24,
+      "http_429": 1,
+      "ValueError": 2,
+      "URLError": 1,
+      "http_404": 1
+    },
+    "decisoes_automaticas": 0
+  },
+  "itens": [
+    {
+      "data": "2026-12-06",
+      "veiculo": "DOL Carajás",
+      "titulo": "Unifesspa oferta 1.360 vagas, incluindo 30 em Medicina",
+      "url": "https://dol.com.br/carajas/noticias/para/970318/unifesspa-oferta-1360-vagas-incluindo-30-em-medicina",
+      "fontes": [
+        "Google",
+        "DOL Carajás",
+        "Media Cloud"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 9,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-06",
+      "veiculo": "DOL Carajás",
+      "titulo": "Amazônia desenvolve IA para combater fake news",
+      "url": "https://dol.com.br/carajas/noticias/970325/amazonia-desenvolve-ia-para-combater-fake-news",
+      "fontes": [
+        "Bing",
+        "DOL Carajás",
+        "Media Cloud",
+        "DOL Carajás (Bing)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-06",
+      "veiculo": "DOL Carajás",
+      "titulo": "12 posições sexuais para aproveitar o prazer sem sair da cama",
+      "url": "https://dol.com.br/tuedoide/curiosidades/970321/12-posicoes-sexuais-para-aproveitar-o-prazer-sem-sair-da-cama",
+      "fontes": [
+        "DOL Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_fora_do_corpo_editorial",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Professora Tem Notebook E Mochila Furtados De Carro Na Av. Rômulo Maiorana, Em Belém",
+      "url": "https://portalgurupi.com.br/professora-tem-notebook-e-mochila-furtados-de-carro-na-av-romulo-maiorana-em-belem",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Filmes Onde Quase Todos Os Personagens Morrem - Portal Gurupí",
+      "url": "https://portalgurupi.com.br/filmes-onde-quase-todos-os-personagens-morrem",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Estudo Diz Que Google Veiculou Propaganda Eleitoral E Descumpriu Regras Do TSE",
+      "url": "https://portalgurupi.com.br/estudo-diz-que-google-veiculou-propaganda-eleitoral-e-descumpriu-regras-do-tse",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Dança Das Cadeiras Na Série A Pode Abrir Até Nove Vagas De Treinadores - Portal Gurupí",
+      "url": "https://portalgurupi.com.br/danca-das-cadeiras-na-serie-a-pode-abrir-ate-nove-vagas-de-treinadores",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "acervomais.com.br",
+      "titulo": "Evidências de validade semântica da tradução para o português do software open hospital ...",
+      "url": "https://acervomais.com.br/saude/pt_BR/article/download/23611/12476/276495",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "Estado do Pará Online",
+      "titulo": "Influenciador paraense viraliza ao mostrar suposta tatuagem com rosto de Dr. Daniel nas costas",
+      "url": "https://estadodoparaonline.com/influenciador-paraense-viraliza-ao-mostrar-suposta-tatuagem-com-rosto-de-dr-daniel-nas-costas",
+      "fontes": [
+        "Google",
+        "Estado do Pará Online",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "Berokan FM",
+      "titulo": "TRABALHADOR SOFRE CHOQUE ELÉTRICO E CAI DE TELHADO AO LIMPAR PLACAS SOLARES NO PARÁ",
+      "url": "https://www.radioberokanfm.com.br/2026/12/05/trabalhador-sofre-choque-eletrico-e-cai-de-telhado-ao-limpar-placas-solares-no-para",
+      "fontes": [
+        "Berokan FM"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_fora_do_corpo_editorial",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "Berokan FM",
+      "titulo": "PEC PROÍBE AGRESSORES DE MULHERES DE ASSUMIREM CARGOS PÚBLICOS",
+      "url": "https://www.radioberokanfm.com.br/2026/12/05/pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos",
+      "fontes": [
+        "Berokan FM"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_fora_do_corpo_editorial",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "Berokan FM",
+      "titulo": "LEI ROUANET BATE RECORDE DE PROPOSTAS E ALDIR BLANC REPASSA MAIS DE R$ 5,5 BILHÕES EM 2026",
+      "url": "https://www.radioberokanfm.com.br/2026/12/05/21084",
+      "fontes": [
+        "Berokan FM"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_fora_do_corpo_editorial",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-05",
+      "veiculo": "Berokan FM",
+      "titulo": "FORÇAS DE SEGURANÇA DO PARÁ IDENTIFICAM TRÊS PESSOAS EM OCORRÊNCIAS DE INCÊNDIOS NAS ÚLTIMAS 24 HORAS",
+      "url": "https://www.radioberokanfm.com.br/2026/12/05/forcas-de-seguranca-do-para-identificam-tres-pessoas-em-ocorrencias-de-incendios-nas-ultimas-24-horas",
+      "fontes": [
+        "Berokan FM"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Homem é recolhido para cumprir 14 anos de pena por estupro de vulnerável",
+      "url": "https://correiodecarajas.com.br/homem-e-recolhido-para-cumprir-14-anos-de-pena-por-estupro-de-vulneravel",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Denúncia de abuso sexual contra vulnerável leva a prisão em Goianésia",
+      "url": "https://correiodecarajas.com.br/denuncia-de-abuso-sexual-contra-vulneravel-leva-a-prisao-em-goianesia",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Corrida do Aço chega à 14ª edição com 2 mil atletas",
+      "url": "https://correiodecarajas.com.br/corrida-do-aco-chega-a-14a-edicao-com-2-mil-atletas",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Condenado a 16 anos por estupro de vulnerável é preso em Marabá",
+      "url": "https://correiodecarajas.com.br/condenado-a-16-anos-por-estupro-de-vulneravel-e-preso-em-maraba",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Colisão entre motos deixa dois mortos e um ferido em Jacundá",
+      "url": "https://correiodecarajas.com.br/colisao-entre-motos-deixa-dois-mortos-e-um-ferido-em-jacunda",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Colina Distribuidora entrega 2ª moto zero em campanha de fim de ano",
+      "url": "https://correiodecarajas.com.br/colina-distribuidora-entrega-2a-moto-zero-em-campanha-de-fim-de-ano",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Brasil terá campanha permanente para prevenir casos de engasgo",
+      "url": "https://correiodecarajas.com.br/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Após ameaça, órgãos discutem segurança escolar em Parauapebas",
+      "url": "https://correiodecarajas.com.br/apos-ameaca-orgaos-discutem-seguranca-escolar-em-parauapebas",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Aids: em 40 anos, Brasil registra queda em infecções, casos e mortes",
+      "url": "https://correiodecarajas.com.br/aids-em-40-anos-brasil-registra-queda-em-infeccoes-casos-e-mortes",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-12-01",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Mostra reúne cerca de 50 escolas e encerra Seminário de Práticas Exitosas em Marabá",
+      "url": "https://carajasemfoco.com.br/noticia/10577/mostra-reune-cerca-de-50-escolas-e-encerra-seminario-de-praticas-exitosas-em-maraba",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 6,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-29",
+      "veiculo": "agazetadotapajos.com.br",
+      "titulo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marabá",
+      "url": "https://agazetadotapajos.com.br/noticia/3325/veterinario-de-25-anos-morre-apos-carro-colidir-contra-poste-na-br-222-em-maraba.html",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-27",
+      "veiculo": "Ufopa",
+      "titulo": "Estudantes da Ufopa compartilham saberes da língua Wai Wai e da Libras",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/estudantes-da-ufopa-compartilham-saberes-da-lingua-wai-wai-e-da-libras",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_no_corpo_confirmado",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 3,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-27",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Veterinário de 25 anos morre após carro bater contra poste em Marabá",
+      "url": "https://www.gazetacarajas.com/noticia/veterinario-de-25-anos-morre-apos-carro-bater-contra-poste-em-maraba",
+      "fontes": [
+        "Google",
+        "Gazeta Carajás",
+        "Alerta do Google",
+        "Gazeta Carajás (sitemap)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-27",
+      "veiculo": "Diário do Pará",
+      "titulo": "Veterinário de 25 anos morre em acidente na BR-222, em Marabá; veja o que aconteceu",
+      "url": "https://diariodopara.com.br/para/veterinario-de-25-anos-morre-em-acidente-na-br-222-em-maraba-veja-o-que-aconteceu",
+      "fontes": [
+        "Google",
+        "Bing",
+        "Diário do Pará (Bing)",
+        "Diário do Pará",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "news.folhadoprogresso",
+      "titulo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marabá",
+      "url": "https://news.folhadoprogresso.com.br/veterinario-de-25-anos-morre-apos-carro-colidir-contra-poste-na-br-222-em-maraba",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "Roma News",
+      "titulo": "Veterinário morre após sofrer acidente na BR-222 em Marabá, no Pará",
+      "url": "https://www.romanews.com.br/cidades/veterinario-morre-apos-sofrer-acidente-na-br-222-em-maraba-no-para-1126",
+      "fontes": [
+        "Google",
+        "Bing",
+        "Roma News",
+        "Roma News (Bing)",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Educação: Seminário Unificado de Práticas Exitosas valoriza experiências e integra escolas do campo e da cidade",
+      "url": "https://maraba.pa.gov.br/educacao-seminario-unificado-campo-cidade",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 3,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "Portal Debate Carajás",
+      "titulo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marabá",
+      "url": "https://debatecarajas.com.br/veterinario-de-25-anos-morre-apos-carro-colidir-contra-poste-na-br-222-em-maraba",
+      "fontes": [
+        "Google",
+        "Portal Debate Carajás",
+        "Portal Debate Carajás (feed)",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "Portal & TV Gurupi",
+      "titulo": "Jovem Veterinário Morre Em Trágico Acidente Na BR-222 Em Marabá",
+      "url": "https://portalgurupi.com.br/veterinario-morre-acidente-br222-maraba",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "O Liberal",
+      "titulo": "Médico veterinário morre em acidente de trânsito registrado em Marabá",
+      "url": "https://www.oliberal.com/policia/medico-veterinario-morre-em-acidente-de-transito-registrado-em-maraba-1.1198688",
+      "fontes": [
+        "Google",
+        "Bing",
+        "O Liberal",
+        "O Liberal (Bing)",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "GOV.BR",
+      "titulo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º semestre de 2027; veja o resultado final",
+      "url": "https://www.gov.br/cnpq/pt-br/assuntos/noticias/cnpq-em-acao/chamada-de-promocao-do-empreendedorismo-e-da-inovacao-apoiara-11-eventos-no-primeiro-semestre-de-2027-confira-o-resultado-final",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_no_corpo_confirmado",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "DOL Carajás",
+      "titulo": "Jovem veterinário de 25 anos morre em acidente na BR-222, em Marabá",
+      "url": "https://dol.com.br/noticias/para/969494/jovem-veterinario-de-25-anos-morre-em-acidente-na-br-222-em-maraba",
+      "fontes": [
+        "Google",
+        "Bing",
+        "DOL Carajás",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-26",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Médico veterinário de 25 anos morre em acidente na Nova Marabá",
+      "url": "https://correiodecarajas.com.br/medico-veterinario-de-25-anos-morre-em-acidente-na-nova-maraba",
+      "fontes": [
+        "Google",
+        "Bing",
+        "Correio de Carajás",
+        "Correio de Carajás (feed)",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-24",
+      "veiculo": "jornalalerta.com.br",
+      "titulo": "UFSB assina memorandos de entendimento com duas universidades chinesas - Jornal Alerta",
+      "url": "https://jornalalerta.com.br/ufsb-assina-memorandos-de-entendimento-com-duas-universidades-chinesas",
+      "fontes": [
+        "newsapi_ai"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-23",
+      "veiculo": "GOV.BR",
+      "titulo": "Cursos de formação continuada dos CERFOCS: editais publicados",
+      "url": "https://www.gov.br/mec/pt-br/area-de-testes/documentos-teste",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-23",
+      "veiculo": "Diário do Pará",
+      "titulo": "Entretenimento",
+      "url": "https://diariodopara.com.br/entretenimento/page/1957",
+      "fontes": [
+        "Diário do Pará"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-23",
+      "veiculo": "Diário do Pará",
+      "titulo": "Cotidiano",
+      "url": "https://diariodopara.com.br/cotidiano/page/195",
+      "fontes": [
+        "Diário do Pará"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-23",
+      "veiculo": "Diário do Pará",
+      "titulo": "Belém",
+      "url": "https://diariodopara.com.br/belem/page/489",
+      "fontes": [
+        "Diário do Pará"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_429",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-22",
+      "veiculo": "Diário do Pará",
+      "titulo": "Influenciadora adulta é internada após sessão de biquini na neve - Diário do Pará",
+      "url": "https://diariodopara.com.br/entretenimento/quem-e-a-influenciadora-de-conteudo-adulto-que-ja-foi-gerente-de-banco-e-foi-hospitalizada-apos-posar-de-biquini-na-neve",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-22",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Colégio suspende aulas após morte de professora em acidente de trânsito em Marabá",
+      "url": "https://carajasemfoco.com.br/noticia/10554/colegio-suspende-aulas-apos-morte-de-professora-em-acidente-de-transito-em-maraba",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 6,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-20",
+      "veiculo": "CNA7",
+      "titulo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos",
+      "url": "https://www.cna7.com.br/noticia/62526/obras-em-presidios-e-combate-ao-crime-na-amazonia-legal-terao-mais-recursos/amp",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-19",
+      "veiculo": "Senado",
+      "titulo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/19/obras-em-presidios-e-combate-ao-crime-na-amazonia-legal-terao-mais-recursos",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "veiculo_exige_classificacao_editorial",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-19",
+      "veiculo": "Jornal de Uberaba",
+      "titulo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos",
+      "url": "https://www.jornaldeuberaba.com.br/noticia/171678/obras-em-presidios-e-combate-ao-crime-na-amazonia-legal-terao-mais-recursos",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_no_corpo_confirmado",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-19",
+      "veiculo": "EXCLUSIVO NEWS",
+      "titulo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos",
+      "url": "https://exclusivonews.com.br/politica-nacional/obras-em-presidios-e-combate-ao-crime-na-amazonia-terao-mais-recursos",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-18",
+      "veiculo": "atlaspublico",
+      "titulo": "LEI Nº 15.535, DE 18 DE NOVEMBRO DE 2026",
+      "url": "https://atlaspublico.com.br/regulacao/dou/lei-n-15-535-de-18-de-novembro-de-2026-931761",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-18",
+      "veiculo": "Tribuna do Sertão",
+      "titulo": "Tensão diplomática entre Argentina e Irã após classificação militar como terrorista",
+      "url": "/",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "ValueError",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-18",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Marabá terá unidade de referência para atendimento à população trans",
+      "url": "https://carajasemfoco.com.br/noticia/10540/maraba-tera-unidade-de-referencia-para-atendimento-a-populacao-trans",
+      "fontes": [
+        "Carajás em Foco",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 4,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-18",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Comissão da Mulher debate aumento de casos de feminicídio em Marabá",
+      "url": "https://carajasemfoco.com.br/noticia/10536/comissao-da-mulher-debate-aumento-de-casos-de-feminicidio-em-maraba",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 2,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-17",
+      "veiculo": "ac24horas",
+      "titulo": "Sem atendimento, pessoas trans recorrem a hormônios veterinários em Marabá",
+      "url": "/",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "ValueError",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-12",
+      "veiculo": "atlaspublico",
+      "titulo": "Congresso aprova crédito especial de R$ 11,5 milhões, com foco no Plano AMAS de segurança pública",
+      "url": "https://atlaspublico.com.br/senado/noticias/congresso-aprova-credito-especial-de-rs-11-5-milhoes-com-101661",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-12",
+      "veiculo": "UOL Notícias",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+      "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/11/12/congresso-da-aval-para-creditos-suplementares-e-especiais-veja-o-que-foi-aprovado.htm",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-12",
+      "veiculo": "Senado",
+      "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "veiculo_exige_classificacao_editorial",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-12",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Sicom: IV Coama inicia debatendo transição energética e minerais estratégicos",
+      "url": "https://maraba.pa.gov.br/iv-coama-inicia-debate",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 2,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-12",
+      "veiculo": "Jornal de Uberaba",
+      "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário",
+      "url": "https://www.jornaldeuberaba.com.br/noticia/170840/congresso-aprova-reforco-orcamentario-para-ministerios-e-judiciario",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_no_corpo_confirmado",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-12",
+      "veiculo": "Estadão on MSN",
+      "titulo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprovado",
+      "url": "https://www.msn.com/pt-br/noticias/other/congresso-d%C3%A1-aval-para-cr%C3%A9ditos-suplementares-e-especiais-veja-o-que-foi-aprovado/ar-AA2hjkLf",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-12",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Suspeito de planejar ataque, adolescente é apreendido com arma dentro de escola em Parauapebas",
+      "url": "https://carajasemfoco.com.br/noticia/10518/suspeito-de-planejar-ataque-adolescente-e-apreendido-com-arma-dentro-de-escola-em-parauapebas",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-11",
+      "veiculo": "atlaspublico",
+      "titulo": "Relatora da CMO vota pela aprovação de crédito especial de R$ 11,5 milhões para quatro ministérios",
+      "url": "https://atlaspublico.com.br/camara/noticias/relatora-da-cmo-vota-pela-aprovacao-de-credito-especial-de-100733",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-11",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Prefeitura de Marabá intensifica limpeza de grotas e bueiros para evitar alagamentos no inverno amazônico",
+      "url": "https://carajasemfoco.com.br/noticia/10516/prefeitura-de-maraba-intensifica-limpeza-de-grotas-e-bueiros-para-evitar-alagamentos-no-inverno-amazonico",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-11",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Morte do pai de Rony teria sido motivada por suposta dívida de R$ 500",
+      "url": "https://carajasemfoco.com.br/noticia/10515/morte-do-pai-de-rony-teria-sido-motivada-por-suposta-divida-de-r-500",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-11",
+      "veiculo": "Carajás em Foco",
+      "titulo": "MARABÁ: MULHER É ASSASSINADA A TIROS NA FRENTE DA FILHA, NO NOVO PLANALTO",
+      "url": "https://carajasemfoco.com.br/noticia/10512/maraba-mulher-e-assassinada-a-tiros-na-frente-da-filha-no-novo-planalto",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-11",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Circuito Nelore de Qualidade avalia 600 bovinos e premia lotes em Marabá",
+      "url": "https://carajasemfoco.com.br/noticia/10514/circuito-nelore-de-qualidade-avalia-600-bovinos-e-premia-lotes-em-maraba",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "maraba.pa.gov.br",
+      "titulo": "Sine: Serviço facilita acesso ao mercado de trabalho e oferece mais de 230 vagas diariamente",
+      "url": "https://maraba.pa.gov.br/sine-facilita-mercado-trabalho-230vagas-diariamente",
+      "fontes": [
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Última semana para se inscrever no estágio da Vale Metais Básicos",
+      "url": "https://www.gazetacarajas.com/noticia/ultima-semana-para-se-inscrever-no-estagio-da-vale-metais-basicos",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Por 12 a 1, Domingos do Açaí é reeleito presidente da Câmara de Itupiranga",
+      "url": "https://www.gazetacarajas.com/noticia/por-12-a-1-domingos-do-acai-e-reeleito-presidente-da-camara-de-itupiranga",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Polícia intercepta van e prende passageiro com cocaína e crack em São Geraldo do Araguaia",
+      "url": "https://www.gazetacarajas.com/noticia/policia-intercepta-van-e-prende-passageiro-com-cocaina-e-crack-em-sao-geraldo-do-araguaia",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Parauapebas discute estratégias para avançar na avaliação dos indicadores do Selo Unicef",
+      "url": "https://www.gazetacarajas.com/noticia/parauapebas-discute-estrategias-para-avancar-na-avaliacao-dos-indicadores-do-selo-unicef",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Pai é preso em Belém suspeito de manter filho de 14 anos em cárcere privado",
+      "url": "https://www.gazetacarajas.com/noticia/pai-e-preso-em-belem-suspeito-de-manter-filho-de-14-anos-em-carcere-privado",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "PF resgata 7 mulheres escravizadas em Novo Progresso",
+      "url": "https://www.gazetacarajas.com/noticia/pf-resgata-7-mulheres-escravizadas-em-novo-progresso",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "PF apreende quatro toneladas de barbatanas de tubarão em Belém",
+      "url": "https://www.gazetacarajas.com/noticia/pf-apreende-quatro-toneladas-de-barbatanas-de-tubarao-em-belem",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Motorista foge após causar acidente com três carros em São Luís",
+      "url": "https://www.gazetacarajas.com/noticia/motorista-foge-apos-causar-acidente-com-tres-carros-em-sao-luis",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Monstro é preso por estuprar de criança de 13 anos em Ananindeua",
+      "url": "https://www.gazetacarajas.com/noticia/monstro-e-preso-por-estuprar-de-crianca-de-13-anos-em-ananindeua",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Homem é preso após dupla se passar por policiais e agredir vítima em Tailândia",
+      "url": "https://www.gazetacarajas.com/noticia/homem-e-preso-apos-dupla-se-passar-por-policiais-e-agredir-vitima-em-tailandia",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Homem morre após ser encontrado desacordado em poço no MA",
+      "url": "https://www.gazetacarajas.com/noticia/homem-morre-apos-ser-encontrado-desacordado-em-poco-no-ma",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Governo pede retirada de 348 perfis de influenciadores que divulgam bets ilegais",
+      "url": "https://www.gazetacarajas.com/noticia/governo-pede-retirada-de-348-perfis-de-influenciadores-que-divulgam-bets-ilegais",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Exportações de minérios de metais preciosos disparam 900% e as de ferro caem 27%",
+      "url": "https://www.gazetacarajas.com/noticia/exportacoes-de-minerios-de-metais-preciosos-disparam-900-e-as-de-ferro-caem-27",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Dom Eliseu terá R$ 514 mil para ações de emergência após temporais",
+      "url": "https://www.gazetacarajas.com/noticia/dom-eliseu-tera-r-514-mil-para-acoes-de-emergencia-apos-temporais",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "BR-155 entre Marabá e Redenção é o 9º pior trecho rodoviário do Brasil",
+      "url": "https://www.gazetacarajas.com/noticia/br-155-entre-maraba-e-redencao-e-o-9-pior-trecho-rodoviario-do-brasil",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Adolescente de 14 anos é resgatado de banheiro trancado e pai é preso em Belém",
+      "url": "https://www.gazetacarajas.com/noticia/adolescente-de-14-anos-e-resgatado-de-banheiro-trancado-e-pai-e-preso-em-belem",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Adolescente de 13 anos morre em acidente de moto em Novo Repartimento",
+      "url": "https://www.gazetacarajas.com/noticia/adolescente-de-13-anos-morre-em-acidente-de-moto-em-novo-repartimento",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Acidente na Bulgária: Engavetamento com 50 veículos deixa 11 mortos",
+      "url": "https://www.gazetacarajas.com/noticia/acidente-na-bulgaria-engavetamento-com-50-veiculos-deixa-11-mortos",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "texto_legivel_sem_mencao_institucional",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-10",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Sine de Marabá oferece mais de 230 vagas de emprego diariamente e facilita acesso ao mercado de trabalho",
+      "url": "https://carajasemfoco.com.br/noticia/10510/sine-de-maraba-oferece-mais-de-230-vagas-de-emprego-diariamente-e-facilita-acesso-ao-mercado-de-trabalho",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 2,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-09",
+      "veiculo": "oprogressonet",
+      "titulo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia tratativas",
+      "url": "https://oprogressonet.com/noticia/55291/norte-do-tocantins-podera-ganhar-novo-polo-de-doutorado-em-educacao-ufnt-inicia-tratativas",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-07",
+      "veiculo": "Surgiu",
+      "titulo": "UFNT inicia articulação para levar doutorado em Educação a Tocantinópolis",
+      "url": "https://surgiu.com.br/2026/11/07/ufnt-inicia-articulacao-para-levar-doutorado-em-educacao-a-tocantinopolis",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_no_corpo_confirmado",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 2,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-05",
+      "veiculo": "edestaquebrasilia.com.br",
+      "titulo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na Amazônia",
+      "url": "https://edestaquebrasilia.com.br/noticia/117205/fapespa-se-destaca-como-agencia-fomentadora-de-ciencia-tecnologia-e-inovacao-na-amazonia",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-05",
+      "veiculo": "Inteligência Brasil Imprensa",
+      "titulo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na Amazônia",
+      "url": "https://ibi.ong.br/noticia/266015/fapespa-se-destaca-como-agencia-fomentadora-de-ciencia-tecnologia-e-inovacao-na-amazonia",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-05",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Feira literária promove valorização da literatura negra em Marabá",
+      "url": "https://correiodecarajas.com.br/feira-literaria-promove-valorizacao-da-literatura-negra-em-maraba",
+      "fontes": [
+        "Google",
+        "Correio de Carajás",
+        "Correio de Carajás (feed)",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_no_corpo_confirmado",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 3,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-05",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Adolescente de 16 anos é morto na Vila Sororó, em Marabá",
+      "url": "https://carajasemfoco.com.br/noticia/10487/adolescente-de-16-anos-e-morto-na-vila-sororo-em-maraba",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-05",
+      "veiculo": "Agência Pará",
+      "titulo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém quatro trilhas de debate",
+      "url": "https://agenciapara.com.br/noticia/80459/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia-reune-em-santarem-quatro-trilhas-de-debate",
+      "fontes": [
+        "Bing",
+        "Agência Pará",
+        "Agência Pará (Bing)",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "veiculo_exige_classificacao_editorial",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-05",
+      "veiculo": "Agência Pará",
+      "titulo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na Amazônia",
+      "url": "https://agenciapara.com.br/noticia/80410/fapespa-se-destaca-como-agencia-fomentadora-de-ciencia-tecnologia-e-inovacao-na-amazonia",
+      "fontes": [
+        "Agência Pará"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "veiculo_exige_classificacao_editorial",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-04",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Confira como acompanhar os ônibus em tempo real em Marabá",
+      "url": "https://carajasemfoco.com.br/noticia/10482/confira-como-acompanhar-os-onibus-em-tempo-real-em-maraba/amp",
+      "fontes": [
+        "Carajás em Foco",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 3,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-03",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Transporte Público: Aplicativo “Lá Vem o Ônibus” permite acompanhar coletivos em tempo real",
+      "url": "https://maraba.pa.gov.br/transporte-publico-aplicativo-la-vem-o-onibus",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-11-02",
+      "veiculo": "IT Forum",
+      "titulo": "IT Forum Mulheres: de Eldorado do Carajás ao doutorado, Léia Sousa “hackeou” o sistema da vida - IT Forum",
+      "url": "https://itforum.com.br/noticias/leia-sousa-hackeou-o-sistema-da-vida",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 2,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-30",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Meio Ambiente: Semma capacita equipes para fiscalização no período de defeso da Piracema",
+      "url": "https://maraba.pa.gov.br/meio-ambiente-semma-defeso-piracema",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 2,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-28",
+      "veiculo": "Plantão Canaã",
+      "titulo": "Canaã dos Carajás cria rede de proteção e garante atendimento em casa para idosos",
+      "url": "https://plantaocanaa.com.br/noticia/5788/canaa-dos-carajas-cria-rede-de-protecao-e-garante-atendimento-em-casa-para-idosos",
+      "fontes": [
+        "Plantão Canaã"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-28",
+      "veiculo": "OpiniãoCE",
+      "titulo": "Uece aprova pesquisa para tornar criação de ovinos e caprinos mais resistente às mudanças climáticas",
+      "url": "https://www.opiniaoce.com.br/ceara/2026/10/28/uece-aprova-pesquisa-para-tornar-criacao-de-ovinos-e-caprinos-mais-resistente-as-mudancas-climaticas",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-28",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Pará começa a vacinar idosos a partir de 85 anos contra pneumonia em todos os municípios",
+      "url": "https://correiodecarajas.com.br/para-comeca-a-vacinar-idosos-a-partir-de-85-anos-contra-pneumonia-em-todos-os-municipios",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-28",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Mega-Sena acumula novamente e prêmio vai a R$ 320 milhões",
+      "url": "https://correiodecarajas.com.br/mega-sena-acumula-novamente-e-premio-vai-a-r-320-milhoes",
+      "fontes": [
+        "Bing",
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-27",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Gases de efeito estufa batem recorde e agravam aquecimento global, diz ONU",
+      "url": "https://correiodecarajas.com.br/gases-de-efeito-estufa-batem-recorde-e-agravam-aquecimento-global-diz-onu",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-27",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Esportivo usado por Tony Stark em ‘Os Vingadores’ vai a leilão",
+      "url": "https://correiodecarajas.com.br/esportivo-usado-por-tony-stark-em-os-vingadores-vai-a-leilao",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-27",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Câncer de mama: mulheres negras morrem 3,8 vezes mais que brancas",
+      "url": "https://correiodecarajas.com.br/cancer-de-mama-mulheres-negras-morrem-38-vezes-mais-que-brancas",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-27",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Cobertura vacinal contra o sarampo avança e Sespa reforça importância do esquema vacinal",
+      "url": "https://correiodecarajas.com.br/cobertura-vacinal-contra-o-sarampo-avanca-e-sespa-reforca-importancia-do-esquema-vacinal",
+      "fontes": [
+        "Correio de Carajás (feed)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-26",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Sevop: Pavimentação asfáltica avança no Cidade Jardim e alcança 3 km",
+      "url": "https://maraba.pa.gov.br/pavimentacao-asfaltica-cidade-jardim-3-km",
+      "fontes": [
+        "Google",
+        "Alerta do Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 1,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-26",
+      "veiculo": "Governo do Estado do Ceará",
+      "titulo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas às mudanças climáticas",
+      "url": "https://www.ce.gov.br/2026/10/26/pesquisa-da-uece-busca-adaptar-criacao-de-cabras-e-ovelhas-as-mudancas-climaticas",
+      "fontes": [
+        "Google",
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "URLError",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-19",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Notícias em Educação",
+      "url": "https://www.gazetacarajas.com/noticias/educacao/p/11",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 2,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-15",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Veja o nome dos presos na “Operação VIPS” em Marabá",
+      "url": "https://carajasemfoco.com.br/noticia/10407/veja-o-nome-dos-presos-na-loperacao-vipsr-em-maraba",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-15",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Prefeitura de Marabá reforça chamado para vacinação contra Meningite, Rotavírus, HPV, Sarampo, Caxumba e Rubéola",
+      "url": "https://carajasemfoco.com.br/noticia/10408/prefeitura-de-maraba-reforca-chamado-para-vacinacao-contra-meningite-rotavirus-hpv-sarampo-caxumba-e-rubeola",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-15",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Odilonzinho é reinternado após novo sangramento no nariz, em Canaã dos Carajás",
+      "url": "https://carajasemfoco.com.br/noticia/10410/odilonzinho-e-reinternado-apos-novo-sangramento-no-nariz-em-canaa-dos-carajas",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-15",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Igreja Adventista distribuirá mais de 230 mil livros no sul do Pará; Marabá terá pontos de concentração",
+      "url": "https://carajasemfoco.com.br/noticia/10412/igreja-adventista-distribuira-mais-de-230-mil-livros-no-sul-do-para-maraba-tera-pontos-de-concentracao",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-15",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Exportações minerais do Pará crescem 23,5% e chegam a US$ 8,67 bilhões",
+      "url": "https://carajasemfoco.com.br/noticia/10413/exportacoes-minerais-do-para-crescem-23-5-e-chegam-a-us-8-67-bilhoes",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-15",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Delegada do Pará é presa suspeita de receber R$ 50 mil do PCC",
+      "url": "https://carajasemfoco.com.br/noticia/10406/delegada-do-para-e-presa-suspeita-de-receber-r-50-mil-do-pcc",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-15",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Câmara Municipal de Marabá homenageia educadores em sessão solene pelo Dia do Professor",
+      "url": "https://carajasemfoco.com.br/noticia/10409/camara-municipal-de-maraba-homenageia-educadores-em-sessao-solene-pelo-dia-do-professor",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 6,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-13",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Busca por tag canaa-dos-carajas",
+      "url": "https://www.gazetacarajas.com/noticias/tag/canaa-dos-carajas/p/23",
+      "fontes": [
+        "Gazeta Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-09",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Projeto reconhece saúde estética como área de atuação de seis profissões",
+      "url": "https://carajasemfoco.com.br/noticia/10283/projeto-reconhece-saude-estetica-como-area-de-atuacao-de-seis-profissoes",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-09",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Confira a agenda dos presidenciáveis nesta sexta-feira (9)",
+      "url": "https://carajasemfoco.com.br/noticia/10290/confira-a-agenda-dos-presidenciaveis-nesta-sexta-feira-9-",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-09",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Brasil não será governado por sócios do Banco Master, diz Lula em ato",
+      "url": "https://carajasemfoco.com.br/noticia/10297/brasil-nao-sera-governado-por-socios-do-banco-master-diz-lula-em-ato",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-08",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Reunião do Pró-Lula em Marabá termina em confusão e PT divulga nota de repúdio",
+      "url": "https://carajasemfoco.com.br/noticia/10265/reuniao-do-pro-lula-em-maraba-termina-em-confusao-e-pt-divulga-nota-de-repudio",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_detectada_estrutura_editorial_inconclusiva",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 3,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-08",
+      "veiculo": "Carajás em Foco",
+      "titulo": "Quatro medidas provisórias perdem validade; outras três são prorrogadas",
+      "url": "https://carajasemfoco.com.br/noticia/10282/quatro-medidas-provisorias-perdem-validade-outras-tres-sao-prorrogadas",
+      "fontes": [
+        "Carajás em Foco"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "conteudo_inconclusivo",
+      "diagnostico_leitura": "sem_bloco_editorial",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-10-01",
+      "veiculo": "Editora Brasil Energia",
+      "titulo": "Cinco projetos recebem apoio de até R$ 2,5 milhões para clima",
+      "url": "https://brasilenergia.com.br/energia/transicao-energetica/cinco-projetos-recebem-apoio-de-ate-r-25-milhoes-para-clima",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-09-30",
+      "veiculo": "agresteportal.com.br",
+      "titulo": "Educação: Primeira Mostra Científica mobiliza estudantes e professores da EMEF Maria Ilan Rodrigues Jadão",
+      "url": "https://agresteportal.com.br/noticia/132917/educacao-primeira-mostra-cientifica-mobiliza-estudantes-e-professores-da-emef-maria-ilan-rodrigues-jadao",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-09-30",
+      "veiculo": "UOL Notícias",
+      "titulo": "iCS: 5 universidades recebem R$ 2,5 mi para estudos sobre relação economia/mudança climática",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/09/30/ics-5-universidades-recebem-r-25-mi-para-estudos-sobre-relacao-economiamudanca-climatica.htm",
+      "fontes": [
+        "Bing",
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-09-30",
+      "veiculo": "Jetss on MSN",
+      "titulo": "ICS investe R$ 2,5 milhões em cinco universidades para pesquisas sobre economia e clima",
+      "url": "https://www.msn.com/pt-br/noticias/noticias/ics-investe-r-25-milh%C3%B5es-em-cinco-universidades-para-pesquisas-sobre-economia-e-clima/ar-AA2dlAby",
+      "fontes": [
+        "Bing"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-09-28",
+      "veiculo": "Portal Debate Carajás",
+      "titulo": "Carro é encontrado destruído após atingir muro no Campus II da Unifesspa, em Marabá",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZURKTjYtdnlpLWk2MXRldWt0QzhrVUVmMkxGbThxaU00eUxvTTRKVi1Ed2F2b1JFZjJNT29yTmpPU0pLRXhBN1NNUTZDLWc2VzVGU3Z4NFNMbk9KTUNQdGxDeDc2aFlySmtzR1ZPR1QzNEh3MkNBUEtVRmVzanRiTWpMUmlEc2lDb3FjdmxWZTVnUDRXTWdhS01lR2d1M1drODU4UWpHLWhLMnRGd3R2QnVB?oc=5",
+      "fontes": [
+        "Google",
+        "Portal Debate Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-09-28",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Carro é encontrado destruído próximo ao muro da Unifesspa, em Marabá",
+      "url": "https://www.gazetacarajas.com/noticia/carro-e-encontrado-destruido-proximo-ao-muro-da-unifesspa-em-maraba",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-09-11",
+      "veiculo": "Portal Debate Carajás",
+      "titulo": "Duas motocicletas se envolvem em acidente em frente à Unifesspa, em Marabá",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZDYzb1Z3QnZ0VmRMSEZZVDQ2ZV9ZUEtjelRsOXlidXM0WTN0NW9RWXVveTBha18tNUVuX29XR19GbUczUk9va05sTG9OUzJhbEp2VmtZX1I0cElDVmRsdTc3M1BVQmNGc3JqN0Fid21SVGkycHpwbFRYOXh6U1NwX3B6Q1VUWUxreDBhOFQyalRVUkRvY2RjY2poZGpTR1dVTWRsZ0lR?oc=5",
+      "fontes": [
+        "Google",
+        "Portal Debate Carajás"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-08-28",
+      "veiculo": "Gazeta da Semana",
+      "titulo": "Jovem paraense cria holding e projeta faturar R$ 50 milhões, até 2030",
+      "url": "https://gazetadasemana.com.br/noticia/296570/jovem-paraense-cria-holding-e-projeta-faturar-r-50-milhoes-ate-2030",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-08-26",
+      "veiculo": "portaldozacarias.com.br",
+      "titulo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa na Amazônia Legal",
+      "url": "https://portaldozacarias.com.br/site/noticia/finep-destina-quase-r--150-milhoes-para-fortalecer-a-infraestrutura-de-pesquisa-na-amazonia-legal",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-08-17",
+      "veiculo": "Belém.com.br",
+      "titulo": "Canaã dos Carajás amplia oferta de ensino superior",
+      "url": "https://belem.com.br/noticia/19802/canaa-dos-carajas-amplia-oferta-ensino-superior",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-07-24",
+      "veiculo": "Senado Federal",
+      "titulo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/07/24/cmo-analisa-credito-de-r-24-9-milhoes-para-agu-e-seguranca-da-amazonia",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "veiculo_exige_classificacao_editorial",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-07-24",
+      "veiculo": ":: Bahia Jornal ::",
+      "titulo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia",
+      "url": "https://www.bahiajornal.com.br/noticia/176730/cmo-analisa-credito-de-r-24-9-milhoes-para-agu-e-seguranca-da-amazonia",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_404",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-07-07",
+      "veiculo": "The Conversation",
+      "titulo": "A integração universitária da América Latina volta ao centro da agenda e pode redefinir o futuro da ciência na região",
+      "url": "https://theconversation.com/a-integracao-universitaria-da-america-latina-volta-ao-centro-da-agenda-e-pode-redefinir-o-futuro-da-ciencia-na-regiao-286907",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_fora_do_corpo_editorial",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-07-02",
+      "veiculo": "Nexo Jornal",
+      "titulo": "Onde a segurança alimentar preocupa mais na Amazônia",
+      "url": "https://www.nexojornal.com.br/externo/2026/07/02/amazonia-seguranca-alimentar-em-risco-pelo-agro",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-06-03",
+      "veiculo": "Portal da UFRN",
+      "titulo": "Programa Tô no Clima estreia na Rádio Universitária",
+      "url": "https://www.ufrn.br/imprensa/noticias/102108/programa-to-no-clima-estreia-na-radio-universitaria",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-05-31",
+      "veiculo": "amazonas atual",
+      "titulo": "Prova que avalia futuros professores escancara desigualdade regional",
+      "url": "https://amazonasatual.com.br/prova-que-avalia-futuros-professores-escancara-desigualdade-regional",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-05-13",
+      "veiculo": "Portal da Câmara dos Deputados",
+      "titulo": "Projeto libera recursos no Orçamento para direitos humanos, educação e segurança",
+      "url": "https://www.camara.leg.br/noticias/1271418-projeto-libera-recursos-no-orcamento-para-direitos-humanos-educacao-e-seguranca",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "veiculo_exige_classificacao_editorial",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-04-02",
+      "veiculo": "Concurso News",
+      "titulo": "UEPA abre seleção para mestrado em Educação Escolar Indígena com 20 vagas e inscrições até 26 de abril",
+      "url": "https://concursonews.com/2026/04/uepa-abre-selecao-para-mestrado-em-educacao-escolar-indigena-com-20-vagas-e-inscricoes-ate-26-de-abril",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-03-02",
+      "veiculo": "DIARINHO",
+      "titulo": "Nova espécie de dinossauro de 20 metros é descoberta no Brasil",
+      "url": "https://diarinho.net/em-alta/nova-especie-de-dinossauro-de-20-metros-e-descoberta-no-brasil",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-02-25",
+      "veiculo": "Jornal A Notícia (AN10)",
+      "titulo": "Governo do Estado entrega benefício do programa “Bora Estudar” em Redenção",
+      "url": "https://www.an10.com.br/governo-do-estado-entrega-beneficio-do-programa-bora-estudar-em-redencao",
+      "fontes": [
+        "Jornal A Notícia (AN10)"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "situacao_pendente_registrada_sem_justificativa",
+      "releitura_executada": false,
+      "resultado_evidencia": "classificacao_editorial_ja_exige_revisao",
+      "diagnostico_leitura": "",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-02-25",
+      "veiculo": "Esquerda Diário",
+      "titulo": "Técnicos entram em greve nas federais, em cenário recorde de contingenciamento de verbas",
+      "url": "https://www.esquerdadiario.com.br/Tecnicos-entram-em-greve-nas-federais-em-cenario-recorde-de-contingenciamento-de-verbas",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-02-25",
+      "veiculo": "Esquerda Diário",
+      "titulo": "Educação Técnicos entram em greve nas federais, em cenário recorde de contingenciamento de verbas",
+      "url": "https://www.esquerdadiario.com.br/Tecnicos-entram-em-greve-nas-federais-em-cenario-recorde-de-contingenciamento-de-verbas",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-02-12",
+      "veiculo": "TAPAJÓS DE FATO",
+      "titulo": "Estudo aponta risco elevado à saúde de ribeirinhos por consumo de peixes contaminados no oeste do Pará",
+      "url": "https://www.tapajosdefato.com.br/noticia/1622/estudo-aponta-risco-elevado-a-saude-de-ribeirinhos-por-consumo-de-peixes-contaminados-no-oeste-do-para",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-01-28",
+      "veiculo": "The Conversation",
+      "titulo": "Ciência na Amazônia: apesar do potencial imenso, desigualdade de recursos persiste",
+      "url": "https://theconversation.com/ciencia-na-amazonia-apesar-do-potencial-imenso-desigualdade-de-recursos-persiste-274242",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "mencao_fora_do_corpo_editorial",
+      "diagnostico_leitura": "corpo_identificado",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": true,
+      "erro": "",
+      "decisao_automatica": false
+    },
+    {
+      "data": "2026-01-17",
+      "veiculo": "Belém.com.br",
+      "titulo": "Universidades do Pará divulgam datas de resultados de vestibulares 2026",
+      "url": "https://belem.com.br/noticia/17648/universidades-do-para-divulgam-datas-de-resultados-vestibulares-2026",
+      "fontes": [
+        "Google"
+      ],
+      "situacao_preservada": "pendente",
+      "motivo_pendencia": "conteudo_nao_confirmado",
+      "releitura_executada": true,
+      "resultado_evidencia": "pagina_indisponivel_ou_insuficiente",
+      "diagnostico_leitura": "http_403",
+      "mencoes_encontradas": 0,
+      "corpo_confirmado": false,
+      "erro": "",
+      "decisao_automatica": false
+    }
+  ]
+}

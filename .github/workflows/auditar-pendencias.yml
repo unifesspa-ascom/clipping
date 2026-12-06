@@ -1,11 +1,6 @@
 name: Auditar pendências editoriais
 
 on:
-  pull_request:
-    branches:
-      - main
-    paths:
-      - auditoria/auditar_pendentes.py
   workflow_dispatch:
 
 permissions:
