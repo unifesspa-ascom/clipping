@@ -6,7 +6,7 @@ Atualizado em 2026-12-06. Esta é a trilha de retomada da auditoria; não substi
 
 - PR #15 foi integrado em `main` pelo commit `a09f347ddeaffe2510ceaf389e49ee469fe2e765`.
 - O workflow remoto `Testes do clipping` passou na branch e novamente em `main` (87 testes Python e teste Playwright).
-- A implantação do GitHub Pages concluiu com sucesso e o estado da configuração está `built`; o commit implantado é o mesmo merge de `main`.
+- As implantações do GitHub Pages após o merge e após finalizar este relatório concluíram com sucesso; a API de Pages informa estado `built` para a publicação mais recente em `main`.
 - A verificação HTTP direta de `https://unifesspa-ascom.github.io/clipping/` foi bloqueada por falha de resolução DNS deste ambiente. A API do GitHub confirmou que o JSON publicado em `main` tem o mesmo hash do arquivo validado localmente.
 - Nenhuma API ou credencial foi chamada nesta etapa. Não foram consumidos créditos nesta execução.
 - Nenhum registro foi acrescentado, removido ou consolidado nesta etapa. JSON e CSV foram regenerados após reclassificar como pendentes os 66 itens cujo conteúdo não pôde ser lido.
