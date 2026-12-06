@@ -1,15 +1,16 @@
 {
- "quando": "2026-12-06T18:32:37",
- "novas": 35,
- "descartadas": 20,
- "total": 1274,
- "consultas": 193,
- "falhas": 8,
+ "quando": "2026-12-06T21:52:48",
+ "novas": 0,
+ "descartadas": 0,
+ "total": 1279,
+ "consultas": 157,
+ "falhas": 0,
  "por_fonte": {
   "Media Cloud": 0,
-  "Google": 3,
-  "Bing": 1,
+  "Google": 0,
+  "Bing": 0,
   "GDELT": 0,
+  "Currents API": 0,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
   "Portal Canaã": 0,
@@ -18,7 +19,7 @@
   "Portal Debate Carajás": 0,
   "Pebinha de Açúcar": 0,
   "Fato Regional": 0,
-  "Portal Amazônia": 1,
+  "Portal Amazônia": 0,
   "Carajás O Jornal": 0,
   "Portal Infopebas": 0,
   "Portal Chocopeba": 0,
@@ -28,7 +29,7 @@
   "Jornal A Notícia (AN10) (Bing)": 0,
   "Gazeta Carajás": 0,
   "Gazeta Carajás (Bing)": 0,
-  "DOL Carajás": 1,
+  "DOL Carajás": 0,
   "DOL Carajás (Bing)": 0,
   "G1 Pará": 0,
   "G1 Pará (Bing)": 0,
@@ -52,7 +53,7 @@
   "Agência Pará (Bing)": 0,
   "O Liberal": 0,
   "O Liberal (Bing)": 0,
-  "Estado do Pará Online": 15,
+  "Estado do Pará Online": 0,
   "Estado do Pará Online (Bing)": 0,
   "Rede Brasil de Televisão": 0,
   "Rede Brasil de Televisão (Bing)": 0,
@@ -70,7 +71,7 @@
   "Portal Canaã Notícias (Bing)": 0,
   "AF Notícias": 0,
   "AF Notícias (Bing)": 0,
-  "Berokan FM": 5,
+  "Berokan FM": 0,
   "Berokan FM (Bing)": 0,
   "A Gazeta do Tapajós": 0,
   "A Gazeta do Tapajós (Bing)": 0,
@@ -87,427 +88,1029 @@
   "Portal Chocopeba (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 9,
+  "Alerta do Google": 0,
   "Gazeta Carajás (sitemap)": 0
  },
  "saude_fontes": {
   "Media Cloud": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 6,
+   "duplicadas": 6,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Google": {
-   "consultas": 12,
+   "consultas": 4,
    "falhas": 0,
-   "novas": 3
+   "novas": 0,
+   "resultados_brutos": 21,
+   "duplicadas": 21,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Bing": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 1
+   "novas": 0,
+   "resultados_brutos": 14,
+   "duplicadas": 14,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "GDELT": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
+  },
+  "Currents API": {
    "consultas": 4,
-   "falhas": 3,
-   "novas": 0
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0,
+   "requisicoes_api": 4,
+   "consumo_diario_utc": 4,
+   "limite_diario": 200
   },
   "Zé Dudu": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 0,
+   "fora_intervalo": 40,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Correio de Carajás": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 7,
+   "fora_intervalo": 33,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Canaã": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 0,
+   "fora_intervalo": 40,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Pebão": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 18,
+   "duplicadas": 0,
+   "fora_intervalo": 18,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Blog do Hiroshi Bogéa": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 2,
+   "fora_intervalo": 38,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Debate Carajás": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 5,
+   "fora_intervalo": 35,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Pebinha de Açúcar": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 0,
+   "fora_intervalo": 40,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Fato Regional": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 0,
+   "fora_intervalo": 40,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Amazônia": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 1
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 1,
+   "fora_intervalo": 39,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Carajás O Jornal": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 1,
+   "fora_intervalo": 39,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Infopebas": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 1,
+   "fora_intervalo": 39,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Chocopeba": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 40,
+   "duplicadas": 0,
+   "fora_intervalo": 40,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Sudeste Paraense": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Canaã Notícias": {
-   "consultas": 4,
+   "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 0,
+   "fora_intervalo": 1,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Jornal A Notícia (AN10)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Jornal A Notícia (AN10) (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Gazeta Carajás": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Gazeta Carajás (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "DOL Carajás": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 1
+   "novas": 0,
+   "resultados_brutos": 4,
+   "duplicadas": 4,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "DOL Carajás (Bing)": {
    "consultas": 2,
-   "falhas": 1,
-   "novas": 0
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "G1 Pará": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "G1 Pará (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Rondon Notícias": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 0,
+   "fora_intervalo": 2,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Rondon Notícias (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Sindtifes-PA": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Sindtifes-PA (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "ADUNIFESSPA": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "ADUNIFESSPA (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Blog do Branco": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Blog do Branco (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Carajás em Foco": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Carajás em Foco (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Xinguara Ativa": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Xinguara Ativa (Bing)": {
    "consultas": 2,
-   "falhas": 1,
-   "novas": 0
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Plantão Canaã": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Plantão Canaã (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Roma News": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Roma News (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Agência Pará": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Agência Pará (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "O Liberal": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "O Liberal (Bing)": {
    "consultas": 2,
-   "falhas": 1,
-   "novas": 0
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Estado do Pará Online": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 15
+   "novas": 0,
+   "resultados_brutos": 21,
+   "duplicadas": 19,
+   "fora_intervalo": 2,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Estado do Pará Online (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Rede Brasil de Televisão": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Rede Brasil de Televisão (Bing)": {
    "consultas": 2,
-   "falhas": 1,
-   "novas": 0
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Diário do Pará": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Diário do Pará (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Você News": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Você News (Bing)": {
    "consultas": 2,
-   "falhas": 1,
-   "novas": 0
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Uruá-Tapera": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Uruá-Tapera (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Espia": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Espia (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Avança Pará": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Avança Pará (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Canaã Notícias": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Canaã Notícias (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "AF Notícias": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "AF Notícias (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Berokan FM": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 5
+   "novas": 0,
+   "resultados_brutos": 6,
+   "duplicadas": 6,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Berokan FM (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "A Gazeta do Tapajós": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "A Gazeta do Tapajós (Bing)": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Zé Dudu (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Correio de Carajás (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Canaã (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Pebão (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Blog do Hiroshi Bogéa (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Debate Carajás (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Pebinha de Açúcar (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Fato Regional (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Carajás O Jornal (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Infopebas (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Portal Chocopeba (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Sudeste Paraense (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Canaã Notícias (feed)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 9
+   "novas": 0,
+   "resultados_brutos": 15,
+   "duplicadas": 6,
+   "fora_intervalo": 0,
+   "fora_escopo": 9,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0
+   "novas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0
   }
  },
  "avisos": [],
+ "consumo_api_diario": {
+  "utc_date": "2026-12-06",
+  "requests": {
+   "currents": 4
+  }
+ },
  "sem_nome": [
   {
    "dominio": "portalgurupi.com.br",
@@ -545,6 +1148,15 @@
    "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
   },
   {
+   "dominio": "maraba.pa.gov.br",
+   "materias": 6,
+   "nomes": [
+    "Prefeitura de Marabá",
+    "maraba.pa.gov.br"
+   ],
+   "exemplo": "Educação: Seminário Unificado de Práticas Exitosas valoriza experiências e integ"
+  },
+  {
    "dominio": "opovo.com.br",
    "materias": 6,
    "nomes": [
@@ -562,12 +1174,38 @@
    "exemplo": "Estudantes de Jornalismo da Unifesspa levam seis prêmios em simpósio no Maranhão"
   },
   {
+   "dominio": "gov.br",
+   "materias": 5,
+   "nomes": [
+    "GOV.BR",
+    "gov.br"
+   ],
+   "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
+  },
+  {
    "dominio": "destakjornal.com.br",
    "materias": 4,
    "nomes": [
     "destakjornal.com.br"
    ],
    "exemplo": "Recursos para segurança e educação na Amazônia e melhorias em presídios federais"
+  },
+  {
+   "dominio": "atlaspublico.com.br",
+   "materias": 4,
+   "nomes": [
+    "atlaspublico"
+   ],
+   "exemplo": "LEI Nº 15.535, DE 18 DE NOVEMBRO DE 2026"
+  },
+  {
+   "dominio": "terra.com.br",
+   "materias": 4,
+   "nomes": [
+    "terra.com.br",
+    "Terra"
+   ],
+   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
   },
   {
    "dominio": "pontaporainforma.com.br",
@@ -604,13 +1242,12 @@
    "exemplo": "Recursos adicionais para segurança e educação em presídios e na Amazônia"
   },
   {
-   "dominio": "gov.br",
+   "dominio": "edestaquebrasilia.com.br",
    "materias": 3,
    "nomes": [
-    "gov.br",
-    "GOV.BR"
+    "edestaquebrasilia.com.br"
    ],
-   "exemplo": "Ibama promove audiência pública sobre o Projeto Mina do Alemão, em Parauapebas ("
+   "exemplo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém qua"
   },
   {
    "dominio": "revistaamazonia.com.br",
@@ -631,15 +1268,6 @@
    "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
   },
   {
-   "dominio": "terra.com.br",
-   "materias": 3,
-   "nomes": [
-    "Terra",
-    "terra.com.br"
-   ],
-   "exemplo": "MEC autoriza cursos de Inteligência Artificial e Ciência de Dados em federais"
-  },
-  {
    "dominio": "portalf5.com.br",
    "materias": 2,
    "nomes": [
@@ -656,6 +1284,14 @@
    "exemplo": "IV Seminário da Educação Infantil promove troca de experiências e reflexão sobre"
   },
   {
+   "dominio": "jornaldeuberaba.com.br",
+   "materias": 2,
+   "nomes": [
+    "Jornal de Uberaba"
+   ],
+   "exemplo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos"
+  },
+  {
    "dominio": "tribunadoagreste.com.br",
    "materias": 2,
    "nomes": [
@@ -664,20 +1300,29 @@
    "exemplo": "Tensões entre Argentina e Irã após classificação de forças como terroristas"
   },
   {
+   "dominio": "ac24horas.com",
+   "materias": 2,
+   "nomes": [
+    "ac24horas"
+   ],
+   "exemplo": "Sem atendimento, pessoas trans recorrem a hormônios veterinários em Marabá"
+  },
+  {
+   "dominio": "msn.com",
+   "materias": 2,
+   "nomes": [
+    "Estadão on MSN",
+    "Jetss on MSN"
+   ],
+   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+  },
+  {
    "dominio": "bico24horas.com.br",
    "materias": 2,
    "nomes": [
     "Bico 24 Horas"
    ],
    "exemplo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede"
-  },
-  {
-   "dominio": "edestaquebrasilia.com.br",
-   "materias": 2,
-   "nomes": [
-    "edestaquebrasilia.com.br"
-   ],
-   "exemplo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém qua"
   },
   {
    "dominio": "blogdovestibular.com",
@@ -809,6 +1454,14 @@
    "exemplo": "Campanha Mamas Protegidas oferece atendimento gratuito para cães e gatos em Xing"
   },
   {
+   "dominio": "jornalalerta.com.br",
+   "materias": 1,
+   "nomes": [
+    "jornalalerta.com.br"
+   ],
+   "exemplo": "UFSB assina memorandos de entendimento com duas universidades chinesas - Jornal "
+  },
+  {
    "dominio": "18horas.com.br",
    "materias": 1,
    "nomes": [
@@ -841,6 +1494,14 @@
    "exemplo": "Inteligência artificial pode gerar economia de até 30% nas prefeituras, acredita"
   },
   {
+   "dominio": "cna7.com.br",
+   "materias": 1,
+   "nomes": [
+    "CNA7"
+   ],
+   "exemplo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos"
+  },
+  {
    "dominio": "deolhonosertao.com.br",
    "materias": 1,
    "nomes": [
@@ -855,6 +1516,22 @@
     "bra1.com.br"
    ],
    "exemplo": "Lei 15.535 abre crédito de R$ 11,5 milhões para Educação e Segurança Pública"
+  },
+  {
+   "dominio": "exclusivonews.com.br",
+   "materias": 1,
+   "nomes": [
+    "EXCLUSIVO NEWS"
+   ],
+   "exemplo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos"
+  },
+  {
+   "dominio": "noticiabrasil.net.br",
+   "materias": 1,
+   "nomes": [
+    "noticiabrasil.net.br"
+   ],
+   "exemplo": "O que está em jogo após forças argentinas serem consideradas como terroristas pe"
   },
   {
    "dominio": "sindjuf-paap.org.br",
@@ -881,12 +1558,28 @@
    "exemplo": "LaQuiProN marca presença em dois importantes congressos científicos nacionais co"
   },
   {
+   "dominio": "novo2026.portaldoholanda.com.br",
+   "materias": 1,
+   "nomes": [
+    "novo2026.portaldoholanda.com.br"
+   ],
+   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+  },
+  {
    "dominio": "infomoney.com.br",
    "materias": 1,
    "nomes": [
     "infomoney.com.br"
    ],
    "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+  },
+  {
+   "dominio": "f5noticias.com.br",
+   "materias": 1,
+   "nomes": [
+    "f5noticias.com.br"
+   ],
+   "exemplo": "Congresso aprova reforço orçamentário para ministérios e Judiciário -- Senado No"
   },
   {
    "dominio": "spacemoney.com.br",
@@ -903,6 +1596,14 @@
     "anpur.org.br"
    ],
    "exemplo": "Seleção para mestrado em Planejamento e Desenvolvimento Regional e Urbano na ..."
+  },
+  {
+   "dominio": "oprogressonet.com",
+   "materias": 1,
+   "nomes": [
+    "oprogressonet"
+   ],
+   "exemplo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia"
   },
   {
    "dominio": "racismoambiental.net.br",
@@ -937,6 +1638,14 @@
    "exemplo": "Prêmio ABDE-BID divulga vencedores da 12ª edição"
   },
   {
+   "dominio": "surgiu.com.br",
+   "materias": 1,
+   "nomes": [
+    "Surgiu"
+   ],
+   "exemplo": "UFNT inicia articulação para levar doutorado em Educação a Tocantinópolis"
+  },
+  {
    "dominio": "ufnt.edu.br",
    "materias": 1,
    "nomes": [
@@ -965,6 +1674,14 @@
    "materias": 1,
    "nomes": [
     "conexaoamazonas.com"
+   ],
+   "exemplo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na"
+  },
+  {
+   "dominio": "ibi.ong.br",
+   "materias": 1,
+   "nomes": [
+    "Inteligência Brasil Imprensa"
    ],
    "exemplo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na"
   },
@@ -1001,6 +1718,14 @@
    "exemplo": "IT Forum Mulheres: de Eldorado do Carajás ao doutorado, Léia Sousa “hackeou” o s"
   },
   {
+   "dominio": "itforum.com.br",
+   "materias": 1,
+   "nomes": [
+    "IT Forum"
+   ],
+   "exemplo": "IT Forum Mulheres: de Eldorado do Carajás ao doutorado, Léia Sousa “hackeou” o s"
+  },
+  {
    "dominio": "portalpne.com",
    "materias": 1,
    "nomes": [
@@ -1031,6 +1756,14 @@
     "comprerural.com"
    ],
    "exemplo": "Pesquisa brasileira busca cabras e ovelhas mais resistentes ao clima extremo"
+  },
+  {
+   "dominio": "opiniaoce.com.br",
+   "materias": 1,
+   "nomes": [
+    "OpiniãoCE"
+   ],
+   "exemplo": "Uece aprova pesquisa para tornar criação de ovinos e caprinos mais resistente às"
   },
   {
    "dominio": "avozdesantaquiteria.com.br",
@@ -1097,20 +1830,20 @@
    "exemplo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas ao clima - Portal Jij"
   },
   {
+   "dominio": "ce.gov.br",
+   "materias": 1,
+   "nomes": [
+    "Governo do Estado do Ceará"
+   ],
+   "exemplo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas às mudanças climática"
+  },
+  {
    "dominio": "midianinja.org",
    "materias": 1,
    "nomes": [
     "Mídia NINJA"
    ],
    "exemplo": "Prouni abre caminhos para estudantes que enfrentam barreiras para chegar à unive"
-  },
-  {
-   "dominio": "atlaspublico.com.br",
-   "materias": 1,
-   "nomes": [
-    "atlaspublico"
-   ],
-   "exemplo": "Ibama convoca audiência pública sobre projeto de cobre e ouro da Vale na Flona d"
   },
   {
    "dominio": "plural.jor.br",
@@ -1289,6 +2022,14 @@
    "exemplo": "Finep destina R$ 148 milhões para infraestrutura de pesquisa na Amazônia Legal"
   },
   {
+   "dominio": "gazetadasemana.com.br",
+   "materias": 1,
+   "nomes": [
+    "Gazeta da Semana"
+   ],
+   "exemplo": "Jovem paraense cria holding e projeta faturar R$ 50 milhões, até 2030"
+  },
+  {
    "dominio": "portaldozacarias.com.br",
    "materias": 1,
    "nomes": [
@@ -1369,12 +2110,28 @@
    "exemplo": "Comissão analisa crédito de R$ 24,9 milhões para AGU, segurança na Amazônia e ed"
   },
   {
+   "dominio": "bahiajornal.com.br",
+   "materias": 1,
+   "nomes": [
+    ":: Bahia Jornal ::"
+   ],
+   "exemplo": "CMO analisa crédito de R$ 24,9 milhões para AGU e segurança da Amazônia"
+  },
+  {
    "dominio": "seculodiario.com.br",
    "materias": 1,
    "nomes": [
     "seculodiario.com.br"
    ],
    "exemplo": "Conselho da Ufes aprova criação de cotas trans na Ufes a partir do Sisu de 2027"
+  },
+  {
+   "dominio": "nexojornal.com.br",
+   "materias": 1,
+   "nomes": [
+    "Nexo Jornal"
+   ],
+   "exemplo": "Onde a segurança alimentar preocupa mais na Amazônia"
   },
   {
    "dominio": "ojoioeotrigo.com.br",
@@ -1415,6 +2172,14 @@
     "Opinião em Pauta"
    ],
    "exemplo": "Brasília ganha exposição sobre Transamazônica e Cuiabá-Santarém"
+  },
+  {
+   "dominio": "ufrn.br",
+   "materias": 1,
+   "nomes": [
+    "Portal da UFRN"
+   ],
+   "exemplo": "Programa Tô no Clima estreia na Rádio Universitária"
   },
   {
    "dominio": "amazonasatual.com.br",
@@ -1471,14 +2236,6 @@
     "agazeta.com.br"
    ],
    "exemplo": "Quem foi Apolônio, o 'Jesus grego' que foi cancelado pelo cristianismo"
-  },
-  {
-   "dominio": "ac24horas.com",
-   "materias": 1,
-   "nomes": [
-    "ac24horas"
-   ],
-   "exemplo": "Servidores da UFPA bloqueiam acessos ao campus em Belém durante mobilização naci"
   },
   {
    "dominio": "metropoles.com",
@@ -1663,6 +2420,14 @@
     "O GLOBO"
    ],
    "exemplo": "Naufrágio no Amazonas gera alerta sobre segurança fluvial na Região Norte; país "
+  },
+  {
+   "dominio": "tapajosdefato.com.br",
+   "materias": 1,
+   "nomes": [
+    "TAPAJÓS DE FATO"
+   ],
+   "exemplo": "Estudo aponta risco elevado à saúde de ribeirinhos por consumo de peixes contami"
   },
   {
    "dominio": "cbnrecife.com",

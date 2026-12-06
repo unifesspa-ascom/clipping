@@ -32,7 +32,8 @@
   "dominio": "dol.com.br",
   "fontes": [
    "Google",
-   "DOL Carajás"
+   "DOL Carajás",
+   "Media Cloud"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
@@ -52,7 +53,9 @@
   "dominio": "dol.com.br",
   "fontes": [
    "Bing",
-   "DOL Carajás"
+   "DOL Carajás",
+   "Media Cloud",
+   "DOL Carajás (Bing)"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
