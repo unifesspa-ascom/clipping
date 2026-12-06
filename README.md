@@ -19,6 +19,16 @@ Apenas notícias aptas aos indicadores são contabilizadas. Percentuais de tom u
 ## Coleta
 O coletor usa fontes abertas de notícias. Não inclui posts de redes sociais. Resultados incompletos, indisponibilidade, erros de data e falsos positivos ainda são possíveis. O diagnóstico da última coleta distingue falhas de consultas sem resultados novos. Não confundir o acervo coletado com a totalidade da imprensa.
 
+## Rotina operacional para 2027
+- A coleta automática roda diariamente às 09:17 UTC (06:17 em Marabá), com janela de sete dias. Também pode ser acionada manualmente no workflow Clipping.
+- Fontes: Google Notícias, Bing, GDELT, buscas locais, feeds, sitemaps, alertas e Media Cloud. O cliente Media Cloud é instalado no workflow com versão fixada (5.2.0).
+- O secret MEDIACLOUD_API_TOKEN deve permanecer nas configurações de Actions do repositório institucional. NEWS_API_TOKEN e WORLDNEWS_API_TOKEN são reservados aos diagnósticos complementares; não são necessários à coleta diária.
+- Media Cloud: recuperação de 2026 acrescentou 76 matérias confirmadas automaticamente, preservando o acervo anterior. World News e Currents foram avaliadas, mas não demonstraram ganho de cobertura relevante no teste refinado.
+- Portal Amazônia: consulta direta pela API WordPress; RSS indisponível no diagnóstico de 06/12/2026. AN10: busca restrita ao domínio pelo Google e Bing, pois os três canais diretos falharam naquele diagnóstico. Reavalie periodicamente os canais diretos, pois a situação pode mudar.
+- Consulte Actions e dados/ultima_coleta.json após a coleta: consultas, falhas, avisos e saude_fontes. Zero notícias novas não significa necessariamente erro. Uma consulta parcial pode trazer resultados e avisos simultaneamente.
+- Se houver falha, confira logs sem copiar credenciais, teste a fonte isoladamente e só então altere a configuração. Não repita consultas indiscriminadamente nem contorne bloqueios de acesso.
+- Antes de mudanças históricas, preserve o JSON, CSV e revisões, use branch separada e compare os registros por título, veículo e link. A publicação via GitHub Pages ocorre após integração à main.
+
 ## Manutenção
 - Python: python -m unittest -v teste_coletar
 - Interface: npm install --no-save --no-package-lock playwright; npx playwright install chromium; node auditoria/teste-interface.cjs
