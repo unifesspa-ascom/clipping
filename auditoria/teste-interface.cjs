@@ -27,7 +27,7 @@ const server=http.createServer((req,res)=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  page.on('dialog',d=>d.accept());
  await page.goto('http://127.0.0.1:'+server.address().port+'/');
- await page.locator('#anoPeriodo option').first().waitFor();
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
@@ -79,7 +79,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),0);
  await page.locator('#inputRev').setInputFiles({name:'revisoes.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(exported))});
  await page.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
- await page.reload();await page.locator('#anoPeriodo option').first().waitFor();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('.item').first().waitFor();
+ await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('.item').first().waitFor();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  await page.locator('#inputRev').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({over:{},veiculos:{},manuais:[{id:'bad\"',titulo:'Teste',veiculo:'Jornal',data:'2026-11-01'}]}))});
  await page.waitForTimeout(200);
