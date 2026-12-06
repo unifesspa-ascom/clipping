@@ -1228,7 +1228,10 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-12-02",
@@ -1248,7 +1251,10 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-12-02",
@@ -1379,7 +1385,10 @@
   ],
   "verificada": true,
   "mencoes": 13,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-12-01",
@@ -1625,8 +1634,9 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "descartada": true,
-  "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria."
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "artigo_assinado_com_vinculo",
+  "motivo_revisao": "Artigo assinado em veículo jornalístico com formação institucional explicitamente identificada no resumo da leitura anterior."
  },
  {
   "data": "2026-12-01",
@@ -1901,7 +1911,10 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-11-29",
@@ -2687,7 +2700,10 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-11-26",
@@ -3158,8 +3174,9 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "descartada": true,
-  "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria."
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "artigo_assinado_com_vinculo",
+  "motivo_revisao": "Artigo assinado em veículo jornalístico com formação institucional explicitamente identificada no resumo da leitura anterior."
  },
  {
   "data": "2026-11-24",
@@ -6921,8 +6938,9 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "descartada": true,
-  "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria."
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "artigo_assinado_com_vinculo",
+  "motivo_revisao": "Artigo assinado em veículo jornalístico com formação institucional explicitamente identificada no resumo da leitura anterior."
  },
  {
   "data": "2026-11-16",
@@ -7602,7 +7620,10 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-11-12",
@@ -8291,7 +8312,10 @@
   ],
   "verificada": true,
   "mencoes": 6,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-11-10",
@@ -8693,8 +8717,9 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "descartada": true,
-  "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria."
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "artigo_assinado_com_vinculo",
+  "motivo_revisao": "Artigo assinado em veículo jornalístico com formação institucional explicitamente identificada no resumo da leitura anterior."
  },
  {
   "data": "2026-11-10",
@@ -9041,7 +9066,10 @@
   ],
   "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-11-07",
@@ -10133,7 +10161,10 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-10-29",
@@ -10292,7 +10323,10 @@
   ],
   "verificada": true,
   "mencoes": 8,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-10-28",
@@ -10517,7 +10551,10 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-10-27",
@@ -10633,8 +10670,9 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "descartada": true,
-  "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria."
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "artigo_assinado_com_vinculo",
+  "motivo_revisao": "Artigo assinado em veículo jornalístico com formação institucional explicitamente identificada no resumo da leitura anterior."
  },
  {
   "data": "2026-10-27",
@@ -10860,8 +10898,11 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "institucional",
-  "motivo_validacao": "Publicação de órgão público em portal institucional."
+  "situacao_editorial": "valida",
+  "motivo_validacao": "Publicação de órgão público em portal institucional.",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-10-26",
@@ -13618,7 +13659,10 @@
   "verificada": true,
   "mencoes": 11,
   "resumo": "chevron_left Postada em 21 setembro 2026 Unifesspa ganha Polo da Rede EducaNorte e expande a oferta de Doutorado em Educação no Sul e Sudeste do Pará Na manhã da última sexta-feira (04/09), a Universidade Federal do Sul e Sudeste do Pará...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-09-18",
@@ -16026,7 +16070,10 @@
   "verificada": true,
   "mencoes": 5,
   "resumo": "Fotos: MPF Na última terça-feira (21), o Ministério Público Federal (MPF) realizou uma visita técnica à Universidade Federal do Sul e Sudeste do Pará (Unifesspa), em Marabá (PA). O objetivo da diligência foi conhecer e avaliar as condições...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-07-27",
@@ -17047,7 +17094,10 @@
   "verificada": true,
   "mencoes": 8,
   "resumo": "Arte: Comunicação MPF O Ministério Público Federal (MPF) recomendou à Universidade Federal do Sul e Sudeste do Pará (Unifesspa) que elabore um cronograma objetivo de ações voltado à efetivação dos direitos fundamentais e à inclusão de...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "data": "2026-06-25",
@@ -21105,7 +21155,10 @@
   "verificada": true,
   "mencoes": 12,
   "resumo": "chevron_left Postada em 03 março 2026 Unifesspa: Em visita histórica, ministro da Educação oficializa curso de Medicina, entrega instalações e anuncia novos investimentos Camilo Santana assina a portaria que autoriza a criação do curso de...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida",
+  "tipo_visibilidade": "comunicacao_institucional_externa",
+  "visibilidade_institucional_confirmada": true,
+  "motivo_revisao": "Publicação externa com vínculo institucional substantivo demonstrado no título ou resumo previamente coletado; origem institucional preservada."
  },
  {
   "titulo": "Fóssil de dinossauro pescoçudo com mais de 20 metros de comprimento é descoberto em obra de ferrovia no Maranhão",
