@@ -360,6 +360,18 @@ class TestFontes(Base):
         self.assertEqual(len(itens), 1)
         self.assertIn("interrompido", avisos[0])
 
+    def test_portais_canais_alternativos(self):
+        self.assertNotIn("http://www.an10.com.br", c.LOCAIS_WORDPRESS)
+        self.assertEqual(c.LOCAIS_SEM_FEED["an10.com.br"], "Jornal A Notícia (AN10)")
+        self.assertIn("https://portalamazonia.com", c.LOCAIS_APENAS_API)
+        tarefas = list(c.tarefas_extras(["feeds"], date.today(), date.today(), date.today()))
+        self.assertFalse(any(x[0] == "Portal Amazônia (feed)" for x in tarefas))
+
+    def test_amazonia_api_vazia_nao_tenta_rss(self):
+        self.paginas["wp-json/wp/v2/posts"] = "[]"
+        self.assertEqual(c.consulta_local("https://portalamazonia.com", "Portal Amazônia", "Unifesspa", date.today(), self.baixar, []), [])
+        self.assertEqual(len(self.baixados), 1)
+
     def test_feed_respeita_o_limite_de_leituras(self):
         itens = [c._item(f"Matéria {i}", "V", f"https://v.com/{i}", HOJE, f"https://v.com/{i}")
                  for i in range(10)]
