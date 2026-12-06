@@ -1262,7 +1262,7 @@ def consulta_mediacloud(ini, fim):
 
 def tarefas(fontes, ini, fim, janela, hoje):
     """Gera (fonte, descrição, função que devolve a lista de itens, nome forçado do veículo)."""
-    if "mediacloud" in fontes and os.environ.get("MEDIACLOUD_API_TOKEN"):
+    if "mediacloud" in fontes:
         yield ("Media Cloud", f"{br(ini)} a {br(fim)}",
                lambda baixar_fn, avisos: consulta_mediacloud(ini, fim), None, "Unifesspa")
     ini_bing = max(ini, hoje - timedelta(days=DIAS_BING))
