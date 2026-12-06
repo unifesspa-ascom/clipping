@@ -736,10 +736,11 @@
    "Berokan FM"
   ],
   "diagnostico_leitura": "corpo_identificado",
-  "verificada": false,
+  "verificada": true,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; relato de ocorrências de incêndio e segurança pública, sem menção ou vínculo com a Unifesspa."
  },
  {
   "data": "2026-12-04",
@@ -2221,10 +2222,10 @@
    "Google",
    "Alerta do Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "O corpo contém menções à Unifesspa, mas a evidência arquivada não esclarece se a universidade participa ou coorganiza a atividade ou se é apenas referência contextual.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
   "situacao_editorial": "pendente"
  },
@@ -2577,10 +2578,10 @@
   "fontes": [
    "Bing"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "A menção no corpo não identifica, na evidência arquivada, se a Unifesspa é proponente ou organizadora de algum dos 11 eventos selecionados.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
   "situacao_editorial": "pendente"
  },
@@ -5652,10 +5653,10 @@
   "fontes": [
    "Bing"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "A menção no corpo não demonstra que recursos ou ações sejam destinados à Unifesspa; falta contexto para confirmar vínculo institucional.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
   "situacao_editorial": "pendente"
  },
@@ -7793,10 +7794,10 @@
   "fontes": [
    "Bing"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "A menção no corpo não demonstra destinação orçamentária à Unifesspa; falta contexto para confirmar vínculo institucional.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
   "situacao_editorial": "pendente"
  },
@@ -8342,9 +8343,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; divulgação de estágio da Vale, sem participação ou menção à Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8359,9 +8361,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; resultado de eleição legislativa municipal, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8376,9 +8379,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência policial local, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8393,9 +8397,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; agenda municipal do Selo Unicef, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8410,9 +8415,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência policial em Belém, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8427,9 +8433,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; operação policial e trabalhista, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8444,9 +8451,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência de fiscalização ambiental, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8461,9 +8469,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência de trânsito em São Luís, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8478,9 +8487,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência policial em Ananindeua, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8495,9 +8505,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência policial em Tailândia, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8512,9 +8523,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência de morte acidental no Maranhão, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8529,9 +8541,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ação nacional contra publicidade de apostas ilegais, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8546,9 +8559,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; indicador econômico de exportação mineral, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8563,9 +8577,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; repasse municipal para resposta a temporais, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8580,9 +8595,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; avaliação de infraestrutura rodoviária, sem vínculo institucional demonstrado com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8597,9 +8613,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência policial em Belém, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8614,9 +8631,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; ocorrência de trânsito em Novo Repartimento, sem vínculo com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -8631,9 +8649,10 @@
   "fontes": [
    "Gazeta Carajás"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "descartada": true,
+  "motivo": "Texto integral lido; acidente internacional sem relação institucional com a Unifesspa."
  },
  {
   "data": "2026-11-10",
@@ -9055,10 +9074,10 @@
    "Google",
    "Alerta do Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "A menção situa a Unifesspa em contexto de articulação regional, mas não confirma participação direta no doutorado anunciado pela UFNT.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
   "situacao_editorial": "pendente"
  },
@@ -9359,10 +9378,10 @@
    "Correio de Carajás (feed)",
    "Alerta do Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "A evidência menciona a Unidade I/a universidade como local, mas não esclarece se a Unifesspa organiza ou participa da feira ou apenas cede o espaço.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
   "situacao_editorial": "pendente"
  },

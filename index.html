@@ -417,6 +417,11 @@ function situacaoEditorial(r){
   if(['valida','pendente','institucional'].includes(r.situacao_editorial))return r.situacao_editorial;
   return r.verificada===false&&!r.manual?'pendente':'valida';
 }
+function motivoPendente(r){
+  if(r.motivo&&String(r.motivo).trim())return String(r.motivo).trim();
+  if(r.verificada===false&&!r.manual)return 'O conteúdo da página não foi confirmado; verifique o texto e o vínculo institucional antes de decidir.';
+  return 'Confirme o vínculo com a Unifesspa, a data e se a publicação é jornalística.';
+}
 function ativas(its){ return its.filter(function(r){return situacaoEditorial(r)==='valida';}); }
 
 /* ---------- contagens ---------- */
@@ -488,6 +493,7 @@ function lista(){
       '<span class="sp"></span>'+(r.verificada===false&&!r.manual?'<span class="badge naover" title="A página do veículo não pôde ser lida, então não deu para confirmar que o texto cita a Unifesspa.">texto não conferido</span>':'')+'<span class="badge t-'+r.tom+'">'+(r.tom==='Pendente'?'A classificar':r.tom)+(r.revisado?' ✓':'')+'</span></div>'+
       '<h3>'+tit+'</h3>'+
       '<div class="meta">'+(r.manual?'Cadastro manual':'Encontrada por: '+esc((r.termos||[]).join(', ')))+(r.descartada?' · <b>descartada</b>'+(r.motivo?' · '+esc(r.motivo):''):'')+'</div>'+
+      (situacaoEditorial(r)==='pendente'?'<div class="meta" style="margin-top:6px"><b>Pendência:</b> '+esc(motivoPendente(r))+'</div>':'')+
       (chips?'<div style="margin-top:6px;display:flex;gap:6px;flex-wrap:wrap">'+chips+'</div>':'')+
       '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" aria-pressed="'+(r.tom===t)+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
       '<span class="sp"></span>'+
