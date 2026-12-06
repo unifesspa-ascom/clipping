@@ -906,10 +906,7 @@ def verificar(it, baixar_fn=baixar):
     if not r["ok"]:
         return "?", r
     if r["m"]:
-        # Quando a única menção no texto é a credencial de quem assina (ex.: coluna de opinião que
-        # termina com "bacharel pela Unifesspa"), não conta como cobertura da universidade.
-        if r.get("bio"):
-            return "nao", r
+        # Artigos assinados na imprensa com vínculo institucional também contam como visibilidade.
         return ("sim" if r.get("corpo_confirmado") else "?"), r
     if n_pista or r.get("margem") or not r.get("corpo_confirmado"):   # evidência insuficiente: revisar
         return "?", r
@@ -1027,8 +1024,7 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
     """Confere a matéria e aproveita a leitura para guardar o endereço real (no lugar do redirecionamento
     do Google), a data que o site declara e o começo do texto. Descarta quando leu a matéria e a
     universidade não aparece, quando é menção de passagem em lista de locais de votação e agenda,
-    quando a única menção
-    é a credencial de quem assina o texto, ou quando é link de rede social (Instagram, Facebook,
+    ou quando é link de rede social (Instagram, Facebook,
     YouTube etc.: não é imprensa)."""
     if reg.get("descarte_auditado") and reg.get("descartada"):
         return reg
@@ -1051,6 +1047,8 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
     reg["verificada"] = situacao != "?"
     reg["evidencia_corpo"] = bool(r.get("corpo_confirmado") and r.get("m") and situacao == "sim")
     reg["mencoes"] = r["m"]
+    if r.get("bio") and situacao == "sim":
+        reg["tipo_visibilidade"] = "artigo_assinado_com_vinculo"
     if r.get("final") and "news.google.com" not in r["final"]:
         reg["link"] = r["final"]
         reg["dominio"] = dominio_de(r["final"])
@@ -1078,10 +1076,7 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
         reg["resumo"] = r["ini"]
     if situacao == "nao":
         reg["descartada"] = True
-        if r.get("bio"):
-            reg["motivo"] = ("A Unifesspa só aparece na credencial de quem assina o texto (formação "
-                              "ou vínculo), não no assunto da matéria.")
-        elif r["ok"]:
+        if r["ok"]:
             reg["motivo"] = "O texto da matéria não cita a Unifesspa."
     elif situacao == "?":
         reg["motivo"] = "Leitura inconclusiva; aguarda revisão editorial."
@@ -1164,6 +1159,10 @@ def situacao_editorial(reg):
     if not reg.get("verificada") or dom in DOMINIOS_EDITORIAL_AMBIGUO:
         return "pendente"
     if dom == "gov.br" or dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
+        # Comunicação externa pode entrar no clipping quando a matéria comprova vínculo substantivo.
+        # Sem essa confirmação, permanece separada para revisão editorial.
+        if reg.get("evidencia_corpo") and reg.get("visibilidade_institucional_confirmada"):
+            return "valida"
         return "institucional"
     return "valida"
 
