@@ -2,9 +2,12 @@
 
 Atualizado em 2026-12-06. Esta é a trilha de retomada da auditoria; não substitui os relatórios imutáveis das execuções anteriores.
 
-## Situação da branch
+## Situação final
 
-- Trabalho em `audit-2027-completion`; ainda não publicado nem integrado a `main`.
+- PR #15 foi integrado em `main` pelo commit `a09f347ddeaffe2510ceaf389e49ee469fe2e765`.
+- O workflow remoto `Testes do clipping` passou na branch e novamente em `main` (87 testes Python e teste Playwright).
+- A implantação do GitHub Pages concluiu com sucesso e o estado da configuração está `built`; o commit implantado é o mesmo merge de `main`.
+- A verificação HTTP direta de `https://unifesspa-ascom.github.io/clipping/` foi bloqueada por falha de resolução DNS deste ambiente. A API do GitHub confirmou que o JSON publicado em `main` tem o mesmo hash do arquivo validado localmente.
 - Nenhuma API ou credencial foi chamada nesta etapa. Não foram consumidos créditos nesta execução.
 - Nenhum registro foi acrescentado, removido ou consolidado nesta etapa. JSON e CSV foram regenerados após reclassificar como pendentes os 66 itens cujo conteúdo não pôde ser lido.
 - As revisões manuais (`dados/revisoes.json`) foram preservadas.
@@ -63,11 +66,11 @@ Não há medidor de créditos nos artefatos históricos; o consumo anterior de N
 - Inputs do workflow são passados ao shell por variáveis de ambiente e argumentos Bash em array, não interpolados como código de shell.
 - World News foi removido da coleta/diagnóstico e os dados derivados foram removidos do relatório corrente. Não houve reescrita do histórico Git.
 - Testes offline do coletor: 87 aprovados. Teste de interface Playwright aprovado para contagens, classificação, relatórios, exportações, persistência, navegação por teclado e larguras de 320–1.280 px; workflow YAML válido; JSON/CSV e preservação do acervo/revisões conferidos.
-- Ainda falta concluir a revisão do diff, validar CI no PR e confirmar a publicação após integração autorizada.
+- O site permanece responsivo e sem redesign; os testes visuais existentes passaram.
 
-## Retomada
+## Operação após a integração
 
-1. Reexecutar `python -m unittest -v teste_coletar` e `git -c core.whitespace=cr-at-eol diff --check`.
-2. Executar os testes de interface existentes e conferir que JSON, CSV, painel, filtros e exportações permanecem consistentes.
-3. Revisar todas as alterações, publicar a branch e abrir PR; só integrar após CI aprovado e sem credenciais expostas.
-4. Após integrar, conferir GitHub Pages e registrar o estado final sem sobrescrever instantâneos históricos.
+1. Na próxima coleta diária, conferir `dados/consumo_apis.json`, `dados/ultima_coleta.json` e `dados/ultima_coleta_resultados.json`; diferenciar limite/falha de zero resultados.
+2. Não repetir a recuperação anual já registrada. Reabrir apenas lacunas históricas justificadas e anotar intervalo, paginação, truncamento e créditos antes de consultar.
+3. Manter GNews fora da rotina até confirmar a elegibilidade institucional nos termos vigentes; não persistir resultados de World News sem autorização escrita.
+4. Conferir a URL pública quando a resolução DNS estiver disponível neste ambiente.
