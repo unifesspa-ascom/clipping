@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const http = require('node:http');
 const fs = require('node:fs');
 const fixture = [
+ {titulo:'Registro antigo fora do marco',veiculo:'Jornal antigo',data:'2025-12-31',link:'https://example.org/antiga',termos:['Unifesspa'],verificada:true},
  {titulo:'Pesquisa da Unifesspa',veiculo:'Jornal A',data:'2026-11-01',link:'https://example.org/a',termos:['Unifesspa'],verificada:true},
  {titulo:'Calendário da Unifesspa',veiculo:'Jornal B',data:'2026-11-02',link:'https://example.org/b',termos:['Unifesspa'],verificada:true},
  {titulo:'Notícia pendente',veiculo:'Jornal C',data:'2026-11-04',link:'https://example.org/d',termos:['Unifesspa'],verificada:false},
@@ -26,10 +27,22 @@ const server=http.createServer((req,res)=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  page.on('dialog',d=>d.accept());
  await page.goto('http://127.0.0.1:'+server.address().port+'/');
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});
+ await page.locator('#anoPeriodo').selectOption('2026');
+ await page.locator('#tipoPeriodo').selectOption('m');
+ await page.locator('#periodo').selectOption('m:2026-11');
  await page.locator('.item').first().waitFor();
+ assert.equal(await page.locator('#anoPeriodo option[value="2025"]').count(),0);
+ assert.equal(await page.locator('#periodo option[value^="q:"]').count(),0);
+ await page.locator('#tipoPeriodo').selectOption('t');
+ await page.locator('#periodo').selectOption('t:2026:4');
+ assert.equal(await page.evaluate(()=>window.__clip.faixa('t:2026:4').ini),'2026-10-01');
+ await page.locator('#tipoPeriodo').selectOption('m');
+ await page.locator('#periodo').selectOption('m:2026-11');
  assert.equal(await page.locator('.item').count(),2);
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
+ assert(!/mesmo mês do ano anterior/i.test(await page.locator('#viewRelatorio').innerText()));
  assert.match(await page.locator('#viewRelatorio').innerText(),/—/);
  await page.emulateMedia({media:'print'});
  assert.equal(await page.getByText('2 matérias ainda sem classificação.',{exact:true}).isVisible(),true);
@@ -37,6 +50,7 @@ const server=http.createServer((req,res)=>{
  await page.locator('[data-tab="painel"]').click();
  await page.locator('.item').filter({hasText:'Pesquisa da Unifesspa'}).locator('[data-v="Positivo"]').click();
  await page.locator('#btnLote').click();
+ assert.equal(await page.getByRole('link',{name:'Ler matéria original ↗'}).count(),1);
  await page.locator('[data-lote="Neutro"]').click();
  await page.locator('[data-lote="fim"]').click();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),1);
@@ -65,7 +79,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),0);
  await page.locator('#inputRev').setInputFiles({name:'revisoes.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(exported))});
  await page.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
- await page.reload();await page.locator('.item').first().waitFor();
+ await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('.item').first().waitFor();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  await page.locator('#inputRev').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({over:{},veiculos:{},manuais:[{id:'bad\"',titulo:'Teste',veiculo:'Jornal',data:'2026-11-01'}]}))});
  await page.waitForTimeout(200);
