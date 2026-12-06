@@ -22,6 +22,18 @@ def pagina(corpo, data=None, titulo="Matéria de teste do clipping"):
             f"<footer>Unifesspa rodapé</footer></body></html>")
 
 
+class TestTermosInstitucionais(unittest.TestCase):
+    def test_somente_sigla_e_nome_completo(self):
+        esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}
+        self.assertEqual(set(c.TERMOS), esperados)
+        self.assertEqual(set(c.TERMOS_BASE), esperados)
+        self.assertEqual(set(c.TERMOS_SITES), esperados)
+        self.assertEqual(set(c.ALERTAS_RSS.values()), esperados)
+        hoje = date.today()
+        tarefas = list(c.tarefas(["google", "bing", "gdelt", "locais", "sites"], hoje, hoje, 7, hoje))
+        self.assertEqual({t[-1] for t in tarefas}, esperados)
+
+
 class Base(unittest.TestCase):
     def setUp(self):
         self.pasta = Path(tempfile.mkdtemp())
