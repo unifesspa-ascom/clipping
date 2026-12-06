@@ -647,5 +647,14 @@ class TestElementorEditorial(unittest.TestCase):
         self.assertTrue(ok)
         self.assertNotIn("Unifesspa", corpo)
 
+class TestAstraEditorial(unittest.TestCase):
+    def test_classe_de_layout_no_body_nao_bloqueia_artigo(self):
+        pag = '<html><body class="wp-theme-astra ast-right-sidebar"><main><article class="ast-article-single"><div class="entry-content"><p>A Unifesspa inaugurou laboratório. ' + ENCHE + '</p><aside>Outra notícia</aside><div class="sidebar">Recomendação indevida</div></div></article></main></body></html>'
+        corpo, ok = c.extrair_editorial(pag)
+        self.assertTrue(ok)
+        self.assertIn("inaugurou laboratório", corpo)
+        self.assertNotIn("Outra notícia", corpo)
+        self.assertNotIn("Recomendação indevida", corpo)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
