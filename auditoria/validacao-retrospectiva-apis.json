@@ -6,8 +6,9 @@
     "pendente": 3,
     "duplicada": 2,
     "descartada": 21,
-    "incorporada": 2,
-    "data_fora_escopo": 1
+    "incorporada": 1,
+    "data_fora_escopo": 1,
+    "incorporada_pendente": 1
   },
   "candidatas": [
     {
@@ -214,7 +215,8 @@
       "titulo": "UFSB assina memorandos de entendimento com duas universidades chinesas - Jornal Alerta",
       "url": "https://jornalalerta.com.br/ufsb-assina-memorandos-de-entendimento-com-duas-universidades-chinesas/",
       "data": "2026-11-24",
-      "resultado": "incorporada"
+      "resultado": "incorporada_pendente",
+      "motivo": "Menção histórica contextual à criação de universidades federais; requer avaliação editorial antes de entrar nos indicadores."
     },
     {
       "fonte": "newsapi_ai",
@@ -237,5 +239,7 @@
       "data": "2026-11-13",
       "resultado": "data_fora_escopo"
     }
-  ]
+  ],
+  "novas_validas": 1,
+  "novas_pendentes": 1
 }
