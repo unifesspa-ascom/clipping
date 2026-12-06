@@ -1,0 +1,40 @@
+name: Diagnostico das APIs de noticias
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [diagnostico-apis-clipping]
+    paths:
+      - 'auditoria/diagnosticar_apis.py'
+      - '.github/workflows/diagnostico-apis.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar cliente Media Cloud
+        run: pip install mediacloud
+      - name: Testar coletor existente
+        run: python -m unittest teste_coletar
+      - name: Consultar APIs
+        env:
+          NEWS_API_TOKEN: ${{ secrets.NEWS_API_TOKEN }}
+          MEDIACLOUD_API_TOKEN: ${{ secrets.MEDIACLOUD_API_TOKEN }}
+          WORLDNEWS_API_TOKEN: ${{ secrets.WORLDNEWS_API_TOKEN }}
+        run: python auditoria/diagnosticar_apis.py
+      - name: Guardar diagnostico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-apis
+          path: diagnostico-apis.json
+          if-no-files-found: warn
+          retention-days: 7
