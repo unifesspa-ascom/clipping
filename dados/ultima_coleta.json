@@ -1,14 +1,14 @@
 {
- "quando": "2026-12-06T21:52:48",
- "novas": 0,
+ "quando": "2026-12-07T23:01:33",
+ "novas": 28,
  "descartadas": 0,
- "total": 1279,
+ "total": 1307,
  "consultas": 157,
- "falhas": 0,
+ "falhas": 1,
  "por_fonte": {
-  "Media Cloud": 0,
-  "Google": 0,
-  "Bing": 0,
+  "Media Cloud": 1,
+  "Google": 12,
+  "Bing": 1,
   "GDELT": 0,
   "Currents API": 0,
   "Zé Dudu": 0,
@@ -31,7 +31,7 @@
   "Gazeta Carajás (Bing)": 0,
   "DOL Carajás": 0,
   "DOL Carajás (Bing)": 0,
-  "G1 Pará": 0,
+  "G1 Pará": 1,
   "G1 Pará (Bing)": 0,
   "Rondon Notícias": 0,
   "Rondon Notícias (Bing)": 0,
@@ -41,7 +41,7 @@
   "ADUNIFESSPA (Bing)": 0,
   "Blog do Branco": 0,
   "Blog do Branco (Bing)": 0,
-  "Carajás em Foco": 0,
+  "Carajás em Foco": 2,
   "Carajás em Foco (Bing)": 0,
   "Xinguara Ativa": 0,
   "Xinguara Ativa (Bing)": 0,
@@ -53,7 +53,7 @@
   "Agência Pará (Bing)": 0,
   "O Liberal": 0,
   "O Liberal (Bing)": 0,
-  "Estado do Pará Online": 0,
+  "Estado do Pará Online": 1,
   "Estado do Pará Online (Bing)": 0,
   "Rede Brasil de Televisão": 0,
   "Rede Brasil de Televisão (Bing)": 0,
@@ -88,49 +88,49 @@
   "Portal Chocopeba (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 0,
+  "Alerta do Google": 10,
   "Gazeta Carajás (sitemap)": 0
  },
  "saude_fontes": {
   "Media Cloud": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 6,
+   "novas": 1,
+   "resultados_brutos": 7,
    "duplicadas": 6,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 0,
+   "novas_validas": 1,
    "pendentes": 0
   },
   "Google": {
    "consultas": 4,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 21,
-   "duplicadas": 21,
+   "novas": 12,
+   "resultados_brutos": 41,
+   "duplicadas": 29,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 0,
-   "pendentes": 0
+   "novas_validas": 7,
+   "pendentes": 5
   },
   "Bing": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 14,
-   "duplicadas": 14,
+   "novas": 1,
+   "resultados_brutos": 23,
+   "duplicadas": 22,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 0,
+   "novas_validas": 1,
    "pendentes": 0
   },
   "GDELT": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -138,7 +138,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "HTTPError HTTP 429"
+   ]
   },
   "Currents API": {
    "consultas": 4,
@@ -256,8 +259,8 @@
    "falhas": 0,
    "novas": 0,
    "resultados_brutos": 40,
-   "duplicadas": 1,
-   "fora_intervalo": 39,
+   "duplicadas": 3,
+   "fora_intervalo": 37,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -351,9 +354,9 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 2,
-   "duplicadas": 2,
-   "fora_intervalo": 0,
+   "resultados_brutos": 5,
+   "duplicadas": 4,
+   "fora_intervalo": 1,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -375,8 +378,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 4,
-   "duplicadas": 4,
+   "resultados_brutos": 3,
+   "duplicadas": 3,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -398,21 +401,21 @@
   "G1 Pará": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
-   "fora_intervalo": 0,
+   "novas": 1,
+   "resultados_brutos": 5,
+   "duplicadas": 3,
+   "fora_intervalo": 1,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 1
   },
   "G1 Pará (Bing)": {
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -518,14 +521,14 @@
   "Carajás em Foco": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 2,
-   "duplicadas": 2,
+   "novas": 2,
+   "resultados_brutos": 6,
+   "duplicadas": 4,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 2
   },
   "Carajás em Foco (Bing)": {
    "consultas": 2,
@@ -591,8 +594,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -603,8 +606,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -662,14 +665,14 @@
   "Estado do Pará Online": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 21,
-   "duplicadas": 19,
+   "novas": 1,
+   "resultados_brutos": 17,
+   "duplicadas": 14,
    "fora_intervalo": 2,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 1
   },
   "Estado do Pará Online (Bing)": {
    "consultas": 2,
@@ -939,8 +942,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 1,
-   "duplicadas": 1,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1082,14 +1085,14 @@
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 15,
-   "duplicadas": 6,
+   "novas": 10,
+   "resultados_brutos": 25,
+   "duplicadas": 5,
    "fora_intervalo": 0,
-   "fora_escopo": 9,
+   "fora_escopo": 10,
    "falsos_positivos": 0,
-   "novas_validas": 0,
-   "pendentes": 0
+   "novas_validas": 2,
+   "pendentes": 8
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
@@ -1106,7 +1109,7 @@
  },
  "avisos": [],
  "consumo_api_diario": {
-  "utc_date": "2026-12-06",
+  "utc_date": "2026-12-07",
   "requests": {
    "currents": 4
   }
@@ -1114,12 +1117,12 @@
  "sem_nome": [
   {
    "dominio": "portalgurupi.com.br",
-   "materias": 7,
+   "materias": 8,
    "nomes": [
-    "portalgurupi.com.br",
-    "Portal & TV Gurupi"
+    "Portal & TV Gurupi",
+    "portalgurupi.com.br"
    ],
-   "exemplo": "Professora Tem Notebook E Mochila Furtados De Carro Na Av. Rômulo Maiorana, Em B"
+   "exemplo": "Unifesspa abre inscrições gratuitas para 30 vagas na primeira turma de Medicina "
   },
   {
    "dominio": "paraonline.com.br",
@@ -1216,6 +1219,14 @@
    "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
   },
   {
+   "dominio": "blogdovestibular.com",
+   "materias": 3,
+   "nomes": [
+    "Blog do Vestibular"
+   ],
+   "exemplo": "Vestibular Unifesspa 2027: veja como se inscrever e concorrer a 1.360 vagas"
+  },
+  {
    "dominio": "giromixnews.com.br",
    "materias": 3,
    "nomes": [
@@ -1266,6 +1277,49 @@
     "conexaoto.com.br"
    ],
    "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+  },
+  {
+   "dominio": "ufrn.br",
+   "materias": 2,
+   "nomes": [
+    "ufrn.br",
+    "Portal da UFRN"
+   ],
+   "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN"
+  },
+  {
+   "dominio": "sisu.pro.br",
+   "materias": 2,
+   "nomes": [
+    "sisu.pro.br"
+   ],
+   "exemplo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sis"
+  },
+  {
+   "dominio": "vestibulandoweb.com.br",
+   "materias": 2,
+   "nomes": [
+    "VestibulandoWeb",
+    "vestibulandoweb.com.br"
+   ],
+   "exemplo": "Inscrições do Vestibular Unifesspa 2027: saiba como escolher até dois cursos"
+  },
+  {
+   "dominio": "falaseriocarajas.com.br",
+   "materias": 2,
+   "nomes": [
+    "Fala Sério Carajás",
+    "falaseriocarajas.com.br"
+   ],
+   "exemplo": "Medicina na Unifesspa: universidade abre vagas para primeira turma em Marabá"
+  },
+  {
+   "dominio": "aprovinciadopara.com.br",
+   "materias": 2,
+   "nomes": [
+    "A Província do Pará"
+   ],
+   "exemplo": "Curso gratuito de Medicina em Marabá terá acréscimo de 15% na nota para estudant"
   },
   {
    "dominio": "portalf5.com.br",
@@ -1325,14 +1379,6 @@
    "exemplo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede"
   },
   {
-   "dominio": "blogdovestibular.com",
-   "materias": 2,
-   "nomes": [
-    "Blog do Vestibular"
-   ],
-   "exemplo": "Mapa das vagas do Sisu 2027: confira as instituições por estado"
-  },
-  {
    "dominio": "oimpacto.com.br",
    "materias": 2,
    "nomes": [
@@ -1356,6 +1402,70 @@
     "acessa.com"
    ],
    "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
+  },
+  {
+   "dominio": "ufra.edu.br",
+   "materias": 1,
+   "nomes": [
+    "ufra.edu.br"
+   ],
+   "exemplo": "Ufra sedia primeiro encontro das corregedorias das instituições federais de ensi"
+  },
+  {
+   "dominio": "prouni.pro.br",
+   "materias": 1,
+   "nomes": [
+    "prouni.pro.br"
+   ],
+   "exemplo": "Inscrição no Vestibular Unifesspa 2027: saiba quem pode participar"
+  },
+  {
+   "dominio": "kerigmaradio.com.br",
+   "materias": 1,
+   "nomes": [
+    "kerigmaradio.com.br"
+   ],
+   "exemplo": "Unifesspa abre inscrições em dezembro para a primeira turma de Medicina em Marab"
+  },
+  {
+   "dominio": "hplusvestibulares.com.br",
+   "materias": 1,
+   "nomes": [
+    "hplusvestibulares.com.br"
+   ],
+   "exemplo": "Nota de corte de Engenharia de Materiais 2025 | Sisu, FUVEST, UNICAMP e UNESP"
+  },
+  {
+   "dominio": "globoplay.globo.com",
+   "materias": 1,
+   "nomes": [
+    "globoplay.globo.com"
+   ],
+   "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
+  },
+  {
+   "dominio": "cksonline.com.br",
+   "materias": 1,
+   "nomes": [
+    "cksonline.com.br"
+   ],
+   "exemplo": "Unifesspa lança edital para a primeira turma de Medicina em Marabá - CKS Online"
+  },
+  {
+   "dominio": "portalbrasil.com.br",
+   "materias": 1,
+   "nomes": [
+    "Portal Brasil"
+   ],
+   "exemplo": "Vestibular Unifesspa 2027: saiba quando se inscrever e quais notas do Enem usar"
+  },
+  {
+   "dominio": "leiaja.com",
+   "materias": 1,
+   "nomes": [
+    "LeiaJá"
+   ],
+   "exemplo": "Universidade federal abre vagas em medicina sem Sisu e com últimas 3 notas do En"
   },
   {
    "dominio": "acervomais.com.br",
@@ -1662,14 +1772,6 @@
    "exemplo": "Vice-reitor do IFRO é eleito para o Conselho de Administração da Fundação Bionor"
   },
   {
-   "dominio": "falaseriocarajas.com.br",
-   "materias": 1,
-   "nomes": [
-    "falaseriocarajas.com.br"
-   ],
-   "exemplo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na"
-  },
-  {
    "dominio": "conexaoamazonas.com",
    "materias": 1,
    "nomes": [
@@ -1700,14 +1802,6 @@
     "O Cafezinho"
    ],
    "exemplo": "Mexilhão-dourado ameaça pescadores do Lago de Tucuruí"
-  },
-  {
-   "dominio": "sisu.pro.br",
-   "materias": 1,
-   "nomes": [
-    "sisu.pro.br"
-   ],
-   "exemplo": "Mapa das vagas do Sisu 2027: veja universidades e institutos por região"
   },
   {
    "dominio": "expresso222.com.br",
@@ -2054,14 +2148,6 @@
    "exemplo": "STEM Women Congress 2026 reúne mulheres do setor de tecnologia em São Paulo"
   },
   {
-   "dominio": "vestibulandoweb.com.br",
-   "materias": 1,
-   "nomes": [
-    "vestibulandoweb.com.br"
-   ],
-   "exemplo": "Mestrado gratuito PROFBIO 2027 reúne 572 vagas em universidades públicas do país"
-  },
-  {
    "dominio": "porvir.org",
    "materias": 1,
    "nomes": [
@@ -2172,14 +2258,6 @@
     "Opinião em Pauta"
    ],
    "exemplo": "Brasília ganha exposição sobre Transamazônica e Cuiabá-Santarém"
-  },
-  {
-   "dominio": "ufrn.br",
-   "materias": 1,
-   "nomes": [
-    "Portal da UFRN"
-   ],
-   "exemplo": "Programa Tô no Clima estreia na Rádio Universitária"
   },
   {
    "dominio": "amazonasatual.com.br",
@@ -2460,14 +2538,6 @@
     "querobolsa.com.br"
    ],
    "exemplo": "Sisu 2026: veja as instituições com mais vagas"
-  },
-  {
-   "dominio": "aprovinciadopara.com.br",
-   "materias": 1,
-   "nomes": [
-    "A Província do Pará"
-   ],
-   "exemplo": "Tese de professor paraense é premiada na Unicamp"
   },
   {
    "dominio": "unifap.br",

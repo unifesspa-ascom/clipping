@@ -1,5 +1,583 @@
 [
  {
+  "data": "2026-12-07",
+  "veiculo": "ufrn.br",
+  "titulo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN",
+  "link": "https://ufrn.br/imprensa/noticias/108769/to-no-clima-conquista-dois-premios-em-simposio-de-comunicacao",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Reportagens produzidas por estudantes da Unifesspa e exibidas pela TVU/UFRN foram reconhecidas em duas categorias da ExpoSimcom, realizada no ...",
+  "dominio": "ufrn.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "ufra.edu.br",
+  "titulo": "Ufra sedia primeiro encontro das corregedorias das instituições federais de ensino superior do Pará",
+  "link": "https://ufra.edu.br/index.php/ultimas-noticias/eventos/ufra-sedia-primeiro-encontro-das-corregedorias-das-instituicoes-federais-de-ensino-superior-do-para",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e Universidade Federal do Oeste do Pará (Ufopa), e participação da Corregedoria do ...",
+  "dominio": "ufra.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "sisu.pro.br",
+  "titulo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sisu",
+  "link": "https://www.sisu.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai adotar vestibular próprio para o ingresso em 2027, com 1.360 vagas distribuídas em ...",
+  "dominio": "sisu.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "prouni.pro.br",
+  "titulo": "Inscrição no Vestibular Unifesspa 2027: saiba quem pode participar",
+  "link": "https://www.prouni.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai adotar vestibular próprio para o ingresso em 2027. Ao todo, foram anunciadas 1.360 ...",
+  "dominio": "prouni.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 9,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "kerigmaradio.com.br",
+  "titulo": "Unifesspa abre inscrições em dezembro para a primeira turma de Medicina em Marabá",
+  "link": "https://www.kerigmaradio.com.br/noticiaatual/pa_unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) publicou o edital do Processo Seletivo Regular para o ingresso na primeira turma do curso ...",
+  "dominio": "kerigmaradio.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 10,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "hplusvestibulares.com.br",
+  "titulo": "Nota de corte de Engenharia de Materiais 2025 | Sisu, FUVEST, UNICAMP e UNESP",
+  "link": "https://hplusvestibulares.com.br/notas-de-corte/engenharia-de-materiais",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIFESSPA Universidade Federal do Sul e Sudeste do Pará Marabá/PA · Integral · Bacharelado. 2023717,122024741,622025639,37. 639,37▽ 102,25. 11. UFF ...",
+  "dominio": "hplusvestibulares.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "globoplay.globo.com",
+  "titulo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Globoplay",
+  "link": "https://globoplay.globo.com/v/15313862",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Detalhes. Bom Dia Pará. Unifesspa abre primeira turma de medicina em Marabá, no PA. 2 min. Inscrições no vestibular ocorrem em dezembro.",
+  "dominio": "globoplay.globo.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "cksonline.com.br",
+  "titulo": "Unifesspa lança edital para a primeira turma de Medicina em Marabá - CKS Online",
+  "link": "https://cksonline.com.br/unifesspa-lanca-edital-para-a-primeira-turma-de-medicina-em-maraba-inscricoes-comecam-em-16-de-dezembro",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) divulgou o edital do Processo Seletivo Regular destinado ao preenchimento de 30 vagas ...",
+  "dominio": "cksonline.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "VestibulandoWeb",
+  "titulo": "Inscrições do Vestibular Unifesspa 2027: saiba como escolher até dois cursos",
+  "link": "https://www.vestibulandoweb.com.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Vestibular Inscrições do Vestibular Unifesspa 2027: saiba como escolher até dois cursos 7 de dezembro de 2026 Rosangela Quinelato A Universidade Federal do Sul e Sudeste do Pará (Unifes (…)",
+  "dominio": "vestibulandoweb.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 12,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "MARABÁ – Unifesspa abre inscrições para primeira turma de Medicina com 30 vagas gratuitas",
+  "link": "https://ver-o-fato.com.br/unifesspa-abre-inscricoes-para-primeira-turma-de-medicina-em-maraba-com-30-vagas-gratuitas",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu o processo seletivo para a primeira turma do curso de Medicina em Marabá. Ao todo, são ...",
+  "dominio": "ver-o-fato.com.br",
+  "fontes": [
+   "Google",
+   "Bing"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Roma News",
+  "titulo": "Unifesspa abre inscrições para primeira turma de Medicina em Marabá",
+  "link": "https://www.romanews.com.br/cidades/unifesspa-abre-inscricoes-para-primeira-turma-de-medicina-em-maraba-1226",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade oferece 30 vagas, com seleção pelas notas do Enem de 2024, 2025 ou 2026 Crédito: Ascom/Unifesspa A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) divulgou o edital do processo ...",
+  "dominio": "romanews.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Roma News",
+   "Roma News (Bing)"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 4,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Portal Brasil",
+  "titulo": "Vestibular Unifesspa 2027: saiba quando se inscrever e quais notas do Enem usar",
+  "link": "https://portalbrasil.com.br/vestibular-unifesspa-2027-inscricoes-vagas",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Vestibular Unifesspa 2027: saiba quando se inscrever e quais notas do Enem usar 7 de dezembro de 2026 A Universidade Federal do Sul e Sudeste do Pará (Unifesspa (…)",
+  "dominio": "portalbrasil.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Portal Amazônia",
+  "titulo": "Livro resgata presença feminina na política de Marabá durante a redemocratização",
+  "link": "https://portalamazonia.com/politica/livro-presenca-feminina-politica-para",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) de poder (1985-1992) ‘, da mestra Francisca Elisangela Alves de Lima. O livro foi lançado no dia 27 de novembro na Universidade Federal do Sul e Sudeste do Pará (Unifesspa). 📲 Confira o canal do Portal Amazônia no WhatsApp A obra é...",
+  "dominio": "portalamazonia.com",
+  "fontes": [
+   "Bing",
+   "Portal Amazônia"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Portal & TV Gurupi",
+  "titulo": "Unifesspa abre inscrições gratuitas para 30 vagas na primeira turma de Medicina em Marabá",
+  "link": "https://portalgurupi.com.br/unifesspa-abre-inscricoes-gratuitas-para-30-vagas-na-primeira-turma-de-medicina-em-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Favorite o Portal Gurupí no Google Veja notícias confiáveis em destaque nas suas buscas. Adicionar A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) divulgou, nesta quarta-feira, o edital que abre as inscrições para a primeira...",
+  "dominio": "portalgurupi.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "LeiaJá",
+  "titulo": "Universidade federal abre vagas em medicina sem Sisu e com últimas 3 notas do Enem; veja como se inscrever",
+  "link": "https://www.leiaja.com/carreiras/2026/12/07/universidade-federal-abre-vagas-em-medicina-sem-sisu-e-com-ultimas-3-notas-do-enem-veja-como-se-inscrever",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "leiaja.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Gazeta Carajás",
+  "titulo": "Unifesspa oferta 30 vagas para curso de Medicina em Marabá",
+  "link": "https://www.gazetacarajas.com/noticia/unifesspa-oferta-30-vagas-para-curso-de-medicina-em-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Sitemap de notícias"
+  ],
+  "resumo": "Espaço para comunicar erros nesta postagem /ouça este conteúdo/ 0:00 A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) lançou edital com 30 vagas gratuitas para a primeira turma de Medicina em Marabá. As inscrições gratuitas pela...",
+  "dominio": "gazetacarajas.com",
+  "fontes": [
+   "Google",
+   "Gazeta Carajás",
+   "Gazeta Carajás (sitemap)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "G1 Pará",
+  "titulo": "VÍDEOS: BDP de segunda-feira, 7 de dezembro de 2026",
+  "link": "https://g1.globo.com/pa/para/edicao/2026/12/07/videos-bdp-de-segunda-feira-7-de-dezembro-de-2026.ghtml",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "g1.globo.com",
+  "fontes": [
+   "G1 Pará"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "G1 Pará",
+  "titulo": "Unifesspa abre primeira turma de medicina em Marabá, no PA | Vídeos Bom Dia Pará - G1",
+  "link": "https://g1.globo.com/pa/para/videos-bom-dia-para/video/unifesspa-abre-primeira-turma-de-medicina-em-maraba-no-pa-15313862.ghtml",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa abre primeira turma de medicina em Marabá, no PA. Expandir ou colapsar descrição. Inscrições no vestibular ocorrem em dezembro.",
+  "dominio": "g1.globo.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "G1 Pará",
+  "titulo": "Medicina na Unifesspa Marabá: inscrições abrem em dezembro",
+  "link": "https://g1.globo.com/pa/para/noticia/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba.ghtml",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa abre primeira turma de medicina em Marabá, no PA Adicione o g1 como Fonte Preferida no Google Adicionar A Universidade Federal do Sul e Sud (…)",
+  "dominio": "g1.globo.com",
+  "fontes": [
+   "Media Cloud"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "G1",
+  "titulo": "Unifesspa abre primeira turma de medicina em Marabá, no PA",
+  "link": "https://g1.globo.com/google/amp/pa/para/videos-bom-dia-para/video/unifesspa-abre-primeira-turma-de-medicina-em-maraba-no-pa-15313862.ghtml",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "g1.globo.com",
+  "fontes": [
+   "Google",
+   "G1 Pará"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "G1",
+  "titulo": "Unifesspa abre inscrições em dezembro para a primeira turma de Medicina em Marabá",
+  "link": "https://g1.globo.com/pa/para/noticia/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba.ghtml",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Unifesspa abre primeira turma de medicina em Marabá, no PA Adicione o g1 como Fonte Preferida no Google Adicionar A Universidade Federal do Sul e Sud (…)",
+  "dominio": "g1.globo.com",
+  "fontes": [
+   "Google",
+   "Bing",
+   "G1 Pará",
+   "G1 Pará (Bing)",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "G1",
+  "titulo": "Ufra abre vagas para vestibulinho | Vídeos Bom Dia Pará | G1 - Globo",
+  "link": "https://g1.globo.com/google/amp/pa/para/videos-bom-dia-para/video/ufra-abre-vagas-para-vestibulinho-15313863.ghtml",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa abre primeira turma de medicina em Marabá, no PA em 14 horas Assista ao vídeo ...",
+  "dominio": "g1.globo.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Medicina na Unifesspa: universidade abre vagas para primeira turma em Marabá",
+  "link": "https://falaseriocarajas.com.br/noticia/31148/medicina-na-unifesspa-universidade-abre-vagas-para-primeira-turma-em-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Processo Seletivo Medicina na Unifesspa: universidade abre vagas para primeira turma em Marabá Inscrições começam em 16 de dezembro e seguem até janeiro de 2027. Seleção utilizará (…)",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Google",
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 6,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "Belém intensifica mobilização contra ISTs com 'força-tarefa' de ações educativas e testes rápidos em dezembro",
+  "link": "https://estadodoparaonline.com/belem-realiza-mais-de-6-mil-testes-para-ists-durante-o-dezembro-vermelho-confira-o-cronograma-completo",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Estado do Pará Online"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Universitários de Canaã desenvolvem jogo para ensinar tecnologia",
+  "link": "https://carajasemfoco.com.br/noticia/10611/universitarios-de-canaa-desenvolvem-jogo-para-ensinar-tecnologia",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... ( Universidade Federal do Sul e Sudeste do Pará ). A ação ocorreu na noite da última segunda-feira, dia 9, no Campus 3 da Unifesspa. Marabá, PA. 34 ...",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 7,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Unifesspa deixa o Sisu e anuncia seleção própria com 1.360 vagas para 2027",
+  "link": "https://carajasemfoco.com.br/noticia/10607/unifesspa-deixa-o-sisu-e-anuncia-selecao-propria-com-1-360-vagas-para-2027",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 13,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Blog do Vestibular",
+  "titulo": "Vestibular Unifesspa 2027: veja como se inscrever e concorrer a 1.360 vagas",
+  "link": "https://www.blogdovestibular.com/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai adotar vestibular próprio para o ingresso em 2027, com ...",
+  "dominio": "blogdovestibular.com",
+  "fontes": [
+   "Google",
+   "Bing"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "A Província do Pará",
+  "titulo": "Curso gratuito de Medicina em Marabá terá acréscimo de 15% na nota para estudantes do sul do Pará",
+  "link": "https://aprovinciadopara.com.br/curso-gratuito-de-medicina-em-maraba-tera-acrescimo-de-15-na-nota-para-estudantes-do-sul-do-para",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Edital da Unifesspa oferta 30 vagas para a turma inaugural e aceita desempenho das três últimas edições do Enem; inscrições gratuitas seguem até 16 de janeiro (…)",
+  "dominio": "aprovinciadopara.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-06",
   "veiculo": "Portal Amazônia",
   "titulo": "UEA é a única representante da região Amazônica em projeto inédito da Capes",
@@ -28,12 +606,13 @@
    "Unifesspa",
    "Universidade Federal do Sul e Sudeste do Pará"
   ],
-  "resumo": "",
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) divulgou dois editais que, juntos, oferecem 1.360 vagas em cursos de graduação. A ...",
   "dominio": "dol.com.br",
   "fontes": [
    "Google",
    "DOL Carajás",
-   "Media Cloud"
+   "Media Cloud",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,

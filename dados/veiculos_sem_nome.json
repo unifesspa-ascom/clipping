@@ -1,12 +1,12 @@
 [
  {
   "dominio": "portalgurupi.com.br",
-  "materias": 7,
+  "materias": 8,
   "nomes": [
-   "portalgurupi.com.br",
-   "Portal & TV Gurupi"
+   "Portal & TV Gurupi",
+   "portalgurupi.com.br"
   ],
-  "exemplo": "Professora Tem Notebook E Mochila Furtados De Carro Na Av. Rômulo Maiorana, Em B"
+  "exemplo": "Unifesspa abre inscrições gratuitas para 30 vagas na primeira turma de Medicina "
  },
  {
   "dominio": "paraonline.com.br",
@@ -103,6 +103,14 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
+  "dominio": "blogdovestibular.com",
+  "materias": 3,
+  "nomes": [
+   "Blog do Vestibular"
+  ],
+  "exemplo": "Vestibular Unifesspa 2027: veja como se inscrever e concorrer a 1.360 vagas"
+ },
+ {
   "dominio": "giromixnews.com.br",
   "materias": 3,
   "nomes": [
@@ -153,6 +161,49 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "ufrn.br",
+  "materias": 2,
+  "nomes": [
+   "ufrn.br",
+   "Portal da UFRN"
+  ],
+  "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN"
+ },
+ {
+  "dominio": "sisu.pro.br",
+  "materias": 2,
+  "nomes": [
+   "sisu.pro.br"
+  ],
+  "exemplo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sis"
+ },
+ {
+  "dominio": "vestibulandoweb.com.br",
+  "materias": 2,
+  "nomes": [
+   "VestibulandoWeb",
+   "vestibulandoweb.com.br"
+  ],
+  "exemplo": "Inscrições do Vestibular Unifesspa 2027: saiba como escolher até dois cursos"
+ },
+ {
+  "dominio": "falaseriocarajas.com.br",
+  "materias": 2,
+  "nomes": [
+   "Fala Sério Carajás",
+   "falaseriocarajas.com.br"
+  ],
+  "exemplo": "Medicina na Unifesspa: universidade abre vagas para primeira turma em Marabá"
+ },
+ {
+  "dominio": "aprovinciadopara.com.br",
+  "materias": 2,
+  "nomes": [
+   "A Província do Pará"
+  ],
+  "exemplo": "Curso gratuito de Medicina em Marabá terá acréscimo de 15% na nota para estudant"
  },
  {
   "dominio": "portalf5.com.br",
@@ -212,14 +263,6 @@
   "exemplo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede"
  },
  {
-  "dominio": "blogdovestibular.com",
-  "materias": 2,
-  "nomes": [
-   "Blog do Vestibular"
-  ],
-  "exemplo": "Mapa das vagas do Sisu 2027: confira as instituições por estado"
- },
- {
   "dominio": "oimpacto.com.br",
   "materias": 2,
   "nomes": [
@@ -243,6 +286,70 @@
    "acessa.com"
   ],
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
+ },
+ {
+  "dominio": "ufra.edu.br",
+  "materias": 1,
+  "nomes": [
+   "ufra.edu.br"
+  ],
+  "exemplo": "Ufra sedia primeiro encontro das corregedorias das instituições federais de ensi"
+ },
+ {
+  "dominio": "prouni.pro.br",
+  "materias": 1,
+  "nomes": [
+   "prouni.pro.br"
+  ],
+  "exemplo": "Inscrição no Vestibular Unifesspa 2027: saiba quem pode participar"
+ },
+ {
+  "dominio": "kerigmaradio.com.br",
+  "materias": 1,
+  "nomes": [
+   "kerigmaradio.com.br"
+  ],
+  "exemplo": "Unifesspa abre inscrições em dezembro para a primeira turma de Medicina em Marab"
+ },
+ {
+  "dominio": "hplusvestibulares.com.br",
+  "materias": 1,
+  "nomes": [
+   "hplusvestibulares.com.br"
+  ],
+  "exemplo": "Nota de corte de Engenharia de Materiais 2025 | Sisu, FUVEST, UNICAMP e UNESP"
+ },
+ {
+  "dominio": "globoplay.globo.com",
+  "materias": 1,
+  "nomes": [
+   "globoplay.globo.com"
+  ],
+  "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
+ },
+ {
+  "dominio": "cksonline.com.br",
+  "materias": 1,
+  "nomes": [
+   "cksonline.com.br"
+  ],
+  "exemplo": "Unifesspa lança edital para a primeira turma de Medicina em Marabá - CKS Online"
+ },
+ {
+  "dominio": "portalbrasil.com.br",
+  "materias": 1,
+  "nomes": [
+   "Portal Brasil"
+  ],
+  "exemplo": "Vestibular Unifesspa 2027: saiba quando se inscrever e quais notas do Enem usar"
+ },
+ {
+  "dominio": "leiaja.com",
+  "materias": 1,
+  "nomes": [
+   "LeiaJá"
+  ],
+  "exemplo": "Universidade federal abre vagas em medicina sem Sisu e com últimas 3 notas do En"
  },
  {
   "dominio": "acervomais.com.br",
@@ -549,14 +656,6 @@
   "exemplo": "Vice-reitor do IFRO é eleito para o Conselho de Administração da Fundação Bionor"
  },
  {
-  "dominio": "falaseriocarajas.com.br",
-  "materias": 1,
-  "nomes": [
-   "falaseriocarajas.com.br"
-  ],
-  "exemplo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na"
- },
- {
   "dominio": "conexaoamazonas.com",
   "materias": 1,
   "nomes": [
@@ -587,14 +686,6 @@
    "O Cafezinho"
   ],
   "exemplo": "Mexilhão-dourado ameaça pescadores do Lago de Tucuruí"
- },
- {
-  "dominio": "sisu.pro.br",
-  "materias": 1,
-  "nomes": [
-   "sisu.pro.br"
-  ],
-  "exemplo": "Mapa das vagas do Sisu 2027: veja universidades e institutos por região"
  },
  {
   "dominio": "expresso222.com.br",
@@ -941,14 +1032,6 @@
   "exemplo": "STEM Women Congress 2026 reúne mulheres do setor de tecnologia em São Paulo"
  },
  {
-  "dominio": "vestibulandoweb.com.br",
-  "materias": 1,
-  "nomes": [
-   "vestibulandoweb.com.br"
-  ],
-  "exemplo": "Mestrado gratuito PROFBIO 2027 reúne 572 vagas em universidades públicas do país"
- },
- {
   "dominio": "porvir.org",
   "materias": 1,
   "nomes": [
@@ -1059,14 +1142,6 @@
    "Opinião em Pauta"
   ],
   "exemplo": "Brasília ganha exposição sobre Transamazônica e Cuiabá-Santarém"
- },
- {
-  "dominio": "ufrn.br",
-  "materias": 1,
-  "nomes": [
-   "Portal da UFRN"
-  ],
-  "exemplo": "Programa Tô no Clima estreia na Rádio Universitária"
  },
  {
   "dominio": "amazonasatual.com.br",
@@ -1347,14 +1422,6 @@
    "querobolsa.com.br"
   ],
   "exemplo": "Sisu 2026: veja as instituições com mais vagas"
- },
- {
-  "dominio": "aprovinciadopara.com.br",
-  "materias": 1,
-  "nomes": [
-   "A Província do Pará"
-  ],
-  "exemplo": "Tese de professor paraense é premiada na Unicamp"
  },
  {
   "dominio": "unifap.br",
