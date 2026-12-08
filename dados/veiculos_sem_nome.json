@@ -35,6 +35,15 @@
   "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
  },
  {
+  "dominio": "atlaspublico.com.br",
+  "materias": 6,
+  "nomes": [
+   "atlaspublico.com.br",
+   "atlaspublico"
+  ],
+  "exemplo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscriç"
+ },
+ {
   "dominio": "maraba.pa.gov.br",
   "materias": 6,
   "nomes": [
@@ -70,20 +79,20 @@
   "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
  },
  {
+  "dominio": "ocafezinho.com",
+  "materias": 4,
+  "nomes": [
+   "O Cafezinho"
+  ],
+  "exemplo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá"
+ },
+ {
   "dominio": "destakjornal.com.br",
   "materias": 4,
   "nomes": [
    "destakjornal.com.br"
   ],
   "exemplo": "Recursos para segurança e educação na Amazônia e melhorias em presídios federais"
- },
- {
-  "dominio": "atlaspublico.com.br",
-  "materias": 4,
-  "nomes": [
-   "atlaspublico"
-  ],
-  "exemplo": "LEI Nº 15.535, DE 18 DE NOVEMBRO DE 2026"
  },
  {
   "dominio": "terra.com.br",
@@ -288,6 +297,14 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "cms.unemat.br",
+  "materias": 1,
+  "nomes": [
+   "cms.unemat.br"
+  ],
+  "exemplo": "EDITAL Nº 01/2026 – UNIFICADO TURMA 2027 EXAME NACIONAL DE ACESSO AO ..."
+ },
+ {
   "dominio": "ufra.edu.br",
   "materias": 1,
   "nomes": [
@@ -296,12 +313,28 @@
   "exemplo": "Ufra sedia primeiro encontro das corregedorias das instituições federais de ensi"
  },
  {
+  "dominio": "revista.unifacear.edu.br",
+  "materias": 1,
+  "nomes": [
+   "revista.unifacear.edu.br"
+  ],
+  "exemplo": "Interconexões entre Direito, Educação e Sustentabilidade: Análise da Ecologia Ju"
+ },
+ {
   "dominio": "prouni.pro.br",
   "materias": 1,
   "nomes": [
    "prouni.pro.br"
   ],
   "exemplo": "Inscrição no Vestibular Unifesspa 2027: saiba quem pode participar"
+ },
+ {
+  "dominio": "lignews.com.br",
+  "materias": 1,
+  "nomes": [
+   "lignews.com.br"
+  ],
+  "exemplo": "Unifesspa abre inscrições para Medicina em Marabá com 30 vagas - LIG News"
  },
  {
   "dominio": "kerigmaradio.com.br",
@@ -326,6 +359,14 @@
    "globoplay.globo.com"
   ],
   "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
+ },
+ {
+  "dominio": "fies.pro.br",
+  "materias": 1,
+  "nomes": [
+   "fies.pro.br"
+  ],
+  "exemplo": "Inscrições do Vestibular Unifesspa 2027: veja as datas da seleção geral e de Med"
  },
  {
   "dominio": "cksonline.com.br",
@@ -678,14 +719,6 @@
    "brasil.mongabay.com"
   ],
   "exemplo": "Mexilhão-dourado avança na Amazônia e ameaça o sustento de pescadores"
- },
- {
-  "dominio": "ocafezinho.com",
-  "materias": 1,
-  "nomes": [
-   "O Cafezinho"
-  ],
-  "exemplo": "Mexilhão-dourado ameaça pescadores do Lago de Tucuruí"
  },
  {
   "dominio": "expresso222.com.br",

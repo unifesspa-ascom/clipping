@@ -1,5 +1,239 @@
 [
  {
+  "data": "2026-12-08",
+  "veiculo": "cms.unemat.br",
+  "titulo": "EDITAL Nº 01/2026 – UNIFICADO TURMA 2027 EXAME NACIONAL DE ACESSO AO ...",
+  "link": "https://cms.unemat.br/download/documentos/bloco-documento-arquivo/9DvsxbjGksoRqCHHHOHbE48eq20klK1BBGIYUGYB/Universidade-Federal-do-Sul-e-Sudeste-do-Para-Unifesspa.pdf",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ - UNIFESSPA. CANDIDATAS/OS. ENDEREÇO DA SALA. DATA. HORÁRIO. FUSO HORÁRIO. ALESSANDRO SILVA OLIVEIRA.",
+  "dominio": "cms.unemat.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "atlaspublico.com.br",
+  "titulo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscrições de 16 de dezembro a 16 de janeiro",
+  "link": "https://atlaspublico.com.br/noticias/unifesspa-abre-selecao-para-30-vagas-no-curso-de-medicina-108510",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Unifesspa publicou edital com 30 vagas de Medicina em Marabá para 2027, com inscrições gratuitas de 16/12/2026 a 16/01/2027 e seleção por notas do Enem de 2024 a 2026.",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "atlaspublico.com.br",
+  "titulo": "Unifesspa abre seleção para 1.330 vagas de graduação em 2027",
+  "link": "https://atlaspublico.com.br/noticias/unifesspa-abre-selecao-para-1-330-vagas-de-graduacao-em-2027-108509",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Unifesspa publica o edital do PSR 2027 com 1.330 vagas de graduação, inscrições gratuitas de 11/12/2026 a 11/01/2027 e regras de cotas e bônus.",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Portal Debate Carajás",
+  "titulo": "Projetos da Unifesspa preveem R$ 473 mil para pesquisas em saúde e tecnologia",
+  "link": "https://debatecarajas.com.br/projetos-da-unifesspa-preveem-r-473-mil-para-pesquisas-em-saude-e-tecnologia",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) oficinas itinerantes. A ação integra um dos três projetos coordenados pela professora Ana Cristina Viana Campos, da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), que receberam pareceres favoráveis em seleções do Conselho...",
+  "dominio": "debatecarajas.com.br",
+  "fontes": [
+   "Google",
+   "Portal Debate Carajás",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "O Cafezinho",
+  "titulo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá",
+  "link": "https://www.ocafezinho.com/2026-12-08/unifesspa-abre-inscricoes-em-dezembro-para-medicina-em-maraba",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "A primeira turma de Medicina da Unifesspa em Marabá já nasce com regra territorial de acesso. O edital do Processo Seletivo Regular oferece 30 vagas. Publicado pela universidade fed (…)",
+  "dominio": "ocafezinho.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "O Cafezinho",
+  "titulo": "Moraes aceita aliado de Bolsonaro como advogado mas veta visitas",
+  "link": "https://www.ocafezinho.com/2026-12-08/moraes-aceita-aliado-de-bolsonaro-como-advogado-mas-veta-visitas",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "ocafezinho.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "O Cafezinho",
+  "titulo": "Gilmar Mendes vota para o STF analisar pedido de segundo turno no Rio",
+  "link": "https://www.ocafezinho.com/2026-12-08/gilmar-mendes-vota-para-o-stf-analisar-pedido-de-segundo-turno-no-rio",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "ocafezinho.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "G1 Pará",
+  "titulo": "VÍDEOS: Veja todas as notícias do Pará",
+  "link": "https://g1.globo.com/pa/para/playlist/videos-veja-todas-as-noticias-do-para.ghtml",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "g1.globo.com",
+  "fontes": [
+   "G1 Pará"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Todo mundo cita Clarice, quase ninguém leu Clarice",
+  "link": "https://correiodecarajas.com.br/todo-mundo-cita-clarice-quase-ninguem-leu-clarice",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "Essa não é a coluna dedicada ao escritor aniversariante do mês, mas, como diria Machado de Assis, o que me coloca a pena na mão é Clarice Lispector, a musa da literatura brasileira, que nasceu no dia 10 de dezembro de 1920, na Ucrânia....",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás",
+   "Correio de Carajás (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "descartada": true,
+  "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria."
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Ferramenta com IA ajuda na tomada de decisão sobre câncer de mama",
+  "link": "https://correiodecarajas.com.br/ferramenta-com-ia-ajuda-na-tomada-de-decisao-sobre-cancer-de-mama",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Uma ferramenta de inteligência artificial desenvolvida a partir da análise de dados de pacientes de câncer de mama brasileiras promete ser mais um recurso para auxiliar no entendimento sobre os benefí ...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Correio de Carajás",
+  "titulo": "De IA a saúde, Unifesspa avança em editais do CNPq",
+  "link": "https://correiodecarajas.com.br/de-ia-a-saude-unifesspa-avanca-em-editais-do-cnpq",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "📅 Publicado em 08/12/2026 09h06 Três propostas de pesquisa coordenadas pela professora Ana Campos, da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), receberam resultados favoráveis em chamadas públicas do Conselho Nacional de...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Correio de Carajás",
+   "Correio de Carajás (feed)",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-07",
   "veiculo": "ufrn.br",
   "titulo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN",
@@ -45,7 +279,8 @@
   "titulo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sisu",
   "link": "https://www.sisu.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai adotar vestibular próprio para o ingresso em 2027, com 1.360 vagas distribuídas em ...",
   "dominio": "sisu.pro.br",
@@ -61,11 +296,32 @@
  },
  {
   "data": "2026-12-07",
+  "veiculo": "revista.unifacear.edu.br",
+  "titulo": "Interconexões entre Direito, Educação e Sustentabilidade: Análise da Ecologia Jurídica ...",
+  "link": "https://revista.unifacear.edu.br/rem/es/article/view/626",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "... UNIFESSPA Autor/a; João Vitor Severo Cirqueira Universidade Federal do Sul e Sudeste do Pará - UNIFESSPA Autor/a. Palabras clave: Ecologia Jurídica ...",
+  "dominio": "revista.unifacear.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
   "veiculo": "prouni.pro.br",
   "titulo": "Inscrição no Vestibular Unifesspa 2027: saiba quem pode participar",
   "link": "https://www.prouni.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai adotar vestibular próprio para o ingresso em 2027. Ao todo, foram anunciadas 1.360 ...",
   "dominio": "prouni.pro.br",
@@ -76,6 +332,27 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 9,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "lignews.com.br",
+  "titulo": "Unifesspa abre inscrições para Medicina em Marabá com 30 vagas - LIG News",
+  "link": "https://lignews.com.br/noticia/35112/unifesspa-abre-inscricoes-para-medicina-em-maraba-com-30-vagas.html",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) abriu inscrições para o processo seletivo da primeira turma de Medicina em Marabá, ...",
+  "dominio": "lignews.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 6,
+  "data_feed": "2026-12-08",
   "situacao_editorial": "valida"
  },
  {
@@ -141,11 +418,31 @@
  },
  {
   "data": "2026-12-07",
+  "veiculo": "fies.pro.br",
+  "titulo": "Inscrições do Vestibular Unifesspa 2027: veja as datas da seleção geral e de Medicina",
+  "link": "https://www.fies.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Vestibular Unifesspa 2027 terá inscrições separadas para PSR Geral e Medicina, com seleção pelas notas do Enem 2024, 2025 ou 2026.",
+  "dominio": "fies.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
   "veiculo": "cksonline.com.br",
   "titulo": "Unifesspa lança edital para a primeira turma de Medicina em Marabá - CKS Online",
   "link": "https://cksonline.com.br/unifesspa-lanca-edital-para-a-primeira-turma-de-medicina-em-maraba-inscricoes-comecam-em-16-de-dezembro",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) divulgou o edital do Processo Seletivo Regular destinado ao preenchimento de 30 vagas ...",
   "dominio": "cksonline.com.br",
@@ -215,7 +512,8 @@
    "Google",
    "Bing",
    "Roma News",
-   "Roma News (Bing)"
+   "Roma News (Bing)",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
@@ -257,7 +555,8 @@
   "dominio": "portalamazonia.com",
   "fontes": [
    "Bing",
-   "Portal Amazônia"
+   "Portal Amazônia",
+   "Media Cloud"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -277,7 +576,8 @@
   "resumo": "Favorite o Portal Gurupí no Google Veja notícias confiáveis em destaque nas suas buscas. Adicionar A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) divulgou, nesta quarta-feira, o edital que abre as inscrições para a primeira...",
   "dominio": "portalgurupi.com.br",
   "fontes": [
-   "Google"
+   "Google",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -424,7 +724,8 @@
    "Bing",
    "G1 Pará",
    "G1 Pará (Bing)",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Media Cloud"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -524,10 +825,11 @@
    "Unifesspa",
    "Universidade Federal do Sul e Sudeste do Pará"
   ],
-  "resumo": "",
+  "resumo": "MARABÁ (PA) — A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) deixará de usar o Sistema de Seleção Unificada (Sisu) como forma de ...",
   "dominio": "carajasemfoco.com.br",
   "fontes": [
-   "Carajás em Foco"
+   "Carajás em Foco",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
@@ -560,6 +862,146 @@
  },
  {
   "data": "2026-12-07",
+  "veiculo": "Blog do Hiroshi Bogéa",
+  "titulo": "Medidas de Bolsonaro paralisam Unifesspa: a partir de 1o de outubro a Universidade ...",
+  "link": "https://hiroshibogea.com.br/medidas-de-bolsonaro-paralisam-unifesspa-a-partir-de-1o-de-outubro-a-universidade-praticamente-desativa-tudo",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Unifesspa , além de outras instituições de ensino superior pelo país. Provavelmente, a partir de 1o. de Outubro, a Unifesspa para. O Conselho ...",
+  "dominio": "hiroshibogea.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 9,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Berokan FM",
+  "titulo": "UNIFESSPA ABRE INSCRIÇÕES EM DEZEMBRO PARA A PRIMEIRA TURMA DE MEDICINA EM MARABÁ",
+  "link": "https://www.radioberokanfm.com.br/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) rá notas do Enem de 2024, 2025 ou 2026. Inscrições são gratuitas e vão de 16 de dezembro a 16 de janeiro de 2027. A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) publicou o edital do Processo Seletivo Regular para o...",
+  "dominio": "radioberokanfm.com.br",
+  "fontes": [
+   "Berokan FM"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Berokan FM",
+  "titulo": "SEMINÁRIO MUNICIPAL DE EDUCAÇÃO REÚNE PROFISSIONAIS DE ENSINO EM ALTA FLORESTA",
+  "link": "https://www.radioberokanfm.com.br/2026/12/07/seminario-municipal-de-educacao-reune-profissionais-de-ensino-em-alta-floresta",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "radioberokanfm.com.br",
+  "fontes": [
+   "Berokan FM"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Berokan FM",
+  "titulo": "PRODUTORES E AUTORIDADES DISCUTEM ESTRATÉGIAS PARA COMBATER FURTOS DE GADO EM GUARAÍ E REGIÃO",
+  "link": "https://www.radioberokanfm.com.br/2026/12/07/produtores-e-autoridades-discutem-estrategias-para-combater-furtos-de-gado-em-guarai-e-regiao",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "radioberokanfm.com.br",
+  "fontes": [
+   "Berokan FM"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Berokan FM",
+  "titulo": "MORADORES DE 15 CIDADES DO PARÁ TÊM ATÉ 31 DE DEZEMBRO PARA PEDIR PARABÓLICA",
+  "link": "https://www.radioberokanfm.com.br/2026/12/07/moradores-de-15-cidades-do-para-tem-ate-31-de-dezembro-para-pedir-parabolica",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "radioberokanfm.com.br",
+  "fontes": [
+   "Berokan FM"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Berokan FM",
+  "titulo": "INDÚSTRIA PRECISARÁ QUALIFICAR 20,3 MILHÕES DE TRABALHADORES ATÉ 2030",
+  "link": "https://www.radioberokanfm.com.br/2026/12/07/industria-precisara-qualificar-203-milhoes-de-trabalhadores-ate-2030",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "radioberokanfm.com.br",
+  "fontes": [
+   "Berokan FM"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Berokan FM",
+  "titulo": "BANCOS MUDAM HORÁRIO DE FUNCIONAMENTO DAS AGÊNCIAS A PARTIR DE DEZEMBRO E CLIENTES DEVEM FICAR ATENTOS",
+  "link": "https://www.radioberokanfm.com.br/2026/12/07/bancos-mudam-horario-de-funcionamento-das-agencias-a-partir-de-dezembro-e-clientes-devem-ficar-atentos",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "radioberokanfm.com.br",
+  "fontes": [
+   "Berokan FM"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-07",
   "veiculo": "A Província do Pará",
   "titulo": "Curso gratuito de Medicina em Marabá terá acréscimo de 15% na nota para estudantes do sul do Pará",
   "link": "https://aprovinciadopara.com.br/curso-gratuito-de-medicina-em-maraba-tera-acrescimo-de-15-na-nota-para-estudantes-do-sul-do-para",
@@ -569,7 +1011,8 @@
   "resumo": "Edital da Unifesspa oferta 30 vagas para a turma inaugural e aceita desempenho das três últimas edições do Enem; inscrições gratuitas seguem até 16 de janeiro (…)",
   "dominio": "aprovinciadopara.com.br",
   "fontes": [
-   "Google"
+   "Google",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,

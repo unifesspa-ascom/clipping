@@ -1,18 +1,18 @@
 {
- "quando": "2026-12-07T23:01:33",
- "novas": 28,
- "descartadas": 0,
- "total": 1307,
+ "quando": "2026-12-08T21:31:27",
+ "novas": 21,
+ "descartadas": 3,
+ "total": 1328,
  "consultas": 157,
  "falhas": 1,
  "por_fonte": {
-  "Media Cloud": 1,
-  "Google": 12,
+  "Media Cloud": 0,
+  "Google": 7,
   "Bing": 1,
   "GDELT": 0,
   "Currents API": 0,
   "Zé Dudu": 0,
-  "Correio de Carajás": 0,
+  "Correio de Carajás": 1,
   "Portal Canaã": 0,
   "Portal Pebão": 0,
   "Blog do Hiroshi Bogéa": 0,
@@ -41,7 +41,7 @@
   "ADUNIFESSPA (Bing)": 0,
   "Blog do Branco": 0,
   "Blog do Branco (Bing)": 0,
-  "Carajás em Foco": 2,
+  "Carajás em Foco": 0,
   "Carajás em Foco (Bing)": 0,
   "Xinguara Ativa": 0,
   "Xinguara Ativa (Bing)": 0,
@@ -53,7 +53,7 @@
   "Agência Pará (Bing)": 0,
   "O Liberal": 0,
   "O Liberal (Bing)": 0,
-  "Estado do Pará Online": 1,
+  "Estado do Pará Online": 0,
   "Estado do Pará Online (Bing)": 0,
   "Rede Brasil de Televisão": 0,
   "Rede Brasil de Televisão (Bing)": 0,
@@ -71,7 +71,7 @@
   "Portal Canaã Notícias (Bing)": 0,
   "AF Notícias": 0,
   "AF Notícias (Bing)": 0,
-  "Berokan FM": 0,
+  "Berokan FM": 6,
   "Berokan FM (Bing)": 0,
   "A Gazeta do Tapajós": 0,
   "A Gazeta do Tapajós (Bing)": 0,
@@ -88,33 +88,33 @@
   "Portal Chocopeba (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 10,
+  "Alerta do Google": 5,
   "Gazeta Carajás (sitemap)": 0
  },
  "saude_fontes": {
   "Media Cloud": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 7,
-   "duplicadas": 6,
+   "novas": 0,
+   "resultados_brutos": 8,
+   "duplicadas": 8,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 1,
+   "novas_validas": 0,
    "pendentes": 0
   },
   "Google": {
    "consultas": 4,
    "falhas": 0,
-   "novas": 12,
-   "resultados_brutos": 41,
-   "duplicadas": 29,
+   "novas": 7,
+   "resultados_brutos": 46,
+   "duplicadas": 39,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 7,
-   "pendentes": 5
+   "novas_validas": 3,
+   "pendentes": 4
   },
   "Bing": {
    "consultas": 2,
@@ -124,8 +124,8 @@
    "duplicadas": 22,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
-   "novas_validas": 1,
+   "falsos_positivos": 1,
+   "novas_validas": 0,
    "pendentes": 0
   },
   "GDELT": {
@@ -173,12 +173,12 @@
   "Correio de Carajás": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
+   "novas": 1,
    "resultados_brutos": 40,
-   "duplicadas": 7,
-   "fora_intervalo": 33,
+   "duplicadas": 9,
+   "fora_intervalo": 30,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
+   "falsos_positivos": 1,
    "novas_validas": 0,
    "pendentes": 0
   },
@@ -223,8 +223,8 @@
    "falhas": 0,
    "novas": 0,
    "resultados_brutos": 40,
-   "duplicadas": 5,
-   "fora_intervalo": 35,
+   "duplicadas": 7,
+   "fora_intervalo": 33,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -354,9 +354,9 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 5,
+   "resultados_brutos": 4,
    "duplicadas": 4,
-   "fora_intervalo": 1,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -403,8 +403,8 @@
    "falhas": 0,
    "novas": 1,
    "resultados_brutos": 5,
-   "duplicadas": 3,
-   "fora_intervalo": 1,
+   "duplicadas": 4,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -426,9 +426,9 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 2,
+   "resultados_brutos": 0,
    "duplicadas": 0,
-   "fora_intervalo": 2,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -521,14 +521,14 @@
   "Carajás em Foco": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 2,
+   "novas": 0,
    "resultados_brutos": 6,
-   "duplicadas": 4,
+   "duplicadas": 6,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 2
+   "pendentes": 0
   },
   "Carajás em Foco (Bing)": {
    "consultas": 2,
@@ -618,8 +618,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 1,
-   "duplicadas": 1,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -665,14 +665,14 @@
   "Estado do Pará Online": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 17,
-   "duplicadas": 14,
+   "novas": 0,
+   "resultados_brutos": 14,
+   "duplicadas": 12,
    "fora_intervalo": 2,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 1
+   "pendentes": 0
   },
   "Estado do Pará Online (Bing)": {
    "consultas": 2,
@@ -881,14 +881,14 @@
   "Berokan FM": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 6,
-   "duplicadas": 6,
+   "novas": 6,
+   "resultados_brutos": 13,
+   "duplicadas": 7,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
-   "novas_validas": 0,
-   "pendentes": 0
+   "falsos_positivos": 1,
+   "novas_validas": 1,
+   "pendentes": 4
   },
   "Berokan FM (Bing)": {
    "consultas": 2,
@@ -942,8 +942,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1085,14 +1085,14 @@
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 10,
-   "resultados_brutos": 25,
-   "duplicadas": 5,
+   "novas": 5,
+   "resultados_brutos": 35,
+   "duplicadas": 18,
    "fora_intervalo": 0,
-   "fora_escopo": 10,
+   "fora_escopo": 12,
    "falsos_positivos": 0,
-   "novas_validas": 2,
-   "pendentes": 8
+   "novas_validas": 3,
+   "pendentes": 2
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
@@ -1109,7 +1109,7 @@
  },
  "avisos": [],
  "consumo_api_diario": {
-  "utc_date": "2026-12-07",
+  "utc_date": "2026-12-08",
   "requests": {
    "currents": 4
   }
@@ -1151,6 +1151,15 @@
    "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
   },
   {
+   "dominio": "atlaspublico.com.br",
+   "materias": 6,
+   "nomes": [
+    "atlaspublico.com.br",
+    "atlaspublico"
+   ],
+   "exemplo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscriç"
+  },
+  {
    "dominio": "maraba.pa.gov.br",
    "materias": 6,
    "nomes": [
@@ -1186,20 +1195,20 @@
    "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
   },
   {
+   "dominio": "ocafezinho.com",
+   "materias": 4,
+   "nomes": [
+    "O Cafezinho"
+   ],
+   "exemplo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá"
+  },
+  {
    "dominio": "destakjornal.com.br",
    "materias": 4,
    "nomes": [
     "destakjornal.com.br"
    ],
    "exemplo": "Recursos para segurança e educação na Amazônia e melhorias em presídios federais"
-  },
-  {
-   "dominio": "atlaspublico.com.br",
-   "materias": 4,
-   "nomes": [
-    "atlaspublico"
-   ],
-   "exemplo": "LEI Nº 15.535, DE 18 DE NOVEMBRO DE 2026"
   },
   {
    "dominio": "terra.com.br",
@@ -1404,6 +1413,14 @@
    "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
   },
   {
+   "dominio": "cms.unemat.br",
+   "materias": 1,
+   "nomes": [
+    "cms.unemat.br"
+   ],
+   "exemplo": "EDITAL Nº 01/2026 – UNIFICADO TURMA 2027 EXAME NACIONAL DE ACESSO AO ..."
+  },
+  {
    "dominio": "ufra.edu.br",
    "materias": 1,
    "nomes": [
@@ -1412,12 +1429,28 @@
    "exemplo": "Ufra sedia primeiro encontro das corregedorias das instituições federais de ensi"
   },
   {
+   "dominio": "revista.unifacear.edu.br",
+   "materias": 1,
+   "nomes": [
+    "revista.unifacear.edu.br"
+   ],
+   "exemplo": "Interconexões entre Direito, Educação e Sustentabilidade: Análise da Ecologia Ju"
+  },
+  {
    "dominio": "prouni.pro.br",
    "materias": 1,
    "nomes": [
     "prouni.pro.br"
    ],
    "exemplo": "Inscrição no Vestibular Unifesspa 2027: saiba quem pode participar"
+  },
+  {
+   "dominio": "lignews.com.br",
+   "materias": 1,
+   "nomes": [
+    "lignews.com.br"
+   ],
+   "exemplo": "Unifesspa abre inscrições para Medicina em Marabá com 30 vagas - LIG News"
   },
   {
    "dominio": "kerigmaradio.com.br",
@@ -1442,6 +1475,14 @@
     "globoplay.globo.com"
    ],
    "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
+  },
+  {
+   "dominio": "fies.pro.br",
+   "materias": 1,
+   "nomes": [
+    "fies.pro.br"
+   ],
+   "exemplo": "Inscrições do Vestibular Unifesspa 2027: veja as datas da seleção geral e de Med"
   },
   {
    "dominio": "cksonline.com.br",
@@ -1794,14 +1835,6 @@
     "brasil.mongabay.com"
    ],
    "exemplo": "Mexilhão-dourado avança na Amazônia e ameaça o sustento de pescadores"
-  },
-  {
-   "dominio": "ocafezinho.com",
-   "materias": 1,
-   "nomes": [
-    "O Cafezinho"
-   ],
-   "exemplo": "Mexilhão-dourado ameaça pescadores do Lago de Tucuruí"
   },
   {
    "dominio": "expresso222.com.br",
