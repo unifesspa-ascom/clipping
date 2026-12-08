@@ -1,0 +1,185 @@
+{
+  "data": "2026-12-06",
+  "metodo": "Revisão de evidências armazenadas, sem nova leitura integral; somente casos explícitos selecionados. Outros casos não aprovados automaticamente.",
+  "alteracoes": [
+    {
+      "titulo": "Ufopa compõe simpósio internacional na Universidade de Varsóvia",
+      "veiculo": "Ufopa",
+      "link": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-compoe-simposio-internacional-na-universidade-de-varsovia",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "(…) cional: Sinós é um desdobramento do projeto de extensão Nós do Norte, idealizado pelo Gelopa em parceria com o Observatório de Linguagem do Sul e Sudeste do Pará (Olisspa), da Universidade Federal do Sul e Sudeste do Pará (Unifesspa),..."
+    },
+    {
+      "titulo": "Seminário regional fortalece debate sobre igualdade racial e de gênero e direitos das mulheres",
+      "veiculo": "Prefeitura de Parauapebas",
+      "link": "https://parauapebas.pa.gov.br/destaque/seminario-regional-fortalece-debate-sobre-igualdade-racial-e-de-genero-e-direitos-das-mulheres",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "(…) egião de Carajás, com o tema “Promovendo Equidade Racial e de Gênero no Sudeste do Pará”. Realizado no auditório da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), o encontro foi promovido pela Secretaria Municipal da Mulher..."
+    },
+    {
+      "titulo": "Estudantes de jornalismo ganham seis prêmios com produções experimentais ... - Rondon Oficial",
+      "veiculo": "rondonoficial.com.br",
+      "link": "https://www.rondonoficial.com.br/estudantes-de-jornalismo-ganham-seis-premios-com-producoes-experimentais-desenvolvidas-na-unifesspa/9829/rondondopara-oficialgmail-com",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "Foto: FACOM/ Unifesspa Estudantes do Curso de Jornalismo da Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) foram premiados no EXPOSIMCOM ..."
+    },
+    {
+      "titulo": "ESCRITOR ANIVERSARIANTE DO MÊS: EÇA DE QUEIROZ",
+      "veiculo": "Correio de Carajás",
+      "link": "https://correiodecarajas.com.br/escritor-aniversariante-do-mes-eca-de-queiroz",
+      "antes": "descartada",
+      "depois": "valida",
+      "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria.",
+      "evidencia": "(…) ove You” e a obra portuguesa. Até a próxima semana, diletos leitores! MARI HIPÓLITO Graduada em Letras pela UFPA; bacharela em Direito pela UNIFESSPA e leitora voraz, por amor e vocação."
+    },
+    {
+      "titulo": "MPF defende em Marabá (PA) políticas públicas integradas para mulheres, pessoas negras e população LGBTQIAPN+",
+      "veiculo": "Ministério Público Federal",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-defende-em-maraba-pa-politicas-publicas-integradas-para-mulheres-pessoas-negras-e-populacao-lgbtqiapn",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "(…) pal de Defesa dos Direitos da Mulher de Marabá, da Patrulha Maria da Penha, do 34º Batalhão de Polícia Militar e da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), além de outros órgãos públicos e de organizações da..."
+    },
+    {
+      "titulo": "Controle da venda de antibióticos avançou, mas uso inadequado ainda desafia o Brasil",
+      "veiculo": "Conselho Federal de Farmácia",
+      "link": "https://site.cff.org.br/noticia/Noticias-gerais/26/11/2026/controle-da-venda-de-antibioticos-avancou-mas-uso-inadequado-ainda-desafia-o-brasil",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "(…) niversidade de Gurupi (UnirG), e reúne pesquisadores de instituições como a Universidade Federal do Pará (UFPA) e a Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Os autores analisaram estudos publicados entre 2010 e 2025 e..."
+    },
+    {
+      "titulo": "O sistema de morada e o corpo feminino na obra TORTO ARADO, de Itamar vieira Junior",
+      "veiculo": "Correio de Carajás",
+      "link": "https://correiodecarajas.com.br/o-sistema-de-morada-e-o-corpo-feminino-na-obra-torto-arado-de-itamar-vieira-junior",
+      "antes": "descartada",
+      "depois": "valida",
+      "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria.",
+      "evidencia": "(…) terra e em diversas outras formas. Até a próxima, queridos leitores! MARI HIPÓLITO Graduada em Letras pela UFPA; bacharela em Direito pela UNIFESSPA e leitora voraz, por amor e vocação. Observação: As opiniões contidas nesta coluna não..."
+    },
+    {
+      "titulo": "O AVESSO DA PELE:  o corpo negro e a violência policial",
+      "veiculo": "Correio de Carajás",
+      "link": "https://correiodecarajas.com.br/o-avesso-da-pele-o-corpo-negro-e-a-violencia-policial",
+      "antes": "descartada",
+      "depois": "valida",
+      "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria.",
+      "evidencia": "(…) pos eram vistos como ameaça. Até a próxima semana, queridos leitores! MARI HIPÓLITO Graduada em Letras pela UFPA; bacharela em Direito pela UNIFESSPA e leitora voraz, por amor e vocação. Observação: As opiniões contidas nesta coluna..."
+    },
+    {
+      "titulo": "I Workshop de Mineração da Região Norte começa na segunda-feira, 16",
+      "veiculo": "Ufopa",
+      "link": "https://ufopa.edu.br/ufopa/comunica/noticias/i-workshop-de-mineracao-da-regiao-norte-comeca-na-segunda-feira-16",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "(…) na articulação do evento estão a Universidade Federal do Pará (UFPA), a Universidade Federal do Amazonas (UFAM), a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e a Universidade de Brasília (UnB). Integração entre..."
+    },
+    {
+      "titulo": "Seleção para mestrado em Planejamento e Desenvolvimento Regional e Urbano na ... - ANPUR",
+      "veiculo": "anpur.org.br",
+      "link": "https://anpur.org.br/selecao-para-mestrado-em-planejamento-e-desenvolvimento-regional-e-urbano-na-amazonia-ppgpam-unifesspa",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "... (PPGPAM), sediado na Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ). O curso oferece 16 vagas para ingresso em 2027. Das vagas."
+    },
+    {
+      "titulo": "A maternidade como preenchimento e  vulnerabilidade na obra As Pequenas Alegrias",
+      "veiculo": "Correio de Carajás",
+      "link": "https://correiodecarajas.com.br/a-maternidade-como-preenchimento-e-vulnerabilidade-na-obra-as-pequenas-alegrias",
+      "antes": "descartada",
+      "depois": "valida",
+      "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria.",
+      "evidencia": "(…) Pequenas Alegrias. Boa leitura e até a próxima semana, querido leitor! * A autora é graduada em Letras pela UFPA; bacharela em Direito pela Unifesspa e leitora voraz, por amor e vocação. Observação: As opiniões contidas nesta coluna..."
+    },
+    {
+      "titulo": "Prêmio ABDE-BID divulga vencedores da 12ª edição",
+      "veiculo": "abde.org.br",
+      "link": "https://abde.org.br/noticia-a/premio-abde-bid-divulga-vencedores-da-12a-edicao",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "Autor: Alan Monteiro Borges, da Universidade Federal do Sul e Sudeste do Pará . 2º lugar: Fragmentação da vegetação e eventos extremos: associações ..."
+    },
+    {
+      "titulo": "Unifesspa vai realizar conferência sobre linguagem, interculturalidade e decolonialidade em Canaã",
+      "veiculo": "canaadoscarajas.pa.gov.br",
+      "link": "https://www.canaadoscarajas.pa.gov.br/novo/unifesspa-vai-realizar-conferencia-sobre-linguagem-interculturalidade-e-decolonialidade-em-canaa/",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "Unifesspa vai realizar conferência sobre linguagem, interculturalidade e decolonialidade em Canaã ... Evento será realizado no dia 9 de novembro, no ..."
+    },
+    {
+      "titulo": "Ufopa sedia IV Seminário de Contas Regionais e Bioeconomia",
+      "veiculo": "Ufopa",
+      "link": "https://www.ufopa.edu.br/ufopa/comunica/noticias/ufopa-sedia-iv-seminario-de-contas-regionais-e-bioeconomia",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "... ( Unifesspa ), Danilo Araújo Fernandes (UFPA), Daniel Nogueira Silva ( Unifesspa ) e Lucas Rodrigues ( Unifesspa ). Das 17h às 18h, será realizada a mesa ..."
+    },
+    {
+      "titulo": "Pesquisa da Uece busca adaptar criação de cabras e ovelhas às mudanças climáticas",
+      "veiculo": "consecti.org.br",
+      "link": "https://consecti.org.br/pesquisa-da-uece-busca-adaptar-criacao-de-cabras-e-ovelhas-as-mudancas-climaticas",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "No Brasil, a rede também reúne instituições como a Universidade Federal do Sul e Sudeste do Pará (Unifesspa), a Universidade Federal do Rio Grande ..."
+    },
+    {
+      "titulo": "Um clássico nunca morre: Macabéa,  de a hora da estrela, ganhará os palcos",
+      "veiculo": "Correio de Carajás",
+      "link": "https://correiodecarajas.com.br/um-classico-nunca-morre-macabea-de-a-hora-da-estrela-ganhara-os-palcos",
+      "antes": "descartada",
+      "depois": "valida",
+      "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria.",
+      "evidencia": "(…) a obra de Clarice Lispector. Até a próxima semana, queridos leitores! * A autora é graduada em Letras pela UFPA; bacharela em Direito pela Unifesspa e leitora voraz, por amor e vocação. Observação: As opiniões contidas nesta coluna não..."
+    },
+    {
+      "titulo": "Povo Parakanã lança livro bilíngue de narrativas tradicionais no Pará",
+      "veiculo": "GOV.BR",
+      "link": "https://www.gov.br/museudoindio/pt-br/povo-parakana-lanca-livro-bilingue-de-narrativas-tradicionais-no-para",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "(…) nai), por meio da Coordenação Regional Baixo Tocantins (CR-BTO) e do Museu Nacional dos Povos Indígenas (MNPI), e a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e o Programa Parakanã. O lançamento contou com a presença de..."
+    },
+    {
+      "titulo": "Unifesspa ganha Polo da Rede EducaNorte e expande a oferta de Doutorado em Educação no Sul e Sudeste do Pará",
+      "veiculo": "Andifes",
+      "link": "https://www.andifes.org.br/2026/09/21/unifesspa-ganha-polo-da-rede-educanorte-e-expande-a-oferta-de-doutorado-em-educacao-no-sul-e-sudeste-do-para",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "chevron_left Postada em 21 setembro 2026 Unifesspa ganha Polo da Rede EducaNorte e expande a oferta de Doutorado em Educação no Sul e Sudeste do Pará Na manhã da última sexta-feira (04/09), a Universidade Federal do Sul e Sudeste do Pará..."
+    },
+    {
+      "titulo": "MPF realiza visita técnica em universidade para instalação de memorial de Gabriel Sales Pimenta, em Marabá (PA)",
+      "veiculo": "Ministério Público Federal",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-realiza-visita-tecnica-em-universidade-para-instalacao-de-memorial-de-gabriel-sales-pimenta-em-maraba-pa",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "Fotos: MPF Na última terça-feira (21), o Ministério Público Federal (MPF) realizou uma visita técnica à Universidade Federal do Sul e Sudeste do Pará (Unifesspa), em Marabá (PA). O objetivo da diligência foi conhecer e avaliar as condições..."
+    },
+    {
+      "titulo": "MPF recomenda que Unifesspa adote ações afirmativas de ingresso e permanência para pessoas trans",
+      "veiculo": "Ministério Público Federal",
+      "link": "https://www.mpf.mp.br/o-mpf/unidades/pr-pa/noticias/mpf-recomenda-que-unifesspa-adote-acoes-afirmativas-de-ingresso-e-permanencia-para-pessoas-trans",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "Arte: Comunicação MPF O Ministério Público Federal (MPF) recomendou à Universidade Federal do Sul e Sudeste do Pará (Unifesspa) que elabore um cronograma objetivo de ações voltado à efetivação dos direitos fundamentais e à inclusão de..."
+    },
+    {
+      "titulo": "Unifesspa: Em visita histórica, ministro da Educação oficializa curso de Medicina, entrega instalações e anuncia novos investimentos",
+      "veiculo": "Andifes",
+      "link": "https://www.andifes.org.br/2026/03/03/unifesspa-em-visita-historica-ministro-da-educacao-oficializa-curso-de-medicina-entrega-instalacoes-e-anuncia-novos-investimentos",
+      "antes": "institucional",
+      "depois": "valida",
+      "evidencia": "chevron_left Postada em 03 março 2026 Unifesspa: Em visita histórica, ministro da Educação oficializa curso de Medicina, entrega instalações e anuncia novos investimentos Camilo Santana assina a portaria que autoriza a criação do curso de..."
+    }
+  ],
+  "totais": {
+    "descartada": 439,
+    "pendente": 126,
+    "valida": 681,
+    "institucional": 33
+  }
+}

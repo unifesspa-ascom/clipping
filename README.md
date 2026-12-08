@@ -64,3 +64,10 @@ Os arquivos em auditoria/ documentam consolidação de cópias, pendências, fon
 
 ## Evolução futura
 Recomenda-se avaliar com a CTIC uma aplicação cliente-servidor com autenticação institucional real via OIDC/SSO, API autorizada no backend, PostgreSQL gerenciado institucionalmente, papéis por equipe e trilha de auditoria transacional para classificações. Segredos de provedores devem permanecer no gerenciador de segredos do ambiente de execução, nunca no navegador. A migração precisa incluir exportação/importação, controle de conflitos e cópia de segurança; esta recomendação não altera a arquitetura estática atual.
+
+
+## Critério editorial de visibilidade institucional
+
+O clipping inclui cobertura jornalística sobre a Unifesspa, pesquisas, projetos, estudantes, concursos, decisões orçamentárias, participação de especialistas e artigos assinados na imprensa com vínculo ou formação institucional identificados. Publicações de comunicação institucional externa podem entrar nos indicadores após confirmação de vínculo substantivo; a origem externa permanece registrada em `tipo_visibilidade`. Artigos acadêmicos, cadastros, redes sociais e materiais comprovadamente sem relação institucional permanecem fora dos indicadores. Casos inconclusivos exigem revisão. O tom é sempre manual.
+
+A revisão inicial de evidências existentes está em `auditoria/revisao-criterios-visibilidade-2026.json`. Não constitui releitura integral de todos os descartes.
