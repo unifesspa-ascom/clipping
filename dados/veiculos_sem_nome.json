@@ -35,6 +35,16 @@
   "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
  },
  {
+  "dominio": "www12.senado.leg.br",
+  "materias": 6,
+  "nomes": [
+   "www12.senado.leg.br",
+   "Senado Federal",
+   "Senado"
+  ],
+  "exemplo": "Aplicativo para ajudar vítimas de violência doméstica é apresentado pelo Program"
+ },
+ {
   "dominio": "atlaspublico.com.br",
   "materias": 6,
   "nomes": [
@@ -62,6 +72,14 @@
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },
  {
+  "dominio": "destakjornal.com.br",
+  "materias": 5,
+  "nomes": [
+   "destakjornal.com.br"
+  ],
+  "exemplo": "Senado encerra programa Conexão Lilás com desenvolvimento de aplicativo para com"
+ },
+ {
   "dominio": "portalpara24horas.com.br",
   "materias": 5,
   "nomes": [
@@ -87,14 +105,6 @@
   "exemplo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá"
  },
  {
-  "dominio": "destakjornal.com.br",
-  "materias": 4,
-  "nomes": [
-   "destakjornal.com.br"
-  ],
-  "exemplo": "Recursos para segurança e educação na Amazônia e melhorias em presídios federais"
- },
- {
   "dominio": "terra.com.br",
   "materias": 4,
   "nomes": [
@@ -112,6 +122,32 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
+  "dominio": "correiobraziliense.com.br",
+  "materias": 3,
+  "nomes": [
+   "Correio Braziliense",
+   "correiobraziliense.com.br"
+  ],
+  "exemplo": "Unifesspa deixa Sisu e anuncia sistema próprio, com vagas em medicina"
+ },
+ {
+  "dominio": "tribunadoagreste.com.br",
+  "materias": 3,
+  "nomes": [
+   "Tribuna do Agreste"
+  ],
+  "exemplo": "Programa Conexão Lilás forma alunas e cria aplicativo de combate à violência"
+ },
+ {
+  "dominio": "ufrn.br",
+  "materias": 3,
+  "nomes": [
+   "ufrn.br",
+   "Portal da UFRN"
+  ],
+  "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN"
+ },
+ {
   "dominio": "blogdovestibular.com",
   "materias": 3,
   "nomes": [
@@ -126,15 +162,6 @@
    "giromixnews.com.br"
   ],
   "exemplo": "Unifesspa entrega título de Doutora Honoris Causa a Dilma Rousseff na China"
- },
- {
-  "dominio": "www12.senado.leg.br",
-  "materias": 3,
-  "nomes": [
-   "Senado",
-   "Senado Federal"
-  ],
-  "exemplo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos"
  },
  {
   "dominio": "metronews.com.br",
@@ -172,13 +199,28 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
-  "dominio": "ufrn.br",
+  "dominio": "pciconcursos.com.br",
   "materias": 2,
   "nomes": [
-   "ufrn.br",
-   "Portal da UFRN"
+   "PCI Concursos"
   ],
-  "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN"
+  "exemplo": "Unifesspa - PA abre seleção com 20 vagas para professor substituto e salários de"
+ },
+ {
+  "dominio": "leiaja.com",
+  "materias": 2,
+  "nomes": [
+   "LeiaJá"
+  ],
+  "exemplo": "Bônus regional nas universidades federais: o que diz a lei?"
+ },
+ {
+  "dominio": "exclusivonews.com.br",
+  "materias": 2,
+  "nomes": [
+   "EXCLUSIVO NEWS"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
  {
   "dominio": "sisu.pro.br",
@@ -239,14 +281,6 @@
   "exemplo": "Obras em presídios e combate ao crime na Amazônia Legal terão mais recursos"
  },
  {
-  "dominio": "tribunadoagreste.com.br",
-  "materias": 2,
-  "nomes": [
-   "Tribuna do Agreste"
-  ],
-  "exemplo": "Tensões entre Argentina e Irã após classificação de forças como terroristas"
- },
- {
   "dominio": "ac24horas.com",
   "materias": 2,
   "nomes": [
@@ -281,14 +315,6 @@
   "exemplo": "UFOPA PROMOVE WORKSHOP SOBRE MINERAÇÃO E INOVAÇÃO EM SANTARÉM"
  },
  {
-  "dominio": "correiobraziliense.com.br",
-  "materias": 2,
-  "nomes": [
-   "correiobraziliense.com.br"
-  ],
-  "exemplo": "Homero existiu? O mistÃ©rio por trÃ¡s do autor de 'A Odisseia'"
- },
- {
   "dominio": "acessa.com",
   "materias": 2,
   "nomes": [
@@ -297,12 +323,76 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "valorfinal.com.br",
+  "materias": 1,
+  "nomes": [
+   "valorfinal.com.br"
+  ],
+  "exemplo": "Processo seletivo UNIFESSPA 2026: edital 52/2026 - ValorFinal"
+ },
+ {
+  "dominio": "pensarpiaui.com",
+  "materias": 1,
+  "nomes": [
+   "Pensar Piauí"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
+ },
+ {
+  "dominio": "localmt.com.br",
+  "materias": 1,
+  "nomes": [
+   "LOCAL MT"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
+ },
+ {
+  "dominio": "imprensa24h.com.br",
+  "materias": 1,
+  "nomes": [
+   "Imprensa 24h"
+  ],
+  "exemplo": "Unifesspa abre 20 vagas para Professor Substituto com ganhos de até R$ 8 mil"
+ },
+ {
+  "dominio": "acheconcursos.com.br",
+  "materias": 1,
+  "nomes": [
+   "Ache Concursos"
+  ],
+  "exemplo": "UNIFESSPA abre 20 vagas para Professor Substituto; veja edital"
+ },
+ {
+  "dominio": "site092.com",
+  "materias": 1,
+  "nomes": [
+   "site092.com"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
+ },
+ {
+  "dominio": "irecereporter.com.br",
+  "materias": 1,
+  "nomes": [
+   "irecereporter.com.br"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
+ },
+ {
   "dominio": "cms.unemat.br",
   "materias": 1,
   "nomes": [
    "cms.unemat.br"
   ],
   "exemplo": "EDITAL Nº 01/2026 – UNIFICADO TURMA 2027 EXAME NACIONAL DE ACESSO AO ..."
+ },
+ {
+  "dominio": "agenciatocantins.com.br",
+  "materias": 1,
+  "nomes": [
+   "agenciatocantins.com.br"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
  {
   "dominio": "ufra.edu.br",
@@ -383,14 +473,6 @@
    "Portal Brasil"
   ],
   "exemplo": "Vestibular Unifesspa 2027: saiba quando se inscrever e quais notas do Enem usar"
- },
- {
-  "dominio": "leiaja.com",
-  "materias": 1,
-  "nomes": [
-   "LeiaJá"
-  ],
-  "exemplo": "Universidade federal abre vagas em medicina sem Sisu e com últimas 3 notas do En"
  },
  {
   "dominio": "acervomais.com.br",
@@ -551,14 +633,6 @@
    "bra1.com.br"
   ],
   "exemplo": "Lei 15.535 abre crédito de R$ 11,5 milhões para Educação e Segurança Pública"
- },
- {
-  "dominio": "exclusivonews.com.br",
-  "materias": 1,
-  "nomes": [
-   "EXCLUSIVO NEWS"
-  ],
-  "exemplo": "Obras em presídios e combate ao crime na Amazônia terão mais recursos"
  },
  {
   "dominio": "noticiabrasil.net.br",
@@ -1247,14 +1321,6 @@
    "Qconcursos Folha Dirigida"
   ],
   "exemplo": "Unifesspa PA abre processo seletivo com 34 vagas para professores"
- },
- {
-  "dominio": "pciconcursos.com.br",
-  "materias": 1,
-  "nomes": [
-   "PCI Concursos"
-  ],
-  "exemplo": "Unifesspa - PA abre seleção com vagas para professores substitutos"
  },
  {
   "dominio": "news.google.com",

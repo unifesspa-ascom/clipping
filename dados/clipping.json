@@ -1,5 +1,328 @@
 [
  {
+  "data": "2026-12-09",
+  "veiculo": "www12.senado.leg.br",
+  "titulo": "Aplicativo para ajudar vítimas de violência doméstica é apresentado pelo Programa Conexão Lilás",
+  "link": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/aplicativo-para-ajudar-vitimas-de-violencia-domestica-e-apresentado-pelo-programa-conexao-lilas",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Elas são familiares de terceirizados do Senado. Tiveram aulas ministradas por alunas da Universidade Federal do Sul e Sudeste do Pará e no Instituto ...",
+  "dominio": "www12.senado.leg.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "www12.senado.leg.br",
+  "titulo": "Alunas da rede pública desenvolvem aplicativo de combate à violência contra a mulher",
+  "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/08/alunas-da-rede-publica-desenvolvem-aplicativo-de-combate-a-violencia-contra-a-mulher",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Elas receberam mentoria das alunas de tecnologia da informação do projeto Divas Digitais, da Universidade Federal do Sul e Sudeste do Pará . A ...",
+  "dominio": "www12.senado.leg.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "valorfinal.com.br",
+  "titulo": "Processo seletivo UNIFESSPA 2026: edital 52/2026 - ValorFinal",
+  "link": "https://valorfinal.com.br/concursos/edital/universidade-federal-do-sul-e-sudeste-do-para__52-2026",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) abriu processo seletivo pelo edital 52/2026, com formação de cadastro de reserva, sem ...",
+  "dominio": "valorfinal.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 72,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "destakjornal.com.br",
+  "titulo": "Senado encerra programa Conexão Lilás com desenvolvimento de aplicativo para combater violência",
+  "link": "https://destakjornal.com.br/senado-encerra-programa-conexao-lilas-com-desenvolvimento-de-aplicativo-para-combater-violencia",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) ontros presenciais. Nesse período, elas foram acompanhadas por mentoras provenientes do projeto Divas Digitais e da Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Representante das estudantes, Laila Mariane Oliveira, de 17...",
+  "dominio": "destakjornal.com.br",
+  "fontes": [
+   "Media Cloud"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "Portal Debate Carajás",
+  "titulo": "Uepa abre inscrições para transferências com 86 vagas em seis cursos de graduação em Marabá",
+  "link": "https://debatecarajas.com.br/uepa-abre-inscricoes-para-transferencias-com-86-vagas-em-seis-cursos-de-graduacao-em-maraba",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "MARABÁ (PA) — A Universidade do Estado do Pará (Uepa) abriu, nesta quarta-feira (9/12), as inscrições para o Processo Seletivo Unificado de Transferências Internas e Externas 2027. Em Marabá, no sudeste do Pará, são ofertadas 86 vagas...",
+  "dominio": "debatecarajas.com.br",
+  "fontes": [
+   "Portal Debate Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "Pensar Piauí",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://pensarpiaui.com/noticias/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo/105424",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) contros presenciais. Nesse período, elas foram acompanhadas por mentoras proveniente do projeto Divas Digitais e da Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Representante das estudantes, Laila Mariane Oliveira, de 17...",
+  "dominio": "pensarpiaui.com",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "PCI Concursos",
+  "titulo": "Unifesspa - PA abre seleção com 20 vagas para professor substituto e salários de até R$ 8.340,33",
+  "link": "https://www.pciconcursos.com.br/noticias/unifesspa-pa-abre-selecao-com-20-vagas-para-professor-substituto-e-salarios-de-ate-8340",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "No Pará, a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu Processo Seletivo Simplificado para preencher 20 vagas de professor substituto e formar cadastro reserva. As oportunidade (…)",
+  "dominio": "pciconcursos.com.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "LeiaJá",
+  "titulo": "Bônus regional nas universidades federais: o que diz a lei?",
+  "link": "https://www.leiaja.com/carreiras/2026/12/09/bonus-regional-nas-universidades-federais-o-que-diz-a-lei",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "leiaja.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "LOCAL MT",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://localmt.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "localmt.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "Imprensa 24h",
+  "titulo": "Unifesspa abre 20 vagas para Professor Substituto com ganhos de até R$ 8 mil",
+  "link": "https://imprensa24h.com.br/concurso-unifesspa-abre-20-vagas-professor-substituto",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) divulgou nesta quarta-feira (9), por meio do edital de seleção nº 52/2026, a abertura de 20 vagas para o cargo de professor s (…)",
+  "dominio": "imprensa24h.com.br",
+  "fontes": [
+   "Google",
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "Ação oferece exame de ultrassonografia gratuito em Belém; saiba como participar",
+  "link": "https://estadodoparaonline.com/acao-oferece-exame-de-ultrassonografia-gratuito-em-belem-saiba-como-participar",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Estado do Pará Online"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "EXCLUSIVO NEWS",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://exclusivonews.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "exclusivonews.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "Correio Braziliense",
+  "titulo": "Unifesspa deixa Sisu e anuncia sistema próprio, com vagas em medicina",
+  "link": "https://www.correiobraziliense.com.br/euestudante/ensino-superior/2026/12/7551721-unifesspa-deixa-sisu-e-anuncia-sistema-proprio-com-vagas-em-medicina.html",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) dedicação e foco dos futuros engenheiros - (crédito: Instituto Tecnológico de Aeronáutica (ITA)) *Por Arthur Dias A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai deixar de usar o Sistema de Seleção Unificada (Sisu) como...",
+  "dominio": "correiobraziliense.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "Ache Concursos",
+  "titulo": "UNIFESSPA abre 20 vagas para Professor Substituto; veja edital",
+  "link": "https://www.acheconcursos.com.br/concursos-para/unifesspa-abre-20-vagas-para-professor-substituto-95240",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) divulgou nesta quarta-feira (9), o edital de seleção nº 52/2026 informando da abertura do processo seletivo para preencher 20 (…)",
+  "dominio": "acheconcursos.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "site092.com",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://site092.com/noticia/27358/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Nesse período, elas foram acompanhadas por mentoras proveniente do projeto Divas Digitais e da Universidade Federal do Sul e Sudeste do Pará ( ...",
+  "dominio": "site092.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "irecereporter.com.br",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://irecereporter.com.br/noticia/6608/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "irecereporter.com.br",
+  "fontes": [
+   "Media Cloud"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
   "data": "2026-12-08",
   "veiculo": "cms.unemat.br",
   "titulo": "EDITAL Nº 01/2026 – UNIFICADO TURMA 2027 EXAME NACIONAL DE ACESSO AO ...",
@@ -62,6 +385,109 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "agenciatocantins.com.br",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://www.agenciatocantins.com.br/noticia/113947/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "agenciatocantins.com.br",
+  "fontes": [
+   "Media Cloud"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Tribuna do Sertão",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://www.tribunadosertao.com.br/politica/2026/12/08/1040153-conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) contros presenciais. Nesse período, elas foram acompanhadas por mentoras proveniente do projeto Divas Digitais e da Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Representante das estudantes, Laila Mariane Oliveira, de 17...",
+  "dominio": "tribunadosertao.com.br",
+  "fontes": [
+   "Media Cloud"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Tribuna do Agreste",
+  "titulo": "Programa Conexão Lilás forma alunas e cria aplicativo de combate à violência",
+  "link": "https://www.tribunadoagreste.com.br/politica/2026/12/08/1040154-programa-conexao-lilas-forma-alunas-e-cria-aplicativo-de-combate-a-violencia",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "O Senado encerrou nesta terça-feira (8) o programa Conexão Lilás, que capacitou 40 alunas de escolas públicas que são filhas e netas de colaboradores terceirizados da Casa. Um dos resultados do ...",
+  "dominio": "tribunadoagreste.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Senado Federal",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://www12.senado.leg.br/noticias/materias/2026/12/08/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Nesse período, elas foram acompanhadas por mentoras proveniente do projeto Divas Digitais e da Universidade Federal do Sul e Sudeste do Pará ( ...",
+  "dominio": "www12.senado.leg.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Rede Brasil de Televisão",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://rbtv.com.br/noticia/40533/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "O Senado encerrou nesta terça-feira (8) o programa Conexão Lilás, que capacitou 40 alunas de escolas públicas que são filhas e netas de ...",
+  "dominio": "rbtv.com.br",
+  "fontes": [
+   "Rede Brasil de Televisão",
+   "Rede Brasil de Televisão (Bing)"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "data_feed": "2026-12-09",
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -160,6 +586,26 @@
    "G1 Pará"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "Belém recebe primeiro Simpósio Regional de Autismo do Norte nos dias 10 e 11 de dezembro",
+  "link": "https://estadodoparaonline.com/belem-recebe-primeiro-simposio-regional-de-autismo-do-norte-nos-dias-10-e-11-de-dezembro",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Estado do Pará Online"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
@@ -519,6 +965,27 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 4,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Portal da UFRN",
+  "titulo": "Tô no Clima conquista dois prêmios em simpósio de comunicação",
+  "link": "https://ufrn.br/imprensa/noticias/108769/to-no-clima-conquista-dois-premios-em-simposio-de-comunicacao",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "ufrn.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -15021,6 +15488,27 @@
   "mencoes": 2,
   "resumo": "(…) ampliar as oportunidades de qualificação docente e contribuir para a formação continuada de servidores públicos. A Universidade Federal do Sul e Sudeste do Pará (Unifesspa), primeira instituição federal a consolidar um campus em Canaã...",
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-09-12",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "UFPA abre inscrições para cursos técnicos da Escola de Teatro e Dança; veja como participar",
+  "link": "https://estadodoparaonline.com/ufpa-abre-inscricoes-para-cursos-tecnicos-da-escola-de-teatro-e-danca-veja-como-participar",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Estado do Pará Online"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-08",
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
  },
  {
   "data": "2026-09-12",
