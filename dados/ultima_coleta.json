@@ -1,22 +1,21 @@
 {
- "quando": "2026-12-10T00:16:02",
- "novas": 24,
- "descartadas": 2,
- "total": 1352,
+ "quando": "2026-12-11T02:46:36",
+ "novas": 30,
+ "descartadas": 3,
+ "total": 1382,
  "consultas": 157,
- "falhas": 1,
+ "falhas": 9,
  "por_fonte": {
-  "Media Cloud": 4,
-  "Google": 9,
-  "Bing": 2,
-  "GDELT": 0,
+  "Media Cloud": 1,
+  "Google": 1,
+  "Bing": 1,
   "Currents API": 0,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
   "Portal Canaã": 0,
   "Portal Pebão": 0,
   "Blog do Hiroshi Bogéa": 0,
-  "Portal Debate Carajás": 1,
+  "Portal Debate Carajás": 0,
   "Pebinha de Açúcar": 0,
   "Fato Regional": 0,
   "Portal Amazônia": 0,
@@ -41,7 +40,7 @@
   "ADUNIFESSPA (Bing)": 0,
   "Blog do Branco": 0,
   "Blog do Branco (Bing)": 0,
-  "Carajás em Foco": 0,
+  "Carajás em Foco": 8,
   "Carajás em Foco (Bing)": 0,
   "Xinguara Ativa": 0,
   "Xinguara Ativa (Bing)": 0,
@@ -53,11 +52,11 @@
   "Agência Pará (Bing)": 0,
   "O Liberal": 0,
   "O Liberal (Bing)": 0,
-  "Estado do Pará Online": 3,
+  "Estado do Pará Online": 0,
   "Estado do Pará Online (Bing)": 0,
-  "Rede Brasil de Televisão": 1,
+  "Rede Brasil de Televisão": 0,
   "Rede Brasil de Televisão (Bing)": 0,
-  "Diário do Pará": 0,
+  "Diário do Pará": 2,
   "Diário do Pará (Bing)": 0,
   "Você News": 0,
   "Você News (Bing)": 0,
@@ -70,7 +69,6 @@
   "Portal Canaã Notícias": 0,
   "Portal Canaã Notícias (Bing)": 0,
   "AF Notícias": 0,
-  "AF Notícias (Bing)": 0,
   "Berokan FM": 0,
   "Berokan FM (Bing)": 0,
   "A Gazeta do Tapajós": 0,
@@ -88,49 +86,49 @@
   "Portal Chocopeba (feed)": 0,
   "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 4,
+  "Alerta do Google": 17,
   "Gazeta Carajás (sitemap)": 0
  },
  "saude_fontes": {
   "Media Cloud": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 4,
-   "resultados_brutos": 10,
-   "duplicadas": 6,
-   "fora_intervalo": 0,
-   "fora_escopo": 0,
-   "falsos_positivos": 0,
-   "novas_validas": 2,
-   "pendentes": 2
-  },
-  "Google": {
-   "consultas": 4,
-   "falhas": 0,
-   "novas": 9,
-   "resultados_brutos": 54,
-   "duplicadas": 45,
-   "fora_intervalo": 0,
-   "fora_escopo": 0,
-   "falsos_positivos": 0,
-   "novas_validas": 4,
-   "pendentes": 5
-  },
-  "Bing": {
-   "consultas": 2,
-   "falhas": 0,
-   "novas": 2,
-   "resultados_brutos": 22,
-   "duplicadas": 20,
+   "novas": 1,
+   "resultados_brutos": 11,
+   "duplicadas": 10,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 1,
+   "pendentes": 0
+  },
+  "Google": {
+   "consultas": 4,
+   "falhas": 0,
+   "novas": 1,
+   "resultados_brutos": 52,
+   "duplicadas": 51,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 1,
+   "pendentes": 0
+  },
+  "Bing": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 1,
+   "resultados_brutos": 22,
+   "duplicadas": 21,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
    "pendentes": 1
   },
   "GDELT": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 2,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -175,8 +173,8 @@
    "falhas": 0,
    "novas": 0,
    "resultados_brutos": 40,
-   "duplicadas": 7,
-   "fora_intervalo": 33,
+   "duplicadas": 5,
+   "fora_intervalo": 35,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -221,12 +219,12 @@
   "Portal Debate Carajás": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 1,
+   "novas": 0,
    "resultados_brutos": 40,
-   "duplicadas": 7,
+   "duplicadas": 8,
    "fora_intervalo": 32,
    "fora_escopo": 0,
-   "falsos_positivos": 1,
+   "falsos_positivos": 0,
    "novas_validas": 0,
    "pendentes": 0
   },
@@ -354,8 +352,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 4,
-   "duplicadas": 4,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -364,7 +362,7 @@
   },
   "Gazeta Carajás (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -372,14 +370,17 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError HTTP 4"
+   ]
   },
   "DOL Carajás": {
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 3,
-   "duplicadas": 3,
+   "resultados_brutos": 5,
+   "duplicadas": 5,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -390,8 +391,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 1,
-   "duplicadas": 1,
+   "resultados_brutos": 3,
+   "duplicadas": 3,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -460,7 +461,7 @@
   },
   "Sindtifes-PA (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -468,7 +469,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError HTTP 4"
+   ]
   },
   "ADUNIFESSPA": {
    "consultas": 2,
@@ -521,14 +525,14 @@
   "Carajás em Foco": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 4,
+   "novas": 8,
+   "resultados_brutos": 12,
    "duplicadas": 4,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 8
   },
   "Carajás em Foco (Bing)": {
    "consultas": 2,
@@ -628,7 +632,7 @@
   },
   "Agência Pará (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -636,7 +640,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError HTTP 4"
+   ]
   },
   "O Liberal": {
    "consultas": 2,
@@ -665,14 +672,14 @@
   "Estado do Pará Online": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 3,
-   "resultados_brutos": 14,
-   "duplicadas": 8,
+   "novas": 0,
+   "resultados_brutos": 13,
+   "duplicadas": 10,
    "fora_intervalo": 3,
    "fora_escopo": 0,
-   "falsos_positivos": 1,
+   "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 2
+   "pendentes": 0
   },
   "Estado do Pará Online (Bing)": {
    "consultas": 2,
@@ -689,14 +696,14 @@
   "Rede Brasil de Televisão": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 2,
-   "duplicadas": 1,
-   "fora_intervalo": 0,
+   "novas": 0,
+   "resultados_brutos": 3,
+   "duplicadas": 2,
+   "fora_intervalo": 1,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 1
+   "pendentes": 0
   },
   "Rede Brasil de Televisão (Bing)": {
    "consultas": 2,
@@ -713,21 +720,21 @@
   "Diário do Pará": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "novas": 2,
+   "resultados_brutos": 4,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 2
   },
   "Diário do Pará (Bing)": {
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 2,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -868,7 +875,7 @@
   },
   "AF Notícias (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 2,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -876,7 +883,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError HTTP 4"
+   ]
   },
   "Berokan FM": {
    "consultas": 2,
@@ -892,7 +902,7 @@
   },
   "Berokan FM (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -900,7 +910,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError HTTP 4"
+   ]
   },
   "A Gazeta do Tapajós": {
    "consultas": 2,
@@ -916,7 +929,7 @@
   },
   "A Gazeta do Tapajós (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -924,7 +937,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError HTTP 4"
+   ]
   },
   "Zé Dudu (feed)": {
    "consultas": 1,
@@ -1085,14 +1101,14 @@
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 4,
-   "resultados_brutos": 22,
+   "novas": 17,
+   "resultados_brutos": 30,
    "duplicadas": 7,
    "fora_intervalo": 0,
-   "fora_escopo": 11,
-   "falsos_positivos": 0,
-   "novas_validas": 0,
-   "pendentes": 4
+   "fora_escopo": 6,
+   "falsos_positivos": 3,
+   "novas_validas": 6,
+   "pendentes": 8
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
@@ -1109,7 +1125,7 @@
  },
  "avisos": [],
  "consumo_api_diario": {
-  "utc_date": "2026-12-10",
+  "utc_date": "2026-12-11",
   "requests": {
    "currents": 4
   }
@@ -1186,6 +1202,14 @@
     "O POVO"
    ],
    "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+  },
+  {
+   "dominio": "trabalhopronto.com.br",
+   "materias": 5,
+   "nomes": [
+    "trabalhopronto.com.br"
+   ],
+   "exemplo": "Sistemas de informação: onde tem | ACAD - Monografia, TCC, artigos e revisão ABN"
   },
   {
    "dominio": "destakjornal.com.br",
@@ -1313,6 +1337,30 @@
     "conexaoto.com.br"
    ],
    "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+  },
+  {
+   "dominio": "esabere.com",
+   "materias": 2,
+   "nomes": [
+    "esabere.com"
+   ],
+   "exemplo": "Vista do Suficiência amostral das análises dos parâmetros de qualidade da água f"
+  },
+  {
+   "dominio": "brasilemfolhas.com.br",
+   "materias": 2,
+   "nomes": [
+    "brasilemfolhas.com.br"
+   ],
+   "exemplo": "Unifesspa abre seleção para 20 professores substitutos"
+  },
+  {
+   "dominio": "paineldeempregospara.com.br",
+   "materias": 2,
+   "nomes": [
+    "paineldeempregospara.com.br"
+   ],
+   "exemplo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abre seleção com 20 va"
   },
   {
    "dominio": "pciconcursos.com.br",
@@ -1447,6 +1495,38 @@
    "exemplo": "Processo seletivo UNIFESSPA 2026: edital 52/2026 - ValorFinal"
   },
   {
+   "dominio": "radiocarajasfm.com.br",
+   "materias": 1,
+   "nomes": [
+    "radiocarajasfm.com.br"
+   ],
+   "exemplo": "Unifesspa 2027: veja os cursos e as vagas em Xinguara, Rondon do Pará, Santana d"
+  },
+  {
+   "dominio": "passeicursos.com.br",
+   "materias": 1,
+   "nomes": [
+    "passeicursos.com.br"
+   ],
+   "exemplo": "Unifesspa abre 30 vagas para primeira turma de Medicina em Marabá - Passei Curso"
+  },
+  {
+   "dominio": "melhoresescolasmedicas.com",
+   "materias": 1,
+   "nomes": [
+    "melhoresescolasmedicas.com"
+   ],
+   "exemplo": "Unifesspa abre seleção para primeira turma de Medicina em Marabá | MEM"
+  },
+  {
+   "dominio": "carajasdefato.com.br",
+   "materias": 1,
+   "nomes": [
+    "carajasdefato.com.br"
+   ],
+   "exemplo": "Dez erros que tiram você da seleção do mestrado da Unifesspa - Carajás de Fato"
+  },
+  {
    "dominio": "pensarpiaui.com",
    "materias": 1,
    "nomes": [
@@ -1477,6 +1557,14 @@
     "Ache Concursos"
    ],
    "exemplo": "UNIFESSPA abre 20 vagas para Professor Substituto; veja edital"
+  },
+  {
+   "dominio": "24h.com.br",
+   "materias": 1,
+   "nomes": [
+    "24h.com.br"
+   ],
+   "exemplo": "Estudantes de escolas públicas criam app para orientar mulheres em situação de v"
   },
   {
    "dominio": "site092.com",
@@ -1709,14 +1797,6 @@
     "conectadoaopoder.com.br"
    ],
    "exemplo": "Presidência sanciona três leis que destinam R$ 141,6 milhões a áreas públicas"
-  },
-  {
-   "dominio": "brasilemfolhas.com.br",
-   "materias": 1,
-   "nomes": [
-    "brasilemfolhas.com.br"
-   ],
-   "exemplo": "Governo libera verba para presídios e segurança na Amazônia"
   },
   {
    "dominio": "agenciacidades.com.br",

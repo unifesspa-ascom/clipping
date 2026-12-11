@@ -72,6 +72,14 @@
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },
  {
+  "dominio": "trabalhopronto.com.br",
+  "materias": 5,
+  "nomes": [
+   "trabalhopronto.com.br"
+  ],
+  "exemplo": "Sistemas de informação: onde tem | ACAD - Monografia, TCC, artigos e revisão ABN"
+ },
+ {
   "dominio": "destakjornal.com.br",
   "materias": 5,
   "nomes": [
@@ -197,6 +205,30 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "esabere.com",
+  "materias": 2,
+  "nomes": [
+   "esabere.com"
+  ],
+  "exemplo": "Vista do Suficiência amostral das análises dos parâmetros de qualidade da água f"
+ },
+ {
+  "dominio": "brasilemfolhas.com.br",
+  "materias": 2,
+  "nomes": [
+   "brasilemfolhas.com.br"
+  ],
+  "exemplo": "Unifesspa abre seleção para 20 professores substitutos"
+ },
+ {
+  "dominio": "paineldeempregospara.com.br",
+  "materias": 2,
+  "nomes": [
+   "paineldeempregospara.com.br"
+  ],
+  "exemplo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abre seleção com 20 va"
  },
  {
   "dominio": "pciconcursos.com.br",
@@ -331,6 +363,38 @@
   "exemplo": "Processo seletivo UNIFESSPA 2026: edital 52/2026 - ValorFinal"
  },
  {
+  "dominio": "radiocarajasfm.com.br",
+  "materias": 1,
+  "nomes": [
+   "radiocarajasfm.com.br"
+  ],
+  "exemplo": "Unifesspa 2027: veja os cursos e as vagas em Xinguara, Rondon do Pará, Santana d"
+ },
+ {
+  "dominio": "passeicursos.com.br",
+  "materias": 1,
+  "nomes": [
+   "passeicursos.com.br"
+  ],
+  "exemplo": "Unifesspa abre 30 vagas para primeira turma de Medicina em Marabá - Passei Curso"
+ },
+ {
+  "dominio": "melhoresescolasmedicas.com",
+  "materias": 1,
+  "nomes": [
+   "melhoresescolasmedicas.com"
+  ],
+  "exemplo": "Unifesspa abre seleção para primeira turma de Medicina em Marabá | MEM"
+ },
+ {
+  "dominio": "carajasdefato.com.br",
+  "materias": 1,
+  "nomes": [
+   "carajasdefato.com.br"
+  ],
+  "exemplo": "Dez erros que tiram você da seleção do mestrado da Unifesspa - Carajás de Fato"
+ },
+ {
   "dominio": "pensarpiaui.com",
   "materias": 1,
   "nomes": [
@@ -361,6 +425,14 @@
    "Ache Concursos"
   ],
   "exemplo": "UNIFESSPA abre 20 vagas para Professor Substituto; veja edital"
+ },
+ {
+  "dominio": "24h.com.br",
+  "materias": 1,
+  "nomes": [
+   "24h.com.br"
+  ],
+  "exemplo": "Estudantes de escolas públicas criam app para orientar mulheres em situação de v"
  },
  {
   "dominio": "site092.com",
@@ -593,14 +665,6 @@
    "conectadoaopoder.com.br"
   ],
   "exemplo": "Presidência sanciona três leis que destinam R$ 141,6 milhões a áreas públicas"
- },
- {
-  "dominio": "brasilemfolhas.com.br",
-  "materias": 1,
-  "nomes": [
-   "brasilemfolhas.com.br"
-  ],
-  "exemplo": "Governo libera verba para presídios e segurança na Amazônia"
  },
  {
   "dominio": "agenciacidades.com.br",
