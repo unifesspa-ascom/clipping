@@ -1,0 +1,23 @@
+{
+ "data": "2026-12-12",
+ "novas": [
+  {
+   "titulo": "Unifesspa abre processo seletivo com salário de até R$ 8,3 mil",
+   "url": "https://ver-o-fato.com.br/unifesspa-abre-processo-seletivo-com-salario-de-ate-r-83-mil",
+   "data": "2026-04-15",
+   "evidencia": "Título, data e corpo lidos na página original."
+  },
+  {
+   "titulo": "Canaã dá passo definitivo para se tornar Polo Universitário com campus permanente da Unifesspa",
+   "url": "https://cksonline.com.br/canaa-da-passo-definitivo-para-se-tornar-polo-universitario-com-campus-permanente-da-unifesspa",
+   "data": "2026-01-09",
+   "evidencia": "Título, data e corpo lidos na página original."
+  }
+ ],
+ "correcao": {
+  "anterior": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObndNaDBlWm1rc1lUUUFEYlRlTi1uNkZKRTl2RFlhNVRYbmYtWTdQYmhRaWRXck9aUjREaE1MODdTanpETU1DRHJLTUhGZzExN0hlUzhCVHRZOXBmRS1fZ05TYkpTLVMyVjZ6S1Q2c3h6RzNUYmVocFhrODF1a250OUhMNjFrSEcwMlpQYjI2TVFwM0k?oc=5",
+  "novo": "https://ver-o-fato.com.br/unifesspa-abre-vagas-de-mestrado-em-tecnologias-para-mineracao",
+  "criterio": "Mesmo título, veículo e data confirmados na página original; ID preservado."
+ },
+ "nota": "Três outras candidatas não puderam ser abertas; não importadas."
+}
