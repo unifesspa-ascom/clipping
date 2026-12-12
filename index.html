@@ -646,6 +646,15 @@ function rgiCampos(d,f){
   var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação; '+d.inst+' institucionais e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números e a meta formal com a área responsável antes do fechamento.';
   return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa; todas as matérias jornalísticas validadas, sem filtros adicionais.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
 }
+function rgiAbrirFila(tipo){
+  tipoPeriodo='y'; periodoKey='y:'+anoPeriodo; montarPeriodos();
+  ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});
+  $('fDesc').checked=false;
+  $('fEditorial').value=tipo==='tom'?'valida':'pendente';
+  if(tipo==='tom')$('fTom').value='Pendente';
+  $('tabNoticias').click(); $('tabNoticias').focus();
+  if(tipo==='tom'&&pendentesNaTela().length)abrirLote();
+}
 function rgiSecao(all){
   var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
   var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual independe dos filtros de notícias e do período gerencial selecionado.</p>';
@@ -653,6 +662,10 @@ function rgiSecao(all){
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
   h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva é responsabilidade da ASCOM.</p>';
   if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.inst+' institucionais · '+d.desc+' descartadas.</p>';
+  if(d.disponivel){
+    h+='<div class="noprint" style="margin:12px 0;display:flex;flex-wrap:wrap;gap:8px"><button class="btn" id="btnRgiTom" type="button"'+(d.tons.Pendente?'':' disabled')+'>Classificar tom ('+d.tons.Pendente+')</button><button class="btn" id="btnRgiValidar" type="button"'+(d.pend?'':' disabled')+'>Revisar pertinência ('+d.pend+')</button><button class="btn" id="btnRgiBackup" type="button">Exportar revisões</button></div>';
+    h+='<p class="meta">As filas abrangem todo o exercício selecionado. A classificação e a validação são manuais; exporte as revisões para consolidar o trabalho da equipe.</p>';
+  }
   h+='<p class="meta">Fórmula: (positivas + neutras) ÷ total de matérias validadas × 100. Meta formal e tema de materialidade requerem validação. A classificação de tom permanece manual.</p>';
   h+='<h2>Campos para a planilha RGI</h2><div class="table-scroll" tabindex="0" role="region" aria-label="Campos do indicador RGI"><table style="table-layout:fixed;overflow-wrap:anywhere"><thead><tr><th scope="col" style="width:36%">Campo (linha ASCOM-I01)</th><th scope="col">Valor / texto</th></tr></thead><tbody>'+campos.map(function(c){return '<tr><th scope="row">'+esc(c[0]+' · '+c[1])+'</th><td>'+esc(c[2]===''?'— (preencher após validação/apuração)':c[2])+'</td></tr>';}).join('')+'</tbody></table></div>';
   h+='<p class="meta">Referência das células: modelo RGI 2026, aba Indicadores. Para outros exercícios, conferir a versão vigente da planilha.</p></section>';
@@ -790,6 +803,9 @@ function relatorio(){
     var linhas=[['Célula','Campo','Valor']].concat(rgi.campos);
     baixar('RGI-ASCOM-I01-'+anoPeriodo+'.csv','\uFEFF'+linhas.map(function(row){return row.map(celulaCsv).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
   };
+  if($('btnRgiTom'))$('btnRgiTom').onclick=function(){rgiAbrirFila('tom');};
+  if($('btnRgiValidar'))$('btnRgiValidar').onclick=function(){rgiAbrirFila('editorial');};
+  if($('btnRgiBackup'))$('btnRgiBackup').onclick=function(){$('btnExport').click();};
   $('btnRgiPrint').onclick=function(){document.body.classList.add('rgi-print');try{window.print();}finally{document.body.classList.remove('rgi-print');}};
 }
 
