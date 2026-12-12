@@ -35,6 +35,8 @@ GNews não está habilitado no workflow: seu plano gratuito restringe o uso a fi
 ## Relatórios
 Apenas notícias aptas aos indicadores são contabilizadas. Percentuais de tom usam as matérias classificadas (positivas, neutras e negativas) como denominador. Quando não há classificação, o percentual é indisponível. O CSV do painel exporta notícias validadas do período e filtros escolhidos.
 
+O indicador institucional ASCOM-I01 / IN.PDI.81 é distinto da distribuição de tom: (positivas + neutras) / todas as matérias jornalísticas validadas × 100. O painel apresenta o recorte selecionado; a seção RGI na aba Relatório apura o ano selecionado, independentemente dos filtros da lista. Quando há matéria válida sem tom, base zero ou falha de carregamento da base/revisões, o resultado fica em branco; pendências editoriais ficam fora do universo até validação e mantêm a situação Em apuração. O sistema não declara resultado definitivo automaticamente. O relatório anual oferece PDF específico e CSV com campos da linha ASCOM-I01 do modelo RGI 2026 (G6–O6 e Q6). Meta formal e tema de materialidade permanecem em branco para validação da área responsável. Consolide as revisões locais e compartilhadas antes do fechamento. O relatório não certifica cobertura exaustiva da imprensa.
+
 ## Coleta
 O coletor usa fontes abertas de notícias. Não inclui posts de redes sociais. Resultados incompletos, indisponibilidade, erros de data e falsos positivos ainda são possíveis. O diagnóstico da última coleta distingue falhas de consultas sem resultados novos. Não confundir o acervo coletado com a totalidade da imprensa.
 
