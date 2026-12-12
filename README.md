@@ -142,3 +142,6 @@ Scripts retirados:
 ## 8. Evolução
 
 Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regionais, avaliar cobertura Media Cloud, conciliar duplicidades preservando revisões e concluir a migração de classificações legadas. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.
+
+
+**Ampliação regional (12/12/2026):** CKS Online e Ver-o-Fato: WordPress e RSS; Estado do Pará Online: RSS complementar à busca direcionada; Belém.com.br: somente Google/Bing direcionados, acesso direto não confirmado. [Diagnóstico](auditoria/diagnostico-quatro-portais-2026-12-12.md).
