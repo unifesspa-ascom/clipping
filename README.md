@@ -108,6 +108,7 @@ Antes de alterar títulos, nomes de veículos ou consolidar URLs, concilie IDs (
 - [Reconciliação histórica Media Cloud](auditoria/reconciliacao-mediacloud-2026.json)
 - [Auditoria de pendências de 06/12/2026](auditoria/auditoria-pendencias-2026-12-06.json)
 - [Revisão de resumos](auditoria/revisao-resumos-2026.json)
+- [Experimentos de extração e cobertura de 12/12/2026](auditoria/experimentos-fontes-2026-12-12.md)
 
 Os JSONs de auditoria são evidências históricas, não números atuais do acervo. Em 12/12/2026, o teste BigQuery não trouxe URLs inéditas; a análise do acervo identificou dez grupos de URLs HTTP(S) idênticas, com seis registros validados excedentes. A conciliação fica separada para preservar classificações. Currents e a cobertura de Media Cloud seguem em avaliação.
 

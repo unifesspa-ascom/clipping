@@ -1,0 +1,1222 @@
+{
+  "data": "2026-12-12",
+  "nota": "Evidências experimentais; nenhuma decisão editorial automática. Controles são rótulos históricos, não revisão humana independente. Catálogo: metadados e amostras, não prova de indexação de matérias.",
+  "rodadas": [
+    {
+      "run": 49016070179,
+      "itens": [
+        {
+          "grupo": "pendente",
+          "titulo": "BELÉM – Aula Magna da Faculdade de Medicina discute IA na formação médica - Ver-o-Fato",
+          "veiculo": "Ver-o-Fato",
+          "data": "2026-12-11",
+          "url": "https://ver-o-fato.com.br/belem-aula-magna-da-faculdade-de-medicina-de-belem-discute-o-papel-da-inteligencia-artificial-na-formacao-de-novos-medicos",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 5108,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Processos seletivos UNIFESSPA 2026 - ValorFinal",
+          "veiculo": "valorfinal.com.br",
+          "data": "2026-12-11",
+          "url": "https://valorfinal.com.br/concursos/orgao/universidade-federal-do-sul-e-sudeste-do-para",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 22,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 6150,
+            "mencoes": 18,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) - Inova Concurso",
+          "veiculo": "inovaconcurso.com.br",
+          "data": "2026-12-11",
+          "url": "https://inovaconcurso.com.br/concurso/universidade-federal-do-sul-e-sudeste-do-para-unifesspa-52-2026",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 3,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 335,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "A Divulgação Científica em Questão: Os Riscos do Cientificismo e do Reducionismo no ...",
+          "veiculo": "educacaopublica.cecierj.edu.br",
+          "data": "2026-12-11",
+          "url": "https://educacaopublica.cecierj.edu.br/divulgacao-cientifica/index.php/educacaopublica/article/view/434",
+          "situacao_preservada": "pendente",
+          "comparacao": "acesso_indisponivel",
+          "erro": "robots_nao_autorizado_ou_indisponivel"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Quer entrar na Marinha? Seleção oferece vagas no Pará e salário de até R$ 3,8 mil",
+          "veiculo": "Diário do Pará",
+          "data": "2026-12-11",
+          "url": "https://diariodopara.com.br/concursos-e-empregos/quer-entrar-na-marinha-selecao-oferece-vagas-no-para-e-salario-de-ate-r-38-mil",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3859,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Cartilha reúne experiências de seis municípios para pensar a economia para além da mineração",
+          "veiculo": "deolhonacfem.org",
+          "data": "2026-12-11",
+          "url": "https://deolhonacfem.org/cartilha-reune-experiencias-de-seis-municipios-para-pensar-a-economia-para-alem-da-mineracao",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 1848,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Unifesspa abre inscrições para 1.330 vagas em 42 cursos e deixa o Sisu na seleção de ...",
+          "veiculo": "Carajás O Jornal",
+          "data": "2026-12-11",
+          "url": "https://carajasojornal.com.br/unifesspa-abre-inscricoes-para-1-330-vagas-em-42-cursos-e-deixa-o-sisu-na-selecao-de-2027-em-maraba",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 12,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3070,
+            "mencoes": 12,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Sistemas de informação: onde tem | ACAD - Monografia, TCC, artigos e revisão ABNT",
+          "veiculo": "trabalhopronto.com.br",
+          "data": "2026-12-10",
+          "url": "https://trabalhopronto.com.br/graduacao/sistemas-de-informacao",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": false,
+            "caracteres": 0,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Vista do Suficiência amostral das análises dos parâmetros de qualidade da água feitas ...",
+          "veiculo": "esabere.com",
+          "data": "2026-12-10",
+          "url": "https://esabere.com/index.php/cadips/article/view/362/317",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": false,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "pagina_insuficiente_ou_incompativel"
+          },
+          "trafilatura": {
+            "legivel": false,
+            "caracteres": 0,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Polícia recupera motocicleta furtada e prende suspeito após negociação pela internet em Marabá",
+          "veiculo": "Carajás em Foco",
+          "data": "2026-12-10",
+          "url": "https://carajasemfoco.com.br/noticia/10638/policia-recupera-motocicleta-furtada-e-prende-suspeito-apos-negociacao-pela-internet-em-maraba",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 1,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 1107,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Unifesspa abre seleção para 20 professores substitutos",
+          "veiculo": "brasilemfolhas.com.br",
+          "data": "2026-12-10",
+          "url": "https://brasilemfolhas.com.br/2026/12/unifesspa-abre-selecao-para-20-professores-substitutos",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 1,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 1869,
+            "mencoes": 3,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Aplicativo para ajudar vítimas de violência doméstica é apresentado pelo Programa Conexão Lilás",
+          "veiculo": "www12.senado.leg.br",
+          "data": "2026-12-09",
+          "url": "https://www12.senado.leg.br/tv/programas/noticias-1/2026/12/aplicativo-para-ajudar-vitimas-de-violencia-domestica-e-apresentado-pelo-programa-conexao-lilas",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 1,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 659,
+            "mencoes": 1,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "Unifesspa (Imagem IA) - FIES 2027",
+          "veiculo": "fies.pro.br",
+          "data": "2026-12-11",
+          "url": "https://www.fies.pro.br/unifesspa-imagem-ia",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 1,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": false,
+            "caracteres": 171,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "extrator_atual_preserva_evidencia"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "MPPA e Unifesspa lançam cartilha sobre HIV para combater o preconceito",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-12-11",
+          "url": "https://correiodecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-sobre-hiv-para-combater-o-preconceito",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 4,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2436,
+            "mencoes": 4,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "Unifesspa abre 20 vagas para professores com salários de R$ 8,3 mil",
+          "veiculo": "DOL Carajás",
+          "data": "2026-12-10",
+          "url": "https://dol.com.br/concursos/estaduais/970688/unifesspa-abre-20-vagas-para-professores-com-salarios-de-r-83-mil",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 12,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 5442,
+            "mencoes": 9,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "Unifesspa abre concurso para professor substituto com salário de R$ 8 mil",
+          "veiculo": "Diário do Pará",
+          "data": "2026-12-10",
+          "url": "https://diariodopara.com.br/concursos-e-empregos/unifesspa-abre-concurso-para-professor-substituto-com-salario-de-r-8-mil",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 11,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3443,
+            "mencoes": 5,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "controle_sem_mencao",
+          "titulo": "FORÇAS DE SEGURANÇA DO PARÁ IDENTIFICAM TRÊS PESSOAS EM OCORRÊNCIAS DE INCÊNDIOS NAS ÚLTIMAS 24 HORAS",
+          "veiculo": "Berokan FM",
+          "data": "2026-12-05",
+          "url": "https://www.radioberokanfm.com.br/2026/12/05/forcas-de-seguranca-do-para-identificam-tres-pessoas-em-ocorrencias-de-incendios-nas-ultimas-24-horas",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "nao",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 4804,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        }
+      ]
+    },
+    {
+      "run": 49017470851,
+      "itens": [
+        {
+          "grupo": "pendente",
+          "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+          "veiculo": "Senado Federal",
+          "data": "2026-12-08",
+          "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3196,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Programa Conexão Lilás forma alunas e cria aplicativo de combate à violência",
+          "veiculo": "Tribuna do Agreste",
+          "data": "2026-12-08",
+          "url": "https://www.tribunadoagreste.com.br/politica/2026/12/08/1040154-programa-conexao-lilas-forma-alunas-e-cria-aplicativo-de-combate-a-violencia",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3219,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Moraes aceita aliado de Bolsonaro como advogado mas veta visitas",
+          "veiculo": "O Cafezinho",
+          "data": "2026-12-08",
+          "url": "https://www.ocafezinho.com/2026-12-08/moraes-aceita-aliado-de-bolsonaro-como-advogado-mas-veta-visitas",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "nao",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2490,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+          "veiculo": "agenciatocantins.com.br",
+          "data": "2026-12-08",
+          "url": "https://www.agenciatocantins.com.br/noticia/113947/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2924,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+          "veiculo": "site092.com",
+          "data": "2026-12-08",
+          "url": "https://site092.com/noticia/27358/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2924,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+          "veiculo": "Rede Brasil de Televisão",
+          "data": "2026-12-08",
+          "url": "https://rbtv.com.br/noticia/40533/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2924,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+          "veiculo": "irecereporter.com.br",
+          "data": "2026-12-08",
+          "url": "https://irecereporter.com.br/noticia/6608/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2924,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "VÍDEOS: Veja todas as notícias do Pará",
+          "veiculo": "G1 Pará",
+          "data": "2026-12-08",
+          "url": "https://g1.globo.com/pa/para/playlist/videos-veja-todas-as-noticias-do-para.ghtml",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": false,
+            "caracteres": 97,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Belém recebe primeiro Simpósio Regional de Autismo do Norte nos dias 10 e 11 de dezembro",
+          "veiculo": "Estado do Pará Online",
+          "data": "2026-12-08",
+          "url": "https://estadodoparaonline.com/belem-recebe-primeiro-simposio-regional-de-autismo-do-norte-nos-dias-10-e-11-de-dezembro",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "nao",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2289,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscrições de 16 de dezembro a 16 de janeiro",
+          "veiculo": "atlaspublico.com.br",
+          "data": "2026-12-08",
+          "url": "https://atlaspublico.com.br/noticias/unifesspa-abre-selecao-para-30-vagas-no-curso-de-medicina-108510",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 4,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2173,
+            "mencoes": 4,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sisu",
+          "veiculo": "sisu.pro.br",
+          "data": "2026-12-07",
+          "url": "https://www.sisu.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 1,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 4640,
+            "mencoes": 7,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "pendente",
+          "titulo": "Unifesspa abre inscrições para primeira turma de Medicina em Marabá",
+          "veiculo": "Roma News",
+          "data": "2026-12-07",
+          "url": "https://www.romanews.com.br/cidades/unifesspa-abre-inscricoes-para-primeira-turma-de-medicina-em-maraba-1226",
+          "situacao_preservada": "pendente",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": false,
+            "mencoes": 4,
+            "bio": false,
+            "diagnostico": "sem_bloco_editorial"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 986,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "candidata_nova_evidencia"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá",
+          "veiculo": "O Cafezinho",
+          "data": "2026-12-08",
+          "url": "https://www.ocafezinho.com/2026-12-08/unifesspa-abre-inscricoes-em-dezembro-para-medicina-em-maraba",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 1,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 1834,
+            "mencoes": 1,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "Projetos da Unifesspa preveem R$ 473 mil para pesquisas em saúde e tecnologia",
+          "veiculo": "Portal Debate Carajás",
+          "data": "2026-12-08",
+          "url": "https://debatecarajas.com.br/projetos-da-unifesspa-preveem-r-473-mil-para-pesquisas-em-saude-e-tecnologia",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 4,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 1989,
+            "mencoes": 4,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "De IA a saúde, Unifesspa avança em editais do CNPq",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-12-08",
+          "url": "https://correiodecarajas.com.br/de-ia-a-saude-unifesspa-avanca-em-editais-do-cnpq",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 4,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3586,
+            "mencoes": 4,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "controle_positivo",
+          "titulo": "Inscrições do Vestibular Unifesspa 2027: saiba como escolher até dois cursos",
+          "veiculo": "VestibulandoWeb",
+          "data": "2026-12-07",
+          "url": "https://www.vestibulandoweb.com.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas",
+          "situacao_preservada": "valida",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 12,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 4692,
+            "mencoes": 9,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        },
+        {
+          "grupo": "controle_sem_mencao",
+          "titulo": "Pós-graduação brasileira quase triplica em pouco mais de duas décadas",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-12-11",
+          "url": "https://correiodecarajas.com.br/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "nao",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3621,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "controle_sem_mencao",
+          "titulo": "Uepa abre inscrições para transferências com 86 vagas em seis cursos de graduação em Marabá",
+          "veiculo": "Portal Debate Carajás",
+          "data": "2026-12-09",
+          "url": "https://debatecarajas.com.br/uepa-abre-inscricoes-para-transferencias-com-86-vagas-em-seis-cursos-de-graduacao-em-maraba",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 2441,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "controle_sem_mencao",
+          "titulo": "BANCOS MUDAM HORÁRIO DE FUNCIONAMENTO DAS AGÊNCIAS A PARTIR DE DEZEMBRO E CLIENTES DEVEM FICAR ATENTOS",
+          "veiculo": "Berokan FM",
+          "data": "2026-12-07",
+          "url": "https://www.radioberokanfm.com.br/2026/12/07/bancos-mudam-horario-de-funcionamento-das-agencias-a-partir-de-dezembro-e-clientes-devem-ficar-atentos",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "nao",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 5044,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "controle_sem_mencao",
+          "titulo": "UEA é a única representante da região Amazônica em projeto inédito da Capes",
+          "veiculo": "Portal Amazônia",
+          "data": "2026-12-06",
+          "url": "https://portalamazonia.com/educacao/uea-representante-amazonica-capes",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "nao",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 3017,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "controle_sem_mencao",
+          "titulo": "Governador Eleito Daniel Santos E MPPA Discutem Segurança Pública No Pará",
+          "veiculo": "Portal & TV Gurupi",
+          "data": "2026-12-05",
+          "url": "https://portalgurupi.com.br/governador-eleito-daniel-santos-e-mppa-discutem-seguranca-publica-no-para",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "?",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 0,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 1887,
+            "mencoes": 0,
+            "bio": false
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "controle_incidental",
+          "titulo": "Todo mundo cita Clarice, quase ninguém leu Clarice",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-12-08",
+          "url": "https://correiodecarajas.com.br/todo-mundo-cita-clarice-quase-ninguem-leu-clarice",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "nao",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 1,
+            "bio": true,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 4524,
+            "mencoes": 1,
+            "bio": true
+          },
+          "comparacao": "sem_evidencia_conclusiva"
+        },
+        {
+          "grupo": "controle_incidental",
+          "titulo": "Unifesspa - Universidade Federal do Sul e Sudeste do Para - Xinguara, 61ª zona eleitoral: resultado da votação em Xinguara (PA) no 2º turno",
+          "veiculo": "G1 Pará",
+          "data": "2026-10-26",
+          "url": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/26/unifesspa-universidade-federal-do-sul-e-sudeste-do-para-xinguara-61a-zona-eleitoral-resultado-da-votacao-em-xinguara-pa-no-2o-turno.ghtml",
+          "situacao_preservada": "descartada",
+          "atual": {
+            "situacao_tecnica": "sim",
+            "legivel": true,
+            "corpo_confirmado": true,
+            "mencoes": 2,
+            "bio": false,
+            "diagnostico": "corpo_identificado"
+          },
+          "trafilatura": {
+            "legivel": true,
+            "caracteres": 1774,
+            "mencoes": 2,
+            "bio": false
+          },
+          "comparacao": "ambos_detectam_mencao"
+        }
+      ]
+    }
+  ],
+  "catalogo": {
+    "run": 49017637996,
+    "gerado_em": "2026-12-12T19:41:25.094476+00:00",
+    "colecoes_atuais": [
+      {
+        "id": 38379286,
+        "name": "Pará, Brazil - State & Local",
+        "platform": "online_news",
+        "monitored": true,
+        "public": true
+      },
+      {
+        "id": 38379250,
+        "name": "Brazil - State & Local",
+        "platform": "online_news",
+        "monitored": true,
+        "public": true
+      },
+      {
+        "id": 34412257,
+        "name": "Brazil - National",
+        "platform": "online_news",
+        "monitored": true,
+        "public": true
+      }
+    ],
+    "buscas_catalogo": [
+      {
+        "termo": "Pará",
+        "total": 1,
+        "truncada": false,
+        "colecoes": [
+          {
+            "id": 38379286,
+            "name": "Pará, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          }
+        ]
+      },
+      {
+        "termo": "Brazil",
+        "total": 30,
+        "truncada": false,
+        "colecoes": [
+          {
+            "id": 38379250,
+            "name": "Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 8877968,
+            "name": "Brazil Media",
+            "platform": "online_news",
+            "monitored": false,
+            "public": true
+          },
+          {
+            "id": 38379253,
+            "name": "São Paulo, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 34412257,
+            "name": "Brazil - National",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379262,
+            "name": "Rio Grande do Sul, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379290,
+            "name": "Paraná, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379260,
+            "name": "Minas Gerais, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379255,
+            "name": "Bahia, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379258,
+            "name": "Rio de Janeiro, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379282,
+            "name": "Mato Grosso, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379274,
+            "name": "Ceará, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379284,
+            "name": "Mato Grosso do Sul, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379292,
+            "name": "Santa Catarina, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379272,
+            "name": "Amazonas, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379278,
+            "name": "Goiás, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379267,
+            "name": "Alagoas, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379264,
+            "name": "Acre, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379276,
+            "name": "Espírito Santo, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379316,
+            "name": "Tocantins, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379286,
+            "name": "Pará, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379296,
+            "name": "Piauí, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379303,
+            "name": "Rondônia, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379310,
+            "name": "Sergipe, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379300,
+            "name": "Rio Grande do Norte, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379294,
+            "name": "Pernambuco, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379288,
+            "name": "Paraíba, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379280,
+            "name": "Maranhão, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 262985204,
+            "name": "Distrito Federal, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": false,
+            "public": true
+          },
+          {
+            "id": 38379307,
+            "name": "Roraima, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          },
+          {
+            "id": 38379269,
+            "name": "Amapá, Brazil - State & Local",
+            "platform": "online_news",
+            "monitored": true,
+            "public": true
+          }
+        ]
+      }
+    ],
+    "amostras_fontes": [
+      {
+        "colecao_id": 38379286,
+        "total": 30,
+        "truncada": false,
+        "quantidade_lida": 30,
+        "dominios_foco_encontrados": [
+          "an10.com.br",
+          "correiodecarajas.com.br",
+          "dol.com.br",
+          "g1.globo.com",
+          "oliberal.com",
+          "sumauma.com",
+          "tapajosdefato.com.br"
+        ]
+      },
+      {
+        "colecao_id": 38379250,
+        "total": 1482,
+        "truncada": true,
+        "quantidade_lida": 100,
+        "dominios_foco_encontrados": [
+          "dol.com.br",
+          "oliberal.com"
+        ]
+      },
+      {
+        "colecao_id": 34412257,
+        "total": 171,
+        "truncada": true,
+        "quantidade_lida": 100,
+        "dominios_foco_encontrados": [
+          "g1.globo.com"
+        ]
+      }
+    ],
+    "erros": [],
+    "nota": "Metadados do catálogo, não cobertura de notícias. Amostras truncadas não comprovam ausência de fonte.",
+    "limite_chamadas_metodos": 8
+  }
+}
