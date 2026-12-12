@@ -64,14 +64,13 @@ O coletor usa fontes abertas de notícias. Não inclui posts de redes sociais. R
 ## Auditoria de 2026
 Os arquivos em auditoria/ documentam consolidação de cópias, pendências, fontes institucionais e resultados retrospectivos. Parte dos candidatos ainda requer leitura integral. A cobertura histórica não é certificada como exaustiva.
 
-## Modo compartilhado (transição)
-O piloto de autenticação e sincronização foi validado com duas sessões e uma notícia fictícia. O modo compartilhado do painel usa o mesmo Supabase, com permissões por membro, histórico e controle otimista de versão. O ID reservado `piloto_sync_2026` não participa do acervo, relatórios ou exportações.
-- Acesse **Entrar no modo compartilhado** com a conta individual autorizada. O modo local é legado e continua separado; não há migração automática de dados, nem fallback de gravação local em caso de falha.
-- As revisões compartilhadas prevalecem sobre a base do repositório. Atualizações são consultadas a cada 15 segundos (exceto durante classificação em lote); alterações são gravadas antes de avançar na fila. Conflitos exigem revisar o valor atual antes de repetir. Em falha de rede, a edição e exportação ficam bloqueadas até nova consulta confirmada.
-- Nesta etapa, importação de arquivos, criação de matérias manuais e edição geral por veículo continuam exclusivamente no modo local; o cadastro compartilhado dessas categorias ainda precisa ser desenvolvido. Registros manuais já publicados no repositório são consultados e suas revisões podem ser compartilhadas.
-- Exporte o backup local de cada navegador antes da migração e preserve os originais. Compare os IDs e as revisões conflitantes antes de importar; não atribua a autoria histórica à pessoa que fizer a importação sem indicar sua procedência.
-- O repositório e acervo histórico no GitHub Pages continuam públicos; RLS protege as revisões novas no banco, não os arquivos públicos. Não publique backups de classificações no repositório. O cliente usa apenas chave publicável; senhas e chaves privadas não pertencem ao GitHub.
-- Testes: `node auditoria/teste-piloto.cjs` e `node auditoria/teste-compartilhado.cjs` (API simulada). A implantação definitiva depende do teste com contas reais, conciliação do backup e liberação dos demais usuários.
+## Acesso obrigatório e revisões compartilhadas
+A página exige conta individual autorizada no Supabase para consultar o painel, classificar matérias e gerar relatórios. O login do aplicativo não protege os arquivos estáticos do GitHub Pages, que permanecem públicos. As novas revisões e seu histórico são protegidos pelo banco e pelas políticas RLS.
+- A classificação individual e em lote, a pertinência editorial e os relatórios usam revisões compartilhadas. A consulta é atualizada a cada 15 segundos fora do lote; conflitos exigem revisar a versão atual. Não há gravação local alternativa.
+- O botão de backup na tela de acesso baixa o conteúdo original das revisões legadas do navegador, sem alterar ou apagar os dados. Não publique esse backup no GitHub. A migração deve comparar IDs e conflitos antes de gravar e identificar a procedência histórica.
+- Cadastro manual novo, importação de arquivos e alteração geral de veículos estão desativados até a implementação compartilhada dessas operações. Notícias manuais já publicadas no repositório continuam disponíveis para revisão. O registro fictício do piloto é excluído do acervo e dos relatórios.
+- Testes de interface e sincronização utilizam API simulada. O piloto foi validado em duas sessões reais. A implantação não importa automaticamente as classificações históricas nem cria contas para usuários.
+- Use apenas chave publicável no navegador; nunca inclua senha, chave privada ou credenciais de serviço no repositório.
 
 ## Evolução futura
 Recomenda-se avaliar com a CTIC uma aplicação cliente-servidor com autenticação institucional real via OIDC/SSO, API autorizada no backend, PostgreSQL gerenciado institucionalmente, papéis por equipe e trilha de auditoria transacional para classificações. Segredos de provedores devem permanecer no gerenciador de segredos do ambiente de execução, nunca no navegador. A migração precisa incluir exportação/importação, controle de conflitos e cópia de segurança; esta recomendação não altera a arquitetura estática atual.

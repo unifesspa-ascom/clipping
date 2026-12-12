@@ -21,6 +21,7 @@ const server=http.createServer((req,res)=>{
  if(req.url==='/dados/clipping.json')res.end(JSON.stringify(fixture));
  else if(req.url==='/dados/revisoes.json')res.end(JSON.stringify(shared));
  else if(req.url.startsWith('/dados/'))res.end('{}');
+ else if(req.url==='/clipping-sync.js'){res.setHeader('Content-Type','application/javascript');res.end(fs.readFileSync('clipping-sync.js'));}
  else if(req.url==='/'){res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('index.html'));}
  else {res.statusCode=404;res.end();}
 });
@@ -32,8 +33,25 @@ const server=http.createServer((req,res)=>{
  const page=await browser.newPage({acceptDownloads:true});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  page.on('dialog',d=>d.accept());
+ const rows=new Map();
+ await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',async route=>{
+ const req=route.request(),u=new URL(req.url()),method=req.method(),body=req.postDataJSON();
+ const headers={'access-control-allow-origin':'*','access-control-allow-methods':'GET,POST,PATCH,OPTIONS','access-control-allow-headers':'*'};
+ const send=(status,data)=>route.fulfill({status,headers,contentType:'application/json',body:JSON.stringify(data)});
+ if(method==='OPTIONS')return route.fulfill({status:204,headers});
+ if(u.pathname.endsWith('/token'))return send(200,{access_token:'admin',refresh_token:'mock-refresh',expires_in:3600});
+ if(u.pathname.endsWith('/clipping_membros'))return send(200,[{perfil:'administrador'}]);
+ if(u.pathname.endsWith('/clipping_revisoes')){
+ if(method==='GET'){const after=u.searchParams.get('noticia_id')?.slice(3)||'';return send(200,[...rows.values()].filter(r=>r.noticia_id>after).sort((a,b)=>a.noticia_id.localeCompare(b.noticia_id)));}
+ const id=method==='POST'?body.noticia_id:u.searchParams.get('noticia_id').slice(3),old=rows.get(id);
+ if(method==='POST'&&old)return send(409,{});
+ if(method==='PATCH'&&u.searchParams.get('versao')!=='eq.'+old?.versao)return send(200,[]);
+ const row={noticia_id:id,campos:body.campos,versao:method==='POST'?1:body.versao,atualizado_em:new Date().toISOString()};rows.set(id,row);return send(200,[row]);}
+ return send(404,{});
+ });
+ async function entrar(){await page.locator('#syncEntrar').click();await page.locator('#syncEmail').fill('admin@example.invalid');await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});}
  await page.goto('http://127.0.0.1:'+server.address().port+'/');
- await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
@@ -77,6 +95,7 @@ const server=http.createServer((req,res)=>{
  await page.locator('#btnLote').click();
  assert.equal(await page.getByRole('link',{name:'Ler matéria original ↗'}).count(),1);
  await page.locator('[data-lote="Neutro"]').click();
+ await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
  await page.locator('[data-lote="fim"]').click();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),1);
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Neutro').length),1);
@@ -117,7 +136,7 @@ const server=http.createServer((req,res)=>{
  assert.match(await page.locator('.item').innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
  delete fixture.find(r=>r.titulo==='Notícia pendente').motivo;
  await page.reload();
- await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
@@ -138,14 +157,10 @@ const server=http.createServer((req,res)=>{
  const exportPromise=page.waitForEvent('download');await page.locator('#btnExport').click();
  const exported=JSON.parse(fs.readFileSync(await (await exportPromise).path(),'utf8'));
  assert.equal(Object.keys(exported.over).length,2);
- const backupPromise=page.waitForEvent('download');await page.locator('#btnClearLocal').click();await backupPromise;
- assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo').length),0);
- await page.locator('#inputRev').setInputFiles({name:'revisoes.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(exported))});
- await page.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
- await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
+ assert.equal(await page.locator('#btnClearLocal').isVisible(),false);
+ assert.equal(await page.locator('#btnImportRev').isDisabled(),true);
+ await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
- await page.locator('#inputRev').setInputFiles({name:'invalido.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify({over:{},veiculos:{},manuais:[{id:'bad\"',titulo:'Teste',veiculo:'Jornal',data:'2026-11-01'}]}))});
- await page.waitForTimeout(200);
  assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
  await page.locator('[data-tab="painel"]').click();
  assert.equal(await page.locator('#repercussaoPanel').isVisible(),true);
@@ -202,6 +217,6 @@ const server=http.createServer((req,res)=>{
  await page.emulateMedia({colorScheme:'dark'});
  assert.equal(await page.locator('#btnBol').evaluate(el=>getComputedStyle(el).color), 'rgb(16, 20, 15)');
  assert.deepEqual(errors,[]);
- console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, backup, importação, persistência e rejeição de ID inválido.');
+ console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, persistência compartilhada e bloqueio de importação local.');
  }finally{if(browser)await browser.close();server.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
