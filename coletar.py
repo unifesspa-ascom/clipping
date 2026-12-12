@@ -724,11 +724,18 @@ def salvar_cache():
     CACHE_PATH.write_text(json.dumps(dict(itens), ensure_ascii=False), encoding="utf-8")
 
 def limpar_url(url):
-    """Endereço sem rastreadores e sem barra no fim, para comparar duas versões do mesmo link."""
+    """URL HTTP(S) absoluta sem rastreadores; vazia se o endereço for inválido."""
+    if not isinstance(url, str) or not url.strip():
+        return ""
     try:
-        p = urllib.parse.urlsplit(url)
-    except Exception:
-        return url or ""
+        p = urllib.parse.urlsplit(url.strip())
+        if p.scheme not in ("http", "https") or not p.hostname or p.username or p.password:
+            return ""
+        if any(ch.isspace() for ch in p.netloc):
+            return ""
+        _ = p.port
+    except (ValueError, TypeError):
+        return ""
     q = [(k, v) for k, v in urllib.parse.parse_qsl(p.query)
          if not k.lower().startswith(("utm_", "fbclid", "gclid", "amp"))]
     caminho = p.path.rstrip("/") or "/"
@@ -903,11 +910,13 @@ def data_do_html(pag):
 def ler_artigo(link, titulo="", baixar_fn=baixar):
     """Lê a matéria (uma vez só) e devolve o endereço real, o nº de menções, a data e o começo do texto."""
     guardado = CACHE_TEXTOS.get(link)
-    if guardado and guardado.get("v") == CACHE_VERSAO:
+    if guardado and guardado.get("v") == CACHE_VERSAO and guardado.get("final") != "/":
         return guardado
-    final = link
-    if "news.google.com" in dominio_de(link):
-        final = endereco_google(link, baixar_fn) or ""
+    final = link if limpar_url(link) else ""
+    if final and "news.google.com" == dominio_de(final):
+        final = endereco_google(final, baixar_fn) or ""
+    if not limpar_url(final):
+        final = ""
     r = {"final": limpar_url(final), "m": 0, "pub": "", "ini": "", "ok": False, "v": CACHE_VERSAO}
     if final:
         try:
@@ -1116,9 +1125,10 @@ def aplicar_verificacao(reg, baixar_fn=baixar):
     reg["verificada"] = situacao != "?"
     reg["evidencia_corpo"] = bool(r.get("corpo_confirmado") and r.get("m") and situacao == "sim")
     reg["mencoes"] = r["m"]
-    if r.get("final") and "news.google.com" not in r["final"]:
-        reg["link"] = r["final"]
-        reg["dominio"] = dominio_de(r["final"])
+    final_valido = limpar_url(r.get("final"))
+    if final_valido and dominio_de(final_valido) != "news.google.com":
+        reg["link"] = final_valido
+        reg["dominio"] = dominio_de(final_valido)
         # O nome do veículo só é trocado quando não havia um de verdade: a página identifica cada
         # matéria por título e veículo, e trocar o nome perderia o tom já classificado pela jornalista.
         if not reg.get("veiculo") or reg["veiculo"] in ("Sem identificação", reg["dominio"]):
@@ -1278,8 +1288,9 @@ class Indice:
 
     def add(self, r):
         t = norm(r["titulo"])
-        if r.get("link"):
-            self.por_url[limpar_url(r["link"])] = r
+        url = limpar_url(r.get("link"))
+        if url:
+            self.por_url[url] = r
         self.por_veic[t + "|" + norm(r["veiculo"])] = r
         if r.get("dominio"):
             self.por_dom[t + "|" + r["dominio"]] = r
@@ -1288,7 +1299,8 @@ class Indice:
 
     def achar(self, it):
         t = norm(it["titulo"])
-        return (self.por_url.get(limpar_url(it["link"])) if it.get("link") else None) \
+        url = limpar_url(it.get("link"))
+        return (self.por_url.get(url) if url else None) \
             or (self.por_veic.get(t + "|" + norm(it["veiculo"]))
                 or (self.por_dom.get(t + "|" + it["dominio"]) if it["dominio"] else None)
                 or self.por_data.get(t + "|" + it["data"]))
@@ -1791,9 +1803,9 @@ def principal(argv=None, baixar_fn=baixar):
         saude["resultados_brutos"] += len(itens)
         achou = 0
         for it in itens:
-            if not it["titulo"] or not it["data"]:
+            if not it["titulo"] or not it["data"] or not limpar_url(it.get("link")):
                 resultados_auditoria.append(resultado_coleta(
-                    it, fonte, desc, "dados_incompletos", "Sem título ou data de publicação."))
+                    it, fonte, desc, "dados_incompletos", "Sem título, data de publicação ou URL HTTP(S) válida."))
                 continue
             if not (ini.isoformat() <= it["data"] <= fim.isoformat()):
                 saude["fora_intervalo"] += 1
