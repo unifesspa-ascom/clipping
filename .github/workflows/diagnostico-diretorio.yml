@@ -1,0 +1,28 @@
+name: Diagnóstico do catálogo Media Cloud
+on:
+  push:
+    branches: [investigacao-extratores-dez2026]
+    paths: ['auditoria/diagnosticar_diretorio_mediacloud.py', '.github/workflows/diagnostico-diretorio.yml']
+permissions:
+  contents: read
+jobs:
+  catalogo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install mediacloud==5.2.0
+      - run: python auditoria/diagnosticar_diretorio_mediacloud.py
+        env:
+          MEDIACLOUD_API_TOKEN: ${{ secrets.MEDIACLOUD_API_TOKEN }}
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-diretorio-mediacloud
+          path: diagnostico-diretorio-mediacloud.json
+          retention-days: 30
