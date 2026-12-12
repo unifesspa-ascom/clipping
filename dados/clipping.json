@@ -1,5 +1,309 @@
 [
  {
+  "data": "2026-12-11",
+  "veiculo": "valorfinal.com.br",
+  "titulo": "Processos seletivos UNIFESSPA 2026 - ValorFinal",
+  "link": "https://valorfinal.com.br/concursos/orgao/universidade-federal-do-sul-e-sudeste-do-para",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "1 seleção da instituição UNIFESSPA com inscrição aberta e 1.330 vagas. Vagas, salário, prazo de inscrição, banca e o edital na íntegra.",
+  "dominio": "valorfinal.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 22,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "jornalfolhadoestado.com",
+  "titulo": "ABA e UFOB reúnem em Barreiras nove universidades federais de diferentesestados para fortalecer pesquisa e inovação",
+  "link": "https://www.jornalfolhadoestado.com/educacao/aba-e-ufob-reunem-em-barreiras-nove-universidades-federais-de-diferentesestados-para-fortalecer-pesquisa-e-inovacao",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) o interior do país. Participarão do encontro representantes das universidades federais do Oeste da Bahia (UFOB), do Sul da Bahia (UFSB), do Sul e Sudeste do Pará (UNIFESSPA), do Agreste de Pernambuco (UFAPE), de Catalão (UFCAT), do...",
+  "dominio": "jornalfolhadoestado.com",
+  "fontes": [
+   "Media Cloud"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "inovaconcurso.com.br",
+  "titulo": "concursos e seleções lidos direto do edital - Inova Concurso",
+  "link": "https://inovaconcurso.com.br/?esfera=federal",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Edital 52/2026 · Centro de Processos Seletivos (Ceps) da Unifesspa. 7 vagas. Inscrições a ...",
+  "dominio": "inovaconcurso.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "inovaconcurso.com.br",
+  "titulo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) - Inova Concurso",
+  "link": "https://inovaconcurso.com.br/concurso/universidade-federal-do-sul-e-sudeste-do-para-unifesspa-52-2026",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Lido direto do Diário Oficial / site oficial. Edital 52/2026 · Banca: Centro de Processos ...",
+  "dominio": "inovaconcurso.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "fies.pro.br",
+  "titulo": "Unifesspa (Imagem IA) - FIES 2027",
+  "link": "https://www.fies.pro.br/unifesspa-imagem-ia",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa (Imagem IA). Publicidade. processo seletivo unifesspa . Publicidade. Junte-se ao nosso Grupo VIP - Benefícios Sociais - no WhatsApp e receba ...",
+  "dominio": "fies.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "educacaopublica.cecierj.edu.br",
+  "titulo": "A Divulgação Científica em Questão: Os Riscos do Cientificismo e do Reducionismo no ...",
+  "link": "https://educacaopublica.cecierj.edu.br/divulgacao-cientifica/index.php/educacaopublica/article/view/434",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará . (UNIFESSPA). Desenvolve pesquisar na área de Química Quântica e filosofia da ciência com ênfase no ...",
+  "dominio": "educacaopublica.cecierj.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "deolhonacfem.org",
+  "titulo": "Cartilha reúne experiências de seis municípios para pensar a economia para além da mineração",
+  "link": "https://deolhonacfem.org/cartilha-reune-experiencias-de-seis-municipios-para-pensar-a-economia-para-alem-da-mineracao",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA). Cartilhas Notas Técnicas Post Fixo Publicações Lançamento cartilha: Influenciando o ...",
+  "dominio": "deolhonacfem.org",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "BELÉM – Aula Magna da Faculdade de Medicina discute IA na formação médica - Ver-o-Fato",
+  "link": "https://ver-o-fato.com.br/belem-aula-magna-da-faculdade-de-medicina-de-belem-discute-o-papel-da-inteligencia-artificial-na-formacao-de-novos-medicos",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu o processo seletivo para a primeira turma do curso... PARÁ – Ufra prorroga ...",
+  "dominio": "ver-o-fato.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Diário do Pará",
+  "titulo": "Quer entrar na Marinha? Seleção oferece vagas no Pará e salário de até R$ 3,8 mil",
+  "link": "https://diariodopara.com.br/concursos-e-empregos/quer-entrar-na-marinha-selecao-oferece-vagas-no-para-e-salario-de-ate-r-38-mil",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Diário do Pará"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Diário do Pará",
+  "titulo": "Petrobras ainda não confirma edital, mas expectativa é de até 1.400 vagas em novo concurso",
+  "link": "https://diariodopara.com.br/concursos-e-empregos/concurso-petrobras-cesgranrio-prepara-nova-selecao-e-expectativa-cresce-com-saida-de-1-100-funcionarios",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Diário do Pará"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Diário do Pará",
+  "titulo": "Pessoas com mais de 60 anos poderão receber bolsa de R$ 660 em programa de estágio em Barcarena",
+  "link": "https://diariodopara.com.br/concursos-e-empregos/pessoas-com-mais-de-60-anos-poderao-receber-bolsa-de-r-660-em-programa-de-estagio-em-barcarena",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Diário do Pará"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Diário do Pará",
+  "titulo": "Anater contrata FGV para concurso com 50 vagas e contrato de R$ 469 mil; veja o que falta para o edital",
+  "link": "https://diariodopara.com.br/concursos-e-empregos/concurso-anater-fgv-banca-nova-selecao-50-vagas",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Diário do Pará"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Pós-graduação brasileira quase triplica em pouco mais de duas décadas",
+  "link": "https://correiodecarajas.com.br/pos-graduacao-brasileira-quase-triplica-em-pouco-mais-de-duas-decadas",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "O Brasil quase triplicou o número de programas de pós-graduação em pouco mais de duas décadas. Em 2002, o país tinha 1.683 programas stricto sensu, quantidade que saltou para 4.892 em 2025. Os dados são da primeira edição do Censo da...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Correio de Carajás",
+  "titulo": "MPPA e Unifesspa lançam cartilha sobre HIV para combater o preconceito",
+  "link": "https://correiodecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-sobre-hiv-para-combater-o-preconceito",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) blico do Estado do Pará (MPPA) participou, no último dia 3 de dezembro, da V Jornada Acadêmica de Saúde Coletiva da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), realizada no Auditório Central da instituição, Campus 3, em...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Media Cloud",
+   "Google",
+   "Correio de Carajás",
+   "Correio de Carajás (feed)",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Unifesspa abre inscrições para 1.330 vagas em 42 cursos e deixa o Sisu na seleção de ...",
+  "link": "https://carajasojornal.com.br/unifesspa-abre-inscricoes-para-1-330-vagas-em-42-cursos-e-deixa-o-sisu-na-selecao-de-2027-em-maraba",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abre nesta sexta-feira (11) as inscrições gratuitas para o Processo Seletivo Regular 2027.",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
   "data": "2026-12-10",
   "veiculo": "trabalhopronto.com.br",
   "titulo": "Sistemas de informação: onde tem | ACAD - Monografia, TCC, artigos e revisão ABNT",
@@ -419,6 +723,50 @@
   "situacao_editorial": "pendente"
  },
  {
+  "data": "2026-12-10",
+  "veiculo": "Agência Sertão",
+  "titulo": "Unifesspa tem duas práticas reconhecidas em concurso de gestão universitária",
+  "link": "https://agenciasertao.com/educacao/noticias/unifesspa-tem-duas-praticas-reconhecidas-em-concurso-de-gestao-universitaria",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Unifesspa tem duas práticas reconhecidas em concurso de gestão universitária Iniciativas de pesquisa e extensão ficaram entre as três primeiras coloc (…)",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 12,
+  "data_feed": "2026-12-11",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-10",
+  "veiculo": "Agência Sertão",
+  "titulo": "Unifesspa abre inscrições para 1.330 vagas em cursos de graduação",
+  "link": "https://agenciasertao.com/educacao/noticias/unifesspa-abre-inscricoes-para-selecao-com-1-330-vagas-na-sexta-feira",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Unifesspa abre inscrições para 1.330 vagas em cursos de graduação Processo Seletivo Regular 2027 recebe inscrições gratuitas de 11 de dezembro a 11 d (…)",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "data_feed": "2026-12-11",
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-09",
   "veiculo": "www12.senado.leg.br",
   "titulo": "Aplicativo para ajudar vítimas de violência doméstica é apresentado pelo Programa Conexão Lilás",
@@ -806,6 +1154,26 @@
  {
   "data": "2026-12-09",
   "veiculo": "Carajás em Foco",
+  "titulo": "Médico, esposa e filha são encontrados mortos após sequestro em fazenda em Goiás",
+  "link": "https://carajasemfoco.com.br/noticia/10626/medico-esposa-e-filha-sao-encontrados-mortos-apos-sequestro-em-fazenda-em-goias",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "Carajás em Foco",
   "titulo": "Mulher é localizada com bicicleta furtada na Velha Marabá",
   "link": "https://carajasemfoco.com.br/noticia/10629/mulher-e-localizada-com-bicicleta-furtada-na-velha-maraba",
   "termos": [
@@ -1126,7 +1494,8 @@
   "resumo": "A primeira turma de Medicina da Unifesspa em Marabá já nasce com regra territorial de acesso. O edital do Processo Seletivo Regular oferece 30 vagas. Publicado pela universidade fed (…)",
   "dominio": "ocafezinho.com",
   "fontes": [
-   "Google"
+   "Google",
+   "Bing"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,

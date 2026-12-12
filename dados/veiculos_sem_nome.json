@@ -130,6 +130,14 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
+  "dominio": "agenciasertao.com",
+  "materias": 3,
+  "nomes": [
+   "Agência Sertão"
+  ],
+  "exemplo": "Unifesspa tem duas práticas reconhecidas em concurso de gestão universitária"
+ },
+ {
   "dominio": "correiobraziliense.com.br",
   "materias": 3,
   "nomes": [
@@ -205,6 +213,30 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "valorfinal.com.br",
+  "materias": 2,
+  "nomes": [
+   "valorfinal.com.br"
+  ],
+  "exemplo": "Processos seletivos UNIFESSPA 2026 - ValorFinal"
+ },
+ {
+  "dominio": "inovaconcurso.com.br",
+  "materias": 2,
+  "nomes": [
+   "inovaconcurso.com.br"
+  ],
+  "exemplo": "concursos e seleções lidos direto do edital - Inova Concurso"
+ },
+ {
+  "dominio": "fies.pro.br",
+  "materias": 2,
+  "nomes": [
+   "fies.pro.br"
+  ],
+  "exemplo": "Unifesspa (Imagem IA) - FIES 2027"
  },
  {
   "dominio": "esabere.com",
@@ -355,12 +387,28 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
-  "dominio": "valorfinal.com.br",
+  "dominio": "jornalfolhadoestado.com",
   "materias": 1,
   "nomes": [
-   "valorfinal.com.br"
+   "jornalfolhadoestado.com"
   ],
-  "exemplo": "Processo seletivo UNIFESSPA 2026: edital 52/2026 - ValorFinal"
+  "exemplo": "ABA e UFOB reúnem em Barreiras nove universidades federais de diferentesestados "
+ },
+ {
+  "dominio": "educacaopublica.cecierj.edu.br",
+  "materias": 1,
+  "nomes": [
+   "educacaopublica.cecierj.edu.br"
+  ],
+  "exemplo": "A Divulgação Científica em Questão: Os Riscos do Cientificismo e do Reducionismo"
+ },
+ {
+  "dominio": "deolhonacfem.org",
+  "materias": 1,
+  "nomes": [
+   "deolhonacfem.org"
+  ],
+  "exemplo": "Cartilha reúne experiências de seis municípios para pensar a economia para além "
  },
  {
   "dominio": "radiocarajasfm.com.br",
@@ -523,14 +571,6 @@
   "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
  },
  {
-  "dominio": "fies.pro.br",
-  "materias": 1,
-  "nomes": [
-   "fies.pro.br"
-  ],
-  "exemplo": "Inscrições do Vestibular Unifesspa 2027: veja as datas da seleção geral e de Med"
- },
- {
   "dominio": "cksonline.com.br",
   "materias": 1,
   "nomes": [
@@ -561,14 +601,6 @@
    "jornaldosertao.com.br"
   ],
   "exemplo": "Gestores debatem interiorização das universidades em encontro na Ufob - Jornal d"
- },
- {
-  "dominio": "agenciasertao.com",
-  "materias": 1,
-  "nomes": [
-   "Agência Sertão"
-  ],
-  "exemplo": "Ufob sedia encontro de universidades federais em Barreiras a partir do dia 10"
  },
  {
   "dominio": "redenoticiasdamazonia.com.br",

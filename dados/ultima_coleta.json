@@ -1,28 +1,26 @@
 {
- "quando": "2026-12-11T02:46:36",
- "novas": 30,
- "descartadas": 3,
- "total": 1382,
+ "quando": "2026-12-12T02:48:18",
+ "novas": 18,
+ "descartadas": 1,
+ "total": 1400,
  "consultas": 157,
- "falhas": 9,
+ "falhas": 10,
  "por_fonte": {
-  "Media Cloud": 1,
-  "Google": 1,
-  "Bing": 1,
+  "Media Cloud": 2,
+  "Google": 2,
+  "Bing": 0,
+  "GDELT": 0,
   "Currents API": 0,
   "Zé Dudu": 0,
-  "Correio de Carajás": 0,
+  "Correio de Carajás": 1,
   "Portal Canaã": 0,
-  "Portal Pebão": 0,
   "Blog do Hiroshi Bogéa": 0,
   "Portal Debate Carajás": 0,
   "Pebinha de Açúcar": 0,
   "Fato Regional": 0,
   "Portal Amazônia": 0,
-  "Carajás O Jornal": 0,
   "Portal Infopebas": 0,
   "Portal Chocopeba": 0,
-  "Sudeste Paraense": 0,
   "Canaã Notícias": 0,
   "Jornal A Notícia (AN10)": 0,
   "Jornal A Notícia (AN10) (Bing)": 0,
@@ -40,7 +38,7 @@
   "ADUNIFESSPA (Bing)": 0,
   "Blog do Branco": 0,
   "Blog do Branco (Bing)": 0,
-  "Carajás em Foco": 8,
+  "Carajás em Foco": 1,
   "Carajás em Foco (Bing)": 0,
   "Xinguara Ativa": 0,
   "Xinguara Ativa (Bing)": 0,
@@ -56,7 +54,7 @@
   "Estado do Pará Online (Bing)": 0,
   "Rede Brasil de Televisão": 0,
   "Rede Brasil de Televisão (Bing)": 0,
-  "Diário do Pará": 2,
+  "Diário do Pará": 4,
   "Diário do Pará (Bing)": 0,
   "Você News": 0,
   "Você News (Bing)": 0,
@@ -69,6 +67,7 @@
   "Portal Canaã Notícias": 0,
   "Portal Canaã Notícias (Bing)": 0,
   "AF Notícias": 0,
+  "AF Notícias (Bing)": 0,
   "Berokan FM": 0,
   "Berokan FM (Bing)": 0,
   "A Gazeta do Tapajós": 0,
@@ -76,59 +75,56 @@
   "Zé Dudu (feed)": 0,
   "Correio de Carajás (feed)": 0,
   "Portal Canaã (feed)": 0,
-  "Portal Pebão (feed)": 0,
   "Blog do Hiroshi Bogéa (feed)": 0,
   "Portal Debate Carajás (feed)": 0,
   "Pebinha de Açúcar (feed)": 0,
   "Fato Regional (feed)": 0,
-  "Carajás O Jornal (feed)": 0,
   "Portal Infopebas (feed)": 0,
   "Portal Chocopeba (feed)": 0,
-  "Sudeste Paraense (feed)": 0,
   "Canaã Notícias (feed)": 0,
-  "Alerta do Google": 17,
+  "Alerta do Google": 8,
   "Gazeta Carajás (sitemap)": 0
  },
  "saude_fontes": {
   "Media Cloud": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 11,
+   "novas": 2,
+   "resultados_brutos": 12,
    "duplicadas": 10,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 1,
+   "novas_validas": 2,
    "pendentes": 0
   },
   "Google": {
    "consultas": 4,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 52,
-   "duplicadas": 51,
+   "novas": 2,
+   "resultados_brutos": 58,
+   "duplicadas": 56,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 1,
+   "novas_validas": 2,
    "pendentes": 0
   },
   "Bing": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 22,
-   "duplicadas": 21,
+   "novas": 0,
+   "resultados_brutos": 23,
+   "duplicadas": 23,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 1
+   "pendentes": 0
   },
   "GDELT": {
    "consultas": 2,
-   "falhas": 2,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -171,12 +167,12 @@
   "Correio de Carajás": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
+   "novas": 1,
    "resultados_brutos": 40,
    "duplicadas": 5,
-   "fora_intervalo": 35,
+   "fora_intervalo": 34,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
+   "falsos_positivos": 1,
    "novas_validas": 0,
    "pendentes": 0
   },
@@ -194,15 +190,18 @@
   },
   "Portal Pebão": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 2,
    "novas": 0,
-   "resultados_brutos": 18,
+   "resultados_brutos": 0,
    "duplicadas": 0,
-   "fora_intervalo": 18,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "URLError"
+   ]
   },
   "Blog do Hiroshi Bogéa": {
    "consultas": 2,
@@ -221,8 +220,8 @@
    "falhas": 0,
    "novas": 0,
    "resultados_brutos": 40,
-   "duplicadas": 8,
-   "fora_intervalo": 32,
+   "duplicadas": 5,
+   "fora_intervalo": 35,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -266,23 +265,26 @@
   },
   "Carajás O Jornal": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 2,
    "novas": 0,
-   "resultados_brutos": 40,
-   "duplicadas": 1,
-   "fora_intervalo": 39,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "URLError"
+   ]
   },
   "Portal Infopebas": {
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
    "resultados_brutos": 40,
-   "duplicadas": 1,
-   "fora_intervalo": 39,
+   "duplicadas": 0,
+   "fora_intervalo": 40,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -302,7 +304,7 @@
   },
   "Sudeste Paraense": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 2,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -310,7 +312,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "URLError"
+   ]
   },
   "Canaã Notícias": {
    "consultas": 2,
@@ -352,8 +357,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 2,
-   "duplicadas": 2,
+   "resultados_brutos": 4,
+   "duplicadas": 4,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -362,7 +367,7 @@
   },
   "Gazeta Carajás (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -370,10 +375,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError HTTP 4"
-   ]
+   "pendentes": 0
   },
   "DOL Carajás": {
    "consultas": 2,
@@ -461,7 +463,7 @@
   },
   "Sindtifes-PA (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -469,10 +471,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError HTTP 4"
-   ]
+   "pendentes": 0
   },
   "ADUNIFESSPA": {
    "consultas": 2,
@@ -525,14 +524,14 @@
   "Carajás em Foco": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 8,
-   "resultados_brutos": 12,
-   "duplicadas": 4,
+   "novas": 1,
+   "resultados_brutos": 13,
+   "duplicadas": 12,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 8
+   "pendentes": 1
   },
   "Carajás em Foco (Bing)": {
    "consultas": 2,
@@ -632,7 +631,7 @@
   },
   "Agência Pará (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -640,10 +639,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError HTTP 4"
-   ]
+   "pendentes": 0
   },
   "O Liberal": {
    "consultas": 2,
@@ -673,8 +669,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 13,
-   "duplicadas": 10,
+   "resultados_brutos": 10,
+   "duplicadas": 7,
    "fora_intervalo": 3,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -720,14 +716,14 @@
   "Diário do Pará": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 2,
-   "resultados_brutos": 4,
-   "duplicadas": 2,
+   "novas": 4,
+   "resultados_brutos": 8,
+   "duplicadas": 4,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 2
+   "pendentes": 4
   },
   "Diário do Pará (Bing)": {
    "consultas": 2,
@@ -875,7 +871,7 @@
   },
   "AF Notícias (Bing)": {
    "consultas": 2,
-   "falhas": 2,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -883,17 +879,14 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError HTTP 4"
-   ]
+   "pendentes": 0
   },
   "Berokan FM": {
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 13,
-   "duplicadas": 13,
+   "resultados_brutos": 11,
+   "duplicadas": 11,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -902,7 +895,7 @@
   },
   "Berokan FM (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -910,10 +903,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError HTTP 4"
-   ]
+   "pendentes": 0
   },
   "A Gazeta do Tapajós": {
    "consultas": 2,
@@ -929,7 +919,7 @@
   },
   "A Gazeta do Tapajós (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -937,10 +927,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError HTTP 4"
-   ]
+   "pendentes": 0
   },
   "Zé Dudu (feed)": {
    "consultas": 1,
@@ -958,8 +945,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -980,7 +967,7 @@
   },
   "Portal Pebão (feed)": {
    "consultas": 1,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -988,7 +975,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "RuntimeError"
+   ]
   },
   "Blog do Hiroshi Bogéa (feed)": {
    "consultas": 1,
@@ -1040,7 +1030,7 @@
   },
   "Carajás O Jornal (feed)": {
    "consultas": 1,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1048,7 +1038,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "RuntimeError"
+   ]
   },
   "Portal Infopebas (feed)": {
    "consultas": 1,
@@ -1076,7 +1069,7 @@
   },
   "Sudeste Paraense (feed)": {
    "consultas": 1,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1084,7 +1077,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "RuntimeError"
+   ]
   },
   "Canaã Notícias (feed)": {
    "consultas": 1,
@@ -1101,14 +1097,14 @@
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 17,
+   "novas": 8,
    "resultados_brutos": 30,
-   "duplicadas": 7,
+   "duplicadas": 9,
    "fora_intervalo": 0,
-   "fora_escopo": 6,
-   "falsos_positivos": 3,
-   "novas_validas": 6,
-   "pendentes": 8
+   "fora_escopo": 13,
+   "falsos_positivos": 0,
+   "novas_validas": 1,
+   "pendentes": 7
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
@@ -1123,9 +1119,16 @@
    "pendentes": 0
   }
  },
- "avisos": [],
+ "avisos": [
+  "Portal Pebão: WordPress API indisponível na página 1 (URLError)",
+  "Portal Pebão: WordPress API indisponível na página 1 (URLError)",
+  "Carajás O Jornal: WordPress API indisponível na página 1 (URLError)",
+  "Carajás O Jornal: WordPress API indisponível na página 1 (URLError)",
+  "Sudeste Paraense: WordPress API indisponível na página 1 (URLError)",
+  "Sudeste Paraense: WordPress API indisponível na página 1 (URLError)"
+ ],
  "consumo_api_diario": {
-  "utc_date": "2026-12-11",
+  "utc_date": "2026-12-12",
   "requests": {
    "currents": 4
   }
@@ -1262,6 +1265,14 @@
    "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
   },
   {
+   "dominio": "agenciasertao.com",
+   "materias": 3,
+   "nomes": [
+    "Agência Sertão"
+   ],
+   "exemplo": "Unifesspa tem duas práticas reconhecidas em concurso de gestão universitária"
+  },
+  {
    "dominio": "correiobraziliense.com.br",
    "materias": 3,
    "nomes": [
@@ -1337,6 +1348,30 @@
     "conexaoto.com.br"
    ],
    "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+  },
+  {
+   "dominio": "valorfinal.com.br",
+   "materias": 2,
+   "nomes": [
+    "valorfinal.com.br"
+   ],
+   "exemplo": "Processos seletivos UNIFESSPA 2026 - ValorFinal"
+  },
+  {
+   "dominio": "inovaconcurso.com.br",
+   "materias": 2,
+   "nomes": [
+    "inovaconcurso.com.br"
+   ],
+   "exemplo": "concursos e seleções lidos direto do edital - Inova Concurso"
+  },
+  {
+   "dominio": "fies.pro.br",
+   "materias": 2,
+   "nomes": [
+    "fies.pro.br"
+   ],
+   "exemplo": "Unifesspa (Imagem IA) - FIES 2027"
   },
   {
    "dominio": "esabere.com",
@@ -1487,12 +1522,28 @@
    "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
   },
   {
-   "dominio": "valorfinal.com.br",
+   "dominio": "jornalfolhadoestado.com",
    "materias": 1,
    "nomes": [
-    "valorfinal.com.br"
+    "jornalfolhadoestado.com"
    ],
-   "exemplo": "Processo seletivo UNIFESSPA 2026: edital 52/2026 - ValorFinal"
+   "exemplo": "ABA e UFOB reúnem em Barreiras nove universidades federais de diferentesestados "
+  },
+  {
+   "dominio": "educacaopublica.cecierj.edu.br",
+   "materias": 1,
+   "nomes": [
+    "educacaopublica.cecierj.edu.br"
+   ],
+   "exemplo": "A Divulgação Científica em Questão: Os Riscos do Cientificismo e do Reducionismo"
+  },
+  {
+   "dominio": "deolhonacfem.org",
+   "materias": 1,
+   "nomes": [
+    "deolhonacfem.org"
+   ],
+   "exemplo": "Cartilha reúne experiências de seis municípios para pensar a economia para além "
   },
   {
    "dominio": "radiocarajasfm.com.br",
@@ -1655,14 +1706,6 @@
    "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
   },
   {
-   "dominio": "fies.pro.br",
-   "materias": 1,
-   "nomes": [
-    "fies.pro.br"
-   ],
-   "exemplo": "Inscrições do Vestibular Unifesspa 2027: veja as datas da seleção geral e de Med"
-  },
-  {
    "dominio": "cksonline.com.br",
    "materias": 1,
    "nomes": [
@@ -1693,14 +1736,6 @@
     "jornaldosertao.com.br"
    ],
    "exemplo": "Gestores debatem interiorização das universidades em encontro na Ufob - Jornal d"
-  },
-  {
-   "dominio": "agenciasertao.com",
-   "materias": 1,
-   "nomes": [
-    "Agência Sertão"
-   ],
-   "exemplo": "Ufob sedia encontro de universidades federais em Barreiras a partir do dia 10"
   },
   {
    "dominio": "redenoticiasdamazonia.com.br",
