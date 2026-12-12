@@ -332,7 +332,7 @@ var selBol=[], editing={};
    $('syncAtualizar').disabled=sharedBusy;
    $('syncSair').disabled=sharedBusy;
    $('btnNew').disabled=shared; $('btnImportRev').disabled=shared; $('btnClearLocal').disabled=shared;
-   if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;}
+   if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id)&&!sharedCanEdit())$(id).disabled=true;});}
    document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){if(shared)b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
    if(shared) ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnExport','btnRgiBackup'].forEach(function(id){if($(id))$(id).disabled=!sharedReady;});
    else {['btnCsv','btnExport'].forEach(function(id){if($(id))$(id).disabled=false;});}
@@ -542,7 +542,7 @@ function lista(){
   var pend=ativas(its).filter(function(r){return r.tom==='Pendente';}).length;
   $('btnLote').textContent=pend?'Classificar em lote ('+pend+')':'Classificar em lote';
   $('btnLote').disabled=!pend;
-  if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; return; }
+  if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; if(shared)syncUi(); return; }
   $('lista').innerHTML=its.map(function(r){
     var link=safeUrl(r.link), tit=link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo), on=selBol.indexOf(r.id)>=0, open=editing[r.id];
     var chips='';
@@ -693,7 +693,7 @@ function rgiDados(all,f,disponivel){
   return {total:total,num:num,cl:cl,tons:tons,pend:pend,inst:inst,desc:desc,resultado:resultado,situacao:situacao,disponivel:disponivel};
 }
 function rgiPct(n){return n===null?'—':n.toLocaleString('pt-BR',{maximumFractionDigits:2})+'%';}
-function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&!localLoadError&&!storageError;}
+function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&(shared?sharedReady:!localLoadError&&!storageError);}
 function rgiCampos(d,f){
   var periodo=fmt(f.ini)+' a '+fmt(f.fim);
   var fonte='Clipping institucional da ASCOM (https://unifesspa-ascom.github.io/clipping/); recorte até '+fmt(f.fim)+'; extração em '+hojeBR()+'. '+(dataColeta?'Última coleta registrada: '+dataColeta+'. ':'Data da última coleta indisponível. ')+'Meta: inserir ato ou registro validado, se houver.';
@@ -702,6 +702,7 @@ function rgiCampos(d,f){
   return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa; todas as matérias jornalísticas validadas, sem filtros adicionais.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
 }
 function rgiAbrirFila(tipo){
+  if(!sharedCanEdit())return;
   tipoPeriodo='y'; periodoKey='y:'+anoPeriodo; montarPeriodos();
   ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});
   $('fDesc').checked=false;
