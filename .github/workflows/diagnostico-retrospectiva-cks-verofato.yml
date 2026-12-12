@@ -1,0 +1,25 @@
+name: Diagnóstico retrospectiva CKS e Ver-o-Fato
+on:
+  push:
+    branches: [diagnostico-retrospectiva-cks-verofato-2026]
+    paths:
+      - '.github/workflows/diagnostico-retrospectiva-cks-verofato.yml'
+      - 'auditoria/diagnostico_retrospectiva_cks_verofato.py'
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile auditoria/diagnostico_retrospectiva_cks_verofato.py
+      - run: python auditoria/diagnostico_retrospectiva_cks_verofato.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-retrospectiva
+          path: diagnostico-retrospectiva.json
+          retention-days: 7
