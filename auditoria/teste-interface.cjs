@@ -49,7 +49,7 @@ const server=http.createServer((req,res)=>{
  const row={noticia_id:id,campos:body.campos,versao:method==='POST'?1:body.versao,atualizado_em:new Date().toISOString()};rows.set(id,row);return send(200,[row]);}
  return send(404,{});
  });
- async function entrar(){await page.locator('#syncEntrar').click();await page.locator('#syncEmail').fill('admin@example.invalid');await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});}
+ async function entrar(){await page.locator('#syncEmail').fill('admin@example.invalid');await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});}
  await page.goto('http://127.0.0.1:'+server.address().port+'/');
  await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
  await page.locator('#anoPeriodo').selectOption('2026');
