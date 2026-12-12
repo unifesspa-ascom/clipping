@@ -2669,25 +2669,6 @@
  },
  {
   "data": "2026-12-05",
-  "veiculo": "gov.br",
-  "titulo": "Linha 3: Abrangência nacional - GOV.BR",
-  "link": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2019/chamada-ndeg-09-2019-1/ilovepdf_merged20250320T183211.403.pdf",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Universidade Federal do Sul e Sudeste do Pará . Cláudia Mendes Mählmann. Universidade de Santa Cruz do Sul. Page 4. Nome candidato. Nome instituiçao.",
-  "dominio": "gov.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 1,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
- },
- {
-  "data": "2026-12-05",
   "veiculo": "forproex.ufrj.br",
   "titulo": "Instituições Associadas - FORPROEX - UFRJ",
   "link": "https://forproex.ufrj.br/instituicoes-associadas",
@@ -3292,25 +3273,6 @@
  },
  {
   "data": "2026-12-04",
-  "veiculo": "_dc-mx.56a89b1d18e3.enanpege.com.br",
-  "titulo": "o jogo da memória de geometria e a planificação das formas ge",
-  "link": "https://_dc-mx.56a89b1d18e3.enanpege.com.br/editora/anais/enalic/2025/TRABALHO_COMPLETO_EV224_ID8488_TB4060_18112025161307.pdf",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Por isso, no curso de licenciatura em Matemática da Universidade Federal do Sul e Sudeste do Pará . (UNIFESSPA), na disciplina Tópicos da Educação de ...",
-  "dominio": "_dc-mx.56a89b1d18e3.enanpege.com.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
- },
- {
-  "data": "2026-12-04",
   "veiculo": "Portal Infopebas",
   "titulo": "PDTSA comemora 15 anos de pesquisa e impacto na Amazônia com evento em Marabá",
   "link": "https://www.infopebas.com/cultura/pdtsa-comemora-15-anos-de-pesquisa-e-impacto-na-amazonia/",
@@ -3503,25 +3465,6 @@
   "verificada": true,
   "mencoes": 2,
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-12-03",
-  "veiculo": "stricto.social.br",
-  "titulo": "Mestrados e doutorados no Pará (PA) - Stricto",
-  "link": "https://stricto.social.br/estados/pa",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Universidade Federal do Sul e Sudeste do Pará · Marabá/PA. Marabá. PA · Federal. M. Gratuito, 4, 2019. Ciências Forenses. Segurança Pública, Defesa ...",
-  "dominio": "stricto.social.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 21,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
  },
  {
   "data": "2026-12-03",
@@ -3858,27 +3801,6 @@
   "mencoes": 2,
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
- },
- {
-  "data": "2026-12-01",
-  "veiculo": "atlaspublico",
-  "titulo": "Processo Seletivo Universidade Federal do Sul e Sudeste do Pará (Unifesspa) 2027",
-  "link": "https://atlaspublico.com.br/concursos/pa/universidade-federal-do-sul-e-sudeste-do-para-unifesspa-7064",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Processo Seletivo da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) (PA) 2027: 1 vaga, cargos de Professor do Magistério Superior — Assistente A, nível I, área de História da ...",
-  "dominio": "atlaspublico.com.br",
-  "fontes": [
-   "Bing",
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 4,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
  },
  {
   "data": "2026-12-01",
@@ -5169,25 +5091,6 @@
   "mencoes": 1,
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
- },
- {
-  "data": "2026-11-25",
-  "veiculo": "atlaspublico",
-  "titulo": "Universidade Federal do Sul e Sudeste do para - Unifesspa",
-  "link": "https://atlaspublico.com.br/empresa/18657063000180",
-  "termos": [
-   "Unifesspa"
-  ],
-  "resumo": "Ativa, aberta em 2013 em Maraba/PA, CNPJ 18657063000180. Telefone, e-mail, endereço e o que consta em sanções, contratos públicos, processos e dívida ativa.",
-  "dominio": "atlaspublico.com.br",
-  "fontes": [
-   "Bing"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
  },
  {
   "data": "2026-11-25",
@@ -9635,25 +9538,6 @@
  },
  {
   "data": "2026-11-13",
-  "veiculo": "ubi.pt",
-  "titulo": "Fernando Jesus da Rocha - UBI",
-  "link": "https://www.ubi.pt/Pessoa/fernando.rocha",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA). Integra ainda os Grupos de Trabalho de Publicidade e de Comunicação Organizacional e ...",
-  "dominio": "ubi.pt",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
- },
- {
-  "data": "2026-11-13",
   "veiculo": "sindjuf-paap.org.br",
   "titulo": "Duas servidoras paraenses da Justiça Federal são aprovadas em concurso para juíza ...",
   "link": "https://sindjuf-paap.org.br/duas-servidoras-paraenses-da-justica-federal-sao-aprovadas-em-concurso-para-juiza-federal-substituta/",
@@ -9913,25 +9797,6 @@
   "mencoes": 1,
   "data_feed": "2026-11-13",
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-11-12",
-  "veiculo": "hubpolitico.com.br",
-  "titulo": "PLN 10/2026: Abre ao Orçamento Fiscal da União | Senado",
-  "link": "https://hubpolitico.com.br/legislativo/senado/proposicao/PLN-10-2026",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Quais programas perderam recursos para viabilizar este crédito? A Universidade Federal do Sul e Sudeste do Pará realmente precisa de apenas R$ 10 mil?",
-  "dominio": "hubpolitico.com.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 1,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
  },
  {
   "titulo": "Congresso aprova reforço orçamentário para ministérios e Judiciário -- Senado Notícias",
@@ -11360,63 +11225,6 @@
  },
  {
   "data": "2026-11-07",
-  "veiculo": "mondru.com",
-  "titulo": "Quanto dura a eternidade - Mondru",
-  "link": "https://mondru.com/livros/quanto-dura-a-eternidade",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Jorge Henrique Romero. É ensaísta, escritor e professor de Estudos Literários na Universidade Federal do Sul e Sudeste do Pará . É autor de antologias ...",
-  "dominio": "mondru.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 1,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
- },
- {
-  "data": "2026-11-07",
-  "veiculo": "mondru.com",
-  "titulo": "Dírlen Loyolla - Mondru",
-  "link": "https://mondru.com/autores/dirlen-loyolla",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Desde 2014 reside na cidade de Marabá (PA), onde trabalha como professor da Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA). Já publicou ...",
-  "dominio": "mondru.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
- },
- {
-  "data": "2026-11-07",
-  "veiculo": "educacaotecnologica.com.br",
-  "titulo": "Lei nº 15.100/2025 e o Uso de Celulares nas Escolas: Percepções de Professores e ...",
-  "link": "https://educacaotecnologica.com.br/index.php/ojs/article/view/663",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "HUGO CLECIO PASSOS DOS SANTOS. Mestrando Profissional em Ensino de Biologia em Rede Nacional (PROFBIO). Universidade Federal do Sul e Sudeste do Pará - ...",
-  "dominio": "educacaotecnologica.com.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
- },
- {
-  "data": "2026-11-07",
   "veiculo": "edestaquebrasilia.com.br",
   "titulo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém quatro ...",
   "link": "https://edestaquebrasilia.com.br/noticia/117475/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia-reune-em-santarem-quatro-trilhas-de-debate/amp",
@@ -12251,25 +12059,6 @@
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
  },
  {
-  "data": "2026-10-31",
-  "veiculo": "www2.mppa.mp.br",
-  "titulo": "Estágio de nível superior | Portal MPPA",
-  "link": "https://www2.mppa.mp.br/estagio-de-nivel-superior.htm",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ - UNIFESSPA. Navegação Interna. Transparência · Audiências públicas e eventos · Programa MPPA em Foco ...",
-  "dominio": "www2.mppa.mp.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
- },
- {
   "titulo": "Estudo da Uece investiga adaptação de rebanhos ao calor e à seca",
   "veiculo": "opovo.com.br",
   "dominio": "opovo.com.br",
@@ -12450,26 +12239,6 @@
  },
  {
   "data": "2026-10-29",
-  "veiculo": "revistaedugeo.com.br",
-  "titulo": "Visualização de Educação em tempos de Covid-19: - Revista Brasileira de Educação em Geografia",
-  "link": "https://revistaedugeo.com.br/revistaedugeo/pt/article/view/1039/566",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "EDUCAÇÃO EM TEMPOS DE COVID-19: a formação docente em Geograﬁa na Universidade Federal do Sul e Sudeste do Pará ( UNIFESSPA ) a partir do PIBID",
-  "dominio": "revistaedugeo.com.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
- },
- {
-  "data": "2026-10-29",
   "veiculo": "portalf5.com.br",
   "titulo": "Unifesspa promove conferência gratuita sobre decolonialidade em Canaã - Portal F5",
   "link": "https://portalf5.com.br/unifesspa-conferencia-decolonialidade-canaa",
@@ -12503,25 +12272,6 @@
   "verificada": true,
   "mencoes": 3,
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-10-29",
-  "veiculo": "educacaotecnologica.com.br",
-  "titulo": "Gestão na Educação: Integração entre Tecnologia e Inovação",
-  "link": "https://educacaotecnologica.com.br/index.php/ojs/article/view/643",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "MONIQUE LOPES NAZARÉ DE MORAES. Mestranda em Ensino de Biologia (PROFBIO), Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA). Orcid: https:// ...",
-  "dominio": "educacaotecnologica.com.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
  },
  {
   "data": "2026-10-29",
@@ -12627,25 +12377,6 @@
   "data_feed": "2026-11-28",
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
- },
- {
-  "data": "2026-10-28",
-  "veiculo": "periodicorease.pro.br",
-  "titulo": "uma análise interseccional à luz da história da educação e da legislação brasileira 0 0",
-  "link": "https://periodicorease.pro.br/rease/pt_BR/article/view/31564",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Universidade Federal do Sul e Sudeste do Pará - UNIFESSPA e Pedagogia pelas Faculdades Integradas de Cruzeiro-FIC. Professora efetiva na Secretaria ...",
-  "dominio": "periodicorease.pro.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
  },
  {
   "data": "2026-10-28",
@@ -12853,25 +12584,6 @@
   "verificada": true,
   "mencoes": 2,
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-10-27",
-  "veiculo": "recima21.com.br",
-  "titulo": "ESTUDO DE CASO EM UMA MINA DE FERRO A CÉU ABERTO NO SUDESTE DO PARÁ",
-  "link": "https://recima21.com.br/recima21/pt_BR/article/view/9382",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Graduado pela Universidade Federal do Sul e Sudeste do Pará (Unifesspa), com formação concluída em 2022. Atualmente, atua como engenheiro de minas ...",
-  "dominio": "recima21.com.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
  },
  {
   "data": "2026-10-27",
@@ -13272,29 +12984,6 @@
  {
   "data": "2026-10-26",
   "veiculo": "G1 Pará",
-  "titulo": "Unifesspa - Universidade Federal do Sul e Sudeste do Para - Xinguara, 61ª zona eleitoral: resultado da votação em Xinguara (PA) no 2º turno",
-  "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/26/unifesspa-universidade-federal-do-sul-e-sudeste-do-para-xinguara-61a-zona-eleitoral-resultado-da-votacao-em-xinguara-pa-no-2o-turno.ghtml",
-  "termos": [
-   "Unifesspa"
-  ],
-  "resumo": "(…) os dois turnos e veja o MAPA com dados de todos os municípios . Abaixo, saiba como foi a votação para presidente em cada seção eleitoral na Unifesspa - Universidade Federal do Sul e Sudeste do Para - Xinguara, na 61ª zona eleitoral....",
-  "dominio": "g1.globo.com",
-  "fontes": [
-   "Bing",
-   "G1 Pará (Bing)",
-   "Google",
-   "G1 Pará",
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 6,
-  "descartada": true,
-  "motivo": "Menção incidental: universidade utilizada como local de votação.",
-  "descarte_auditado": true
- },
- {
-  "data": "2026-10-26",
-  "veiculo": "G1 Pará",
   "titulo": "61ª zona eleitoral de Xinguara (PA): votos por local de votação no 2º turno",
   "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/26/61a-zona-eleitoral-de-xinguara-pa-votos-por-local-de-votacao-no-2o-turno.ghtml",
   "termos": [
@@ -13332,30 +13021,6 @@
   "mencoes": 2,
   "descartada": true,
   "motivo": "Menção apenas incidental (local de votação ou lista de agenda)."
- },
- {
-  "data": "2026-10-26",
-  "veiculo": "G1",
-  "titulo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 2º turno",
-  "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/26/unifesspa-universidade-federal-do-sul-e-sudeste-do-para-51a-zona-eleitoral-resultado-da-votacao-em-rondon-do-para-pa-no-2o-turno.ghtml",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "(…) os dois turnos e veja o MAPA com dados de todos os municípios . Abaixo, saiba como foi a votação para presidente em cada seção eleitoral na Unifesspa - Universidade Federal do Sul e Sudeste do Pará, na 51ª zona eleitoral. Clique aqui...",
-  "dominio": "g1.globo.com",
-  "fontes": [
-   "Google",
-   "Bing",
-   "G1 Pará",
-   "G1 Pará (Bing)",
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 6,
-  "descartada": true,
-  "motivo": "Menção incidental: universidade utilizada como local de votação.",
-  "descarte_auditado": true
  },
  {
   "data": "2026-10-26",
@@ -13471,63 +13136,6 @@
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
  },
  {
-  "data": "2026-10-24",
-  "veiculo": "embrapa.br",
-  "titulo": "Anaiane Pereira Souza - Equipe - Portal Embrapa",
-  "link": "https://www.embrapa.br/equipe/-/empregado/364247/anaiane-pereira-souza",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Foi professora adjunta no Instituto de Estudos do Trópico Úmido (IETU) da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), na área de ...",
-  "dominio": "embrapa.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 4,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
- },
- {
-  "data": "2026-10-24",
-  "veiculo": "asmecbeneficios.com",
-  "titulo": "Entidades Vinculadas ao MEC | Quem Pode Participar | ASMEC",
-  "link": "https://asmecbeneficios.com/entidades-vinculadas",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Universidade Federal do Sul e Sudeste do Pará . UFRA. PA. Universidade Federal Rural da Amazônia. UFPB. PB. Universidade Federal da Paraíba. UFCG. PB.",
-  "dominio": "asmecbeneficios.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 1,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
- },
- {
-  "data": "2026-10-23",
-  "veiculo": "ufpi.br",
-  "titulo": "Conversas entre Meninas e Engenheiras: Construindo Redes - UFPI",
-  "link": "https://ufpi.br/images/editais/23102026%20Errata.pdf",
-  "termos": [
-   "Unifesspa"
-  ],
-  "resumo": "UNIFESSPA . UFRR. EDITAL 01/2026, DE 01 DE OUTUBRO DE 2026. PROCESSO SELETIVO DE BOLSISTAS DE INICIAÇÃO CIENTÍFICA. PARA O PROJETO Conversas entre ...",
-  "dominio": "ufpi.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 1,
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
- },
- {
   "data": "2026-10-23",
   "veiculo": "enemhub.com.br",
   "titulo": "Nota de corte Administração UNIFESSPA (SISU 2026) - EnemHub",
@@ -13598,26 +13206,6 @@
   "verificada": true,
   "mencoes": 2,
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-10-22",
-  "veiculo": "guiadeguarnicoes.com",
-  "titulo": "Morar em Marabá-PA: guia da guarnição para militares e famílias",
-  "link": "https://guiadeguarnicoes.com/maraba-pa",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "A cidade tem a Universidade Federal do Sul e Sudeste do Pará (Unifesspa), a UEPA e o IFPA. Clima. Marabá · out/2026. Quente, com chuvas de novembro ...",
-  "dominio": "guiadeguarnicoes.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 2,
-  "data_feed": "2026-10-23",
-  "descartada": true,
-  "descarte_auditado": true,
-  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
  },
  {
   "data": "2026-10-22",
@@ -13897,24 +13485,6 @@
  },
  {
   "data": "2026-10-19",
-  "veiculo": "youtube.com",
-  "titulo": "Ramo Estudantil IEEE Unifesspa - YouTube",
-  "link": "https://www.youtube.com/channel/UCmkCheISUL8X9ZWLVc9gW_Q",
-  "termos": [
-   "Unifesspa"
-  ],
-  "resumo": "Ramo Estudantil IEEE Unifesspa . Home. Shorts. Library. Ramo Estudantil IEEE Unifesspa . @RamoEstudantilIEEEUnifesspa. 2 subscribers•1 video.",
-  "dominio": "youtube.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
- },
- {
-  "data": "2026-10-19",
   "veiculo": "gtercoa.ufc.br",
   "titulo": "G-TERCOA/UFC DESTACA PARTICIPAÇÃO DE PESQUISADORES NO 7º ENCONTRO ...",
   "link": "https://gtercoa.ufc.br/pt/g-tercoa-ufc-destaca-participacao-de-pesquisadores-no-7o-encontro-paraense-de-etnomatematica",
@@ -14064,24 +13634,6 @@
  },
  {
   "data": "2026-10-18",
-  "veiculo": "instagram.com",
-  "titulo": "A implantação de cursos e de um polo da Universidade Federal Rural da Amazônia (UFRA ...",
-  "link": "https://www.instagram.com/p/DendGhoDfJn",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Inaugura possibilidades. Na noite da última segunda-feira (17), a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) realizou, na Câmara ...",
-  "dominio": "instagram.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
- },
- {
-  "data": "2026-10-18",
   "veiculo": "Portal & TV Gurupi",
   "titulo": "Flávio Bolsonaro Realiza Carreata Em Marabá Antes Do 2º Turno Das Eleições",
   "link": "https://portalgurupi.com.br/eleicoes-flavio-bolsonaro-carreata-maraba",
@@ -14115,24 +13667,6 @@
   "mencoes": 2,
   "data_feed": "2026-10-18",
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-10-17",
-  "veiculo": "instagram.com",
-  "titulo": "Harbi Amjad Nabih Othman é médico formado pela Universidade do Estado do Pará (UEPA ...",
-  "link": "https://www.instagram.com/p/DemumMsiSdD",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Medicina na Universidade Federal do Sul e Sudeste do Pará (Unifesspa), coordenador do Internato de Clínica Médica da Afya Marabá e membro titular ...",
-  "dominio": "instagram.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
  },
  {
   "data": "2026-10-17",
@@ -14225,60 +13759,6 @@
  },
  {
   "data": "2026-10-16",
-  "veiculo": "instagram.com",
-  "titulo": "Photo by Inti Calderon (@inticalderon) · October 16, 2026 - Instagram",
-  "link": "https://www.instagram.com/p/Dej1NnChQH1",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Parabenizo, em nome da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), a professora Denise Pires de Carvalho por sua indicação para ...",
-  "dominio": "instagram.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
- },
- {
-  "data": "2026-10-16",
-  "veiculo": "instagram.com",
-  "titulo": "A Faculdade de Direito 8 de Julho deu início a mais um módulo das suas pós-graduações ...",
-  "link": "https://www.instagram.com/p/DekjW_CPHTa",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "faculdadededireitounifesspa. •. Follow · Unifesspa - Universidade Federal do Sul e Sudeste do Pará . Photo by Faculdade de Direito da UNIFESSPA on ...",
-  "dominio": "instagram.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
- },
- {
-  "data": "2026-10-16",
-  "veiculo": "facebook.com",
-  "titulo": "cis.unifesspa.edu.br Salve este post e compartilhe com os colegas do seu setor ... - Facebook",
-  "link": "https://www.facebook.com/unifesspaoficial/posts/conhe%C3%A7a-a-comiss%C3%A3o-interna-de-supervis%C3%A3o-do-plano-de-carreira-dos-t%C3%A9cnicos-admin/1543868311120203",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Relevant locations. Unifesspa. Marabá. Pará. Brazil. Recent posts. Unifesspa - Universidade Federal do Sul e Sudeste do Pará (Verified account).",
-  "dominio": "facebook.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
- },
- {
-  "data": "2026-10-16",
   "veiculo": "O Tempo",
   "titulo": "Faça login ou crie uma conta para salvar localizações",
   "link": "https://www.otempo.com.br/educacao/estudantes/nota-de-corte/unirio",
@@ -14363,42 +13843,6 @@
   "verificada": true,
   "mencoes": 12,
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-10-15",
-  "veiculo": "instagram.com",
-  "titulo": "GBC | Representantes das equipes técnicas dos projetos Sertão Vivo e Parceiros da Mata ...",
-  "link": "https://www.instagram.com/p/Defsziij2JT",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "O projeto é uma parceria entre a Fundação Guamá (FG) e a Universidade Federal do Sul e Sudeste do Pará (Unifesspa), e conta com o apoio do Banco ...",
-  "dominio": "instagram.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
- },
- {
-  "data": "2026-10-15",
-  "veiculo": "instagram.com",
-  "titulo": "Conheça a Comissão Interna de Supervisão do Plano de Carreira dos Técnicos ... - Instagram",
-  "link": "https://www.instagram.com/p/DeiC5vpEXW9",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Photo by Universidade Federal do Sul e Sudeste do Pará on October 15, 2026.",
-  "dominio": "instagram.com",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 0,
-  "descartada": true,
-  "motivo": "Link de rede social (Instagram, Facebook, YouTube etc.): o clipping acompanha a imprensa, não publicações em redes sociais."
  },
  {
   "data": "2026-10-15",
@@ -14991,28 +14435,6 @@
   "resumo": "A 61ª zona eleitoral de Xinguara (PA) tem 22 locais de votação. O g1 publicou reportagens com a votação para presidente em cada um deles, no 1º turno das Eleições 2026, com os números de cada seção eleitoral. Os dados foram divulgados pelo...",
   "descartada": true,
   "motivo": "Menção apenas incidental (local de votação ou lista de agenda)."
- },
- {
-  "data": "2026-10-06",
-  "veiculo": "G1 Pará",
-  "titulo": "Resultado das eleições 2026 em Rondon do Pará (PA): votação para presidente no Unifesspa - Universidade Federal do Sul e Sudeste do Pará, na 51ª zona eleitoral",
-  "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-votacao-para-presidente-no-unifesspa-universidade-federal-do-sul-e-sudeste-do-para-na-51a-zona-eleitoral.ghtml",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "dominio": "g1.globo.com",
-  "fontes": [
-   "Google",
-   "G1 Pará",
-   "Bing"
-  ],
-  "verificada": true,
-  "mencoes": 6,
-  "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 1º turno | G1 Pular para o conteúdo Pará Eleições 2026 no Pará Unifesspa - Universidade Federal do Sul e Sudeste...",
-  "descartada": true,
-  "motivo": "Menção incidental: universidade utilizada como local de votação.",
-  "descarte_auditado": true
  },
  {
   "data": "2026-10-06",
