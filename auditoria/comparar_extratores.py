@@ -110,13 +110,19 @@ def diversificar(regs, limite, vistos):
 def amostra(registros):
     regs = [r for r in registros if elegivel(r)]
     vistos = set()
-    pend = [r for r in regs if c.situacao_editorial(r) == "pendente" and not r.get("verificada")]
+    # Segunda rodada: intervalo mais antigo, para não repetir as pendências de 09–11/12.
+    pend = [r for r in regs if c.situacao_editorial(r) == "pendente" and not r.get("verificada")
+            and r.get("data", "") < "2026-12-09"]
     pos = [r for r in regs if c.situacao_editorial(r) == "valida" and r.get("verificada")
-           and c.cita(c.norm(r.get("titulo", "")))]
+           and c.cita(c.norm(r.get("titulo", ""))) and r.get("data", "") < "2026-12-09"
+           and c.dominio_de(r["link"]) not in {"fies.pro.br"}]
     neg = [r for r in regs if r.get("descartada") and r.get("verificada")
-           and "sem men" in c.norm(r.get("motivo", ""))]
+           and any(m in c.norm(r.get("motivo", "")) for m in ("sem men", "nao cita", "sem vinculo"))]
+    incidental = [r for r in regs if r.get("descartada") and r.get("verificada")
+                  and any(m in c.norm(r.get("motivo", "")) for m in ("incidental", "credencial"))]
     return [(grupo, r) for grupo, candidatos, limite in
-            (("pendente", pend, 12), ("controle_positivo", pos, 4), ("controle_sem_mencao", neg, 4))
+            (("pendente", pend, 12), ("controle_positivo", pos, 4),
+             ("controle_sem_mencao", neg, 5), ("controle_incidental", incidental, 3))
             for r in diversificar(candidatos, limite, vistos)]
 
 def analisar_html(reg, bruto, final):
@@ -169,11 +175,11 @@ def main():
         print(json.dumps(item, ensure_ascii=False), flush=True)
     assert caminho.read_bytes() == antes
     resumo = {grupo: dict(collections.Counter(r["comparacao"] for r in resultados if r["grupo"] == grupo))
-              for grupo in ("pendente", "controle_positivo", "controle_sem_mencao")}
+              for grupo in ("pendente", "controle_positivo", "controle_sem_mencao", "controle_incidental")}
     relatorio = {"gerado_em": datetime.now(timezone.utc).isoformat(),
                  "versao_trafilatura": trafilatura.__version__, "total": len(resultados),
                  "resumo": resumo, "decisoes_automaticas": 0,
-                 "nota": "Amostra exploratória por domínio; controles baseados no acervo, não em nova leitura humana. Sem HTML ou texto integral persistido. Nenhuma revisão editorial modificada.",
+                 "nota": "Segunda rodada: pendências anteriores a 09/12; controles ampliados. Amostra exploratória por domínio; controles baseados no acervo, não em nova leitura humana. Sem HTML ou texto integral persistido. Nenhuma revisão editorial modificada.",
                  "itens": resultados}
     Path("comparacao-extratores.json").write_text(json.dumps(relatorio, ensure_ascii=False, indent=2), encoding="utf-8")
     print("RESUMO", json.dumps(resumo, ensure_ascii=False), flush=True)
