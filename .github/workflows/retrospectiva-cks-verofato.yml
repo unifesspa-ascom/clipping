@@ -1,0 +1,26 @@
+name: Retrospectiva CKS Online e Ver-o-Fato
+on:
+  push:
+    branches: [retrospectiva-cks-verofato-2026]
+    paths: ['auditoria/retrospectiva_cks_verofato.py', '.github/workflows/retrospectiva-cks-verofato.yml']
+permissions:
+  contents: read
+jobs:
+  diagnosticar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install trafilatura==2.4.0
+      - run: python auditoria/retrospectiva_cks_verofato.py
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: retrospectiva-cks-verofato
+          path: retrospectiva-cks-verofato.json
+          retention-days: 30
