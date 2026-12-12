@@ -154,6 +154,8 @@ dialog::backdrop{background:rgba(10,20,15,.55)}
 .evo .l{font-size:10px;color:var(--muted);text-align:center;margin-top:4px;white-space:nowrap}
 footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
 @media print{
+  body.rgi-print #viewRelatorio > section:not(#rgiRelatorio){display:none!important}
+  body.rgi-print #rgiRelatorio{break-inside:auto}
   body{background:#fff;color:#000}
   header.top,.periodbar .noprint,.noprint,.notice,footer.pg,.tabs{display:none!important}
   .printonly{display:block}
@@ -311,6 +313,7 @@ var LS='clipping-ascom-revisoes-v1';
 var $=function(id){return document.getElementById(id);};
 
 var storageError=false, localLoadError=false;
+var baseCarregada=false, revisoesCarregadas=false, dataColeta='';
 var base=[], repoRev={over:{},manuais:[],veiculos:{}}, repoVeic={}, local=loadLocal();
 var selBol=[], editing={};
 
@@ -475,6 +478,8 @@ function kpis(){
   h+='<div class="kpi"><h3>Tom da cobertura</h3>'+(t?stackHtml(tons,t):'<div class="sub">Sem matérias</div>')+(classif?'<div class="sub">'+pct1(tons.Positivo,classif)+' positivas, '+pct1(tons.Neutro,classif)+' neutras e '+pct1(tons.Negativo,classif)+' negativas entre as '+classif+' classificadas</div>':'')+'</div>';
   h+='<div class="kpi"><h3>Abrangência do veículo</h3>'+(t?ALCANCES.concat(['(não informado)']).filter(function(a){return al[a];}).map(function(a){return '<div class="meta" style="display:flex;justify-content:space-between"><span>'+a+'</span><b>'+al[a]+'</b></div>';}).join(''):'<div class="sub">Sem matérias</div>')+'</div>';
   h+='<div class="kpi"><h3>Veículos que mais citam</h3>'+(vc.length?vc.map(function(x){return '<div class="meta" style="display:flex;justify-content:space-between;gap:8px"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(x[0])+'</span><b>'+x[1]+'</b></div>';}).join(''):'<div class="sub">Sem matérias</div>')+'</div>';
+  var rgi=rgiDados(all,f,rgiDisponivel());
+  h+='<div class="kpi"><h3>IN.PDI.81 · índice positivo na mídia</h3><div class="big">'+rgiPct(rgi.resultado)+'</div><div class="sub">'+(rgi.disponivel?rgi.num+' / '+rgi.total+' matérias validadas · '+rgi.tons.Pendente+' sem tom · '+rgi.pend+' em validação':'Base indisponível')+'<br>'+esc(rgi.situacao)+' · recorte selecionado</div></div>';
   $('kpis').innerHTML=h;
   $('periodoStatus').textContent=f.parcial?'Dados parciais até '+fmt(f.fim):'';
 }
@@ -621,6 +626,38 @@ function painelRepercussao(){
   $('repercussaoPanel').innerHTML='<h3>Notícias de maior repercussão</h3>'+htmlRepercussao(ativas(noPeriodo(todas(),faixa(periodoKey))));
 }
 
+/* ---------- RGI / IN.PDI.81 ---------- */
+function rgiDados(all,f,disponivel){
+  var triagem=noPeriodo(all,f), validas=ativas(triagem), tons=porTom(validas);
+  var total=validas.length, num=tons.Positivo+tons.Neutro, cl=num+tons.Negativo;
+  var pend=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length;
+  var inst=triagem.filter(function(r){return situacaoEditorial(r)==='institucional';}).length;
+  var desc=triagem.filter(function(r){return situacaoEditorial(r)==='descartada';}).length;
+  var resultado=disponivel&&total&&cl===total?Math.round(num/total*10000)/100:null;
+  var situacao=!disponivel?'Indisponível':(!total||tons.Pendente||pend)?'Em apuração':'Preliminar';
+  return {total:total,num:num,cl:cl,tons:tons,pend:pend,inst:inst,desc:desc,resultado:resultado,situacao:situacao,disponivel:disponivel};
+}
+function rgiPct(n){return n===null?'—':n.toLocaleString('pt-BR',{maximumFractionDigits:2})+'%';}
+function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&!localLoadError&&!storageError;}
+function rgiCampos(d,f){
+  var periodo=fmt(f.ini)+' a '+fmt(f.fim);
+  var fonte='Clipping institucional da ASCOM (https://unifesspa-ascom.github.io/clipping/); recorte até '+fmt(f.fim)+'; extração em '+hojeBR()+'. '+(dataColeta?'Última coleta registrada: '+dataColeta+'. ':'Data da última coleta indisponível. ')+'Meta: inserir ato ou registro validado, se houver.';
+  var metodo='Contagem das inserções jornalísticas validadas na base de clipping, pela data de publicação, no período de '+periodo+'. Coleta em buscadores, fontes abertas e veículos de imprensa; triagem editorial e classificação manual pela equipe. Numerador: positivas + neutras; denominador: todas as matérias validadas, inclusive sem tom. Pendentes de validação, institucionais e descartadas ficam fora do universo. A cobertura da base não é comprovadamente exaustiva. Revisões locais e compartilhadas são consideradas; consolidar antes da validação.';
+  var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação; '+d.inst+' institucionais e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números e a meta formal com a área responsável antes do fechamento.';
+  return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa; todas as matérias jornalísticas validadas, sem filtros adicionais.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
+}
+function rgiSecao(all){
+  var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
+  var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual independe dos filtros de notícias e do período gerencial selecionado.</p>';
+  h+='<div class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"><button class="btn primary" id="btnRgiPrint" type="button">Salvar relatório RGI em PDF</button><button class="btn" id="btnRgiCsv" type="button">Baixar campos do RGI (.csv)</button></div>';
+  h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
+  h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva é responsabilidade da ASCOM.</p>';
+  if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.inst+' institucionais · '+d.desc+' descartadas.</p>';
+  h+='<p class="meta">Fórmula: (positivas + neutras) ÷ total de matérias validadas × 100. Meta formal e tema de materialidade requerem validação. A classificação de tom permanece manual.</p>';
+  h+='<h2>Campos para a planilha RGI</h2><div class="table-scroll" tabindex="0" role="region" aria-label="Campos do indicador RGI"><table style="table-layout:fixed;overflow-wrap:anywhere"><thead><tr><th scope="col" style="width:36%">Campo (linha ASCOM-I01)</th><th scope="col">Valor / texto</th></tr></thead><tbody>'+campos.map(function(c){return '<tr><th scope="row">'+esc(c[0]+' · '+c[1])+'</th><td>'+esc(c[2]===''?'— (preencher após validação/apuração)':c[2])+'</td></tr>';}).join('')+'</tbody></table></div>';
+  h+='<p class="meta">Referência das células: modelo RGI 2026, aba Indicadores. Para outros exercícios, conferir a versão vigente da planilha.</p></section>';
+  return {html:h,campos:campos};
+}
 /* ---------- relatório ---------- */
 function barras(pares,total,cor){ return pares.map(function(p){return '<div class="bar"><span class="lab" title="'+esc(p[0])+'">'+esc(p[0])+'</span><span class="tr"><i style="width:'+pct(p[1],total)+'%;background:'+(cor||'var(--accent)')+'"></i></span><span class="val">'+p[1]+' · '+pct1(p[1],total)+'</span></div>';}).join('')||'<div class="meta">Sem dados.</div>'; }
 function evolucao(its,f){
@@ -723,7 +760,7 @@ function relatorio(){
 
   h+='<section><h2>Tom da cobertura</h2><p>Os percentuais de tom usam todas as matérias classificadas como denominador, incluindo as neutras. Sem classificação, o percentual não é calculado.</p>'+
     stackHtml(tons,t)+
-    '<div class="repbig" style="margin-top:12px"><div><b>'+pctTom(tons.Positivo,cl)+'</b><span>índice de publicação positiva (positivas sobre as classificadas)</span></div>'+
+    '<div class="repbig" style="margin-top:12px"><div><b>'+pctTom(tons.Positivo,cl)+'</b><span>positivas sobre as classificadas (distribuição de tom)</span></div>'+
     '<div><b>'+pctTom(tons.Neutro,cl)+'</b><span>neutras, apresentadas em separado</span></div>'+
     '<div><b>'+pctTom(tons.Negativo,cl)+'</b><span>negativas</span></div></div></section>';
 
@@ -746,8 +783,14 @@ function relatorio(){
     '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação e '+institucionais+' publicação(ões) institucional(is) externa(s) também estão fora dos indicadores. '+
     (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, porque o site bloqueia leitura ou exige assinatura, e estão marcadas no painel como texto não conferido.':'Todas as matérias do período tiveram o texto conferido.')+'</p></section>';
 
-  $('viewRelatorio').innerHTML=h;
+  var rgi=rgiSecao(all);
+  $('viewRelatorio').innerHTML=rgi.html+h;
   $('btnPrint').onclick=function(){window.print();}; $('btnCsv2').onclick=function(){csv(its);};
+  $('btnRgiCsv').onclick=function(){
+    var linhas=[['Célula','Campo','Valor']].concat(rgi.campos);
+    baixar('RGI-ASCOM-I01-'+anoPeriodo+'.csv','\uFEFF'+linhas.map(function(row){return row.map(celulaCsv).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
+  };
+  $('btnRgiPrint').onclick=function(){document.body.classList.add('rgi-print');try{window.print();}finally{document.body.classList.remove('rgi-print');}};
 }
 
 /* ---------- exportações ---------- */
@@ -857,6 +900,7 @@ Promise.all([
   get('dados/veiculos.json').catch(function(){return null;}),
   get('dados/ultima_coleta.json').catch(function(){return null;})
 ]).then(function(r){
+  baseCarregada=Array.isArray(r[0]); revisoesCarregadas=!!(r[1]&&typeof r[1]==='object'); dataColeta=r[3]&&r[3].quando?String(r[3].quando):'';
   var coleta=r[3];
   if(!coleta){ $('saudeColetaBody').textContent='Informações de coleta indisponíveis.'; }
   else {
@@ -886,7 +930,7 @@ Promise.all([
   montarPeriodos(); atualizar();
   if(!r[0]&&!todas().length) $('lista').innerHTML='<div class="empty">Ainda não há dados. Rode a coleta (aba Actions do repositório) e recarregue a página.</div>';
 });
-window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao};
+window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados};
 })();
 </script>
 </body>
