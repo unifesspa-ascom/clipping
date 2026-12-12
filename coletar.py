@@ -67,7 +67,12 @@ LOCAIS_WORDPRESS = {
     "https://aprovinciadopara.com.br": "A Província do Pará",
     "https://redenoticiasdamazonia.com.br": "redenoticiasdamazonia.com.br",
     "https://paineldeempregospara.com.br": "paineldeempregospara.com.br",
+    # Canais WordPress e RSS confirmados em 12/12/2026; preservar nomes históricos.
+    "https://cksonline.com.br": "cksonline.com.br",
+    "https://ver-o-fato.com.br": "Ver-o-Fato",
 }
+# RSS confirmado, sem API WordPress funcional.
+LOCAIS_FEED_EXTRA = {"https://estadodoparaonline.com": "Estado do Pará Online"}
 # Veículos com RSS indisponível no diagnóstico: manter o canal WordPress funcional.
 LOCAIS_APENAS_API = {"https://portalamazonia.com"}
 # Veículos sem feed: busca no Google Notícias e no Bing restrita ao site (domínio -> nome).
@@ -88,6 +93,7 @@ LOCAIS_SEM_FEED = {
     "agenciapara.com.br": "Agência Pará",
     "oliberal.com": "O Liberal",
     "estadodoparaonline.com": "Estado do Pará Online",
+    "belem.com.br": "Belém.com.br",  # acesso direto inconclusivo; apenas busca indexada
     "rbtv.com.br": "Rede Brasil de Televisão",
     "diariodopara.com.br": "Diário do Pará",
     "portalvocenews.com.br": "Você News",
@@ -161,6 +167,7 @@ NOMES_POR_DOMINIO = {
     "gazetadigital.com.br": "Gazeta Digital",
     "infoeducacao.com.br": "InfoEducação",
     "ver-o-fato.com.br": "Ver-o-Fato",
+    "cksonline.com.br": "cksonline.com.br",
     "belem.com.br": "Belém.com.br",
     "horabrasil.com.br": "Hora Brasil",
     "guaranyjunior.com.br": "Portal Guarany Júnior",
@@ -1734,7 +1741,7 @@ def tarefas(fontes, ini, fim, janela, hoje):
 def tarefas_extras(fontes, ini, fim, hoje):
     """Fontes que não dependem de busca: o feed geral de cada veículo e o sitemap de notícias."""
     if "feeds" in fontes:
-        for site, nome in LOCAIS_WORDPRESS.items():
+        for site, nome in {**LOCAIS_WORDPRESS, **LOCAIS_FEED_EXTRA}.items():
             if site in LOCAIS_APENAS_API:
                 continue
             yield (nome + " (feed)", "últimas publicadas",
