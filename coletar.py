@@ -58,6 +58,11 @@ LOCAIS_WORDPRESS = {
     "https://chocopeba.com.br": "Portal Chocopeba",
     "https://sudesteparaense.com": "Sudeste Paraense",
     "https://www.canaanoticias.com.br": "Canaã Notícias",
+    # Preservar os nomes históricos (domínio) para não alterar IDs editoriais.
+    "https://paraonline.com.br": "paraonline.com.br",
+    "https://portalpara24horas.com.br": "portalpara24horas.com.br",
+    "https://radiocarajasfm.com.br": "radiocarajasfm.com.br",
+    "https://paramais.com.br": "paramais.com.br",
 }
 # Veículos com RSS indisponível no diagnóstico: manter o canal WordPress funcional.
 LOCAIS_APENAS_API = {"https://portalamazonia.com"}
@@ -98,6 +103,11 @@ LOCAIS_FALLBACK_BUSCA = {
 }
 # Quando o domínio aparece em qualquer fonte, o veículo recebe sempre o mesmo nome.
 NOMES_POR_DOMINIO = {
+    # Nomes históricos confirmados em dados/veiculos_sem_nome.json.
+    "paraonline.com.br": "paraonline.com.br",
+    "portalpara24horas.com.br": "portalpara24horas.com.br",
+    "radiocarajasfm.com.br": "radiocarajasfm.com.br",
+    "paramais.com.br": "paramais.com.br",
     "zedudu.com.br": "Zé Dudu",
     "correiodecarajas.com.br": "Correio de Carajás",
     "portalcanaa.com.br": "Portal Canaã",
