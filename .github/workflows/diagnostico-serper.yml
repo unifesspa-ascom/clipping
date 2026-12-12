@@ -1,0 +1,28 @@
+name: Diagnóstico Serper
+on:
+  push:
+    branches: [diagnostico-serper-dez2026]
+    paths: ['.github/workflows/diagnostico-serper.yml', 'auditoria/diagnosticar_serper.py']
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python auditoria/diagnosticar_serper.py
+        env:
+          SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diagnostico-serper
+          path: diagnostico-serper.json
+          retention-days: 30
