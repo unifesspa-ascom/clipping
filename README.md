@@ -142,3 +142,7 @@ Scripts retirados:
 ## 8. Evolução
 
 Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regionais, avaliar cobertura Media Cloud, conciliar duplicidades preservando revisões e concluir a migração de classificações legadas. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.
+
+### Proteção de revisões legadas e backup
+
+Após autenticação, se existir a chave histórica no armazenamento local deste navegador, a interface oferece **Baixar cópia antiga deste navegador**. O arquivo reproduz o conteúdo original, inclusive se o JSON estiver inválido, sem enviar, alterar, importar ou apagar dados. Abra no navegador/perfil usado originalmente para classificar e guarde o arquivo em armazenamento institucional restrito. O botão **Baixar revisões** continua exportando somente a visão compartilhada/legado do repositório; não inclui o histórico completo do banco. Para recuperação integral, manter exportações privadas de membros, revisões e histórico, além de backups de esquema/autenticação conforme [documentação Supabase](https://supabase.com/docs/guides/platform/backups). Não publicar backups no repositório. Antes de conciliar URLs duplicadas, verificar os arquivos locais da equipe, revisões compartilhadas e histórico, preservar IDs revisados e registrar conflitos. Nenhum descarte automático de IDs nesta etapa.
