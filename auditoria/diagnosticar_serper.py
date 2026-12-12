@@ -1,6 +1,6 @@
-"""Diagnóstico Serper v3: até quatro pesquisas, sem importar notícias.
-Compara a busca web filtrada recente e a mensal com o acervo estático.
-Não segue links opacos do Google nem registra tokens de redirecionamento.
+"""Diagnóstico Serper v4: duas pesquisas e até duas resoluções, sem importar notícias.
+Compara buscas web recentes com o acervo estático; testa o endpoint oficial /resolve.
+Não segue links opacos diretamente nem registra tokens de redirecionamento.
 """
 import json
 import os
@@ -94,10 +94,10 @@ def main():
     assert chave_url("https://www.example.com/a/?utm_source=x") == chave_url("http://example.com/a")
     opener = urllib.request.build_opener(SemRedirect)
     filtros = " -site:unifesspa.edu.br -site:instagram.com -site:facebook.com -site:youtube.com -site:linkedin.com -site:tiktok.com"
-    rel = {"versao": 3, "base_registros": len(base), "limite_chamadas": 4, "testes": [],
+    rel = {"versao": 4, "base_registros": len(base), "limite_buscas": 2, "limite_resolucoes": 2, "testes": [],
            "nota": "Metadados de pesquisa; datas e pertinência não confirmadas. Não inclui cadastros manuais do Supabase. Sem paginação ou retries."}
     parar = False
-    for janela in ("qdr:w", "qdr:m"):
+    for janela in ("qdr:w",):
         for termo in c.TERMOS_BASE:
             item = {"modo": "search", "termo": termo, "janela": janela}
             try:
@@ -109,7 +109,35 @@ def main():
                     data = json.load(response)
                 if not isinstance(data, dict) or not isinstance(data.get("organic"), list):
                     raise ValueError("estrutura inesperada")
-                itens = [auditar(x, base_urls, base_titulos) for x in data["organic"] if isinstance(x, dict)]
+                brutos = [dict(x) for x in data["organic"] if isinstance(x, dict)]
+                opacos = [(i, x.get("link")) for i, x in enumerate(brutos)
+                          if endereco(x.get("link"))[1] == "google_opaco"]
+                resolucao = {"solicitados": len(opacos), "resolvidos": 0, "chamadas": 0}
+                if opacos:
+                    resolucao["chamadas"] = 1
+                    try:
+                        req_resolve = urllib.request.Request("https://google.serper.dev/resolve",
+                            data=json.dumps({"links": [link for _, link in opacos]}).encode("utf-8"),
+                            headers={"X-API-KEY": token, "Content-Type": "application/json"}, method="POST")
+                        with opener.open(req_resolve, timeout=65) as response:
+                            resp = json.load(response)
+                        if not isinstance(resp, dict) or not isinstance(resp.get("links"), list) or len(resp["links"]) != len(opacos):
+                            raise ValueError("estrutura inesperada")
+                        resolucao.update(status="ok", creditos=resp.get("credits") if isinstance(resp.get("credits"), (int,float)) else None,
+                                         retry_after=resp.get("retryAfter") if isinstance(resp.get("retryAfter"), (int,float)) else None)
+                        for (i, _), dest in zip(opacos, resp["links"]):
+                            url, tipo = endereco(dest)
+                            if url:
+                                brutos[i]["link"] = url
+                                resolucao["resolvidos"] += 1
+                    except urllib.error.HTTPError as exc:
+                        resolucao.update(status="erro", http=exc.code)
+                        parar = True
+                    except Exception as exc:
+                        resolucao.update(status="erro", tipo=type(exc).__name__)
+                        parar = True
+                itens = [auditar(x, base_urls, base_titulos) for x in brutos]
+                item["resolucao"] = resolucao
                 creditos = data.get("credits")
                 item.update(status="ok", total=len(itens), creditos=creditos if isinstance(creditos,(int,float)) else None, itens=itens)
             except urllib.error.HTTPError as exc:
@@ -126,6 +154,7 @@ def main():
             break
     assert (ROOT/"dados/clipping.json").read_bytes() == original
     rel["chamadas"] = len(rel["testes"])
+    rel["chamadas_resolve"] = sum(t.get("resolucao", {}).get("chamadas", 0) for t in rel["testes"])
     rel["gerado_em"] = datetime.now(timezone.utc).isoformat()
     Path("diagnostico-serper.json").write_text(json.dumps(rel, ensure_ascii=False, indent=2), encoding="utf-8")
     print("SERPER_DIAGNOSTICO", json.dumps(rel, ensure_ascii=False), flush=True)
