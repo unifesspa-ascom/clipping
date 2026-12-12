@@ -231,7 +231,7 @@ a{color:var(--accent-ink)}
 
 <main class="wrap">
   <div class="panel noprint" style="margin:12px 0;padding:12px"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><strong id="syncModo">Acesso institucional</strong><span class="meta" id="syncStatus" role="status" aria-live="polite">Autenticação obrigatória.</span><button class="btn small" id="syncAtualizar" type="button" hidden>Sincronizar agora</button><button class="btn small" id="syncSair" type="button" hidden>Sair</button></div></div>
-  <div class="notice" id="notice"><span id="noticeTxt" role="status" aria-live="polite"></span><span><button class="btn small" id="btnExport" type="button">Baixar revisões</button> <button class="btn small" id="btnClearLocal" type="button">Descartar alterações deste navegador</button></span></div>
+  <div class="notice" id="notice"><span id="noticeTxt" role="status" aria-live="polite"></span><span><button class="btn small" id="btnExport" type="button">Baixar revisões</button> <button class="btn small" id="btnBackupLegado" type="button" hidden>Baixar cópia antiga deste navegador</button> <button class="btn small" id="btnClearLocal" type="button">Descartar alterações deste navegador</button></span></div>
 
   <div class="periodbar noprint">
     <label for="anoPeriodo">Ano</label>
@@ -353,6 +353,7 @@ var selBol=[], editing={};
    $('syncSubmit').disabled=sharedBusy||!sync;
    $('syncAtualizar').disabled=sharedBusy;
    $('syncSair').disabled=sharedBusy;
+   $('btnBackupLegado').hidden=!acesso||!temLegadoLocal();
    $('btnNew').disabled=!sharedCanEdit(); $('btnImportRev').disabled=true; $('btnClearLocal').disabled=true; $('btnClearLocal').hidden=true;
    if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
    document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
@@ -431,7 +432,7 @@ function todas(){
 }
 async function setOver(id,campos,expected){return saveShared(id,campos,expected);}
 function avisar(){
-  $('notice').style.display='flex';$('noticeTxt').textContent=sharedReady?'Revisões compartilhadas com a equipe.':'Atenção: sincronização indisponível; dados compartilhados não confirmados. Não utilize os indicadores para fechamento.';$('btnClearLocal').hidden=true;
+  $('notice').style.display='flex';$('noticeTxt').textContent=sharedReady?'Revisões compartilhadas com a equipe.':'Atenção: sincronização indisponível; dados compartilhados não confirmados. Não utilize os indicadores para fechamento.';if(temLegadoLocal())$('noticeTxt').textContent+=' Há uma cópia antiga neste navegador. Exporte-a antes de qualquer limpeza; ela não é importada automaticamente.';$('btnClearLocal').hidden=true;
 }
 
 /* ---------- período ---------- */
@@ -893,6 +894,15 @@ function revisoesExportaveis(){
   return out;
 }
 $('btnExport').onclick=function(){ if(!shared||!sharedReady)return; baixar('revisoes.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); };
+function temLegadoLocal(){try{return localStorage.getItem(LS)!==null;}catch(e){return false;}}
+$('btnBackupLegado').onclick=function(){
+  if(!shared||!sync||!sync.token)return;
+  try{
+    var raw=localStorage.getItem(LS);
+    if(raw===null)return;
+    baixar('clipping-revisoes-legadas-'+hojeLocal()+'.json',raw,'application/json');
+  }catch(e){alert('Não foi possível ler a cópia antiga deste navegador. Não limpe o armazenamento.');}
+};
 $('btnClearLocal').onclick=function(){};
 $('btnImportRev').onclick=function(){};
 $('inputRev').onchange=function(){this.value='';};
