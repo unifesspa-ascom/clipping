@@ -37,6 +37,23 @@ class TestExclusoesConfirmadas(unittest.TestCase):
                     c.carregar_exclusoes()
 
 
+class TestQuatroPortaisDezembro(unittest.TestCase):
+    def test_canais_confirmados(self):
+        for dom, nome in (("cksonline.com.br", "cksonline.com.br"), ("ver-o-fato.com.br", "Ver-o-Fato")):
+            self.assertEqual(c.LOCAIS_WORDPRESS["https://" + dom], nome)
+            self.assertEqual(c.NOMES_POR_DOMINIO[dom], nome)
+        self.assertEqual(c.LOCAIS_FEED_EXTRA["https://estadodoparaonline.com"], "Estado do Pará Online")
+        self.assertNotIn("https://estadodoparaonline.com", c.LOCAIS_WORDPRESS)
+        self.assertEqual(c.LOCAIS_SEM_FEED["belem.com.br"], "Belém.com.br")
+        self.assertNotIn("https://belem.com.br", c.LOCAIS_WORDPRESS)
+        self.assertNotIn("https://belem.com.br", c.LOCAIS_FEED_EXTRA)
+        hoje = date.today()
+        tarefas = list(c.tarefas_extras(["feeds"], hoje, hoje, hoje))
+        for nome in ("cksonline.com.br", "Ver-o-Fato", "Estado do Pará Online"):
+            self.assertEqual(sum(t[0] == nome + " (feed)" for t in tarefas), 1)
+        self.assertFalse(any(t[3] == "Belém.com.br" for t in tarefas))
+
+
 class TestTermosInstitucionais(unittest.TestCase):
     def test_somente_sigla_e_nome_completo(self):
         esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}
