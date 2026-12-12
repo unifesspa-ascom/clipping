@@ -3,12 +3,18 @@ on:
   pull_request:
     paths:
       - 'piloto/**'
+      - 'index.html'
+      - 'clipping-sync.js'
+      - 'auditoria/teste-compartilhado.cjs'
       - 'auditoria/teste-piloto.cjs'
       - '.github/workflows/teste-piloto.yml'
   push:
     branches: [main]
     paths:
       - 'piloto/**'
+      - 'index.html'
+      - 'clipping-sync.js'
+      - 'auditoria/teste-compartilhado.cjs'
       - 'auditoria/teste-piloto.cjs'
       - '.github/workflows/teste-piloto.yml'
 permissions:
@@ -24,3 +30,4 @@ jobs:
       - run: npm install --no-save --no-package-lock playwright@1.56.1
       - run: npx playwright install --with-deps chromium
       - run: node auditoria/teste-piloto.cjs
+      - run: node auditoria/teste-compartilhado.cjs
