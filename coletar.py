@@ -63,6 +63,10 @@ LOCAIS_WORDPRESS = {
     "https://portalpara24horas.com.br": "portalpara24horas.com.br",
     "https://radiocarajasfm.com.br": "radiocarajasfm.com.br",
     "https://paramais.com.br": "paramais.com.br",
+    # Segunda etapa: nomes existentes no acervo, sem migração de IDs.
+    "https://aprovinciadopara.com.br": "A Província do Pará",
+    "https://redenoticiasdamazonia.com.br": "redenoticiasdamazonia.com.br",
+    "https://paineldeempregospara.com.br": "paineldeempregospara.com.br",
 }
 # Veículos com RSS indisponível no diagnóstico: manter o canal WordPress funcional.
 LOCAIS_APENAS_API = {"https://portalamazonia.com"}
@@ -108,6 +112,9 @@ NOMES_POR_DOMINIO = {
     "portalpara24horas.com.br": "portalpara24horas.com.br",
     "radiocarajasfm.com.br": "radiocarajasfm.com.br",
     "paramais.com.br": "paramais.com.br",
+    "aprovinciadopara.com.br": "A Província do Pará",
+    "redenoticiasdamazonia.com.br": "redenoticiasdamazonia.com.br",
+    "paineldeempregospara.com.br": "paineldeempregospara.com.br",
     "zedudu.com.br": "Zé Dudu",
     "correiodecarajas.com.br": "Correio de Carajás",
     "portalcanaa.com.br": "Portal Canaã",
