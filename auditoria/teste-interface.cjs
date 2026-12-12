@@ -63,6 +63,34 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Neutro').length),1);
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/50%/);
+ const rgi=page.locator('#rgiRelatorio');
+ assert.match(await rgi.innerText(),/100%/);
+ assert.match(await rgi.innerText(),/Em apuração/);
+ assert.match(await rgi.innerText(),/1 em validação · 1 institucionais · 1 descartadas/);
+ const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();
+ const rgiCsv=fs.readFileSync(await (await rgiDownload).path(),'utf8');
+ assert(rgiCsv.includes('"G6";"Resultado 2026";"100"'));
+ assert(rgiCsv.includes('"I6";"Numerador";"2"'));
+ assert(rgiCsv.includes('"J6";"Denominador";"2"'));
+ assert(rgiCsv.includes('"H6";"Meta 2026";""'));
+ const checks=await page.evaluate(()=>{
+   const f={ini:'2026-01-01',fim:'2026-12-31'};
+   const item=(tom,extra={})=>({data:'2026-11-01',tom,situacao_editorial:'valida',...extra});
+   const calc=(rows,loaded=true)=>window.__clip.rgiDados(rows,f,loaded);
+   return [
+     calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Pendente')]),
+     calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Positivo',{situacao_editorial:'institucional'}),item('Neutro',{descartada:true})]),
+     calc([]),calc([item('Negativo')]),calc([item('Positivo')],false)
+   ].map(d=>[d.num,d.total,d.resultado,d.situacao]);
+ });
+ assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Preliminar'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
+ await page.emulateMedia({media:'print'});
+ await page.evaluate(()=>document.body.classList.add('rgi-print'));
+ assert.equal(await rgi.isVisible(),true);
+ assert.equal(await page.getByRole('heading',{name:'Tom da cobertura',exact:true}).isVisible(),false);
+ await page.evaluate(()=>document.body.classList.remove('rgi-print'));
+ await page.emulateMedia({media:'screen'});
+
  await page.locator('[data-tab="noticias"]').click();
  await page.locator('#fEditorial').selectOption('pendente');
  assert.equal(await page.locator('.item').count(),1);
