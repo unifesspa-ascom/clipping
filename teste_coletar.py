@@ -111,6 +111,11 @@ class TestUtilidades(Base):
         self.assertEqual(c.limpar_url("https://X.com/noticia/?utm_source=fb&id=3"),
                          "https://x.com/noticia?id=3")
 
+    def test_limpar_url_invalida_nao_vira_barra(self):
+        for url in (None, "", "/", "/noticia", "javascript:alert(1)", "https://", "https://a b.com", "https://a.com:abc"):
+            with self.subTest(url=url):
+                self.assertEqual(c.limpar_url(url), "")
+
     def test_limpar_resumo_corta_e_tira_marcacao(self):
         r = c.limpar_resumo("<p>Olá <b>mundo</b></p> " + "palavra " * 100)
         self.assertTrue(r.startswith("Olá mundo"))
@@ -142,6 +147,21 @@ class TestLeitura(Base):
         id_ = base64.urlsafe_b64encode(bruto).decode().rstrip("=")
         achado = c.endereco_google(f"https://news.google.com/rss/articles/{id_}?oc=5", self.baixar)
         self.assertEqual(achado, "https://veiculo.com/materia")
+
+    def test_google_nao_resolvido_preserva_link_original(self):
+        link = "https://news.google.com/rss/articles/ABC"
+        reg = materia("Notícia da Unifesspa", link)
+        with patch.object(c, "endereco_google", return_value=""):
+            c.aplicar_verificacao(reg, self.baixar)
+        self.assertEqual(reg["link"], link)
+        self.assertFalse(reg["verificada"])
+
+    def test_leitura_nao_requisita_url_invalida(self):
+        downloader = Mock(side_effect=AssertionError("URL inválida não deve ser requisitada"))
+        leitura = c.ler_artigo("/", "Notícia", downloader)
+        self.assertFalse(leitura["ok"])
+        self.assertEqual(leitura["final"], "")
+        downloader.assert_not_called()
 
     def test_le_a_materia_uma_vez_so(self):
         self.paginas["veiculo.com/a"] = pagina("A Unifesspa abriu vagas.", "2026-02-01")
@@ -724,6 +744,14 @@ class TestArquivo(Base):
     def test_nao_duplica_pelo_endereco(self):
         indice = c.Indice([materia("Título de um jeito", "https://v.com/a/?utm_source=x")])
         self.assertIsNotNone(indice.achar(materia("Título de outro jeito", "https://v.com/a")))
+
+    def test_indice_nao_une_registros_por_url_invalida(self):
+        a = materia("Primeira matéria", "/")
+        b = materia("Outra matéria", "/")
+        indice = c.Indice([a])
+        self.assertIsNone(indice.achar(b))
+        self.assertEqual(indice.por_url, {})
+        self.assertIs(indice.achar(a), a)
 
     def test_nao_duplica_pelo_titulo_e_veiculo(self):
         indice = c.Indice([materia("Mesma matéria", "https://v.com/a")])
