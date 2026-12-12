@@ -31,7 +31,7 @@ header.top{background:var(--surface);border-bottom:1px solid var(--line)}
 .brand h1{margin:0;font-size:18px;font-weight:800;line-height:1.2}
 .brand p{margin:0;color:var(--muted);font-size:12.5px}
 .actions{display:flex;gap:8px;flex-wrap:wrap}
-.btn[hidden]{display:none!important}
+[hidden]{display:none!important}
 .btn{font:700 13px var(--font);border-radius:10px;padding:9px 14px;border:1px solid var(--line);background:var(--surface);cursor:pointer;display:inline-flex;align-items:center;gap:7px;text-decoration:none;white-space:nowrap}
 .btn:hover{border-color:var(--accent)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
@@ -191,6 +191,19 @@ a{color:var(--accent-ink)}
 </style>
 </head>
 <body>
+<section id="acessoClipping" class="wrap" style="max-width:640px;padding:32px 16px">
+  <div class="panel" style="padding:24px">
+    <h1>Clipping de imprensa · ASCOM</h1>
+    <p>Universidade Federal do Sul e Sudeste do Pará</p>
+    <h2>Acesso institucional</h2><p>Entre com sua conta individual para consultar, classificar e emitir relatórios. As revisões são compartilhadas com a equipe.</p>
+    <p id="acessoStatus" role="status" aria-live="polite"></p>
+    <button class="btn primary" id="syncEntrar" type="button">Entrar</button>
+    <button class="btn" id="syncBackup" type="button">Baixar backup das revisões antigas deste navegador</button>
+    <p class="meta">O backup não altera nem apaga dados. Para recuperar revisões anteriores, encaminhe o arquivo à administração do clipping.</p>
+  </div>
+</section>
+<dialog id="dlgSync" aria-label="Acesso ao clipping compartilhado"><div class="dh"><h3>Acesso institucional</h3><button class="btn small" data-close type="button">Cancelar</button></div><form id="syncForm"><div class="db"><p>Use sua conta individual do clipping. As classificações serão gravadas no banco compartilhado.</p><label for="syncEmail">E-mail institucional</label><input id="syncEmail" type="email" autocomplete="username" required style="width:100%;margin-bottom:12px"><label for="syncSenha">Senha do clipping</label><input id="syncSenha" type="password" autocomplete="current-password" required style="width:100%"><p id="syncLoginStatus" role="status" aria-live="polite"></p></div><div class="df"><button class="btn primary" id="syncSubmit" type="submit">Entrar</button></div></form></dialog>
+<div id="appClipping" hidden inert>
 <header class="top">
   <div class="wrap">
     <div class="top-in">
@@ -212,7 +225,7 @@ a{color:var(--accent-ink)}
 </header>
 
 <main class="wrap">
-  <div class="panel noprint" style="margin:12px 0;padding:12px"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><strong id="syncModo">Modo local (legado)</strong><span class="meta" id="syncStatus" role="status" aria-live="polite">Revisões deste navegador não são sincronizadas.</span><button class="btn small" id="syncEntrar" type="button">Entrar no modo compartilhado</button><button class="btn small" id="syncAtualizar" type="button" hidden>Sincronizar agora</button><button class="btn small" id="syncSair" type="button" hidden>Voltar ao modo local</button><button class="btn small" id="syncBackup" type="button">Baixar backup local</button></div></div>
+  <div class="panel noprint" style="margin:12px 0;padding:12px"><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><strong id="syncModo">Acesso institucional</strong><span class="meta" id="syncStatus" role="status" aria-live="polite">Autenticação obrigatória.</span><button class="btn small" id="syncAtualizar" type="button" hidden>Sincronizar agora</button><button class="btn small" id="syncSair" type="button" hidden>Sair</button></div></div>
   <div class="notice" id="notice"><span id="noticeTxt" role="status" aria-live="polite"></span><span><button class="btn small" id="btnExport" type="button">Baixar revisões</button> <button class="btn small" id="btnClearLocal" type="button">Descartar alterações deste navegador</button></span></div>
 
   <div class="periodbar noprint">
@@ -295,13 +308,14 @@ a{color:var(--accent-ink)}
   </div>
 </dialog>
 
-<dialog id="dlgSync" aria-label="Acesso ao clipping compartilhado"><div class="dh"><h3>Acesso institucional</h3><button class="btn small" data-close type="button">Cancelar</button></div><form id="syncForm"><div class="db"><p>Use sua conta individual do clipping. As revisões antigas deste navegador permanecem guardadas no modo local; não serão enviadas automaticamente.</p><label for="syncEmail">E-mail institucional</label><input id="syncEmail" type="email" autocomplete="username" required style="width:100%;margin-bottom:12px"><label for="syncSenha">Senha do clipping</label><input id="syncSenha" type="password" autocomplete="current-password" required style="width:100%"><p id="syncLoginStatus" role="status" aria-live="polite"></p></div><div class="df"><button class="btn primary" id="syncSubmit" type="submit">Entrar</button></div></form></dialog>
+
 <dialog id="dlgLote" aria-label="Classificar em lote">
   <div class="dh"><h3>Classificar em lote</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <div class="db" id="loteBody"></div>
   <div class="df" id="loteFoot"></div>
 </dialog>
 
+</div>
 <script src="clipping-sync.js"></script>
 <script>
 (function(){
@@ -322,27 +336,28 @@ var base=[], repoRev={over:{},manuais:[],veiculos:{}}, repoVeic={}, local=loadLo
 var selBol=[], editing={};
  var sync=window.ClippingSync?new window.ClippingSync():null, shared=false, sharedReady=false, sharedBusy=false, sharedTimer=null;
  function sharedVersion(id){return shared&&sync?sync.version(id):0;}
- function sharedCanEdit(){return !shared||!!(sync&&sharedReady&&!sharedBusy&&baseCarregada&&revisoesCarregadas&&sync.canEdit());}
- function syncStatus(t){$('syncStatus').textContent=t;}
+ function sharedCanEdit(){return !!(shared&&sync&&sync.token&&sharedReady&&!sharedBusy&&baseCarregada&&revisoesCarregadas&&sync.canEdit());}
+ function syncStatus(t){$('syncStatus').textContent=t;$('acessoStatus').textContent=t;}
  function syncUi(){
-   $('syncModo').textContent=shared?'Modo compartilhado'+(sync.perfil?' · '+sync.perfil:''):'Modo local (legado)';
-   $('syncEntrar').hidden=shared&&sharedReady;
+   var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
+   if(!acesso){['dlgLote','dlgNew','dlgBol'].forEach(function(id){if($(id).open)$(id).close();});}
+   $('syncModo').textContent='Modo compartilhado'+(sync&&sync.perfil?' · '+sync.perfil:'');
+   $('syncEntrar').hidden=acesso;
    $('syncAtualizar').hidden=!shared;
    $('syncSair').hidden=!shared;
    $('syncEntrar').disabled=sharedBusy||!sync;
    $('syncAtualizar').disabled=sharedBusy;
    $('syncSair').disabled=sharedBusy;
-   $('btnNew').disabled=shared; $('btnImportRev').disabled=shared; $('btnClearLocal').disabled=shared;
+   $('btnNew').disabled=true; $('btnImportRev').disabled=true; $('btnClearLocal').disabled=true; $('btnClearLocal').hidden=true;
    if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
-   document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){if(shared)b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
-   if(shared) ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnExport','btnRgiBackup'].forEach(function(id){if($(id))$(id).disabled=!sharedReady;});
-   else {['btnCsv','btnExport'].forEach(function(id){if($(id))$(id).disabled=false;});}
+   document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
+   ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnExport','btnRgiBackup','btnBol'].forEach(function(id){if($(id))$(id).disabled=!acesso||!sharedReady;});
  }
  async function syncLoad(){
    if(!shared||sharedBusy||!sync.token||$('dlgLote').open)return;
    sharedBusy=true;syncUi();var wasReady=sharedReady,changed=false;
    try{changed=await sync.load();sharedReady=true;syncStatus('Sincronizado · '+new Date().toLocaleTimeString('pt-BR',{timeZone:'America/Belem'}));}
-   catch(e){sharedReady=false;if(e.status===401||e.status===403){sync.clear();syncStatus('Sessão expirada ou sem permissão. Entre novamente.');atualizar();}else syncStatus('Sem conexão. Dados da última consulta; edição bloqueada até sincronizar.');}
+   catch(e){sharedReady=false;if(e.status===401||e.status===403){sync.clear();shared=false;clearInterval(sharedTimer);syncStatus('Sessão expirada ou sem permissão. Entre novamente.');atualizar();}else syncStatus('Sem conexão. Dados da última consulta; edição bloqueada até sincronizar.');}
    finally{sharedBusy=false;if(changed||wasReady!==sharedReady)atualizar();else syncUi();}
  }
  $('syncEntrar').onclick=function(){if(!sync)return;$('syncSenha').value='';$('syncLoginStatus').textContent='';$('dlgSync').showModal();};
@@ -354,7 +369,7 @@ var selBol=[], editing={};
    finally{sharedBusy=false;$('syncSubmit').disabled=false;atualizar();}
  };
  $('syncAtualizar').onclick=syncLoad;
- $('syncSair').onclick=async function(){if(sharedBusy)return;sharedBusy=true;clearInterval(sharedTimer);var ok=true;try{await sync.logout();}catch(e){ok=false;}finally{shared=false;sharedReady=false;sharedBusy=false;selBol=[];$('bolN').textContent=0;editing={};syncStatus(ok?'Modo local: alterações deste navegador não são compartilhadas.':'Sessão local encerrada; revogação no servidor não confirmada.');atualizar();}};
+ $('syncSair').onclick=async function(){if(sharedBusy)return;sharedBusy=true;clearInterval(sharedTimer);var ok=true;try{await sync.logout();}catch(e){ok=false;}finally{shared=false;sharedReady=false;sharedBusy=false;selBol=[];$('bolN').textContent=0;editing={};syncStatus(ok?'Sessão encerrada. Entre novamente para acessar o clipping.':'Sessão local encerrada; revogação no servidor não confirmada.');atualizar();}};
  $('syncBackup').onclick=function(){baixar('revisoes-locais-backup.json',JSON.stringify(local,null,1),'application/json');};
  async function saveShared(id,campos,expected){
    if(!sharedCanEdit()) {alert('Edição compartilhada indisponível. Verifique a conexão e sua permissão.');return false;}
@@ -362,7 +377,7 @@ var selBol=[], editing={};
    try{await sync.save(id,campos,expected);syncStatus('Revisão gravada no banco compartilhado.');return true;}
    catch(e){
      if(e.status===409){try{await sync.load();sharedReady=true;syncStatus('Conflito: outra sessão alterou a matéria. Revise antes de editar novamente.');}catch(ignored){sharedReady=false;syncStatus('Conflito; não foi possível recarregar. Sincronize novamente.');}alert('A matéria mudou em outra sessão. A sua alteração não foi gravada.');}
-     else{sharedReady=false;if(e.status===401||e.status===403)sync.clear();syncStatus('Gravação não confirmada. Sincronize antes de editar novamente.');alert('Não foi possível confirmar a gravação. Consulte a classificação atual antes de repetir.');}
+     else{sharedReady=false;if(e.status===401||e.status===403){sync.clear();shared=false;clearInterval(sharedTimer);}syncStatus('Gravação não confirmada. Sincronize antes de editar novamente.');alert('Não foi possível confirmar a gravação. Consulte a classificação atual antes de repetir.');}
      return false;
    }finally{sharedBusy=false;atualizar();}
  }
@@ -386,7 +401,7 @@ function pad(n){return (n<10?'0':'')+n;}
 function lastDay(y,m){return new Date(y,m,0).getDate();}
 
 /* ---------- dados ---------- */
-function veicAlcance(v){ return (!shared&&local.veiculos[v])||repoRev.veiculos[v]||repoVeic[v]||VEIC_PADRAO[v]||''; }
+function veicAlcance(v){ return repoRev.veiculos[v]||repoVeic[v]||VEIC_PADRAO[v]||''; }
 // Corrige somente sequências de bytes UTF-8 interpretados como Windows-1252.
 // O ID continua derivado do título original, antes da correção de exibição.
 function corrigirTexto(s){
@@ -397,11 +412,12 @@ function corrigirTexto(s){
   });
 }
 function todas(){
+  if(!shared||!sync||!sync.token)return [];
   var hoje=hojeLocal();
-  var ml=shared?[]:(local.manuais||[]); var manuais=(repoRev.manuais||[]).filter(function(m){return !ml.some(function(x){return x.id===m.id;});}).concat(ml);
+  var ml=[]; var manuais=(repoRev.manuais||[]).filter(function(m){return !ml.some(function(x){return x.id===m.id;});}).concat(ml);
   var arr=base.map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
   return arr.filter(function(r){return typeof r.data==='string'&&r.data>=INICIO_CLIPPING&&r.data<=hoje;}).map(function(r){
-    var o=Object.assign({},repoRev.over[r.id],shared?sync.rows[r.id]?.campos:local.over[r.id]);
+    var o=Object.assign({},repoRev.over[r.id],sync.rows[r.id]?.campos);
     var it=Object.assign({},r,o);
     it.titulo=corrigirTexto(it.titulo);it.resumo=corrigirTexto(it.resumo);
     it.tom=TONS.indexOf(it.tom)>=0?it.tom:'Pendente';
@@ -409,19 +425,9 @@ function todas(){
     return it;
   });
 }
-async function setOver(id,campos,expected){
-  if(shared)return saveShared(id,campos,expected);
-  var manual=(local.manuais||[]).filter(function(m){return m.id===id;})[0];
-  if(manual){ Object.assign(manual,campos); }
-  else { local.over[id]=Object.assign({},local.over[id],campos); }
-  saveLocal();return true;
-}
+async function setOver(id,campos,expected){return saveShared(id,campos,expected);}
 function avisar(){
-  if(shared){$('notice').style.display='flex';$('noticeTxt').textContent=sharedReady?'Revisões compartilhadas. O backup local permanece intacto.':'Atenção: sincronização indisponível; dados compartilhados não confirmados. Não utilize os indicadores para fechamento.';$('btnClearLocal').hidden=true;return;}
-  $('btnClearLocal').hidden=false;
-  var n=Object.keys(local.over).length+(local.manuais||[]).length+Object.keys(local.veiculos||{}).length;
-  $('notice').style.display=(n||storageError||localLoadError)?'flex':'none';
-  $('noticeTxt').innerHTML=(localLoadError?'<b>Atenção: não foi possível recuperar as revisões salvas neste navegador. Verifique o backup antes de continuar. </b>':'')+(storageError?'<b>Atenção: o navegador não conseguiu salvar as alterações. Baixe as revisões imediatamente antes de sair. </b>':'')+'<b>'+n+' alteraç'+(n===1?'ão':'ões')+'</b> só neste navegador. Para valer para toda a equipe, baixe as revisões e envie o arquivo à pasta <b>dados</b> do repositório.';
+  $('notice').style.display='flex';$('noticeTxt').textContent=sharedReady?'Revisões compartilhadas. O backup local permanece intacto.':'Atenção: sincronização indisponível; dados compartilhados não confirmados. Não utilize os indicadores para fechamento.';$('btnClearLocal').hidden=true;
 }
 
 /* ---------- período ---------- */
@@ -543,7 +549,7 @@ function lista(){
   var pend=ativas(its).filter(function(r){return r.tom==='Pendente';}).length;
   $('btnLote').textContent=pend?'Classificar em lote ('+pend+')':'Classificar em lote';
   $('btnLote').disabled=!pend;
-  if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; if(shared)syncUi(); return; }
+  if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; syncUi(); return; }
   $('lista').innerHTML=its.map(function(r){
     var link=safeUrl(r.link), tit=link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo), on=selBol.indexOf(r.id)>=0, open=editing[r.id];
     var chips='';
@@ -574,7 +580,7 @@ $('lista').addEventListener('click',async function(e){
 $('lista').addEventListener('change',async function(e){
   var s=e.target.closest('[data-f]'); if(!s) return; var card=s.closest('.item'), id=card.getAttribute('data-id'), campo=s.getAttribute('data-f'), v=s.value, expected=Number(card.getAttribute('data-versao'));
   var it=todas().filter(function(r){return r.id===id;})[0]; if(!it) return;
-  if(!shared&&campo==='alcance'&&it.veiculo&&chaveSegura(it.veiculo)&&v&&confirm('Aplicar o alcance "'+v+'" a todas as matérias de '+it.veiculo+'?')){ local.veiculos[it.veiculo]=v; saveLocal(); }
+  if(false&&campo==='alcance'&&it.veiculo&&chaveSegura(it.veiculo)&&v&&confirm('Aplicar o alcance "'+v+'" a todas as matérias de '+it.veiculo+'?')){ local.veiculos[it.veiculo]=v; saveLocal(); }
   else { var o={}; o[campo]=v; await setOver(id,o,expected); }
   atualizar();
 });
@@ -611,7 +617,7 @@ function pintarLote(){
     '<button class="btn primary" type="button" data-lote="fim">Concluir</button>';
 }
 async function loteAcao(a){
-  if(shared&&sharedBusy)return;
+  if(!sharedCanEdit()&&a!=='fim'&&a!=='pular')return;
   if(a==='fim'){ $('dlgLote').close(); return; }
   if(a==='pular'){ if(filaPos<fila.length){filaPos++;pintarLote();} return; }
   if(a==='desfazer'){ var u=desfazer[desfazer.length-1]; if(u){ if(!await setOver(u.id,{tom:u.tom||'',revisado:!!u.tom},u.versao)){if(shared)$('dlgLote').close();return;} desfazer.pop(); filaPos=u.pos; fila[filaPos].syncVersao=sharedVersion(u.id); feitos=Math.max(0,feitos-1); } pintarLote(); return; }
@@ -694,7 +700,7 @@ function rgiDados(all,f,disponivel){
   return {total:total,num:num,cl:cl,tons:tons,pend:pend,inst:inst,desc:desc,resultado:resultado,situacao:situacao,disponivel:disponivel};
 }
 function rgiPct(n){return n===null?'—':n.toLocaleString('pt-BR',{maximumFractionDigits:2})+'%';}
-function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&(shared?sharedReady:!localLoadError&&!storageError);}
+function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&shared&&sharedReady;}
 function rgiCampos(d,f){
   var periodo=fmt(f.ini)+' a '+fmt(f.fim);
   var fonte='Clipping institucional da ASCOM (https://unifesspa-ascom.github.io/clipping/); recorte até '+fmt(f.fim)+'; extração em '+hojeBR()+'. '+(dataColeta?'Última coleta registrada: '+dataColeta+'. ':'Data da última coleta indisponível. ')+'Meta: inserir ato ou registro validado, se houver.';
@@ -876,40 +882,18 @@ function csv(its){
 $('btnCsv').onclick=function(){csv(ativas(filtrar()));};
 function revisoesExportaveis(){
   var out={over:Object.assign({},repoRev.over),manuais:(repoRev.manuais||[]).slice(),veiculos:Object.assign({},repoRev.veiculos)};
-  var overlay=shared?Object.fromEntries(Object.entries(sync.rows).map(function(e){return [e[0],e[1].campos];})):local.over;
+  var overlay=Object.fromEntries(Object.entries(sync.rows).map(function(e){return [e[0],e[1].campos];}));
   Object.keys(overlay).forEach(function(k){out.over[k]=Object.assign({},out.over[k],overlay[k]);});
-  (shared?[]:(local.manuais||[])).forEach(function(m){out.manuais=out.manuais.filter(function(x){return x.id!==m.id;}); out.manuais.push(m);});
-  if(!shared)Object.assign(out.veiculos,local.veiculos);
+  [].forEach(function(m){out.manuais=out.manuais.filter(function(x){return x.id!==m.id;}); out.manuais.push(m);});
+  
   return out;
 }
-$('btnExport').onclick=function(){ baixar('revisoes.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); };
-$('btnClearLocal').onclick=function(){ if(shared)return; if(confirm('Baixar uma cópia de segurança e descartar as alterações feitas só neste navegador?')){ baixar('revisoes-backup.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); local={over:{},manuais:[],veiculos:{}}; saveLocal(); atualizar(); } };
-function objetoRevisao(x){return x!==null&&typeof x==='object'&&!Array.isArray(x);}
+$('btnExport').onclick=function(){ if(!shared||!sharedReady)return; baixar('revisoes.json',JSON.stringify(revisoesExportaveis(),null,1),'application/json'); };
+$('btnClearLocal').onclick=function(){};
+$('btnImportRev').onclick=function(){};
+$('inputRev').onchange=function(){this.value='';};
 function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k)<0;}
 function idSeguro(k){return typeof k==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(k)&&chaveSegura(k);}
-function validarRevisoes(r){
-  if(!objetoRevisao(r)||!objetoRevisao(r.over)||!Array.isArray(r.manuais)||!objetoRevisao(r.veiculos)) return false;
-  var campos=['tom','assunto','alcance','origem','revisado','descartada','motivo','situacao_editorial'];
-  return Object.keys(r.over).every(function(k){return idSeguro(k)&&objetoRevisao(r.over[k])&&Object.keys(r.over[k]).every(function(f){return campos.indexOf(f)>=0&&(typeof r.over[k][f]==='string'||typeof r.over[k][f]==='boolean'||r.over[k][f]===null);});})
-    &&r.manuais.every(function(m){return objetoRevisao(m)&&idSeguro(m.id)&&typeof m.titulo==='string'&&typeof m.veiculo==='string'&&chaveSegura(m.veiculo)&&typeof m.data==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(m.data)&&parseData(fmt(m.data))===m.data&&Object.keys(m).every(chaveSegura)&&(!m.termos||(Array.isArray(m.termos)&&m.termos.every(function(t){return typeof t==='string';})));})
-    &&Object.keys(r.veiculos).every(function(k){return chaveSegura(k)&&typeof r.veiculos[k]==='string';});
-}
-$('btnImportRev').onclick=function(){if(!shared)$('inputRev').click();};
-$('inputRev').onchange=async function(){
-  var f=this.files[0]; this.value=''; if(!f||shared)return;
-  try{
-    var r=JSON.parse(await f.text());
-    if(!validarRevisoes(r))throw Error('Formato inválido de revisões.');
-    if(!confirm('Importar revisões? Alterações já presentes neste navegador terão prioridade.'))return;
-    var over={}, veiculos={}, manuais=[];
-    Object.keys(r.over).forEach(function(k){over[k]=Object.assign({},r.over[k],local.over[k]);});
-    Object.keys(local.over).forEach(function(k){if(!Object.prototype.hasOwnProperty.call(over,k))over[k]=local.over[k];});
-    manuais=r.manuais.filter(function(m){return !(local.manuais||[]).some(function(x){return x.id===m.id;});}).concat(local.manuais||[]);
-    Object.assign(veiculos,r.veiculos,local.veiculos);
-    local={over:over,manuais:manuais,veiculos:veiculos}; saveLocal(); atualizar();
-  }catch(e){alert('Não foi possível importar o arquivo de revisões. Nenhum arquivo do repositório foi modificado.');}
-};
-
 /* ---------- boletim ---------- */
 function bolItens(){ var m={}; todas().forEach(function(r){m[r.id]=r;}); return selBol.map(function(i){return m[i];}).filter(function(r){return r&&situacaoEditorial(r)==='valida';}); }
 function abrirBol(){
@@ -931,16 +915,8 @@ $('bolCopiar').onclick=function(){
 };
 
 /* ---------- cadastro manual ---------- */
-$('btnNew').onclick=function(){ if(shared)return; $('formNew').reset(); $('nData').value=hojeBR(); $('dlgNew').showModal(); };
-$('formNew').addEventListener('submit',function(ev){
-  if(shared){ev.preventDefault();return;}
-  if(!parseData($('nData').value)||parseData($('nData').value)<INICIO_CLIPPING||parseData($('nData').value)>hojeLocal()){ ev.preventDefault(); alert('Informe uma data entre 01/01/2026 e hoje, no formato dd/mm/aaaa.'); return; }
-  var v=$('nVeic').value.trim(), id='m'+Date.now().toString(36);
-  var m={id:id,titulo:$('nTitulo').value.trim(),veiculo:v,data:parseData($('nData').value),link:$('nLink').value.trim(),termos:['Cadastro manual'],tom:$('nTom').value,assunto:$('nAssunto').value,alcance:$('nAlcance').value,origem:$('nOrigem').value,revisado:!!$('nTom').value};
-  local.manuais=local.manuais||[]; local.manuais.push(m); saveLocal();
-  var d=m.data; if(d&&periodoKey!=='all'){ var f=faixa(periodoKey); if(d<f.ini||d>f.fim){ anoPeriodo=d.slice(0,4);tipoPeriodo='m';periodoKey='m:'+d.slice(0,7); } }
-  setTimeout(function(){ montarPeriodos(); atualizar(); },0);
-});
+$('btnNew').onclick=function(){};
+$('formNew').addEventListener('submit',function(ev){ev.preventDefault();});
 Array.prototype.forEach.call(document.querySelectorAll('[data-close]'),function(b){b.addEventListener('click',function(){b.closest('dialog').close();});});
 
 /* ---------- navegação ---------- */
@@ -1005,6 +981,7 @@ Promise.all([
   montarPeriodos(); atualizar();
   if(!r[0]&&!todas().length) $('lista').innerHTML='<div class="empty">Ainda não há dados. Rode a coleta (aba Actions do repositório) e recarregue a página.</div>';
 });
+syncUi();
 window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados};
 })();
 </script>
