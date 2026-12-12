@@ -170,6 +170,17 @@ const server=http.createServer((req,res)=>{
  const exportPromise=page.waitForEvent('download');await page.locator('#btnExport').click();
  const exported=JSON.parse(fs.readFileSync(await (await exportPromise).path(),'utf8'));
  assert.equal(Object.keys(exported.over).length,2);
+ assert.equal(await page.locator('#btnBackupLegado').isVisible(),false);
+ const legado=JSON.stringify({over:{a123:{tom:'Positivo',revisado:true}},manuais:[],veiculos:{}});
+ await page.evaluate(raw=>localStorage.setItem('clipping-ascom-revisoes-v1',raw),legado);
+ await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
+ await page.locator('#btnBackupLegado').waitFor({state:'visible'});
+ const legadoPromise=page.waitForEvent('download');await page.locator('#btnBackupLegado').click();
+ assert.equal(fs.readFileSync(await (await legadoPromise).path(),'utf8'),legado);
+ assert.equal(await page.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1')),legado);
+ assert.equal(await page.evaluate(()=>window.__clip.todas().some(x=>x.id==='a123')),false);
+ await page.evaluate(()=>localStorage.removeItem('clipping-ascom-revisoes-v1'));
+
  assert.equal(await page.locator('#btnClearLocal').isVisible(),false);
  assert.equal(await page.locator('#btnImportRev').isDisabled(),true);
  await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
