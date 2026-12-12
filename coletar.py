@@ -290,6 +290,7 @@ PASTA = Path(__file__).parent / "dados"
 JSON_PATH, CSV_PATH = PASTA / "clipping.json", PASTA / "clipping.csv"
 CACHE_PATH, RESUMO_PATH = PASTA / "cache_textos.json", PASTA / "ultima_coleta.json"
 VEICULOS_PATH, REVISOES_PATH = PASTA / "veiculos_sem_nome.json", PASTA / "revisoes.json"
+EXCLUSOES_PATH = PASTA / "exclusoes_confirmadas.json"
 RESULTADOS_PATH = PASTA / "ultima_coleta_resultados.json"
 USO_APIS_PATH = PASTA / "consumo_apis.json"
 UA = "Mozilla/5.0 (compatible; ClippingASCOM/1.0)"
@@ -737,7 +738,8 @@ def carregar_cache():
 
 def salvar_cache():
     PASTA.mkdir(exist_ok=True)
-    itens = list(CACHE_TEXTOS.items())[-LIMITE_CACHE:]
+    exclusoes = carregar_exclusoes()
+    itens = [(k, v) for k, v in CACHE_TEXTOS.items() if limpar_url(k) not in exclusoes and limpar_url(v.get("final")) not in exclusoes][-LIMITE_CACHE:]
     CACHE_PATH.write_text(json.dumps(dict(itens), ensure_ascii=False), encoding="utf-8")
 
 def limpar_url(url):
@@ -757,6 +759,18 @@ def limpar_url(url):
          if not k.lower().startswith(("utm_", "fbclid", "gclid", "amp"))]
     caminho = p.path.rstrip("/") or "/"
     return urllib.parse.urlunsplit((p.scheme, p.netloc.lower(), caminho, urllib.parse.urlencode(q), ""))
+
+def carregar_exclusoes():
+    """Referências mínimas de exclusões confirmadas: não são registros do clipping."""
+    if not EXCLUSOES_PATH.exists():
+        return set()
+    bruto = json.loads(EXCLUSOES_PATH.read_text(encoding="utf-8"))
+    itens = bruto["itens"]
+    urls = {limpar_url(x["url"]) for x in itens}
+    if "" in urls or len(urls) != len(itens):
+        raise ValueError("Lista de exclusões inválida ou duplicada")
+    return urls
+
 
 def endereco_google(link, baixar_fn=baixar):
     """Endereço real de uma matéria cujo link é do Google Notícias (que só redireciona pelo navegador).
@@ -1821,7 +1835,12 @@ def principal(argv=None, baixar_fn=baixar):
         fim = lerdata(a.fim) if a.fim else hoje
 
     regs = carregar()
+    exclusoes = carregar_exclusoes()
+    regs = [r for r in regs if limpar_url(r.get("link")) not in exclusoes]
     carregar_cache()
+    for k in list(CACHE_TEXTOS):
+        if limpar_url(k) in exclusoes or limpar_url(CACHE_TEXTOS[k].get("final")) in exclusoes:
+            CACHE_TEXTOS.pop(k)
     if a.renomear:
         revisoes = None
         if REVISOES_PATH.exists():
@@ -1911,6 +1930,10 @@ def principal(argv=None, baixar_fn=baixar):
                 resultados_auditoria.append(resultado_coleta(
                     it, fonte, desc, "fora_escopo", "Domínio não jornalístico, institucional ou rede social."))
                 continue
+            if limpar_url(it.get("link")) in exclusoes:
+                saude["fora_escopo"] += 1
+                resultados_auditoria.append(resultado_coleta(it, fonte, desc, "fora_escopo", "Exclusão editorial confirmada anteriormente."))
+                continue
             existente = indice.achar(it)
             if existente:
                 saude["duplicadas"] += 1
@@ -1934,6 +1957,10 @@ def principal(argv=None, baixar_fn=baixar):
                 if reg.get("descartada"):
                     descartadas += 1
                     saude["falsos_positivos"] += 1
+            if limpar_url(reg.get("link")) in exclusoes:
+                saude["fora_escopo"] += 1
+                resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "fora_escopo", "Exclusão editorial confirmada após resolução de URL."))
+                continue
             indice.add(reg); regs.append(reg); novos += 1; achou += 1
             situacao = situacao_editorial(reg)
             if situacao == "valida":

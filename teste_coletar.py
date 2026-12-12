@@ -24,6 +24,19 @@ def pagina(corpo, data=None, titulo="Matéria de teste do clipping"):
             f"<footer>Unifesspa rodapé</footer></body></html>")
 
 
+class TestExclusoesConfirmadas(unittest.TestCase):
+    def test_normaliza_e_rejeita_lista_invalida(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "exclusoes.json"
+            with patch.object(c, "EXCLUSOES_PATH", p):
+                self.assertEqual(c.carregar_exclusoes(), set())
+                p.write_text(json.dumps({"itens": [{"url": "https://example.org/a/?utm_source=x"}]}))
+                self.assertEqual(c.carregar_exclusoes(), {"https://example.org/a"})
+                p.write_text(json.dumps({"itens": [{"url": "invalida"}]}))
+                with self.assertRaises(ValueError):
+                    c.carregar_exclusoes()
+
+
 class TestTermosInstitucionais(unittest.TestCase):
     def test_somente_sigla_e_nome_completo(self):
         esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}
