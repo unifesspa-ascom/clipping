@@ -28,12 +28,12 @@ def main():
     opener=urllib.request.build_opener(SemRedirect)
     rel={"inicio":"2026-12-05","fim":"2026-12-12","testes":[],"nota":"Uma página por termo e modo. Datas de snippets não confirmadas; URLs candidatas não são notícias validadas."}
     parar=False
-    for modo,chave in (("search","organic"),("news","news")):
+    for modo,chave in (("search","organic"),):
         for termo in c.TERMOS_BASE:
-            q='"'+termo+'" after:2026-12-04 before:2026-12-13 -site:unifesspa.edu.br -site:instagram.com -site:facebook.com -site:youtube.com -site:linkedin.com'
+            q='"'+termo+'"'
             item={"modo":modo,"termo":termo}
             try:
-                payload={"q":q,"gl":"br","hl":"pt-br","num":10}
+                payload={"q":q,"gl":"br","hl":"pt-br","num":10,"tbs":"qdr:w"}
                 req=urllib.request.Request("https://google.serper.dev/"+modo,
                     data=json.dumps(payload,ensure_ascii=False).encode("utf-8"),
                     headers={"X-API-KEY":token,"Content-Type":"application/json"},
@@ -55,7 +55,8 @@ def main():
                          "dominio":dom,"link":link,"resumo":""}
                     escopo=bool(c.eh_proprio(reg) or c.eh_rede_social(link) or
                                 not c.eh_materia(link) or c.motivo_nao_jornalistico(reg))
-                    candidatos.append({"url":link,"titulo":titulo,"data_informada":x.get("date"),
+                    redirecionamento = dom == "google.com" or dom.endswith(".google.com")
+                    candidatos.append({"url":"" if redirecionamento else link,"redirecionamento_google":redirecionamento,"titulo":titulo,"data_informada":x.get("date"),
                                        "dominio":dom,"ja_no_acervo":link in urls,
                                        "fora_escopo_indicativo":escopo,
                                        "mencao_metadados":c.cita(c.norm(titulo+" "+str(x.get("snippet") or "")))})
