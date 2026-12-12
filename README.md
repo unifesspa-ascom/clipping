@@ -105,6 +105,8 @@ Antes de alterar títulos, nomes de veículos ou consolidar URLs, concilie IDs (
 
 ## 7. Auditoria e histórico
 
+**Trafilatura (apoio à triagem):** workflow manual **Auditoria complementar Trafilatura**. Escolha intervalo, offset e limite (1–20 URLs), consulte o artefato `evidencias-trafilatura` em CSV/JSON. Compara os mesmos bytes HTML com o extrator original, respeita robots.txt e interrompe novos acessos ao domínio diante de 401/403/429/503. Não modifica a base, cache ou Supabase, não guarda texto integral nem decide classificação. A seleção considera as pendências da base estática; confira a situação atual no painel antes de revisar. O offset é estável apenas para uma mesma versão do acervo e recorte. Não há instalação de Trafilatura na coleta diária.
+
 - [Acompanhamento operacional e decisões de 2026/2027](auditoria/acompanhamento-2027.md)
 - [Reconciliação histórica Media Cloud](auditoria/reconciliacao-mediacloud-2026.json)
 - [Auditoria de pendências de 06/12/2026](auditoria/auditoria-pendencias-2026-12-06.json)

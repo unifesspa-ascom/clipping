@@ -1,0 +1,57 @@
+name: Auditoria complementar Trafilatura
+on:
+  workflow_dispatch:
+    inputs:
+      inicio:
+        description: 'Data inicial AAAA-MM-DD'
+        default: '2026-01-01'
+        required: true
+      fim:
+        description: 'Data final AAAA-MM-DD (vazio = hoje UTC)'
+        required: false
+      offset:
+        description: 'Número de URLs elegíveis a pular (mesmo recorte da execução anterior)'
+        default: '0'
+        required: true
+      limite:
+        description: 'Número máximo de páginas (1–20)'
+        default: '12'
+        required: true
+  push:
+    branches: [auditoria-trafilatura-dez2026]
+    paths: ['auditoria/auxiliar_trafilatura.py', '.github/workflows/auditar-trafilatura.yml']
+permissions:
+  contents: read
+concurrency:
+  group: auditoria-trafilatura
+  cancel-in-progress: false
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install trafilatura==2.4.0
+      - run: python -m unittest -q teste_coletar
+      - name: Comparar extratores sem modificar a base
+        env:
+          INICIO: ${{ inputs.inicio }}
+          FIM: ${{ inputs.fim }}
+          OFFSET: ${{ inputs.offset }}
+          LIMITE: ${{ inputs.limite }}
+        shell: bash
+        run: |
+          python auditoria/auxiliar_trafilatura.py --inicio "${INICIO:-2026-01-01}" --fim "${FIM:-$(date -u +%F)}" --offset "${OFFSET:-0}" --limite "${LIMITE:-8}"
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-trafilatura
+          path: |
+            resultado-trafilatura.json
+            resultado-trafilatura.csv
+          retention-days: 30
