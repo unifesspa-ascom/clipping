@@ -8715,6 +8715,26 @@
   "situacao_editorial": "valida"
  },
  {
+  "data": "2026-10-05",
+  "veiculo": "cksonline.com.br",
+  "titulo": "Canaã dos Carajás comemora 32 anos e prefeita celebra investimentos em infraestrutura, educação e saúde",
+  "link": "https://cksonline.com.br/canaa-dos-carajas-comemora-32-anos-e-prefeita-celebra-investimentos-em-infraestrutura-educacao-e-saude",
+  "dominio": "cksonline.com.br",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Balanço municipal de aniversário destaca a implantação do campus da Unifesspa entre os investimentos educacionais.",
+  "mencoes": 2,
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-10-04",
   "veiculo": "Correio de Carajás",
   "titulo": "Marabaenses madrugam para votar e formam filas antes da abertura dos portões",
@@ -10027,6 +10047,25 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 1,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-09-12",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "Airton Faleiro tem R$ 142,3 milhões em emendas empenhadas desde 2023; saúde, campo e infraestrutura estão entre prioridades",
+  "link": "https://ver-o-fato.com.br/airton-faleiro-tem-r-1423-milhoes-em-emendas-empenhadas-desde-2023-saude-campo-e-infraestrutura-estao-entre-prioridades",
+  "dominio": "ver-o-fato.com.br",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Levantamento de emendas parlamentares inclui indicação de R$ 500 mil em 2023 para reestruturação e modernização de campus da Unifesspa; indicação não equivale a pagamento.",
+  "mencoes": 2,
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
   "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
@@ -12075,6 +12114,26 @@
   ],
   "verificada": true,
   "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-07-23",
+  "veiculo": "cksonline.com.br",
+  "titulo": "Canaã dos Carajás: Unifesspa anuncia resultado final do processo seletivo 2026",
+  "link": "https://cksonline.com.br/canaa-dos-carajas-unifesspa-anuncia-resultado-final-do-processo-seletivo-2026",
+  "dominio": "cksonline.com.br",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Portal divulga resultado final da seleção de quatro cursos de graduação ofertados em parceria com a Prefeitura de Canaã dos Carajás.",
+  "mencoes": 3,
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
