@@ -448,6 +448,54 @@ class TestAPIs(Base):
                         lambda _url: json.dumps({"articles": artigos}).encode(), avisos)
         self.assertTrue(any("truncada" in aviso for aviso in avisos))
 
+    def test_gdelt_unifica_termos_e_preserva_janela(self):
+        hoje = date(2026, 12, 12)
+        tarefas = list(c.tarefas(["gdelt"], hoje-timedelta(days=7), hoje, 7, hoje))
+        self.assertEqual(len(tarefas), 1)
+        downloader = Mock(return_value=b'{"articles":[]}')
+        self.assertEqual(tarefas[0][2](downloader, []), [])
+        params = c.urllib.parse.parse_qs(c.urllib.parse.urlsplit(downloader.call_args.args[0]).query)
+        self.assertEqual(params["query"], ['("Unifesspa" OR "Universidade Federal do Sul e Sudeste do Pará") sourcelang:portuguese'])
+        self.assertEqual(params["startdatetime"], ["20261205000000"])
+        self.assertEqual(params["enddatetime"], ["20261212235959"])
+
+    def test_gdelt_retry_after_longo_sem_alterar_outras_fontes(self):
+        headers = email.message.Message()
+        headers["Retry-After"] = "120"
+        erro = c.urllib.error.HTTPError("https://example.test", 429, "Too Many Requests", headers, None)
+        with patch.object(c, "gdelt_baixar_uma_vez", side_effect=[erro, b'{"articles":[]}']) as baixar, patch("time.sleep") as dormir:
+            self.assertEqual(c.consulta_gdelt("Unifesspa", date(2026, 12, 1), date(2026, 12, 2)), [])
+        self.assertEqual(baixar.call_count, 2)
+        dormir.assert_called_once_with(120.0)
+        self.assertIsNone(c.espera_retentativa("120", 0))
+        headers.replace_header("Retry-After", "3600")
+        with patch.object(c, "gdelt_baixar_uma_vez", side_effect=erro) as baixar, patch("time.sleep") as dormir:
+            with self.assertRaises(c.urllib.error.HTTPError):
+                c.consulta_gdelt("Unifesspa", date(2026, 12, 1), date(2026, 12, 2))
+        self.assertEqual(baixar.call_count, 1)
+        dormir.assert_not_called()
+
+    def test_gdelt_respostas_vazias_invalidas_nao_sao_sucesso(self):
+        for corpo in (b"", b"{}", b'{"articles":null}', b'{"articles":[null]}'):
+            with self.subTest(corpo=corpo):
+                downloader = Mock(return_value=corpo)
+                with self.assertRaises(c.GDELTRespostaInvalida):
+                    c.consulta_gdelt("Unifesspa", date(2026, 12, 1), date(2026, 12, 2), downloader)
+                self.assertEqual(downloader.call_count, c.GDELT_TENTATIVAS)
+
+    def test_buscas_direcionadas_portais_com_falha(self):
+        hoje = date(2026, 12, 12)
+        tarefas = list(c.tarefas(["sites"], hoje-timedelta(days=7), hoje, 7, hoje))
+        for dom, nome in c.LOCAIS_FALLBACK_BUSCA.items():
+            for fonte in (nome+" (Google direcionado)", nome+" (Bing)"):
+                ts = [t for t in tarefas if t[0] == fonte]
+                self.assertEqual(len(ts), 2)
+                self.assertTrue(all(t[3] == nome for t in ts))
+                downloader = Mock(return_value=b'<rss><channel/></rss>')
+                ts[0][2](downloader, [])
+                params = c.urllib.parse.parse_qs(c.urllib.parse.urlsplit(downloader.call_args.args[0]).query)
+                self.assertIn("site:"+dom, params["q"][0])
+
     def test_baixar_respeita_retry_after(self):
         headers = email.message.Message()
         headers["Retry-After"] = "2"
