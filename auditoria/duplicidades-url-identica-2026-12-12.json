@@ -1,0 +1,268 @@
+{
+  "data": "2026-12-12",
+  "base_blob": "46df6daef118fa2ca54b198f70ac2b76efcc85c0",
+  "registros_base": 1400,
+  "criterio": "URL HTTP(S) literal idêntica. Não agrupa republicações com endereços distintos; não inclui cadastros manuais ou revisões compartilhadas no Supabase.",
+  "grupos": 10,
+  "registros_excedentes": 10,
+  "validos_excedentes": 6,
+  "decisao": "Somente diagnóstico. Não excluir, renomear ou migrar registros sem conferir revisões/IDs no Supabase; preservar a união das fontes, conflitos de tom e histórico.",
+  "pares": [
+    {
+      "url": "https://ufrn.br/imprensa/noticias/108769/to-no-clima-conquista-dois-premios-em-simposio-de-comunicacao",
+      "registros": [
+        {
+          "id": "aimynqt",
+          "titulo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN",
+          "veiculo": "ufrn.br",
+          "data": "2026-12-07",
+          "situacao": "pendente",
+          "fontes": [
+            "Alerta do Google"
+          ]
+        },
+        {
+          "id": "a1o3hdcy",
+          "titulo": "Tô no Clima conquista dois prêmios em simpósio de comunicação",
+          "veiculo": "Portal da UFRN",
+          "data": "2026-12-07",
+          "situacao": "pendente",
+          "fontes": [
+            "Google"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://g1.globo.com/pa/para/noticia/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba.ghtml",
+      "registros": [
+        {
+          "id": "a1qcvm8v",
+          "titulo": "Medicina na Unifesspa Marabá: inscrições abrem em dezembro",
+          "veiculo": "G1 Pará",
+          "data": "2026-12-07",
+          "situacao": "valida",
+          "fontes": [
+            "Media Cloud"
+          ]
+        },
+        {
+          "id": "awe9c1z",
+          "titulo": "Unifesspa abre inscrições em dezembro para a primeira turma de Medicina em Marabá",
+          "veiculo": "G1",
+          "data": "2026-12-07",
+          "situacao": "valida",
+          "fontes": [
+            "Google",
+            "Bing",
+            "G1 Pará",
+            "G1 Pará (Bing)",
+            "Alerta do Google",
+            "Media Cloud"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.radioberokanfm.com.br/2026/12/04/unifesspa-tera-vestibular-proprio-para-ingresso-em-2027",
+      "registros": [
+        {
+          "id": "ac9q6h7",
+          "titulo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027 - berokan fm",
+          "veiculo": "radioberokanfm.com.br",
+          "data": "2026-12-04",
+          "situacao": "valida",
+          "fontes": [
+            "Alerta do Google"
+          ]
+        },
+        {
+          "id": "a14ojdm3",
+          "titulo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027",
+          "veiculo": "Berokan FM",
+          "data": "2026-12-04",
+          "situacao": "valida",
+          "fontes": [
+            "Berokan FM"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.otempo.com.br/educacao/estudantes/nota-de-corte/unifesspa",
+      "registros": [
+        {
+          "id": "a16ejnzj",
+          "titulo": "Nota de corte da Unifesspa no Sisu 2026: todos os cursos",
+          "veiculo": "O Tempo",
+          "data": "2026-10-17",
+          "situacao": "valida",
+          "fontes": [
+            "Google"
+          ]
+        },
+        {
+          "id": "a1thy3vd",
+          "titulo": "Nota de corte Unifesspa 2026: todos os cursos | O TEMPO",
+          "veiculo": "O Tempo",
+          "data": "2026-10-17",
+          "situacao": "valida",
+          "fontes": [
+            "Alerta do Google"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://portalamazonia.com/educacao/defesa-tcc-cordel-para",
+      "registros": [
+        {
+          "id": "a7y5o42",
+          "titulo": "Estudante defende TCC em formato de cordel e surpreende banca examinadora em universidade do Pará",
+          "veiculo": "Portal Amazônia",
+          "data": "2026-10-07",
+          "situacao": "valida",
+          "fontes": [
+            "Bing",
+            "Google"
+          ]
+        },
+        {
+          "id": "ap26oiv",
+          "titulo": "Defesa de TCC em cordel surpreende em universidade do Pará",
+          "veiculo": "Portal Amazônia",
+          "data": "2026-10-07",
+          "situacao": "valida",
+          "fontes": [
+            "Google",
+            "Portal Amazônia"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-votacao-para-presidente-no-unifesspa-universidade-federal-do-sul-e-sudeste-do-para-na-51a-zona-eleitoral.ghtml",
+      "registros": [
+        {
+          "id": "a1306qwm",
+          "titulo": "Resultado das eleições 2026 em Rondon do Pará (PA): votação para presidente no Unifesspa - Universidade Federal do Sul e Sudeste do Pará, na 51ª zona eleitoral",
+          "veiculo": "G1 Pará",
+          "data": "2026-10-06",
+          "situacao": "descartada",
+          "fontes": [
+            "Google",
+            "G1 Pará"
+          ]
+        },
+        {
+          "id": "at198nv",
+          "titulo": "Eleições 2026 no Pará",
+          "veiculo": "G1 Pará",
+          "data": "2026-10-06",
+          "situacao": "descartada",
+          "fontes": [
+            "Bing"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://portalamazonia.com/cultura/carimbo-revalidacao-patrimonio",
+      "registros": [
+        {
+          "id": "a1fuibjv",
+          "titulo": "Carimbó passa por processo de revalidação como Patrimônio Cultural do Brasil",
+          "veiculo": "Portal Amazônia",
+          "data": "2026-10-05",
+          "situacao": "descartada",
+          "fontes": []
+        },
+        {
+          "id": "a1fuibjv",
+          "titulo": "Carimbó passa por processo de revalidação como Patrimônio Cultural do Brasil",
+          "veiculo": "Portal Amazônia",
+          "data": "2026-10-05",
+          "situacao": "descartada",
+          "fontes": [
+            "Google"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.esquerdadiario.com.br/Tecnicos-entram-em-greve-nas-federais-em-cenario-recorde-de-contingenciamento-de-verbas",
+      "registros": [
+        {
+          "id": "a1gxxnjn",
+          "titulo": "Técnicos entram em greve nas federais, em cenário recorde de contingenciamento de verbas",
+          "veiculo": "Esquerda Diário",
+          "data": "2026-02-25",
+          "situacao": "pendente",
+          "fontes": [
+            "Google"
+          ]
+        },
+        {
+          "id": "aaf5a",
+          "titulo": "Educação Técnicos entram em greve nas federais, em cenário recorde de contingenciamento de verbas",
+          "veiculo": "Esquerda Diário",
+          "data": "2026-02-25",
+          "situacao": "pendente",
+          "fontes": [
+            "Google"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://correiodecarajas.com.br/entre-universidade-e-ongs-maraba-constroi-redes-de-apoio-a-populacao-lgbti",
+      "registros": [
+        {
+          "id": "aqosxmk",
+          "titulo": "LGBTI+ Marabá: Redes de apoio combatem exclusão e garantem dignidade",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-02-07",
+          "situacao": "valida",
+          "fontes": [
+            "Google"
+          ]
+        },
+        {
+          "id": "aqd8zu7",
+          "titulo": "Entre universidade e ONGs, Marabá constrói redes de apoio à população LGBTI+",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-02-07",
+          "situacao": "valida",
+          "fontes": [
+            "Correio de Carajás"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://correiodecarajas.com.br/falta-de-acolhimento-institucional-amplia-sofrimento-mental-de-pessoas-lgbti-em-maraba",
+      "registros": [
+        {
+          "id": "a81gx1v",
+          "titulo": "Saúde Mental LGBTQIAPN+ em Marabá: Lacunas e Soluções da ONG",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-01-29",
+          "situacao": "valida",
+          "fontes": [
+            "Google"
+          ]
+        },
+        {
+          "id": "a3iswc1",
+          "titulo": "Falta de acolhimento institucional amplia sofrimento mental de pessoas LGBTI+ em Marabá",
+          "veiculo": "Correio de Carajás",
+          "data": "2026-01-29",
+          "situacao": "valida",
+          "fontes": [
+            "Correio de Carajás"
+          ]
+        }
+      ]
+    }
+  ]
+}
