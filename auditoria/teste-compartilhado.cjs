@@ -30,13 +30,20 @@ const server=http.createServer((req,res)=>{
  rows.set(id,row);writes++;return send(200,[row]);}
  return send(404,{});
  };
- async function open(){const page=await browser.newPage({acceptDownloads:true});page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',mock);await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await page.locator('#tipoPeriodo').selectOption('y');await page.locator('#tabNoticias').click();await page.locator('.item').first().waitFor();return page;}
- async function login(page,email='admin@example.invalid'){await page.locator('#syncEntrar').click();await page.locator('#syncEmail').fill(email);await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.waitForFunction(()=>document.querySelector('#syncModo').textContent.includes('Modo compartilhado'));}
+ async function open(){const page=await browser.newPage({acceptDownloads:true});page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',mock);await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});return page;}
+ async function login(page,email='admin@example.invalid'){await page.locator('#syncEntrar').click();await page.locator('#syncEmail').fill(email);await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});await page.locator('#tipoPeriodo').selectOption('y');await page.locator('#tabNoticias').click();await page.locator('.item').first().waitFor();}
  const a=await open(),b=await open();
  const item=p=>p.locator('.item').filter({hasText:'Pesquisa de teste'});
  const tone=(p,t)=>item(p).locator('[data-v="'+t+'"]');
- await tone(a,'Negativo').click();await a.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Negativo'));
- const local=await a.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1'));assert(local);
+ assert.equal(await a.locator('#appClipping').isVisible(),false);
+ assert.equal(await a.evaluate(()=>window.__clip.todas().length),0);
+ assert.equal(await a.locator('#syncBackup').isVisible(),true);
+ const local=JSON.stringify({over:{alegado:{tom:'Negativo'}},manuais:[],veiculos:{}});
+ await a.evaluate(v=>localStorage.setItem('clipping-ascom-revisoes-v1',v),local);
+ await a.reload();await a.locator('#syncEntrar').waitFor();
+ const download=a.waitForEvent('download');await a.locator('#syncBackup').click();
+ assert.equal(JSON.stringify(JSON.parse(fs.readFileSync(await (await download).path(),'utf8'))),local);
+ assert.equal(writes,0);
  await login(a);await login(b);
  assert.equal(await tone(a,'Negativo').getAttribute('aria-pressed'),'false');
  assert.equal(await a.locator('#btnNew').isDisabled(),true);
@@ -50,7 +57,7 @@ const server=http.createServer((req,res)=>{
  const viewer=await open();await login(viewer,'viewer@example.invalid');assert.equal(await tone(viewer,'Negativo').isDisabled(),true);
  unavailable=true;await a.locator('#syncAtualizar').click();await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sem conexão'));assert.equal(await a.locator('#btnRgiCsv').isDisabled(),true);
  unavailable=false;await a.locator('#syncAtualizar').click();await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sincronizado'));
- await a.locator('#syncSair').click();await a.waitForFunction(()=>document.querySelector('#syncModo').textContent.includes('Modo local'));assert.equal(await a.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1')),local);
- assert.equal(await a.evaluate(()=>window.__clip.todas().some(x=>x.tom==='Negativo')),true);
+ await a.locator('#syncSair').click();await a.locator('#acessoClipping').waitFor({state:'visible'});assert.equal(await a.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1')),local);
+ assert.equal(await a.evaluate(()=>window.__clip.todas().length),0);assert.equal(await a.locator('#appClipping').isVisible(),false);
  assert.deepEqual(errors,[]);console.log('OK: modo compartilhado, conflito, lote, RGI, visualizador, falha de rede e preservação do backup local (API simulada).');
  }finally{if(browser)await browser.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
