@@ -42,12 +42,11 @@ Os termos de pesquisa institucional são somente **Unifesspa** e **Universidade 
 | Google Alertas | RSS dos alertas configurados para os dois termos. |
 | Media Cloud | Pesquisa textual via cliente Python 5.2.0, token em secret; preservar cotas e não repetir retrospectivas concluídas sem justificativa. |
 | GDELT DOC | Janela de aproximadamente 90 dias; consulta OR única, até seis tentativas e orçamento de dez minutos por tarefa, incluindo subdivisões. Respeita Retry-After dentro do orçamento e diferencia resposta inválida de lista vazia válida. |
-| Currents API | Em avaliação. Limite interno de 200 requisições/dia UTC; até 20 resultados por página e janelas de até sete dias; histórico disponível segundo o plano de até 30 dias. |
 | Portais regionais | WordPress, RSS, sitemaps e buscas restritas ao domínio pelo Google/Bing. |
 
 Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal Pebão, Carajás O Jornal e Sudeste Paraense mantêm os canais diretos e contam também com Google e Bing direcionados após falhas observadas em 12/12/2026. O diagnóstico isolado de canais regionais testa HTTPS, WordPress, RSS e sitemaps com e sem www.
 
-**Fontes não integradas:** BigQuery/GDELT GKG encontrou duas URLs em 30 dias (12/11–11/12/2026), ambas já no acervo; não adiciona notícias inéditas nesse teste. Não substituir a pesquisa textual DOC por GKG. GNews está fora da rotina por elegibilidade não confirmada; o código diagnóstico tem teto interno de 40 chamadas/dia. World News API, NewsData.io, NewsAPI.ai/Event Registry e The News API ficaram fora da rotina por restrições de termos, plano, histórico, créditos ou falhas de acesso. Não execute testes adicionais sem verificar autorização e limites.
+**Fontes fora da rotina:** Currents foi desativado por baixa contribuição observada (teste de sete consultas em 12/12/2026: controles gerais responderam, quatro variantes institucionais e UFPA retornaram zero). Permanece disponível explicitamente com `--fontes currents`, com o teto interno de 200 chamadas/dia UTC; não é chamado pela coleta padrão.  BigQuery/GDELT GKG encontrou duas URLs em 30 dias (12/11–11/12/2026), ambas já no acervo; não adiciona notícias inéditas nesse teste. Não substituir a pesquisa textual DOC por GKG. GNews está fora da rotina por elegibilidade não confirmada; o código diagnóstico tem teto interno de 40 chamadas/dia. World News API, NewsData.io, NewsAPI.ai/Event Registry e The News API ficaram fora da rotina por restrições de termos, plano, histórico, créditos ou falhas de acesso. Não execute testes adicionais sem verificar autorização e limites.
 
 ## 4. Coleta, operação e monitoramento
 
@@ -69,7 +68,7 @@ Os comandos de coleta modificam a base local. Para análises extraordinárias, u
 | `dados/ultima_coleta_resultados.json` | Metadados dos retornos e decisões de triagem; não contém o texto integral das matérias. |
 | `dados/veiculos_sem_nome.json` | Diagnóstico de veículos sem identificação padronizada. |
 
-Tokens usados pela rotina: `MEDIACLOUD_API_TOKEN` e `NEWS_API_TOKEN` (Currents). GNews e World News não recebem chamadas na rotina.
+Token usado pela rotina: `MEDIACLOUD_API_TOKEN`. `NEWS_API_TOKEN` permanece disponível exclusivamente para execução explícita de Currents. GNews e World News não recebem chamadas na rotina.
 
 Na seção **Saúde e eficiência das fontes**, confira o resultado da última coleta e a contribuição das fontes no período selecionado. Exclusivas significa que há uma única fonte registrada; não prova que outra fonte não teria encontrado a notícia. A soma por fonte pode exceder o total de registros, a proveniência histórica pode estar incompleta e duplicidades não conciliadas podem influenciar as contagens. Falhas e avisos não equivalem a zero notícias.
 
@@ -109,8 +108,9 @@ Antes de alterar títulos, nomes de veículos ou consolidar URLs, concilie IDs (
 - [Auditoria de pendências de 06/12/2026](auditoria/auditoria-pendencias-2026-12-06.json)
 - [Revisão de resumos](auditoria/revisao-resumos-2026.json)
 - [Experimentos de extração e cobertura de 12/12/2026](auditoria/experimentos-fontes-2026-12-12.md)
+- [Continuação: Currents, Zé Dudu e URLs candidatas](auditoria/experimentos-fontes-continuidade-2026-12-12.md)
 
-Os JSONs de auditoria são evidências históricas, não números atuais do acervo. Em 12/12/2026, o teste BigQuery não trouxe URLs inéditas; a análise do acervo identificou dez grupos de URLs HTTP(S) idênticas, com seis registros validados excedentes. A conciliação fica separada para preservar classificações. Currents e a cobertura de Media Cloud seguem em avaliação.
+Os JSONs de auditoria são evidências históricas, não números atuais do acervo. Em 12/12/2026, o teste BigQuery não trouxe URLs inéditas; a análise do acervo identificou dez grupos de URLs HTTP(S) idênticas, com seis registros validados excedentes. A conciliação fica separada para preservar classificações. Currents está fora da rotina; a cobertura marginal do Media Cloud segue em avaliação.
 
 ### Limpeza de dezembro de 2026
 
@@ -135,4 +135,4 @@ Scripts retirados:
 
 ## 8. Evolução
 
-Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regionais, avaliar Currents e cobertura Media Cloud, conciliar duplicidades preservando revisões e concluir a migração de classificações legadas. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.
+Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regionais, avaliar cobertura Media Cloud, conciliar duplicidades preservando revisões e concluir a migração de classificações legadas. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.

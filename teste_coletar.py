@@ -31,7 +31,8 @@ class TestTermosInstitucionais(unittest.TestCase):
         self.assertEqual(set(c.TERMOS_BASE), esperados)
         self.assertEqual(set(c.TERMOS_SITES), esperados)
         self.assertEqual(set(c.ALERTAS_RSS.values()), esperados)
-        self.assertIn("currents", c.FONTES_ROTINA)
+        self.assertIn("currents", c.FONTES)
+        self.assertNotIn("currents", c.FONTES_ROTINA)
         self.assertNotIn("gnews", c.FONTES_ROTINA)
         hoje = date.today()
         tarefas = list(c.tarefas(

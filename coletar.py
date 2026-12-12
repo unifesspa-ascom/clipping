@@ -216,7 +216,7 @@ LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
 CACHE_VERSAO = 7           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "currents", "gnews", "locais",
           "sites", "feeds", "sitemaps", "alertas", "mediacloud"]
-FONTES_ROTINA = [fonte for fonte in FONTES if fonte != "gnews"]
+FONTES_ROTINA = [fonte for fonte in FONTES if fonte not in {"gnews", "currents"}]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
 # universidade. Antes de entrar no clipping, o texto da matéria é lido e conferido; quando não dá para
@@ -1702,7 +1702,7 @@ def principal(argv=None, baixar_fn=baixar):
     ap.add_argument("--janela", type=int, default=7, help="tamanho da janela em dias (padrão 7)")
     ap.add_argument("--fontes", default=",".join(FONTES_ROTINA),
                     help="fontes separadas por vírgula: " + ", ".join(FONTES)
-                    + " (padrão: fontes da rotina, sem GNews)")
+                    + " (padrão: fontes da rotina, sem GNews e Currents)")
     a = ap.parse_args(argv)
     fontes = [f.strip() for f in a.fontes.split(",") if f.strip()]
     invalidas = [f for f in fontes if f not in FONTES]

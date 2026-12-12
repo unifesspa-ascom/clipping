@@ -1,0 +1,9 @@
+# Continuação dos experimentos — 12/12/2026
+
+- [Catálogo individual Media Cloud](https://github.com/unifesspa-ascom/clipping/actions/runs/49018114836): oito buscas, sem erros; Zé Dudu (84566) localizado, sete outros veículos não confirmados pela busca nominal. Ausência por nome não prova ausência no índice.
+- [Comparação Zé Dudu](https://github.com/unifesspa-ascom/clipping/actions/runs/49018941429): 12/11–11/12; consulta às três coleções retornou 47 URLs distintas, 40 reconhecidas no acervo e sete não reconhecidas pela comparação de URL. Consulta individual retornou três URLs adicionais às coleções, todas já no acervo. Não ampliar configuração com ID 84566 por ora.
+- [Currents](https://github.com/unifesspa-ascom/clipping/actions/runs/49018889416): feed português 5, Brasil 20, sigla 0, nome com aspas 0, sem aspas 0, variante booleana 0, UFPA 0. A API responde; nenhum ganho institucional demonstrado. Retirada da rotina padrão; código, secret e opção explícita preservados. Não equivale a prova de ausência de cobertura em toda a base.
+
+## Revisão das sete URLs Media Cloud
+
+São candidatos, não sete notícias inéditas. O acervo contém títulos semelhantes em outros veículos. A URL do ac24horas corresponde a um registro pendente com mesmo título, veículo e data de 17/11/2026, mas link inválido `/`; é candidata a reparo de endereço, não inclusão duplicada. Preserve o ID e as revisões. A página TNOnline de 12/11/2026 foi lida: o corpo cita nominalmente a Universidade Federal do Sul e Sudeste do Pará no PLN 10/2026 (contribuições internacionais). O assunto geral é orçamento; a pertinência dessa menção exige o mesmo critério editorial aplicado a outras republicações. As seis outras URLs não puderam ser abertas pela navegação desta sessão, por isso ficam sem decisão. Nenhuma notícia, classificação ou configuração Supabase modificada.
