@@ -1,0 +1,27 @@
+name: Diagnóstico controlado Currents
+on:
+  push:
+    branches: [investigacao-extratores-dez2026]
+    paths: ['auditoria/diagnosticar_currents_controles.py', '.github/workflows/diagnostico-currents.yml']
+permissions:
+  contents: read
+jobs:
+  diagnostico:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python auditoria/diagnosticar_currents_controles.py
+        env:
+          NEWS_API_TOKEN: ${{ secrets.NEWS_API_TOKEN }}
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-currents
+          path: diagnostico-currents.json
+          retention-days: 30
