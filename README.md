@@ -46,6 +46,8 @@ Os termos de pesquisa institucional são somente **Unifesspa** e **Universidade 
 
 Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal Pebão, Carajás O Jornal e Sudeste Paraense mantêm os canais diretos e contam também com Google e Bing direcionados após falhas observadas em 12/12/2026. O diagnóstico isolado de canais regionais testa HTTPS, WordPress, RSS e sitemaps com e sem www.
 
+**Tavily:** fonte complementar da rotina; duas consultas avançadas por janela de oito dias, máximo de quatro chamadas/dia UTC (oito créditos). Usa secret `TAVILY_API_KEY`, sem respostas de IA, imagens ou texto integral. O teto local não inclui uso da conta em outros aplicativos nem o diagnóstico isolado de duas chamadas; mantenha cobrança de excedentes desabilitada. [Teste real](https://github.com/unifesspa-ascom/clipping/actions/runs/49022156225): 99 testes aprovados, duas consultas bem-sucedidas, uma publicação candidata inédita (Diário Contábil), e um registro bibliográfico fora de escopo. Nenhuma notícia importada pelo diagnóstico.
+
 **Fontes fora da rotina:** Currents foi desativado por baixa contribuição observada (teste de sete consultas em 12/12/2026: controles gerais responderam, quatro variantes institucionais e UFPA retornaram zero). Permanece disponível explicitamente com `--fontes currents`, com o teto interno de 200 chamadas/dia UTC; não é chamado pela coleta padrão.  BigQuery/GDELT GKG encontrou duas URLs em 30 dias (12/11–11/12/2026), ambas já no acervo; não adiciona notícias inéditas nesse teste. Não substituir a pesquisa textual DOC por GKG. GNews está fora da rotina por elegibilidade não confirmada; o código diagnóstico tem teto interno de 40 chamadas/dia. World News API, NewsData.io, NewsAPI.ai/Event Registry e The News API ficaram fora da rotina por restrições de termos, plano, histórico, créditos ou falhas de acesso. Não execute testes adicionais sem verificar autorização e limites.
 
 ## 4. Coleta, operação e monitoramento
@@ -68,7 +70,7 @@ Os comandos de coleta modificam a base local. Para análises extraordinárias, u
 | `dados/ultima_coleta_resultados.json` | Metadados dos retornos e decisões de triagem; não contém o texto integral das matérias. |
 | `dados/veiculos_sem_nome.json` | Diagnóstico de veículos sem identificação padronizada. |
 
-Token usado pela rotina: `MEDIACLOUD_API_TOKEN`. `NEWS_API_TOKEN` permanece disponível exclusivamente para execução explícita de Currents. GNews e World News não recebem chamadas na rotina.
+Tokens usados pela rotina: `MEDIACLOUD_API_TOKEN` e `TAVILY_API_KEY`. `NEWS_API_TOKEN` permanece disponível exclusivamente para execução explícita de Currents. GNews e World News não recebem chamadas na rotina.
 
 Na seção **Saúde e eficiência das fontes**, confira o resultado da última coleta e a contribuição das fontes no período selecionado. Exclusivas significa que há uma única fonte registrada; não prova que outra fonte não teria encontrado a notícia. A soma por fonte pode exceder o total de registros, a proveniência histórica pode estar incompleta e duplicidades não conciliadas podem influenciar as contagens. Falhas e avisos não equivalem a zero notícias.
 
