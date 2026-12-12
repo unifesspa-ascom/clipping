@@ -1,0 +1,44 @@
+/* Cliente de revisões compartilhadas. Chave publicável; autorização no PostgreSQL/RLS. */
+(function(){
+'use strict';
+const api="https://lmsnjvyegdfoexzqlyhk.supabase.co",key="sb_publishable_P_F4Afdmz3MyhbW1qqCEEA_Z61werFz";
+const safe=id=>typeof id==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(id)&&!['__proto__','prototype','constructor','piloto_sync_2026'].includes(id);
+class ClippingSync{
+ constructor(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.email='';}
+ clear(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.email='';}
+ async request(path,options={}){
+  if(options.auth!==false&&this.token&&this.expires<Date.now()+30000)await this.renew();
+  const headers={apikey:key,'Content-Type':'application/json',...options.headers};
+  if(options.auth!==false&&this.token)headers.Authorization='Bearer '+this.token;
+  const r=await fetch(api+path,{method:options.method||'GET',headers,body:options.body===undefined?undefined:JSON.stringify(options.body),cache:'no-store',credentials:'omit',redirect:'error',signal:AbortSignal.timeout(20000)});
+  if(!r.ok){const e=new Error('Falha na comunicação com o banco');e.status=r.status;throw e;}
+  return r.status===204?null:r.json();
+ }
+ session(res){if(!res?.access_token||!res.refresh_token)throw Error('Sessão inválida');this.token=res.access_token;this.refresh=res.refresh_token;this.expires=Date.now()+Number(res.expires_in||3600)*1000;}
+ async renew(){if(!this.refresh)throw Object.assign(Error('Sessão expirada'),{status:401});this.session(await this.request('/auth/v1/token?grant_type=refresh_token',{auth:false,method:'POST',body:{refresh_token:this.refresh}}));}
+ async login(email,password){this.clear();try{this.session(await this.request('/auth/v1/token?grant_type=password',{auth:false,method:'POST',body:{email,password}}));await this.load();this.email=email;}catch(e){this.clear();throw e;}}
+ async logout(){try{if(this.token)await this.request('/auth/v1/logout?scope=local',{method:'POST'});}finally{this.clear();}}
+ async load(){
+  const m=await this.request('/rest/v1/clipping_membros?select=perfil&ativo=eq.true');if(!Array.isArray(m)||m.length!==1||!['administrador','editor','visualizador'].includes(m[0].perfil))throw Object.assign(Error('Sem autorização'),{status:403});
+  const rows=Object.create(null);let after='';
+  while(true){const page=await this.request('/rest/v1/clipping_revisoes?select=noticia_id,campos,versao,atualizado_em&order=noticia_id.asc&limit=500'+(after?'&noticia_id=gt.'+encodeURIComponent(after):''));
+   if(!Array.isArray(page))throw Error('Resposta inválida');if(!page.length)break;
+   for(const row of page)if(safe(row.noticia_id))rows[row.noticia_id]=row;
+   const last=page[page.length-1].noticia_id;if(last===after||typeof last!=='string')throw Error('Paginação inválida');after=last;
+  }
+  this.perfil=m[0].perfil;const changed=JSON.stringify(this.rows)!==JSON.stringify(rows);this.rows=rows;return changed;
+ }
+ version(id){return this.rows[id]?.versao||0;}
+ canEdit(){return ['administrador','editor'].includes(this.perfil);}
+ async save(id,patch,expected){
+  if(!safe(id)||!this.canEdit()||!this.token)throw Object.assign(Error('Sem autorização'),{status:403});
+  const old=this.rows[id],version=this.version(id);
+  if(version!==expected)throw Object.assign(Error('Versão desatualizada'),{status:409});
+  const campos={...(old?.campos||{}),...patch};
+  const rows=version?await this.request('/rest/v1/clipping_revisoes?noticia_id=eq.'+encodeURIComponent(id)+'&versao=eq.'+version,{method:'PATCH',headers:{Prefer:'return=representation'},body:{campos,versao:version+1}}):await this.request('/rest/v1/clipping_revisoes',{method:'POST',headers:{Prefer:'return=representation'},body:{noticia_id:id,campos}});
+  if(!Array.isArray(rows)||rows.length!==1||rows[0].noticia_id!==id||rows[0].versao!==version+1)throw Object.assign(Error('Conflito de revisão'),{status:409});
+  this.rows[id]=rows[0];return rows[0];
+ }
+}
+window.ClippingSync=ClippingSync;
+})();

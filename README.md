@@ -64,5 +64,14 @@ O coletor usa fontes abertas de notícias. Não inclui posts de redes sociais. R
 ## Auditoria de 2026
 Os arquivos em auditoria/ documentam consolidação de cópias, pendências, fontes institucionais e resultados retrospectivos. Parte dos candidatos ainda requer leitura integral. A cobertura histórica não é certificada como exaustiva.
 
+## Modo compartilhado (transição)
+O piloto de autenticação e sincronização foi validado com duas sessões e uma notícia fictícia. O modo compartilhado do painel usa o mesmo Supabase, com permissões por membro, histórico e controle otimista de versão. O ID reservado `piloto_sync_2026` não participa do acervo, relatórios ou exportações.
+- Acesse **Entrar no modo compartilhado** com a conta individual autorizada. O modo local é legado e continua separado; não há migração automática de dados, nem fallback de gravação local em caso de falha.
+- As revisões compartilhadas prevalecem sobre a base do repositório. Atualizações são consultadas a cada 15 segundos (exceto durante classificação em lote); alterações são gravadas antes de avançar na fila. Conflitos exigem revisar o valor atual antes de repetir. Em falha de rede, a edição e exportação ficam bloqueadas até nova consulta confirmada.
+- Nesta etapa, importação de arquivos, criação de matérias manuais e edição geral por veículo continuam exclusivamente no modo local; o cadastro compartilhado dessas categorias ainda precisa ser desenvolvido. Registros manuais já publicados no repositório são consultados e suas revisões podem ser compartilhadas.
+- Exporte o backup local de cada navegador antes da migração e preserve os originais. Compare os IDs e as revisões conflitantes antes de importar; não atribua a autoria histórica à pessoa que fizer a importação sem indicar sua procedência.
+- O repositório e acervo histórico no GitHub Pages continuam públicos; RLS protege as revisões novas no banco, não os arquivos públicos. Não publique backups de classificações no repositório. O cliente usa apenas chave publicável; senhas e chaves privadas não pertencem ao GitHub.
+- Testes: `node auditoria/teste-piloto.cjs` e `node auditoria/teste-compartilhado.cjs` (API simulada). A implantação definitiva depende do teste com contas reais, conciliação do backup e liberação dos demais usuários.
+
 ## Evolução futura
 Recomenda-se avaliar com a CTIC uma aplicação cliente-servidor com autenticação institucional real via OIDC/SSO, API autorizada no backend, PostgreSQL gerenciado institucionalmente, papéis por equipe e trilha de auditoria transacional para classificações. Segredos de provedores devem permanecer no gerenciador de segredos do ambiente de execução, nunca no navegador. A migração precisa incluir exportação/importação, controle de conflitos e cópia de segurança; esta recomendação não altera a arquitetura estática atual.
