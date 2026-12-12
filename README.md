@@ -46,6 +46,8 @@ Os termos de pesquisa institucional são somente **Unifesspa** e **Universidade 
 
 Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal Pebão, Carajás O Jornal e Sudeste Paraense mantêm os canais diretos e contam também com Google e Bing direcionados após falhas observadas em 12/12/2026. O diagnóstico isolado de canais regionais testa HTTPS, WordPress, RSS e sitemaps com e sem www.
 
+**Tavily experimental:** disponível com `--fontes tavily`; duas consultas avançadas por janela de oito dias, máximo de quatro chamadas/dia UTC (oito créditos). Usa secret `TAVILY_API_KEY`, sem respostas de IA, imagens ou texto integral. Ainda fora da coleta padrão, até validação real. O teto local não inclui uso da conta em outros aplicativos; mantenha cobrança de excedentes desabilitada.
+
 **Fontes fora da rotina:** Currents foi desativado por baixa contribuição observada (teste de sete consultas em 12/12/2026: controles gerais responderam, quatro variantes institucionais e UFPA retornaram zero). Permanece disponível explicitamente com `--fontes currents`, com o teto interno de 200 chamadas/dia UTC; não é chamado pela coleta padrão.  BigQuery/GDELT GKG encontrou duas URLs em 30 dias (12/11–11/12/2026), ambas já no acervo; não adiciona notícias inéditas nesse teste. Não substituir a pesquisa textual DOC por GKG. GNews está fora da rotina por elegibilidade não confirmada; o código diagnóstico tem teto interno de 40 chamadas/dia. World News API, NewsData.io, NewsAPI.ai/Event Registry e The News API ficaram fora da rotina por restrições de termos, plano, histórico, créditos ou falhas de acesso. Não execute testes adicionais sem verificar autorização e limites.
 
 ## 4. Coleta, operação e monitoramento

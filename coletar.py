@@ -202,7 +202,7 @@ GDELT_ORCAMENTO = 600     # segundos por tarefa, inclusive subdivisões de perí
 PAUSA_GDELT = 6          # o GDELT pede no mínimo 5 segundos entre consultas
 LIMITE_PAGINAS_CURRENTS = 5  # plano gratuito: até 100 resultados por termo
 LIMITE_PAGINAS_GNEWS = 5      # plano gratuito: até 50 resultados por termo
-LIMITES_REQUISICOES_API = {"currents": 200, "gnews": 40}
+LIMITES_REQUISICOES_API = {"currents": 200, "gnews": 40, "tavily": 4}
 REQUISICOES_API = {}
 USO_APIS = {}
 USO_APIS_VALIDO = True
@@ -215,8 +215,8 @@ LIMITE_LEITURA_EXTRA = 25  # matérias lidas por consulta de feed/sitemap para d
 LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
 CACHE_VERSAO = 7           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "currents", "gnews", "locais",
-          "sites", "feeds", "sitemaps", "alertas", "mediacloud"]
-FONTES_ROTINA = [fonte for fonte in FONTES if fonte not in {"gnews", "currents"}]
+          "sites", "feeds", "sitemaps", "alertas", "mediacloud", "tavily"]
+FONTES_ROTINA = [fonte for fonte in FONTES if fonte not in {"gnews", "currents", "tavily"}]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
 # universidade. Antes de entrar no clipping, o texto da matéria é lido e conferido; quando não dá para
@@ -1423,7 +1423,7 @@ def diagnostico_erro(exc):
     return type(exc).__name__ + (f" HTTP {status}" if isinstance(status, int) else "")
 
 
-def _baixar_json_api(fonte, url, cabecalhos, baixar_fn, avisos):
+def _reservar_requisicao_api(fonte, avisos):
     limite = LIMITES_REQUISICOES_API[fonte]
     if USO_APIS_ATIVO and not USO_APIS_VALIDO:
         aviso = "Contador diário de APIs inválido; chamadas autenticadas bloqueadas para proteger as cotas."
@@ -1446,6 +1446,12 @@ def _baixar_json_api(fonte, url, cabecalhos, baixar_fn, avisos):
         requests_hoje[fonte] = requests_hoje.get(fonte, 0) + 1
         USO_APIS["requests"] = requests_hoje
         USO_APIS_PATH.write_text(json.dumps(USO_APIS, ensure_ascii=False, indent=1), encoding="utf-8")
+    return True
+
+
+def _baixar_json_api(fonte, url, cabecalhos, baixar_fn, avisos):
+    if not _reservar_requisicao_api(fonte, avisos):
+        return None
     if baixar_fn is baixar:
         time.sleep(1)
         bruto = baixar_fn(url, cabecalhos)
@@ -1558,8 +1564,75 @@ def consulta_gnews(termo, ini, fim, baixar_fn=baixar, avisos=None):
     return itens
 
 
+TAVILY_EXCLUIR = ["unifesspa.edu.br", "tavily.com", "wanderboat.ai",
+                  "instagram.com", "facebook.com", "youtube.com", "linkedin.com",
+                  "tiktok.com", "x.com", "twitter.com", "portaldatransparencia.gov.br"]
+
+def _post_tavily(payload, token):
+    """Uma chamada POST, sem retentativa automática nem credencial em URL/log."""
+    req = urllib.request.Request("https://api.tavily.com/search",
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Authorization": "Bearer " + token, "Content-Type": "application/json"},
+        method="POST")
+    with urllib.request.urlopen(req, timeout=35) as r:
+        return json.load(r)
+
+
+def consulta_tavily(termo, ini, fim, avisos=None, post_fn=None):
+    """Busca avançada de 2 créditos, fim exclusivo; resultados passam pela triagem comum."""
+    avisos = avisos if avisos is not None else []
+    token = os.environ.get("TAVILY_API_KEY")
+    if not token:
+        raise RuntimeError("Tavily: secret ausente")
+    if termo not in TERMOS_BASE:
+        raise ValueError("Tavily: termo fora do escopo")
+    if not _reservar_requisicao_api("tavily", avisos):
+        return []
+    payload = {"query": '"' + termo + '"', "topic": "news",
+               "search_depth": "advanced", "max_results": 10,
+               "start_date": ini.isoformat(), "end_date": fim.isoformat(),
+               "filter_by_published_date": True, "include_published_date": True,
+               "exact_match": True, "exclude_domains": TAVILY_EXCLUIR,
+               "auto_parameters": False, "include_answer": False,
+               "include_raw_content": False, "include_images": False,
+               "include_usage": True}
+    try:
+        dados = (post_fn or _post_tavily)(payload, token)
+    except Exception as exc:
+        raise RuntimeError("Tavily: " + diagnostico_erro(exc)) from None
+    if not isinstance(dados, dict) or not isinstance(dados.get("results"), list):
+        raise RuntimeError("Tavily: resposta inesperada")
+    itens = []
+    for x in dados["results"]:
+        if not isinstance(x, dict):
+            continue
+        url = limpar_url(x.get("url"))
+        dom = dominio_de(url)
+        if not url or any(dom == d or dom.endswith("." + d) for d in TAVILY_EXCLUIR):
+            continue
+        pub = data_api(x.get("published_date"))
+        if not pub:
+            try:
+                pub = parsedate_to_datetime(str(x.get("published_date") or "")).date().isoformat()
+            except (TypeError, ValueError, OverflowError):
+                continue
+        if not ini.isoformat() <= pub < fim.isoformat():
+            continue
+        titulo = str(x.get("title") or "").strip()
+        if titulo:
+            itens.append(_item(titulo, "", dom, pub, url, str(x.get("content") or "")))
+    if len(dados["results"]) >= 10:
+        avisos.append("Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada.")
+    return itens
+
+
 def tarefas(fontes, ini, fim, janela, hoje):
     """Gera (fonte, descrição, função que devolve a lista de itens, nome forçado do veículo)."""
+    if "tavily" in fontes:
+        for termo in TERMOS_BASE:
+            for i, f in janelas(ini, fim, 8):
+                yield ("Tavily", f"{termo[:26]} {br(i)} a {br(f - timedelta(days=1))}",
+                       lambda baixar_fn, avisos, t=termo, a=i, b=f: consulta_tavily(t, a, b, avisos), None, termo)
     if "mediacloud" in fontes:
         yield ("Media Cloud", f"{br(ini)} a {br(fim)}",
                lambda baixar_fn, avisos: consulta_mediacloud(ini, fim), None, "Unifesspa")
@@ -1714,7 +1787,7 @@ def principal(argv=None, baixar_fn=baixar):
     ap.add_argument("--janela", type=int, default=7, help="tamanho da janela em dias (padrão 7)")
     ap.add_argument("--fontes", default=",".join(FONTES_ROTINA),
                     help="fontes separadas por vírgula: " + ", ".join(FONTES)
-                    + " (padrão: fontes da rotina, sem GNews e Currents)")
+                    + " (padrão: fontes da rotina, sem GNews, Currents e Tavily experimental)")
     a = ap.parse_args(argv)
     fontes = [f.strip() for f in a.fontes.split(",") if f.strip()]
     invalidas = [f for f in fontes if f not in FONTES]
@@ -1854,6 +1927,7 @@ def principal(argv=None, baixar_fn=baixar):
         saude["novas"] += achou
         print(f"{fonte:18} {desc[:60]:60} {len(itens):4} itens, {achou} novos", flush=True)
     for fonte_api, nome_fonte in (
+        ("tavily", "Tavily"),
         ("currents", "Currents API"),
         ("gnews", "GNews"),
     ):

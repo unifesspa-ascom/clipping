@@ -358,6 +358,40 @@ class TestVerificacao(Base):
         self.assertTrue(reg["resumo"])
 
 
+class TestTavily(Base):
+    def test_filtros_datas_e_cota(self):
+        chamadas = []
+        def post(payload, token):
+            chamadas.append(payload)
+            return {"results": [
+                {"url": "https://jornal.example/materia", "title": "Unifesspa",
+                 "published_date": "Wed, 09 Dec 2026 10:00:00 GMT", "content": "Notícia"},
+                {"url": "https://dados.unifesspa.edu.br/page", "title": "Unifesspa",
+                 "published_date": "2026-12-09"},
+                {"url": "https://jornal.example/sem-data", "title": "Unifesspa"},
+                {"url": "https://jornal.example/antiga", "title": "Unifesspa",
+                 "published_date": "2025-12-09"}]}
+        c.REQUISICOES_API.clear()
+        avisos = []
+        with patch.dict(os.environ, {"TAVILY_API_KEY": "teste"}):
+            for _ in range(4):
+                itens = c.consulta_tavily("Unifesspa", date(2026,12,5), date(2026,12,13), avisos, post)
+                self.assertEqual(len(itens), 1)
+                self.assertEqual(itens[0]["data"], "2026-12-09")
+            self.assertEqual(c.consulta_tavily("Unifesspa", date(2026,12,5), date(2026,12,13), avisos, post), [])
+        self.assertEqual(len(chamadas), 4)
+        self.assertTrue(chamadas[0]["filter_by_published_date"])
+        self.assertEqual(chamadas[0]["search_depth"], "advanced")
+        self.assertFalse(chamadas[0]["auto_parameters"])
+        self.assertTrue(any("teto diário" in a for a in avisos))
+
+    def test_rotina_experimental_e_janela(self):
+        self.assertIn("tavily", c.FONTES)
+        self.assertNotIn("tavily", c.FONTES_ROTINA)
+        fim = date(2026,12,12)
+        self.assertEqual(len(list(c.tarefas(["tavily"], fim-timedelta(days=7), fim, 7, fim))), 2)
+
+
 class TestAPIs(Base):
     def test_gnews_respeita_cota_diaria_persistida(self):
         respostas = []

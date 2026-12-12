@@ -1,0 +1,29 @@
+name: Diagnóstico Tavily
+on:
+  push:
+    branches: [integracao-tavily-dez2026]
+    paths: ['.github/workflows/diagnostico-tavily.yml', 'auditoria/diagnosticar_tavily.py']
+permissions:
+  contents: read
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest -q teste_coletar
+      - run: python auditoria/diagnosticar_tavily.py
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: diagnostico-tavily
+          path: diagnostico-tavily.json
+          retention-days: 30
