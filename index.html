@@ -212,7 +212,7 @@ a{color:var(--accent-ink)}
         <div><h1>Clipping de imprensa</h1><p>Matérias da imprensa que citam a Unifesspa</p></div>
       </div>
       <div class="actions">
-        <button class="btn" id="btnNew" type="button">+ Cadastrar matéria</button>
+        <button class="btn" id="btnNew" type="button" title="Cadastro manual compartilhado ainda em desenvolvimento">+ Cadastrar matéria</button>
         <button class="btn primary" id="btnBol" type="button"><span>Boletim (<span id="bolN">0</span>)</span></button>
       </div>
     </div>
@@ -370,7 +370,7 @@ var selBol=[], editing={};
  };
  $('syncAtualizar').onclick=syncLoad;
  $('syncSair').onclick=async function(){if(sharedBusy)return;sharedBusy=true;clearInterval(sharedTimer);var ok=true;try{await sync.logout();}catch(e){ok=false;}finally{shared=false;sharedReady=false;sharedBusy=false;selBol=[];$('bolN').textContent=0;editing={};syncStatus(ok?'Sessão encerrada. Entre novamente para acessar o clipping.':'Sessão local encerrada; revogação no servidor não confirmada.');atualizar();}};
- $('syncBackup').onclick=function(){baixar('revisoes-locais-backup.json',JSON.stringify(local,null,1),'application/json');};
+ $('syncBackup').onclick=function(){try{var raw=localStorage.getItem(LS);baixar('revisoes-locais-backup.json',raw===null?JSON.stringify(local,null,1):raw,'application/json');$('acessoStatus').textContent='Backup local baixado; os dados permanecem intactos.';}catch(e){$('acessoStatus').textContent='Não foi possível ler o armazenamento local. Preserve qualquer arquivo de backup existente.';}};
  async function saveShared(id,campos,expected){
    if(!sharedCanEdit()) {alert('Edição compartilhada indisponível. Verifique a conexão e sua permissão.');return false;}
    sharedBusy=true;syncUi();
@@ -384,7 +384,7 @@ var selBol=[], editing={};
 
 
 function loadLocal(){ try{ var raw=localStorage.getItem(LS); if(raw){var r=JSON.parse(raw); if(r&&r.over) return r; localLoadError=true;} }catch(e){localLoadError=true;} return {over:{},manuais:[],veiculos:{}}; }
-function saveLocal(){ try{ localStorage.setItem(LS,JSON.stringify(local)); storageError=false; }catch(e){ storageError=true; } avisar(); }
+
 
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function safeUrl(u){ return /^https?:\/\//i.test(u||'')?u:''; }
@@ -414,7 +414,7 @@ function corrigirTexto(s){
 function todas(){
   if(!shared||!sync||!sync.token)return [];
   var hoje=hojeLocal();
-  var ml=[]; var manuais=(repoRev.manuais||[]).filter(function(m){return !ml.some(function(x){return x.id===m.id;});}).concat(ml);
+  var manuais=repoRev.manuais||[];
   var arr=base.map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
   return arr.filter(function(r){return typeof r.data==='string'&&r.data>=INICIO_CLIPPING&&r.data<=hoje;}).map(function(r){
     var o=Object.assign({},repoRev.over[r.id],sync.rows[r.id]?.campos);
@@ -580,8 +580,7 @@ $('lista').addEventListener('click',async function(e){
 $('lista').addEventListener('change',async function(e){
   var s=e.target.closest('[data-f]'); if(!s) return; var card=s.closest('.item'), id=card.getAttribute('data-id'), campo=s.getAttribute('data-f'), v=s.value, expected=Number(card.getAttribute('data-versao'));
   var it=todas().filter(function(r){return r.id===id;})[0]; if(!it) return;
-  if(false&&campo==='alcance'&&it.veiculo&&chaveSegura(it.veiculo)&&v&&confirm('Aplicar o alcance "'+v+'" a todas as matérias de '+it.veiculo+'?')){ local.veiculos[it.veiculo]=v; saveLocal(); }
-  else { var o={}; o[campo]=v; await setOver(id,o,expected); }
+  var o={}; o[campo]=v; await setOver(id,o,expected);
   atualizar();
 });
 
@@ -617,6 +616,7 @@ function pintarLote(){
     '<button class="btn primary" type="button" data-lote="fim">Concluir</button>';
 }
 async function loteAcao(a){
+  if(sharedBusy)return;
   if(!sharedCanEdit()&&a!=='fim'&&a!=='pular')return;
   if(a==='fim'){ $('dlgLote').close(); return; }
   if(a==='pular'){ if(filaPos<fila.length){filaPos++;pintarLote();} return; }
@@ -884,7 +884,7 @@ function revisoesExportaveis(){
   var out={over:Object.assign({},repoRev.over),manuais:(repoRev.manuais||[]).slice(),veiculos:Object.assign({},repoRev.veiculos)};
   var overlay=Object.fromEntries(Object.entries(sync.rows).map(function(e){return [e[0],e[1].campos];}));
   Object.keys(overlay).forEach(function(k){out.over[k]=Object.assign({},out.over[k],overlay[k]);});
-  [].forEach(function(m){out.manuais=out.manuais.filter(function(x){return x.id!==m.id;}); out.manuais.push(m);});
+
   
   return out;
 }
