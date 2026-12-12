@@ -1,0 +1,26 @@
+name: Diagnóstico de dez portais regionais
+on:
+  push:
+    branches: [diagnostico-dez-portais-dez2026]
+    paths: ['auditoria/diagnosticar_dez_portais.py', '.github/workflows/diagnostico-dez-portais.yml']
+permissions:
+  contents: read
+jobs:
+  diagnosticar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install trafilatura==2.4.0
+      - run: python auditoria/diagnosticar_dez_portais.py
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-dez-portais
+          path: diagnostico-dez-portais.json
+          retention-days: 30
