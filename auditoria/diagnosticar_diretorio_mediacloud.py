@@ -35,48 +35,37 @@ def main():
     api = DirectoryApi(os.environ["MEDIACLOUD_API_TOKEN"])
     api.TIMEOUT_SECS = 25
     api.RATE_LIMIT_PER_MINUTE = 5
-    chamadas = 0
+    alvos = [
+        ("Portal Pebão", "portalpebao.com.br", "Pebão"),
+        ("Carajás O Jornal", "carajasojornal.com.br", "Carajás"),
+        ("Sudeste Paraense", "sudesteparaense.com", "Sudeste Paraense"),
+        ("Portal Debate Carajás", "debatecarajas.com.br", "Debate Carajás"),
+        ("Zé Dudu", "zedudu.com.br", "Zé Dudu"),
+        ("Carajás em Foco", "carajasemfoco.com.br", "Carajás em Foco"),
+        ("Gazeta Carajás", "gazetacarajas.com", "Gazeta Carajás"),
+        ("Diário do Pará", "diariodopara.com.br", "Diário do Pará"),
+    ]
     rel = {"gerado_em": datetime.now(timezone.utc).isoformat(),
-           "colecoes_atuais": [], "buscas_catalogo": [], "amostras_fontes": [],
-           "erros": [], "nota": "Metadados do catálogo, não cobertura de notícias. Amostras truncadas não comprovam ausência de fonte."}
-    def consultar(nome, fn):
-        nonlocal chamadas
-        if chamadas >= MAX_CHAMADAS:
-            return None
-        chamadas += 1
+           "buscas": [], "erros": [],
+           "nota": "Pesquisa pelo nome no catálogo. Ausência nesta consulta não comprova ausência no índice. Uma fonte cadastrada não comprova cobertura de notícias."}
+    for nome, alvo, termo in alvos:
         try:
-            return fn()
+            x = api.source_list(platform=DirectoryApi.PLATFORM_ONLINE_NEWS,
+                                name=termo, limit=100, offset=0)
+            fontes = [fonte(v) for v in x.get("results", [])]
+            exatos = [v for v in fontes if dominio(v["homepage"] or "") == alvo]
+            item = {"alvo": nome, "dominio": alvo, "termo": termo,
+                    "total": x.get("count"), "truncada": bool(x.get("next")),
+                    "correspondencias_dominio": exatos,
+                    "candidatos": fontes}
+            rel["buscas"].append(item)
         except Exception as exc:
             status = getattr(getattr(exc, "response", None), "status_code", None)
-            rel["erros"].append({"operacao": nome, "tipo": type(exc).__name__, "http": status})
-            # Parar em limitação ou erro de autorização, sem contornar cotas.
+            rel["erros"].append({"alvo": nome, "tipo": type(exc).__name__, "http": status})
             if status in (401, 403, 429):
-                chamadas = MAX_CHAMADAS
-            return None
-    for cid in ATUAIS:
-        x = consultar("colecao_atual_"+str(cid), lambda cid=cid: api.collection(cid))
-        if isinstance(x, dict):
-            rel["colecoes_atuais"].append(colecao(x))
-    for termo in ("Pará", "Brazil"):
-        x = consultar("colecoes_"+termo, lambda termo=termo: api.collection_list(
-            platform=DirectoryApi.PLATFORM_ONLINE_NEWS, name=termo, limit=100, offset=0))
-        if isinstance(x, dict):
-            rel["buscas_catalogo"].append({"termo": termo, "total": x.get("count"),
-                "truncada": bool(x.get("next")), "colecoes": [colecao(v) for v in x.get("results", [])]})
-    for cid in ATUAIS:
-        x = consultar("fontes_"+str(cid), lambda cid=cid: api.source_list(
-            collection_id=cid, limit=100, offset=0))
-        if isinstance(x, dict):
-            fontes = [fonte(v) for v in x.get("results", [])]
-            encontradas = sorted({dominio(v["homepage"] or "") for v in fontes} & set(FOCO))
-            rel["amostras_fontes"].append({"colecao_id": cid, "total": x.get("count"),
-                "truncada": bool(x.get("next")), "quantidade_lida": len(fontes),
-                "dominios_foco_encontrados": encontradas, "fontes": fontes})
-    rel["limite_chamadas_metodos"] = MAX_CHAMADAS
+                break
     Path("diagnostico-diretorio-mediacloud.json").write_text(json.dumps(rel, ensure_ascii=False, indent=2), encoding="utf-8")
-    resumo = dict(rel)
-    resumo["amostras_fontes"] = [{k:v for k,v in a.items() if k!="fontes"} for a in rel["amostras_fontes"]]
-    print("CATALOGO", json.dumps(resumo, ensure_ascii=False), flush=True)
+    print("CATALOGO_ALVOS", json.dumps(rel, ensure_ascii=False), flush=True)
 
 if __name__ == "__main__":
     main()
