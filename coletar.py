@@ -24,7 +24,7 @@ Uso:
 Os resultados ficam em dados/clipping.json e dados/clipping.csv. Rodar de novo
 acrescenta o que for novo e não duplica o que já existe.
 """
-import argparse, base64, csv, gzip, html, json, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
+import argparse, base64, csv, gzip, html, json, math, os, re, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from datetime import date, datetime, timedelta, timezone
@@ -39,6 +39,7 @@ TERMOS = [
 # Todas as buscas institucionais usam os mesmos dois termos.
 TERMOS_BASE = TERMOS[:]
 TERMOS_SITES = TERMOS[:]
+GDELT_BUSCA = "(" + " OR ".join(f'"{termo}"' for termo in TERMOS_BASE) + ")"
 
 # Veículos locais com busca própria do WordPress (endereço do site -> nome no clipping).
 # Para incluir outro veículo que use WordPress, acrescente uma linha.
@@ -88,6 +89,12 @@ LOCAIS_SEM_FEED = {
     "afnoticias.com.br": "AF Notícias",
     "radioberokanfm.com.br": "Berokan FM",
     "agazetadotapajos.com.br": "A Gazeta do Tapajós",
+}
+# Buscas independentes da API/RSS do portal, enquanto diagnosticamos seus canais diretos.
+LOCAIS_FALLBACK_BUSCA = {
+    "portalpebao.com.br": "Portal Pebão",
+    "carajasojornal.com.br": "Carajás O Jornal",
+    "sudesteparaense.com": "Sudeste Paraense",
 }
 # Quando o domínio aparece em qualquer fonte, o veículo recebe sempre o mesmo nome.
 NOMES_POR_DOMINIO = {
@@ -190,6 +197,8 @@ DOMINIOS_REDES_SOCIAIS = [
 LIMITE_FEED = 100        # o Google devolve no máximo ~100 itens por consulta
 LIMITE_GDELT = 250       # máximo de artigos por consulta do GDELT
 PAUSA = 1.5              # segundos entre consultas, para não sobrecarregar o serviço
+GDELT_TENTATIVAS = 6
+GDELT_ORCAMENTO = 600     # segundos por tarefa, inclusive subdivisões de período
 PAUSA_GDELT = 6          # o GDELT pede no mínimo 5 segundos entre consultas
 LIMITE_PAGINAS_CURRENTS = 5  # plano gratuito: até 100 resultados por termo
 LIMITE_PAGINAS_GNEWS = 5      # plano gratuito: até 50 resultados por termo
@@ -427,31 +436,78 @@ def consulta_bing(termo, intervalo, baixar_fn=baixar, site=None):
 
 
 # ---- Fonte 3: GDELT ----------------------------------------------------------
-def consulta_gdelt(termo, ini, fim, baixar_fn=baixar):
-    """Artigos em português que citam o termo, entre ini (inclusive) e fim (exclusive)."""
+class GDELTRespostaInvalida(RuntimeError):
+    pass
+
+
+def gdelt_espera(retry_after, tentativa):
+    """Respeita Retry-After em segundos ou data HTTP, sem encurtar o pedido."""
+    fallback = min(15 * 2 ** tentativa, 240)
+    if retry_after:
+        try:
+            segundos = float(retry_after)
+        except ValueError:
+            try:
+                limite = parsedate_to_datetime(retry_after)
+                if limite.tzinfo is None:
+                    limite = limite.replace(tzinfo=timezone.utc)
+                segundos = (limite - datetime.now(timezone.utc)).total_seconds()
+            except (TypeError, ValueError, OverflowError):
+                return fallback
+        if math.isfinite(segundos):
+            return max(PAUSA_GDELT, segundos)
+    return fallback
+
+
+def gdelt_baixar_uma_vez(url, timeout):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
+    with urllib.request.urlopen(req, timeout=timeout) as resposta:
+        return descompactar(resposta.read())
+
+
+def consulta_gdelt(termo, ini, fim, baixar_fn=baixar, prazo=None):
+    """Consulta DOC, com uma única política de retry e orçamento próprio."""
     base = termo if '"' in termo else f'"{termo}"'
     q = f"{base} sourcelang:portuguese"
     url = "https://api.gdeltproject.org/api/v2/doc/doc?" + urllib.parse.urlencode({
         "query": q, "mode": "artlist", "format": "json", "maxrecords": LIMITE_GDELT, "sort": "datedesc",
         "startdatetime": ini.strftime("%Y%m%d") + "000000",
         "enddatetime": (fim - timedelta(days=1)).strftime("%Y%m%d") + "235959"})
-    corpo = ""
-    for tentativa in range(4):
-        corpo = baixar_fn(url).decode("utf-8", "ignore").strip()
-        if not corpo.lower().startswith(("please limit", "<")):
+    real = baixar_fn is baixar
+    prazo = time.monotonic() + GDELT_ORCAMENTO if prazo is None else prazo
+    for tentativa in range(GDELT_TENTATIVAS):
+        restante = prazo - time.monotonic()
+        if restante <= 0:
+            raise TimeoutError("GDELT: orçamento de tempo esgotado")
+        retry_after = ""
+        try:
+            corpo = (gdelt_baixar_uma_vez(url, min(30, restante)) if real else baixar_fn(url))
+            corpo = corpo.decode("utf-8", "ignore").strip()
+            try:
+                dados = json.loads(corpo)
+            except json.JSONDecodeError:
+                dados = None
+            if not isinstance(dados, dict) or not isinstance(dados.get("articles"), list):
+                raise GDELTRespostaInvalida("GDELT: resposta inválida ou de limite/indisponibilidade")
+            if any(not isinstance(a, dict) for a in dados["articles"]):
+                raise GDELTRespostaInvalida("GDELT: lista de artigos inválida")
             break
-        if tentativa == 3:
-            raise RuntimeError("GDELT: resposta de limite/indisponibilidade após backoff")
-        if baixar_fn is baixar:
-            time.sleep(min(PAUSA_GDELT * (2 ** tentativa), 30))
-    if not corpo:
-        return []
-    try:
-        dados = json.loads(corpo)
-    except json.JSONDecodeError:
-        raise RuntimeError("GDELT: resposta não é JSON") from None
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 502, 503, 504) or tentativa == GDELT_TENTATIVAS - 1:
+                raise
+            retry_after = exc.headers.get("Retry-After", "") if exc.headers else ""
+            erro = exc
+        except (GDELTRespostaInvalida, TimeoutError, urllib.error.URLError) as exc:
+            if tentativa == GDELT_TENTATIVAS - 1:
+                raise
+            erro = exc
+        espera = gdelt_espera(retry_after, tentativa)
+        if espera >= prazo - time.monotonic():
+            raise erro
+        if real:
+            time.sleep(espera)
     itens = []
-    for a in dados.get("articles", []):
+    for a in dados["articles"]:
         sd = a.get("seendate", "")
         data = f"{sd[0:4]}-{sd[4:6]}-{sd[6:8]}" if len(sd) >= 8 else ""
         itens.append(_item(a.get("title"), a.get("domain"), a.get("domain") or a.get("url"),
@@ -459,16 +515,25 @@ def consulta_gdelt(termo, ini, fim, baixar_fn=baixar):
     return itens
 
 
-def coletar_gdelt(termo, ini, fim, baixar_fn, avisos):
-    itens = consulta_gdelt(termo, ini, fim, baixar_fn)
-    time.sleep(PAUSA_GDELT if baixar_fn is baixar else 0)
+def coletar_gdelt(termo, ini, fim, baixar_fn, avisos, prazo=None):
+    prazo = time.monotonic() + GDELT_ORCAMENTO if prazo is None else prazo
+    itens = consulta_gdelt(termo, ini, fim, baixar_fn, prazo)
     if len(itens) >= LIMITE_GDELT and (fim - ini).days > 1:
+        if baixar_fn is baixar:
+            time.sleep(min(PAUSA_GDELT, max(0, prazo - time.monotonic())))
         meio = ini + timedelta(days=(fim - ini).days // 2)
-        return (coletar_gdelt(termo, ini, meio, baixar_fn, avisos)
-                + coletar_gdelt(termo, meio, fim, baixar_fn, avisos))
+        try:
+            esquerda = coletar_gdelt(termo, ini, meio, baixar_fn, avisos, prazo)
+            direita = coletar_gdelt(termo, meio, fim, baixar_fn, avisos, prazo)
+            return esquerda + direita
+        except (urllib.error.URLError, TimeoutError, GDELTRespostaInvalida) as exc:
+            avisos.append(f"GDELT: subdivisão incompleta ({diagnostico_erro(exc)}); mantidos os resultados da consulta inicial, possivelmente truncados.")
+            return itens
     if len(itens) >= LIMITE_GDELT:
         avisos.append(f"GDELT: limite de {LIMITE_GDELT} artigos atingido em {br(ini)}; "
                       "a resposta pode estar truncada.")
+    if baixar_fn is baixar:
+        time.sleep(min(PAUSA_GDELT, max(0, prazo - time.monotonic())))
     return itens
 
 
@@ -1505,9 +1570,9 @@ def tarefas(fontes, ini, fim, janela, hoje):
         if ini < ini_gdelt:
             print(f"Aviso: o GDELT só alcança os últimos {DIAS_GDELT} dias; consultando de {br(ini_gdelt)} em diante.")
         if fim >= ini_gdelt:
-            for termo in TERMOS_BASE:
-                yield ("GDELT", f"{termo[:26]} {br(ini_gdelt)} a {br(fim)}",
-                       lambda baixar_fn, avisos, termo=termo: coletar_gdelt(termo, ini_gdelt, fim + timedelta(days=1), baixar_fn, avisos), None, termo)
+            # Uma consulta institucional OR, em vez de duas. O rótulo de proveniência é a consulta, não uma menção confirmada.
+            yield ("GDELT", f"Sigla OR nome completo {br(ini_gdelt)} a {br(fim)}",
+                   lambda baixar_fn, avisos: coletar_gdelt(GDELT_BUSCA, ini_gdelt, fim + timedelta(days=1), baixar_fn, avisos), None, "Unifesspa")
     for fonte, nome, limite_dias, funcao in (
         ("currents", "Currents API", 30, consulta_currents),
         ("gnews", "GNews", 30, consulta_gnews),
@@ -1535,10 +1600,11 @@ def tarefas(fontes, ini, fim, janela, hoje):
                 yield (nome, termo[:40],
                        lambda baixar_fn, avisos, site=site, nome=nome, termo=termo: consulta_local(site, nome, termo, ini, baixar_fn, avisos), nome, termo)
     if "sites" in fontes:
-        for site, nome in LOCAIS_SEM_FEED.items():
+        for site, nome in {**LOCAIS_SEM_FEED, **LOCAIS_FALLBACK_BUSCA}.items():
+            fonte_google = nome + " (Google direcionado)" if site in LOCAIS_FALLBACK_BUSCA else nome
             for termo in TERMOS_SITES:
                 for i, f in janelas(ini, fim, max(janela, 14)):
-                    yield (nome, f"{termo[:22]} {br(i)} a {br(f)}",
+                    yield (fonte_google, f"{termo[:22]} {br(i)} a {br(f)}",
                            lambda baixar_fn, avisos, termo=termo, site=site, i=i, f=f: coletar_janela(termo, i, f, baixar_fn, avisos, site), nome, termo)
                 if fim >= ini_bing:
                     iv = 8 if (hoje - ini_bing).days <= 7 else 9

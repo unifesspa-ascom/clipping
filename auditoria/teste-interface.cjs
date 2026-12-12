@@ -122,6 +122,19 @@ const server=http.createServer((req,res)=>{
    ].map(d=>[d.num,d.total,d.resultado,d.situacao]);
  });
  assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Preliminar'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
+ const eficiencia=await page.evaluate(()=>window.__clip.eficienciaFontes([
+   {fontes:['Google','Google','Bing'],verificada:true},
+   {fontes:['Google'],verificada:true},
+   {fontes:['GDELT'],situacao_editorial:'pendente'},
+   {fontes:['GDELT'],descartada:true},
+   {verificada:true}
+ ]));
+ assert.equal(eficiencia.total,3);
+ assert.equal(eficiencia.semFonte,1);
+ assert.deepEqual(eficiencia.cont.Google,{total:2,exclusivas:1});
+ assert.deepEqual(eficiencia.cont.Bing,{total:1,exclusivas:0});
+ assert.deepEqual(eficiencia.cont.GDELT,{total:0,exclusivas:0});
+ assert.match(await page.locator('#eficienciaFontesBody').textContent(),/Contribuição no período selecionado/);
  await page.emulateMedia({media:'print'});
  await page.evaluate(()=>document.body.classList.add('rgi-print'));
  assert.equal(await rgi.isVisible(),true);

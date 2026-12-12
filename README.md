@@ -14,7 +14,7 @@ A rotina diária consulta Google Notícias, Bing, GDELT, Currents API, Media Clo
 | Fonte | Condição usada pela rotina |
 | --- | --- |
 | Google Notícias e Bing | Consultas recentes com os dois termos institucionais autorizados. O histórico gratuito do Bing é limitado a 30 dias. |
-| GDELT | Sem credencial; janela histórica de aproximadamente 90 dias. HTTP 429 e respostas truncadas são registrados como falhas/avisos, com espera e backoff limitados. |
+| GDELT DOC | Sem credencial; janela histórica de aproximadamente 90 dias. Consulta OR única para sigla e nome completo, até seis tentativas e orçamento de dez minutos por tarefa (incluindo subdivisões). Respeita Retry-After dentro desse orçamento; respostas inválidas não são contadas como ausência de notícias. |
 | Currents API | Plano gratuito indica até 250 requisições/dia; o coletor limita o uso a 200/dia UTC, até 20 resultados por chamada e consulta a janela recente de sete dias. O limite de histórico informado pelo plano é de 30 dias. |
 | Media Cloud | Token guardado em secret; integrado à rotina diária de forma conservadora. Recuperações históricas só devem ser feitas com intervalo e paginação justificados. |
 | Google Alerts e fontes locais | Alertas, buscas restritas a domínios, RSS, sitemaps e APIs WordPress são consultados quando disponíveis; cada falha é isolada e registrada. |
@@ -49,6 +49,14 @@ O coletor usa fontes abertas de notícias. Não inclui posts de redes sociais. R
 - O diagnóstico comprovado das coletas, a reconciliação histórica Media Cloud e as limitações de cada fonte estão em `auditoria/acompanhamento-2027.md` e `auditoria/reconciliacao-mediacloud-2026.json`. Não repita buscas históricas concluídas sem justificativa técnica; não contorne bloqueios ou limites.
 - Portal Amazônia usou API WordPress no diagnóstico de 06/12/2026; o RSS estava indisponível. AN10 ficou restrito a buscas Google/Bing porque os canais diretos falharam. Reavalie os canais periodicamente.
 - Antes de mudanças históricas, preserve JSON, CSV e revisões, trabalhe em branch separada e compare título, veículo e link. A publicação via GitHub Pages ocorre após integração à `main`.
+
+### Revisão das fontes — 12/12/2026
+
+- O teste BigQuery/GDELT GKG de 30 dias (12/11–11/12) encontrou duas URLs da Unifesspa, ambas já presentes no acervo. Não foi integrado à rotina; DOC e GKG têm mecanismos de pesquisa distintos.
+- Portal Pebão, Carajás O Jornal e Sudeste Paraense apresentaram falhas nos canais diretos. Mantemos esses canais e acrescentamos buscas Google/Bing restritas ao domínio, sem forçar mudança de identificadores históricos. O workflow **Diagnóstico dos canais regionais** verifica HTTPS, WordPress, RSS e sitemaps, com e sem www, sem alterar os dados.
+- O painel **Saúde e eficiência das fontes** mostra o diagnóstico da última coleta e a contribuição no período selecionado, considerando registros validados e fontes de procedência registradas. Exclusividade significa uma única fonte registrada, não prova de cobertura exclusiva; registros sem fonte e possíveis duplicidades devem ser considerados.
+- Currents permanece em avaliação: zero registros atribuídos no acervo em 12/12/2026. Não remover até verificar a resposta e a cobertura com amostra conhecida.
+- A conciliação de URLs duplicadas fica separada da atualização do coletor; preservar identificadores e classificações existentes e importadas antes de consolidar.
 
 ## Manutenção
 - Python: python -m unittest -v teste_coletar

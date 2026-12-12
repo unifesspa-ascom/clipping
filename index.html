@@ -252,8 +252,9 @@ a{color:var(--accent-ink)}
     <div class="panel" id="evoPanel"></div>
     <div class="panel" id="repercussaoPanel"></div>
   <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
-    <summary style="cursor:pointer;font-weight:700">Diagnóstico da coleta</summary>
+    <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
     <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
+    <div id="eficienciaFontesBody" class="meta" style="padding-top:12px"></div>
   </details>
   </div>
   <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
@@ -944,7 +945,24 @@ mascara($('nData'));
 ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem','fDesc','fEditorial'].forEach(function(id){$(id).addEventListener('input',function(){lista();});$(id).addEventListener('change',function(){lista();});});
 $('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;$('fEditorial').value='valida';lista();};
 
-function atualizar(){ montarFiltros(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
+function eficienciaFontes(its){
+  var validas=ativas(its), cont=Object.create(null), semFonte=0;
+  ['Google','Alerta do Google','Media Cloud','Bing','GDELT','Currents API'].forEach(function(n){cont[n]={total:0,exclusivas:0};});
+  validas.forEach(function(r){
+    var fontes=Array.isArray(r.fontes)?Array.from(new Set(r.fontes.filter(function(n){return typeof n==='string'&&n.trim();}))):[];
+    if(!fontes.length){semFonte++;return;}
+    fontes.forEach(function(n){if(!cont[n])cont[n]={total:0,exclusivas:0};cont[n].total++;if(fontes.length===1)cont[n].exclusivas++;});
+  });
+  return {cont:cont,semFonte:semFonte,total:validas.length};
+}
+function painelEficiencia(){
+  var alvo=$('eficienciaFontesBody');
+  if(!baseCarregada||!revisoesCarregadas||!shared||!sharedReady){alvo.textContent='Eficiência do acervo indisponível até carregar a base e as revisões compartilhadas.';return;}
+  var f=faixa(periodoKey),d=eficienciaFontes(noPeriodo(todas(),f));
+  var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
+  alvo.innerHTML='<p><strong>Contribuição no período selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
+}
+function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
 
 document.querySelector('.tabs').addEventListener('keydown',function(e){
   if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
@@ -972,7 +990,7 @@ Promise.all([
     resumo+='<p>Uma consulta bem-sucedida pode não retornar notícias novas. Falhas não significam ausência de cobertura jornalística.</p>';
     var fontes=coleta.saude_fontes||{}, nomes=Object.keys(fontes);
     if(nomes.length){
-      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Situação</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?'Sem falhas':f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td></tr>';}).join('')+'</tbody></table></div>';
+      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Novas validadas</th><th scope="col">Pendentes</th><th scope="col">Situação</th><th scope="col">Erros registrados</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+esc(f.novas_validas==null?'—':f.novas_validas)+'</td><td>'+esc(f.pendentes==null?'—':f.pendentes)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?(f.avisos?'Com avisos':'Sem falhas'):f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td><td>'+esc(Array.isArray(f.erros)?f.erros.join('; '):'—')+'</td></tr>';}).join('')+'</tbody></table></div>';
     } else resumo+='<p>Detalhamento por fonte disponível após uma coleta com a nova versão do coletor.</p>';
     $('saudeColetaBody').innerHTML=resumo;
   }
@@ -994,7 +1012,7 @@ Promise.all([
   if(!r[0]&&!todas().length) $('lista').innerHTML='<div class="empty">Ainda não há dados. Rode a coleta (aba Actions do repositório) e recarregue a página.</div>';
 });
 syncUi();
-window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados};
+window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes};
 })();
 </script>
 </body>
