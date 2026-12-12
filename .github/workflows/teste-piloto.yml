@@ -1,0 +1,26 @@
+name: Testes do piloto de sincronização
+on:
+  pull_request:
+    paths:
+      - 'piloto/**'
+      - 'auditoria/teste-piloto.cjs'
+      - '.github/workflows/teste-piloto.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'piloto/**'
+      - 'auditoria/teste-piloto.cjs'
+      - '.github/workflows/teste-piloto.yml'
+permissions:
+  contents: read
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-save --no-package-lock playwright@1.56.1
+      - run: npx playwright install --with-deps chromium
+      - run: node auditoria/teste-piloto.cjs
