@@ -1,0 +1,29 @@
+name: Auditoria integral do acervo e retrospectiva
+on:
+  push:
+    branches: [retrospectiva-sete-portais-2026]
+    paths: ['auditoria/auditar_acervo_integral.py', '.github/workflows/auditoria-acervo-integral.yml']
+permissions:
+  contents: read
+jobs:
+  auditar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install trafilatura==2.4.0
+      - run: python auditoria/auditar_acervo_integral.py
+      - run: git diff --exit-code -- dados/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: auditoria-acervo-e-retrospectiva
+          path: |
+            auditoria-acervo.json
+            triagem-retrospectiva.json
+          retention-days: 30
