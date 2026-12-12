@@ -145,3 +145,5 @@ Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regio
 
 
 **Ampliação regional (12/12/2026):** CKS Online e Ver-o-Fato: WordPress e RSS; Estado do Pará Online: RSS complementar à busca direcionada; Belém.com.br: somente Google/Bing direcionados, acesso direto não confirmado. [Diagnóstico](auditoria/diagnostico-quatro-portais-2026-12-12.md).
+
+**Sitemaps confirmados (12/12/2026):** CKS Online (13/13 entradas com metadados news) e Estado do Pará Online (83/83). Complementam as fontes existentes; não substituem a triagem de corpo. Limite de 100 novas leituras por consulta apenas para Estado do Pará Online; aviso quando o total de entradas ultrapassa o limite. Páginas em cache e títulos pertinentes continuam a ser considerados. Diagnóstico: https://github.com/unifesspa-ascom/clipping/actions/runs/49034768933. Ver auditoria/retrospectiva-cks-verofato-2026-12-12.md.
