@@ -659,6 +659,17 @@ class TestFontes(Base):
         for dominio in ("falaseriocarajas.com.br", "carajasdefato.com.br"):
             self.assertNotIn("https://" + dominio, c.LOCAIS_WORDPRESS)
 
+    def test_segunda_etapa_regional_preserva_nomes_historicos(self):
+        portais = (("aprovinciadopara.com.br","A Província do Pará"),("redenoticiasdamazonia.com.br","redenoticiasdamazonia.com.br"),("paineldeempregospara.com.br","paineldeempregospara.com.br"))
+        tarefas = list(c.tarefas_extras(["feeds"], date.today(), date.today(), date.today()))
+        for dominio, nome in portais:
+            self.assertEqual(c.LOCAIS_WORDPRESS["https://" + dominio], nome)
+            self.assertEqual(c.NOMES_POR_DOMINIO[dominio], nome)
+            self.assertEqual(c.nome_por_endereco("https://" + dominio + "/noticia"), nome)
+            self.assertEqual(sum(x[3] == nome for x in tarefas), 1)
+        for dominio in ("revistaamazonia.com.br", "falaseriocarajas.com.br", "carajasdefato.com.br"):
+            self.assertNotIn("https://" + dominio, c.LOCAIS_WORDPRESS)
+
     def test_amazonia_api_vazia_nao_tenta_rss(self):
         self.paginas["wp-json/wp/v2/posts"] = "[]"
         self.assertEqual(c.consulta_local("https://portalamazonia.com", "Portal Amazônia", "Unifesspa", date.today(), self.baixar, []), [])
