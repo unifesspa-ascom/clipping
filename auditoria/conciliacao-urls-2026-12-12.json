@@ -1,0 +1,478 @@
+{
+ "data": "2026-12-12",
+ "base_blob": "46df6daef118fa2ca54b198f70ac2b76efcc85c0",
+ "antes": {
+  "pendente": 200,
+  "valida": 698,
+  "descartada": 453,
+  "institucional": 49
+ },
+ "depois": {
+  "pendente": 198,
+  "valida": 692,
+  "descartada": 451,
+  "institucional": 49
+ },
+ "criterio": "URL literal idêntica e situação editorial, data e verificação compatíveis. Não altera revisões compartilhadas. Mapear IDs históricos ao importar arquivos exportados; se duas revisões tiverem valores conflitantes, exigir conciliação humana.",
+ "aliases": {
+  "aimynqt": "a1o3hdcy",
+  "a1qcvm8v": "awe9c1z",
+  "ac9q6h7": "a14ojdm3",
+  "a1thy3vd": "a16ejnzj",
+  "a7y5o42": "ap26oiv",
+  "at198nv": "a1306qwm",
+  "aaf5a": "a1gxxnjn",
+  "aqosxmk": "aqd8zu7",
+  "a81gx1v": "a3iswc1"
+ },
+ "pares": [
+  {
+   "url": "https://ufrn.br/imprensa/noticias/108769/to-no-clima-conquista-dois-premios-em-simposio-de-comunicacao",
+   "id_mantido": "a1o3hdcy",
+   "id_removido": "aimynqt",
+   "originais": [
+    {
+     "data": "2026-12-07",
+     "veiculo": "ufrn.br",
+     "titulo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN",
+     "link": "https://ufrn.br/imprensa/noticias/108769/to-no-clima-conquista-dois-premios-em-simposio-de-comunicacao",
+     "termos": [
+      "Unifesspa"
+     ],
+     "resumo": "Reportagens produzidas por estudantes da Unifesspa e exibidas pela TVU/UFRN foram reconhecidas em duas categorias da ExpoSimcom, realizada no ...",
+     "dominio": "ufrn.br",
+     "fontes": [
+      "Alerta do Google"
+     ],
+     "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+     "verificada": false,
+     "evidencia_corpo": false,
+     "mencoes": 1,
+     "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+     "situacao_editorial": "pendente"
+    },
+    {
+     "data": "2026-12-07",
+     "veiculo": "Portal da UFRN",
+     "titulo": "Tô no Clima conquista dois prêmios em simpósio de comunicação",
+     "link": "https://ufrn.br/imprensa/noticias/108769/to-no-clima-conquista-dois-premios-em-simposio-de-comunicacao",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "resumo": "",
+     "dominio": "ufrn.br",
+     "fontes": [
+      "Google"
+     ],
+     "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+     "verificada": false,
+     "evidencia_corpo": false,
+     "mencoes": 0,
+     "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+     "situacao_editorial": "pendente"
+    }
+   ]
+  },
+  {
+   "url": "https://g1.globo.com/pa/para/noticia/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba.ghtml",
+   "id_mantido": "awe9c1z",
+   "id_removido": "a1qcvm8v",
+   "originais": [
+    {
+     "data": "2026-12-07",
+     "veiculo": "G1 Pará",
+     "titulo": "Medicina na Unifesspa Marabá: inscrições abrem em dezembro",
+     "link": "https://g1.globo.com/pa/para/noticia/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba.ghtml",
+     "termos": [
+      "Unifesspa"
+     ],
+     "resumo": "Unifesspa abre primeira turma de medicina em Marabá, no PA Adicione o g1 como Fonte Preferida no Google Adicionar A Universidade Federal do Sul e Sud (…)",
+     "dominio": "g1.globo.com",
+     "fontes": [
+      "Media Cloud"
+     ],
+     "diagnostico_leitura": "corpo_identificado",
+     "verificada": true,
+     "evidencia_corpo": true,
+     "mencoes": 10,
+     "situacao_editorial": "valida"
+    },
+    {
+     "data": "2026-12-07",
+     "veiculo": "G1",
+     "titulo": "Unifesspa abre inscrições em dezembro para a primeira turma de Medicina em Marabá",
+     "link": "https://g1.globo.com/pa/para/noticia/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba.ghtml",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "resumo": "Unifesspa abre primeira turma de medicina em Marabá, no PA Adicione o g1 como Fonte Preferida no Google Adicionar A Universidade Federal do Sul e Sud (…)",
+     "dominio": "g1.globo.com",
+     "fontes": [
+      "Google",
+      "Bing",
+      "G1 Pará",
+      "G1 Pará (Bing)",
+      "Alerta do Google",
+      "Media Cloud"
+     ],
+     "diagnostico_leitura": "corpo_identificado",
+     "verificada": true,
+     "evidencia_corpo": true,
+     "mencoes": 10,
+     "situacao_editorial": "valida"
+    }
+   ]
+  },
+  {
+   "url": "https://www.radioberokanfm.com.br/2026/12/04/unifesspa-tera-vestibular-proprio-para-ingresso-em-2027",
+   "id_mantido": "a14ojdm3",
+   "id_removido": "ac9q6h7",
+   "originais": [
+    {
+     "data": "2026-12-04",
+     "veiculo": "radioberokanfm.com.br",
+     "titulo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027 - berokan fm",
+     "link": "https://www.radioberokanfm.com.br/2026/12/04/unifesspa-tera-vestibular-proprio-para-ingresso-em-2027",
+     "termos": [
+      "Unifesspa"
+     ],
+     "resumo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027. 04/12/2026 15:45. Ouça agora esse texto. Universidade deixará de utilizar o Sisu e adotará ...",
+     "dominio": "radioberokanfm.com.br",
+     "fontes": [
+      "Alerta do Google"
+     ],
+     "verificada": true,
+     "mencoes": 7,
+     "data_feed": "2026-12-05",
+     "situacao_editorial": "valida"
+    },
+    {
+     "data": "2026-12-04",
+     "veiculo": "Berokan FM",
+     "titulo": "UNIFESSPA TERÁ VESTIBULAR PRÓPRIO PARA INGRESSO EM 2027",
+     "link": "https://www.radioberokanfm.com.br/2026/12/04/unifesspa-tera-vestibular-proprio-para-ingresso-em-2027",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "resumo": "(…) baseada nas notas do Enem para preencher 1.360 vagas em 41 cursos Pela primeira vez desde sua fundação, em 2013, a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai selecionar estudantes por meio de um processo seletivo...",
+     "dominio": "radioberokanfm.com.br",
+     "fontes": [
+      "Berokan FM"
+     ],
+     "diagnostico_leitura": "corpo_identificado",
+     "verificada": true,
+     "evidencia_corpo": true,
+     "mencoes": 6,
+     "situacao_editorial": "valida"
+    }
+   ]
+  },
+  {
+   "url": "https://www.otempo.com.br/educacao/estudantes/nota-de-corte/unifesspa",
+   "id_mantido": "a16ejnzj",
+   "id_removido": "a1thy3vd",
+   "originais": [
+    {
+     "data": "2026-10-17",
+     "veiculo": "O Tempo",
+     "titulo": "Nota de corte da Unifesspa no Sisu 2026: todos os cursos",
+     "link": "https://www.otempo.com.br/educacao/estudantes/nota-de-corte/unifesspa",
+     "termos": [
+      "Unifesspa"
+     ],
+     "resumo": "Nota de corte Unifesspa 2026: todos os cursos | O TEMPO ENTRAR COM E-MAIL ASSINE O TEMPO O TEMPO SPORTS CANAL O TEMPO SUPER NOTÍCIA ELEIÇÕES 2026 Apuração Mapa dos votos Presidenciáveis Governadores Dep. Estaduais Dep. Federais Senadores...",
+     "dominio": "otempo.com.br",
+     "fontes": [
+      "Google"
+     ],
+     "verificada": true,
+     "mencoes": 17,
+     "situacao_editorial": "valida"
+    },
+    {
+     "data": "2026-10-17",
+     "veiculo": "O Tempo",
+     "titulo": "Nota de corte Unifesspa 2026: todos os cursos | O TEMPO",
+     "link": "https://www.otempo.com.br/educacao/estudantes/nota-de-corte/unifesspa",
+     "termos": [
+      "Unifesspa"
+     ],
+     "resumo": "A Unifesspa tem nota 4 no MEC e 35 cursos no Sisu 2026. Veja a nota de corte de Engenharia Civil, Direito, Psicologia e de todos, com cotas.",
+     "dominio": "otempo.com.br",
+     "fontes": [
+      "Alerta do Google"
+     ],
+     "verificada": true,
+     "mencoes": 17,
+     "situacao_editorial": "valida"
+    }
+   ]
+  },
+  {
+   "url": "https://portalamazonia.com/educacao/defesa-tcc-cordel-para",
+   "id_mantido": "ap26oiv",
+   "id_removido": "a7y5o42",
+   "originais": [
+    {
+     "data": "2026-10-07",
+     "veiculo": "Portal Amazônia",
+     "titulo": "Estudante defende TCC em formato de cordel e surpreende banca examinadora em universidade do Pará",
+     "link": "https://portalamazonia.com/educacao/defesa-tcc-cordel-para",
+     "termos": [
+      "Universidade Federal do Sul e Sudeste do Pará",
+      "Unifesspa"
+     ],
+     "dominio": "portalamazonia.com",
+     "fontes": [
+      "Bing",
+      "Google"
+     ],
+     "verificada": true,
+     "mencoes": 11,
+     "resumo": "Entre versos e saberes do campo, “Seu Ceará” transforma defesa de TCC em formato de cordel em experiência acadêmica na Unifesspa. Foto: Divulgação/Unifesspa “Eu sou migrante nordestino / filho de agricultor”. Foi assim, em versos, que...",
+     "situacao_editorial": "valida"
+    },
+    {
+     "data": "2026-10-07",
+     "veiculo": "Portal Amazônia",
+     "titulo": "Defesa de TCC em cordel surpreende em universidade do Pará",
+     "link": "https://portalamazonia.com/educacao/defesa-tcc-cordel-para",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "portalamazonia.com",
+     "fontes": [
+      "Google",
+      "Portal Amazônia"
+     ],
+     "verificada": true,
+     "mencoes": 11,
+     "resumo": "Entre versos e saberes do campo, “Seu Ceará” transforma defesa de TCC em formato de cordel em experiência acadêmica na Unifesspa. Foto: Divulgação/Unifesspa “Eu sou migrante nordestino / filho de agricultor”. Foi assim, em versos, que...",
+     "situacao_editorial": "valida"
+    }
+   ]
+  },
+  {
+   "url": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-votacao-para-presidente-no-unifesspa-universidade-federal-do-sul-e-sudeste-do-para-na-51a-zona-eleitoral.ghtml",
+   "id_mantido": "a1306qwm",
+   "id_removido": "at198nv",
+   "originais": [
+    {
+     "data": "2026-10-06",
+     "veiculo": "G1 Pará",
+     "titulo": "Resultado das eleições 2026 em Rondon do Pará (PA): votação para presidente no Unifesspa - Universidade Federal do Sul e Sudeste do Pará, na 51ª zona eleitoral",
+     "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-votacao-para-presidente-no-unifesspa-universidade-federal-do-sul-e-sudeste-do-para-na-51a-zona-eleitoral.ghtml",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "g1.globo.com",
+     "fontes": [
+      "Google",
+      "G1 Pará"
+     ],
+     "verificada": true,
+     "mencoes": 6,
+     "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 1º turno | G1 Pular para o conteúdo Pará Eleições 2026 no Pará Unifesspa - Universidade Federal do Sul e Sudeste...",
+     "descartada": true,
+     "motivo": "Menção incidental: universidade utilizada como local de votação.",
+     "descarte_auditado": true
+    },
+    {
+     "data": "2026-10-06",
+     "veiculo": "G1 Pará",
+     "titulo": "Eleições 2026 no Pará",
+     "link": "https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-rondon-do-para-pa-votacao-para-presidente-no-unifesspa-universidade-federal-do-sul-e-sudeste-do-para-na-51a-zona-eleitoral.ghtml",
+     "termos": [
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "g1.globo.com",
+     "fontes": [
+      "Bing"
+     ],
+     "verificada": true,
+     "mencoes": 6,
+     "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará, 51ª zona eleitoral: resultado da votação em Rondon do Pará (PA) no 1º turno | G1 Pular para o conteúdo Pará Eleições 2026 no Pará Unifesspa - Universidade Federal do Sul e Sudeste...",
+     "descartada": true,
+     "motivo": "Menção incidental: universidade utilizada como local de votação.",
+     "descarte_auditado": true
+    }
+   ]
+  },
+  {
+   "url": "https://portalamazonia.com/cultura/carimbo-revalidacao-patrimonio",
+   "id_mantido": "a1fuibjv",
+   "id_removido": "a1fuibjv",
+   "originais": [
+    {
+     "data": "2026-10-05",
+     "veiculo": "Portal Amazônia",
+     "titulo": "Carimbó passa por processo de revalidação como Patrimônio Cultural do Brasil",
+     "link": "https://portalamazonia.com/cultura/carimbo-revalidacao-patrimonio",
+     "termos": [
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "verificada": true,
+     "mencoes": 0,
+     "dominio": "portalamazonia.com",
+     "resumo": "Cultura Pará Carimbó passa por processo de revalidação como Patrimônio Cultural do Brasil Primeiro Encontro Territorial foi realizado no Marajó e abriu ciclo de escutas com mestres, mestras, grupos e instituições ligadas à salvaguarda do...",
+     "descartada": true,
+     "motivo": "O texto da matéria não cita a Unifesspa."
+    },
+    {
+     "data": "2026-10-05",
+     "veiculo": "Portal Amazônia",
+     "titulo": "Carimbó passa por processo de revalidação como Patrimônio Cultural do Brasil",
+     "link": "https://portalamazonia.com/cultura/carimbo-revalidacao-patrimonio",
+     "termos": [
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "portalamazonia.com",
+     "fontes": [
+      "Google"
+     ],
+     "verificada": true,
+     "mencoes": 0,
+     "resumo": "Cultura Pará Carimbó passa por processo de revalidação como Patrimônio Cultural do Brasil Primeiro Encontro Territorial foi realizado no Marajó e abriu ciclo de escutas com mestres, mestras, grupos e instituições ligadas à salvaguarda do...",
+     "descartada": true,
+     "motivo": "O texto da matéria não cita a Unifesspa."
+    }
+   ]
+  },
+  {
+   "url": "https://www.esquerdadiario.com.br/Tecnicos-entram-em-greve-nas-federais-em-cenario-recorde-de-contingenciamento-de-verbas",
+   "id_mantido": "a1gxxnjn",
+   "id_removido": "aaf5a",
+   "originais": [
+    {
+     "data": "2026-02-25",
+     "veiculo": "Esquerda Diário",
+     "titulo": "Técnicos entram em greve nas federais, em cenário recorde de contingenciamento de verbas",
+     "link": "https://www.esquerdadiario.com.br/Tecnicos-entram-em-greve-nas-federais-em-cenario-recorde-de-contingenciamento-de-verbas",
+     "termos": [
+      "Unifesspa"
+     ],
+     "dominio": "esquerdadiario.com.br",
+     "fontes": [
+      "Google"
+     ],
+     "verificada": false,
+     "mencoes": 0,
+     "descartada": false,
+     "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+     "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
+     "situacao_editorial": "pendente"
+    },
+    {
+     "data": "2026-02-25",
+     "veiculo": "Esquerda Diário",
+     "titulo": "Educação Técnicos entram em greve nas federais, em cenário recorde de contingenciamento de verbas",
+     "link": "https://www.esquerdadiario.com.br/Tecnicos-entram-em-greve-nas-federais-em-cenario-recorde-de-contingenciamento-de-verbas",
+     "termos": [
+      "Unifesspa"
+     ],
+     "dominio": "esquerdadiario.com.br",
+     "fontes": [
+      "Google"
+     ],
+     "verificada": false,
+     "mencoes": 0,
+     "descartada": false,
+     "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+     "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
+     "situacao_editorial": "pendente"
+    }
+   ]
+  },
+  {
+   "url": "https://correiodecarajas.com.br/entre-universidade-e-ongs-maraba-constroi-redes-de-apoio-a-populacao-lgbti",
+   "id_mantido": "aqd8zu7",
+   "id_removido": "aqosxmk",
+   "originais": [
+    {
+     "data": "2026-02-07",
+     "veiculo": "Correio de Carajás",
+     "titulo": "LGBTI+ Marabá: Redes de apoio combatem exclusão e garantem dignidade",
+     "link": "https://correiodecarajas.com.br/entre-universidade-e-ongs-maraba-constroi-redes-de-apoio-a-populacao-lgbti",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "correiodecarajas.com.br",
+     "fontes": [
+      "Google"
+     ],
+     "verificada": true,
+     "mencoes": 6,
+     "resumo": "(…) s ações têm sido fundamentais para proteger a saúde mental e afirmar o direito de viver com dignidade. Produzida na Universidade Federal do Sul e Sudeste do Pará (Unifesspa), a pesquisa “Estresse de minoria em pessoas trans e...",
+     "situacao_editorial": "valida"
+    },
+    {
+     "data": "2026-02-07",
+     "veiculo": "Correio de Carajás",
+     "titulo": "Entre universidade e ONGs, Marabá constrói redes de apoio à população LGBTI+",
+     "link": "https://correiodecarajas.com.br/entre-universidade-e-ongs-maraba-constroi-redes-de-apoio-a-populacao-lgbti",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "correiodecarajas.com.br",
+     "fontes": [
+      "Correio de Carajás"
+     ],
+     "verificada": true,
+     "mencoes": 6,
+     "resumo": "(…) s ações têm sido fundamentais para proteger a saúde mental e afirmar o direito de viver com dignidade. Produzida na Universidade Federal do Sul e Sudeste do Pará (Unifesspa), a pesquisa “Estresse de minoria em pessoas trans e...",
+     "situacao_editorial": "valida"
+    }
+   ]
+  },
+  {
+   "url": "https://correiodecarajas.com.br/falta-de-acolhimento-institucional-amplia-sofrimento-mental-de-pessoas-lgbti-em-maraba",
+   "id_mantido": "a3iswc1",
+   "id_removido": "a81gx1v",
+   "originais": [
+    {
+     "data": "2026-01-29",
+     "veiculo": "Correio de Carajás",
+     "titulo": "Saúde Mental LGBTQIAPN+ em Marabá: Lacunas e Soluções da ONG",
+     "link": "https://correiodecarajas.com.br/falta-de-acolhimento-institucional-amplia-sofrimento-mental-de-pessoas-lgbti-em-maraba",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "correiodecarajas.com.br",
+     "fontes": [
+      "Google"
+     ],
+     "verificada": true,
+     "mencoes": 5,
+     "resumo": "(…) em que iniciativas da sociedade civil acabam suprindo lacunas deixadas pelo poder público. Dados de uma pesquisa da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) reforçam que esse contexto contribui para índices elevados de...",
+     "situacao_editorial": "valida"
+    },
+    {
+     "data": "2026-01-29",
+     "veiculo": "Correio de Carajás",
+     "titulo": "Falta de acolhimento institucional amplia sofrimento mental de pessoas LGBTI+ em Marabá",
+     "link": "https://correiodecarajas.com.br/falta-de-acolhimento-institucional-amplia-sofrimento-mental-de-pessoas-lgbti-em-maraba",
+     "termos": [
+      "Unifesspa",
+      "Universidade Federal do Sul e Sudeste do Pará"
+     ],
+     "dominio": "correiodecarajas.com.br",
+     "fontes": [
+      "Correio de Carajás"
+     ],
+     "verificada": true,
+     "mencoes": 5,
+     "resumo": "(…) em que iniciativas da sociedade civil acabam suprindo lacunas deixadas pelo poder público. Dados de uma pesquisa da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) reforçam que esse contexto contribui para índices elevados de...",
+     "situacao_editorial": "valida"
+    }
+   ]
+  }
+ ]
+}
