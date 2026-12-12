@@ -48,6 +48,25 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('.item').count(),2);
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
+ assert.equal(await page.locator('#btnRgiTom').innerText(),'Classificar tom (2)');
+ assert.equal(await page.locator('#btnRgiValidar').innerText(),'Revisar pertinência (1)');
+ await page.locator('#btnRgiValidar').click();
+ assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
+ assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
+ assert.equal(await page.locator('.item').count(),1);
+ await page.locator('[data-tab="relatorio"]').click();
+ await page.locator('#btnRgiTom').click();
+ assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
+ assert.equal(await page.locator('#fEditorial').inputValue(),'valida');
+ assert.equal(await page.locator('#fTom').inputValue(),'Pendente');
+ assert.equal(await page.locator('#dlgLote').isVisible(),true);
+ assert.match(await page.locator('#loteBody').innerText(),/1 de 2/);
+ await page.locator('[data-lote="fim"]').click();
+ await page.locator('#limpar').click();
+ await page.locator('#tipoPeriodo').selectOption('m');
+ await page.locator('#periodo').selectOption('m:2026-11');
+ await page.locator('[data-tab="relatorio"]').click();
+
  assert(!/mesmo mês do ano anterior/i.test(await page.locator('#viewRelatorio').innerText()));
  assert.match(await page.locator('#viewRelatorio').innerText(),/—/);
  await page.emulateMedia({media:'print'});
