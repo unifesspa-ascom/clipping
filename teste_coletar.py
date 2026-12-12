@@ -369,6 +369,7 @@ class TestTavily(Base):
                 {"url": "https://dados.unifesspa.edu.br/page", "title": "Unifesspa",
                  "published_date": "2026-12-09"},
                 {"url": "https://jornal.example/sem-data", "title": "Unifesspa"},
+                {"url": "https://revistaedugeo.com.br/citationstylelanguage/get/abc", "title": "Untitled", "published_date": "2026-12-09"},
                 {"url": "https://jornal.example/antiga", "title": "Unifesspa",
                  "published_date": "2025-12-09"}]}
         c.REQUISICOES_API.clear()
@@ -385,9 +386,9 @@ class TestTavily(Base):
         self.assertFalse(chamadas[0]["auto_parameters"])
         self.assertTrue(any("teto diário" in a for a in avisos))
 
-    def test_rotina_experimental_e_janela(self):
+    def test_rotina_e_janela(self):
         self.assertIn("tavily", c.FONTES)
-        self.assertNotIn("tavily", c.FONTES_ROTINA)
+        self.assertIn("tavily", c.FONTES_ROTINA)
         fim = date(2026,12,12)
         self.assertEqual(len(list(c.tarefas(["tavily"], fim-timedelta(days=7), fim, 7, fim))), 2)
 

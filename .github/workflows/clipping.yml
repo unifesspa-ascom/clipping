@@ -12,7 +12,7 @@ on:
         description: "Data final (AAAA-MM-DD). Vazio = hoje."
         required: false
       fontes:
-        description: "Fontes, separadas por vírgula: google, bing, gdelt, currents, locais, sites, feeds, sitemaps, alertas, mediacloud, tavily. Tavily experimental e Currents somente sob demanda; GNews não está habilitado no workflow; vazio = fontes da rotina."
+        description: "Fontes, separadas por vírgula: google, bing, gdelt, currents, locais, sites, feeds, sitemaps, alertas, mediacloud, tavily. Currents somente sob demanda; GNews não está habilitado no workflow; vazio = fontes da rotina."
         required: false
       renomear:
         description: "Marque (true) para padronizar o nome dos veículos nas matérias já salvas, levando junto as revisões. Não coleta nada novo."
