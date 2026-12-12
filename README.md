@@ -1,84 +1,137 @@
 # Clipping de imprensa — ASCOM/Unifesspa
 
-## Finalidade
-Acompanhar inserções jornalísticas sobre a universidade. O tom (positivo, neutro ou negativo) é atribuído pela equipe de jornalismo, nunca automaticamente.
+[Acessar o painel](https://unifesspa-ascom.github.io/clipping/) · [Execuções da coleta](https://github.com/unifesspa-ascom/clipping/actions/workflows/clipping.yml)
 
-## Arquitetura atual
-O site é estático e publicado pelo GitHub Pages. `dados/clipping.json` é o acervo usado pelo painel; `dados/clipping.csv` é sua exportação tabular. A coleta e a validação rodam em Python no GitHub Actions e atualizam os arquivos do repositório. O navegador mantém alterações locais em armazenamento local; a equipe pode exportar/importar `dados/revisoes.json`, mas não há banco compartilhado, autenticação institucional ou resolução automática de conflitos.
+Ferramenta institucional para acompanhar notícias de imprensa sobre a Universidade Federal do Sul e Sudeste do Pará. A coleta é automatizada; a validação editorial e a classificação do tom (positivo, neutro ou negativo) são atribuições da equipe de jornalismo. Não são captadas postagens de redes sociais.
 
-Tokens de provedores ficam exclusivamente nos GitHub Secrets e são lidos pelo workflow de coleta. Não inclua credenciais, dados pessoais ou informações internas nos arquivos públicos. O site não recebe credenciais de APIs.
+## 1. Arquitetura e responsabilidades
 
-## Fontes ativas e limites operacionais
-A rotina diária consulta Google Notícias, Bing, GDELT, Currents API, Media Cloud, Google Alerts e fontes locais por busca, RSS, sitemaps ou API WordPress. A cobertura efetiva varia por fonte, janela, disponibilidade e limite; ausência de resultados não prova ausência de notícias.
-
-| Fonte | Condição usada pela rotina |
+| Componente | Responsabilidade |
 | --- | --- |
-| Google Notícias e Bing | Consultas recentes com os dois termos institucionais autorizados. O histórico gratuito do Bing é limitado a 30 dias. |
-| GDELT DOC | Sem credencial; janela histórica de aproximadamente 90 dias. Consulta OR única para sigla e nome completo, até seis tentativas e orçamento de dez minutos por tarefa (incluindo subdivisões). Respeita Retry-After dentro desse orçamento; respostas inválidas não são contadas como ausência de notícias. |
-| Currents API | Plano gratuito indica até 250 requisições/dia; o coletor limita o uso a 200/dia UTC, até 20 resultados por chamada e consulta a janela recente de sete dias. O limite de histórico informado pelo plano é de 30 dias. |
-| Media Cloud | Token guardado em secret; integrado à rotina diária de forma conservadora. Recuperações históricas só devem ser feitas com intervalo e paginação justificados. |
-| Google Alerts e fontes locais | Alertas, buscas restritas a domínios, RSS, sitemaps e APIs WordPress são consultados quando disponíveis; cada falha é isolada e registrada. |
+| GitHub Actions + Python | Coleta diária, verificação do vínculo institucional, normalização, deduplicação de novos resultados e publicação do acervo. |
+| GitHub Pages + `index.html` | Painel, filtros, notícias, classificação individual/em lote e relatórios. |
+| `clipping-sync.js` + Supabase | Login por e-mail/senha, leitura e gravação compartilhada, controle de versão e histórico. |
+| `dados/clipping.json` | Acervo automatizado, com metadados e evidências de triagem. |
+| `dados/clipping.csv` | Exportação estática do coletor, sem as novas revisões compartilhadas. Para dados editoriais atualizados, use os relatórios do painel autenticado. |
+| `dados/revisoes.json` | Revisões e cadastros manuais legados, preservados como camada histórica; não é destino de novas classificações. |
 
-GNews não está habilitado no workflow: seu plano gratuito restringe o uso a fins acadêmicos/não comerciais e a elegibilidade institucional não foi confirmada. O código permanece apenas para diagnóstico local, com teto interno de 40 chamadas/dia UTC. World News API não é integrada porque seus termos não autorizam persistência/transformação sem permissão escrita. NewsData.io, NewsAPI.ai/Event Registry e The News API não são fontes diárias por limitações de histórico, créditos não renováveis, restrições de plano ou erro 403 ainda não esclarecido. Não faça novas chamadas de teste sem confirmar elegibilidade e limites.
+O painel combina o acervo do GitHub, revisões legadas e revisões compartilhadas no Supabase. Notícias cadastradas manualmente após a integração também ficam no banco compartilhado. A coleta não depende de uma sessão de usuário.
 
-## Operação
-- Selecione o período e a situação editorial no painel.
-- Notícias validadas entram nos indicadores; pendentes, institucionais e descartadas ficam separadas.
-- Cada notícia pendente exibe seu motivo quando registrado; se não houver motivo específico, a tela informa quais evidências ainda precisam de validação.
-- Antes de classificar uma notícia pendente, confirme o vínculo com a universidade e a natureza jornalística da publicação.
-- Use classificação individual ou em lote para o tom.
-- Exporte revisões ao terminar cada sessão de trabalho. Guarde o JSON em local institucional autorizado.
-- Para mudar de computador, importe as revisões. Alterações locais existentes têm prioridade; não há resolução automática de conflitos entre profissionais.
-- O armazenamento do navegador não é um banco de dados centralizado. Limpar dados do navegador pode apagar alterações não exportadas.
-- Para compartilhar revisões via repositório, a pessoa autorizada deve revisar e atualizar dados/revisoes.json. Não publique informações internas ou pessoais nesse arquivo: o site é público.
+**Limite de privacidade:** a página exige login, mas os arquivos estáticos publicados no GitHub Pages e no repositório público continuam acessíveis diretamente. As novas revisões e seu histórico são protegidos por autenticação e Row Level Security (RLS) no Supabase. Não publique dados internos, senhas, chaves privadas ou backups editoriais no GitHub. O navegador usa apenas a chave publicável do Supabase. Tokens das fontes ficam nos GitHub Secrets.
 
-## Relatórios
-Apenas notícias aptas aos indicadores são contabilizadas. Percentuais de tom usam as matérias classificadas (positivas, neutras e negativas) como denominador. Quando não há classificação, o percentual é indisponível. O CSV do painel exporta notícias validadas do período e filtros escolhidos.
+## 2. Uso pela equipe
 
-O indicador institucional ASCOM-I01 / IN.PDI.81 é distinto da distribuição de tom: (positivas + neutras) / todas as matérias jornalísticas validadas × 100. O painel apresenta o recorte selecionado; a seção RGI na aba Relatório apura o ano selecionado, independentemente dos filtros da lista. Quando há matéria válida sem tom, base zero ou falha de carregamento da base/revisões, o resultado fica em branco; pendências editoriais ficam fora do universo até validação e mantêm a situação Em apuração. O sistema não declara resultado definitivo automaticamente. O relatório anual oferece PDF específico e CSV com campos da linha ASCOM-I01 do modelo RGI 2026 (G6–O6 e Q6). Meta formal e tema de materialidade permanecem em branco para validação da área responsável. Consolide as revisões locais e compartilhadas antes do fechamento. O relatório não certifica cobertura exaustiva da imprensa.
+1. Acesse o painel e entre com uma conta autorizada.
+2. Selecione o período. Em Notícias, use a situação editorial para separar validadas, pendentes, institucionais e descartadas.
+3. Antes de validar, confirme a pertinência à universidade, a data e a natureza jornalística. A tela informa motivos de pendência quando registrados.
+4. Classifique individualmente ou em lote. O tom não é inferido automaticamente.
+5. Consulte os relatórios ou exporte as notícias validadas pela interface.
 
-## Coleta
-O coletor usa fontes abertas de notícias. Não inclui posts de redes sociais. Resultados incompletos, indisponibilidade, erros de data e falsos positivos ainda são possíveis. O diagnóstico da última coleta distingue falhas de consultas sem resultados novos. Não confundir o acervo coletado com a totalidade da imprensa.
+As alterações são gravadas no banco compartilhado e consultadas a cada 15 segundos fora do lote. Em caso de conflito, reveja a versão atual antes de editar novamente. A edição fica bloqueada quando não há sincronização confirmada. Não existe modo alternativo de gravação local.
 
-## Rotina operacional para 2027
-- A coleta automática roda diariamente às 09:17 UTC (06:17 em Marabá), com janela de sete dias; também pode ser acionada pelo workflow `Clipping`. O cliente Media Cloud é instalado pelo workflow na versão fixada 5.2.0.
-- `MEDIACLOUD_API_TOKEN` e `NEWS_API_TOKEN` (Currents) são lidos apenas pelo workflow. Nunca os grave no acervo ou nos relatórios; `WORLDNEWS_API_TOKEN` e `GNEWS_API_TOKEN` não são usados pela rotina.
-- Os tetos de consumo são persistidos em `dados/consumo_apis.json`. O contador é atualizado antes da chamada; estado inválido bloqueia APIs autenticadas para proteger as cotas.
-- `dados/ultima_coleta.json` registra consultas, saúde, falhas, limites e totais por fonte; `dados/ultima_coleta_resultados.json` guarda metadados dos resultados, nunca o texto integral da matéria nem credenciais. Consulte esses arquivos e Actions após cada execução: zero notícias novas não significa necessariamente erro.
-- Se a coleta terminar mas a etapa de gravação falhar (por exemplo, conflito `non-fast-forward`), confira logs e artefato de recuperação e reconcilie com `main` antes de iniciar outra coleta. O workflow atual busca e rebasa sobre a branch remota antes do push.
-- O diagnóstico comprovado das coletas, a reconciliação histórica Media Cloud e as limitações de cada fonte estão em `auditoria/acompanhamento-2027.md` e `auditoria/reconciliacao-mediacloud-2026.json`. Não repita buscas históricas concluídas sem justificativa técnica; não contorne bloqueios ou limites.
-- Portal Amazônia usou API WordPress no diagnóstico de 06/12/2026; o RSS estava indisponível. AN10 ficou restrito a buscas Google/Bing porque os canais diretos falharam. Reavalie os canais periodicamente.
-- Antes de mudanças históricas, preserve JSON, CSV e revisões, trabalhe em branch separada e compare título, veículo e link. A publicação via GitHub Pages ocorre após integração à `main`.
+Perfis: administrador, editor e visualizador. A administração de usuários e permissões é realizada de forma autorizada no Supabase. A classificação histórica exportada antes da migração deve ser preservada e importada administrativamente após conciliação de IDs e conflitos; não deve ser publicada no GitHub. O login não migra dados legados automaticamente. A importação por arquivo na interface e a alteração global de veículos permanecem desativadas. O piloto permanece disponível para testes isolados e seu registro fictício não entra no acervo.
 
-### Revisão das fontes — 12/12/2026
+## 3. Fontes e limites operacionais
 
-- O teste BigQuery/GDELT GKG de 30 dias (12/11–11/12) encontrou duas URLs da Unifesspa, ambas já presentes no acervo. Não foi integrado à rotina; DOC e GKG têm mecanismos de pesquisa distintos.
-- Portal Pebão, Carajás O Jornal e Sudeste Paraense apresentaram falhas nos canais diretos. Mantemos esses canais e acrescentamos buscas Google/Bing restritas ao domínio, sem forçar mudança de identificadores históricos. O workflow **Diagnóstico dos canais regionais** verifica HTTPS, WordPress, RSS e sitemaps, com e sem www, sem alterar os dados.
-- O painel **Saúde e eficiência das fontes** mostra o diagnóstico da última coleta e a contribuição no período selecionado, considerando registros validados e fontes de procedência registradas. Exclusividade significa uma única fonte registrada, não prova de cobertura exclusiva; registros sem fonte e possíveis duplicidades devem ser considerados.
-- Currents permanece em avaliação: zero registros atribuídos no acervo em 12/12/2026. Não remover até verificar a resposta e a cobertura com amostra conhecida.
-- A conciliação de URLs duplicadas fica separada da atualização do coletor; preservar identificadores e classificações existentes e importadas antes de consolidar.
+Os termos de pesquisa institucional são somente **Unifesspa** e **Universidade Federal do Sul e Sudeste do Pará**.
 
-## Manutenção
-- Python: python -m unittest -v teste_coletar
-- Interface: npm install --no-save --no-package-lock playwright; npx playwright install chromium; node auditoria/teste-interface.cjs
-- A suíte Python tem 89 testes; a suíte Playwright valida navegação, filtros, revisão, exportações, persistência e responsividade. Execute ambas após mudanças no coletor, acervo ou interface.
-- Verifique o workflow Testes do clipping antes de integrar alterações.
-- Após a coleta diária, confira Actions, `dados/ultima_coleta.json`, `dados/ultima_coleta_resultados.json` e `dados/consumo_apis.json`. Diferencie zero resultados de falha, limite ou gravação não publicada; não dispare coletas repetidas para confirmar uma execução.
-- Para uma revisão extraordinária, o workflow manual `Auditar pendências editoriais` relê apenas itens ainda não verificados e gera evidências sem salvar o texto das matérias. A auditoria de 06/12/2026 cobriu 145 pendências: 100 foram relidas e 45 já estavam verificadas. Na revisão final, 19 casos legíveis sem menção foram descartados com justificativa individual; seis menções confirmadas e outras 120 pendências continuam aguardando decisão editorial. Houve 36 páginas indisponíveis/insuficientes (incluindo 24 HTTP 403 e um 429); nenhum bloqueio foi contornado. O relatório por registro está em `auditoria/auditoria-pendencias-2026-12-06.json`; a decisão dos 25 casos legíveis está em `auditoria/acompanhamento-2027.md`.
-- A coleta retrospectiva isolada gera artefatos para avaliação, não publica automaticamente.
-- Preserve as chaves de revisão (título e veículo) ao corrigir matérias; migre revisões se houver alteração desses campos.
-- Não coloque tokens ou senhas no HTML, JSON ou repositório público.
+| Fonte | Condição da rotina |
+| --- | --- |
+| Google Notícias | Pesquisa em janelas de datas, com subdivisão quando há indício de truncamento. |
+| Bing Notícias | Busca recente; janela disponível de até aproximadamente 30 dias. |
+| Google Alertas | RSS dos alertas configurados para os dois termos. |
+| Media Cloud | Pesquisa textual via cliente Python 5.2.0, token em secret; preservar cotas e não repetir retrospectivas concluídas sem justificativa. |
+| GDELT DOC | Janela de aproximadamente 90 dias; consulta OR única, até seis tentativas e orçamento de dez minutos por tarefa, incluindo subdivisões. Respeita Retry-After dentro do orçamento e diferencia resposta inválida de lista vazia válida. |
+| Currents API | Em avaliação. Limite interno de 200 requisições/dia UTC; até 20 resultados por página e janelas de até sete dias; histórico disponível segundo o plano de até 30 dias. |
+| Portais regionais | WordPress, RSS, sitemaps e buscas restritas ao domínio pelo Google/Bing. |
 
-## Auditoria de 2026
-Os arquivos em auditoria/ documentam consolidação de cópias, pendências, fontes institucionais e resultados retrospectivos. Parte dos candidatos ainda requer leitura integral. A cobertura histórica não é certificada como exaustiva.
+Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal Pebão, Carajás O Jornal e Sudeste Paraense mantêm os canais diretos e contam também com Google e Bing direcionados após falhas observadas em 12/12/2026. O diagnóstico isolado de canais regionais testa HTTPS, WordPress, RSS e sitemaps com e sem www.
 
-## Acesso obrigatório e revisões compartilhadas
-A página exige conta individual autorizada no Supabase para consultar o painel, classificar matérias e gerar relatórios. O login do aplicativo não protege os arquivos estáticos do GitHub Pages, que permanecem públicos. As novas revisões e seu histórico são protegidos pelo banco e pelas políticas RLS.
-- A classificação individual e em lote, a pertinência editorial e os relatórios usam revisões compartilhadas. A consulta é atualizada a cada 15 segundos fora do lote; conflitos exigem revisar a versão atual. Não há gravação local alternativa.
-- A entrada apresenta somente o formulário de login. Os dados legados no armazenamento local não são alterados nem apagados; preserve os arquivos de backup já exportados para a migração administrativa. Não publique esses arquivos no GitHub. A migração deve comparar IDs e conflitos antes de gravar e identificar a procedência histórica.
-- Cadastros manuais novos são gravados no banco compartilhado com ID único, validação de campos e histórico. Importação de arquivos e alteração geral de veículos continuam desativadas até implementação específica. Notícias manuais já publicadas no repositório continuam disponíveis para revisão. O registro fictício do piloto é excluído do acervo e dos relatórios.
-- Testes de interface e sincronização utilizam API simulada. O piloto foi validado em duas sessões reais. A implantação não importa automaticamente as classificações históricas nem cria contas para usuários.
-- Use apenas chave publicável no navegador; nunca inclua senha, chave privada ou credenciais de serviço no repositório.
+**Fontes não integradas:** BigQuery/GDELT GKG encontrou duas URLs em 30 dias (12/11–11/12/2026), ambas já no acervo; não adiciona notícias inéditas nesse teste. Não substituir a pesquisa textual DOC por GKG. GNews está fora da rotina por elegibilidade não confirmada; o código diagnóstico tem teto interno de 40 chamadas/dia. World News API, NewsData.io, NewsAPI.ai/Event Registry e The News API ficaram fora da rotina por restrições de termos, plano, histórico, créditos ou falhas de acesso. Não execute testes adicionais sem verificar autorização e limites.
 
-## Evolução futura
-Recomenda-se avaliar com a CTIC uma aplicação cliente-servidor com autenticação institucional real via OIDC/SSO, API autorizada no backend, PostgreSQL gerenciado institucionalmente, papéis por equipe e trilha de auditoria transacional para classificações. Segredos de provedores devem permanecer no gerenciador de segredos do ambiente de execução, nunca no navegador. A migração precisa incluir exportação/importação, controle de conflitos e cópia de segurança; esta recomendação não altera a arquitetura estática atual.
+## 4. Coleta, operação e monitoramento
+
+O workflow **Clipping** roda diariamente às 09:17 UTC (06:17 em Marabá), com o parâmetro `--dias 7`. Também pode ser executado manualmente com datas e fontes selecionadas. O intervalo de datas do coletor é inclusivo. Não repita coletas indiscriminadamente.
+
+```bash
+python -m unittest -v teste_coletar
+python coletar.py --dias 7
+python coletar.py --inicio 2026-12-01 --fim 2026-12-12 --fontes google,sites
+```
+
+Os comandos de coleta modificam a base local. Para análises extraordinárias, use uma cópia ou branch separada e revise os resultados antes de publicar. Configure os tokens autorizados em variáveis de ambiente para testes locais e não os grave nos arquivos. O workflow instala o cliente Media Cloud na versão 5.2.0.
+
+| Arquivo | Função |
+| --- | --- |
+| `dados/cache_textos.json` | Cache de verificações de páginas; evita releituras desnecessárias. |
+| `dados/consumo_apis.json` | Contadores diários persistidos para controlar cotas; estado inválido bloqueia chamadas autenticadas. |
+| `dados/ultima_coleta.json` | Diagnóstico da última execução, falhas, avisos e totais por fonte. |
+| `dados/ultima_coleta_resultados.json` | Metadados dos retornos e decisões de triagem; não contém o texto integral das matérias. |
+| `dados/veiculos_sem_nome.json` | Diagnóstico de veículos sem identificação padronizada. |
+
+Tokens usados pela rotina: `MEDIACLOUD_API_TOKEN` e `NEWS_API_TOKEN` (Currents). GNews e World News não recebem chamadas na rotina.
+
+Na seção **Saúde e eficiência das fontes**, confira o resultado da última coleta e a contribuição das fontes no período selecionado. Exclusivas significa que há uma única fonte registrada; não prova que outra fonte não teria encontrado a notícia. A soma por fonte pode exceder o total de registros, a proveniência histórica pode estar incompleta e duplicidades não conciliadas podem influenciar as contagens. Falhas e avisos não equivalem a zero notícias.
+
+Se a publicação da coleta falhar, consulte logs e artefato de recuperação antes de repetir. O workflow faz rebase sobre main antes de enviar o commit. Não contorne bloqueios de portais ou limites de APIs.
+
+## 5. Relatórios e RGI
+
+Somente matérias jornalísticas validadas entram nos indicadores. Pendentes de validação, institucionais e descartadas ficam separadas. A distribuição de tom usa as matérias classificadas como denominador.
+
+O indicador **ASCOM-I01 / IN.PDI.81** usa outra fórmula:
+
+`(positivas + neutras) / todas as matérias jornalísticas validadas × 100`
+
+Na aba Relatório, a seção RGI apura o exercício selecionado independentemente dos filtros da lista e oferece PDF e CSV com os campos G6–O6 e Q6 do modelo RGI 2026. O resultado fica em branco se houver matérias válidas sem tom, base igual a zero ou dados/revisões indisponíveis. Pendências mantêm a situação **Em apuração**; a situação **Preliminar** não equivale a fechamento oficial. Meta e tema de materialidade devem ser validados pela área responsável. A cobertura da imprensa não é comprovadamente exaustiva.
+
+## 6. Manutenção e testes
+
+```bash
+python -m unittest -v teste_coletar
+npm install --no-save --no-package-lock playwright@1.56.1
+npx playwright install chromium
+node auditoria/teste-interface.cjs
+node auditoria/teste-piloto.cjs
+node auditoria/teste-compartilhado.cjs
+```
+
+Os testes Python usam páginas simuladas. Os testes de interface e sincronização usam API simulada; o piloto já foi validado em duas sessões reais. O GitHub Actions executa as suítes de teste nos PRs pertinentes. Não fixe a quantidade de testes no README: ela aumenta com as mudanças.
+
+Workflows operacionais: Clipping, Testes do clipping, Testes do piloto de sincronização, Diagnóstico dos canais regionais. Os demais workflows de auditoria e diagnóstico mantidos servem a análises extraordinárias, não à coleta diária: auditoria de pendências, resumos, APIs, portais, HTML, cobertura, revalidação editorial e retrospectiva isolada de 2026. Revise datas, credenciais e finalidade antes de rodar um workflow manual. Os relatórios históricos permanecem em `auditoria/`.
+
+Antes de alterar títulos, nomes de veículos ou consolidar URLs, concilie IDs (derivados de título e veículo), revisões legadas e compartilhadas. Preserve os arquivos já exportados pela equipe. Não execute renomeação ou consolidação em massa sem avaliar a migração de revisões no Supabase.
+
+## 7. Auditoria e histórico
+
+- [Acompanhamento operacional e decisões de 2026/2027](auditoria/acompanhamento-2027.md)
+- [Reconciliação histórica Media Cloud](auditoria/reconciliacao-mediacloud-2026.json)
+- [Auditoria de pendências de 06/12/2026](auditoria/auditoria-pendencias-2026-12-06.json)
+- [Revisão de resumos](auditoria/revisao-resumos-2026.json)
+
+Os JSONs de auditoria são evidências históricas, não números atuais do acervo. Em 12/12/2026, o teste BigQuery não trouxe URLs inéditas; a análise do acervo identificou dez grupos de URLs HTTP(S) idênticas, com seis registros validados excedentes. A conciliação fica separada para preservar classificações. Currents e a cobertura de Media Cloud seguem em avaliação.
+
+### Limpeza de dezembro de 2026
+
+Foram retirados da versão corrente os workflows de etapas únicas concluídas, vinculados a branches antigas, artefatos específicos e períodos históricos já reconciliados, e seus scripts exclusivos. Os relatórios produzidos foram preservados. Todo o código removido continua recuperável no [commit anterior à limpeza](/unifesspa-ascom/clipping/tree/4d3786eb312e2a15ced0f5e65043ac0acde51e8a).
+
+Workflows retirados:
+- `.github/workflows/consolidar-mediacloud.yml`
+- `.github/workflows/incorporacao-mediacloud.yml`
+- `.github/workflows/incorporar-resumos.yml`
+- `.github/workflows/recuperacao-mediacloud.yml`
+- `.github/workflows/validacao-mediacloud.yml`
+- `.github/workflows/teste-real-mediacloud.yml`
+- `.github/workflows/validar-ampliacao-newsapi.yml`
+- `.github/workflows/validar-retrospectiva-apis.yml`
+
+Scripts retirados:
+- `auditoria/preparar_incorporacao_mediacloud.py`
+- `auditoria/recuperar_mediacloud.py`
+- `auditoria/validar_mediacloud.py`
+- `auditoria/validar_ampliacao_newsapi.py`
+- `auditoria/validar_retrospectiva_apis.py`
+
+## 8. Evolução
+
+Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regionais, avaliar Currents e cobertura Media Cloud, conciliar duplicidades preservando revisões e concluir a migração de classificações legadas. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.
