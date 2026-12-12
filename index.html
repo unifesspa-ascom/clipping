@@ -197,12 +197,17 @@ a{color:var(--accent-ink)}
     <p>Universidade Federal do Sul e Sudeste do Pará</p>
     <h2>Acesso institucional</h2><p>Entre com sua conta individual para consultar, classificar e emitir relatórios. As revisões são compartilhadas com a equipe.</p>
     <p id="acessoStatus" role="status" aria-live="polite"></p>
-    <button class="btn primary" id="syncEntrar" type="button">Entrar</button>
-    <button class="btn" id="syncBackup" type="button">Baixar backup das revisões antigas deste navegador</button>
-    <p class="meta">O backup não altera nem apaga dados. Para recuperar revisões anteriores, encaminhe o arquivo à administração do clipping.</p>
+    <form id="syncForm">
+      <label for="syncEmail" style="display:block;margin:16px 0 6px">E-mail institucional</label>
+      <input id="syncEmail" type="email" autocomplete="username" required style="width:100%;box-sizing:border-box">
+      <label for="syncSenha" style="display:block;margin:16px 0 6px">Senha do clipping</label>
+      <input id="syncSenha" type="password" autocomplete="current-password" required style="width:100%;box-sizing:border-box">
+      <p id="syncLoginStatus" role="status" aria-live="polite"></p>
+      <button class="btn primary" id="syncSubmit" type="submit" style="width:100%;justify-content:center">Entrar</button>
+    </form>
   </div>
 </section>
-<dialog id="dlgSync" aria-label="Acesso ao clipping compartilhado"><div class="dh"><h3>Acesso institucional</h3><button class="btn small" data-close type="button">Cancelar</button></div><form id="syncForm"><div class="db"><p>Use sua conta individual do clipping. As classificações serão gravadas no banco compartilhado.</p><label for="syncEmail">E-mail institucional</label><input id="syncEmail" type="email" autocomplete="username" required style="width:100%;margin-bottom:12px"><label for="syncSenha">Senha do clipping</label><input id="syncSenha" type="password" autocomplete="current-password" required style="width:100%"><p id="syncLoginStatus" role="status" aria-live="polite"></p></div><div class="df"><button class="btn primary" id="syncSubmit" type="submit">Entrar</button></div></form></dialog>
+
 <div id="appClipping" hidden inert>
 <header class="top">
   <div class="wrap">
@@ -342,10 +347,9 @@ var selBol=[], editing={};
    var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
    if(!acesso){['dlgLote','dlgNew','dlgBol'].forEach(function(id){if($(id).open)$(id).close();});}
    $('syncModo').textContent='Modo compartilhado'+(sync&&sync.perfil?' · '+sync.perfil:'');
-   $('syncEntrar').hidden=acesso;
    $('syncAtualizar').hidden=!shared;
    $('syncSair').hidden=!shared;
-   $('syncEntrar').disabled=sharedBusy||!sync;
+   $('syncSubmit').disabled=sharedBusy||!sync;
    $('syncAtualizar').disabled=sharedBusy;
    $('syncSair').disabled=sharedBusy;
    $('btnNew').disabled=!sharedCanEdit(); $('btnImportRev').disabled=true; $('btnClearLocal').disabled=true; $('btnClearLocal').hidden=true;
@@ -360,17 +364,16 @@ var selBol=[], editing={};
    catch(e){sharedReady=false;if(e.status===401||e.status===403){sync.clear();shared=false;clearInterval(sharedTimer);syncStatus('Sessão expirada ou sem permissão. Entre novamente.');atualizar();}else syncStatus('Sem conexão. Dados da última consulta; edição bloqueada até sincronizar.');}
    finally{sharedBusy=false;if(changed||wasReady!==sharedReady)atualizar();else syncUi();}
  }
- $('syncEntrar').onclick=function(){if(!sync)return;$('syncSenha').value='';$('syncLoginStatus').textContent='';$('dlgSync').showModal();};
  $('syncForm').onsubmit=async function(e){
-   e.preventDefault();if(sharedBusy)return;sharedBusy=true;$('syncSubmit').disabled=true;
+   e.preventDefault();if(sharedBusy||!sync)return;sharedBusy=true;$('syncSubmit').disabled=true;$('syncLoginStatus').textContent='Entrando…';
    var email=$('syncEmail').value.trim(),password=$('syncSenha').value;$('syncSenha').value='';
-   try{await sync.login(email,password);shared=true;sharedReady=true;selBol=[];$('bolN').textContent=0;editing={};$('dlgSync').close();clearInterval(sharedTimer);sharedTimer=setInterval(syncLoad,15000);syncStatus('Sincronizado · revisões compartilhadas; backup local preservado.');}
+   try{await sync.login(email,password);shared=true;sharedReady=true;selBol=[];$('bolN').textContent=0;editing={};$('syncLoginStatus').textContent='';clearInterval(sharedTimer);sharedTimer=setInterval(syncLoad,15000);syncStatus('Sincronizado · revisões compartilhadas.');}
    catch(e){sharedReady=false;$('syncLoginStatus').textContent='Não foi possível entrar. Verifique sua conta, senha e autorização.';if(shared)syncStatus('Sessão indisponível. Entre novamente.');}
-   finally{sharedBusy=false;$('syncSubmit').disabled=false;atualizar();}
+   finally{sharedBusy=false;atualizar();}
  };
  $('syncAtualizar').onclick=syncLoad;
- $('syncSair').onclick=async function(){if(sharedBusy)return;sharedBusy=true;clearInterval(sharedTimer);var ok=true;try{await sync.logout();}catch(e){ok=false;}finally{shared=false;sharedReady=false;sharedBusy=false;selBol=[];$('bolN').textContent=0;editing={};syncStatus(ok?'Sessão encerrada. Entre novamente para acessar o clipping.':'Sessão local encerrada; revogação no servidor não confirmada.');atualizar();}};
- $('syncBackup').onclick=function(){try{var raw=localStorage.getItem(LS);baixar('revisoes-locais-backup.json',raw===null?JSON.stringify(local,null,1):raw,'application/json');$('acessoStatus').textContent='Backup local baixado; os dados permanecem intactos.';}catch(e){$('acessoStatus').textContent='Não foi possível ler o armazenamento local. Preserve qualquer arquivo de backup existente.';}};
+ $('syncSair').onclick=async function(){if(sharedBusy)return;sharedBusy=true;clearInterval(sharedTimer);var ok=true;try{await sync.logout();}catch(e){ok=false;}finally{shared=false;sharedReady=false;sharedBusy=false;selBol=[];$('bolN').textContent=0;editing={};$('syncSenha').value='';$('syncLoginStatus').textContent='';syncStatus(ok?'Sessão encerrada. Entre novamente para acessar o clipping.':'Sessão local encerrada; revogação no servidor não confirmada.');atualizar();}};
+
  async function saveShared(id,campos,expected){
    if(!sharedCanEdit()) {alert('Edição compartilhada indisponível. Verifique a conexão e sua permissão.');return false;}
    sharedBusy=true;syncUi();
@@ -427,7 +430,7 @@ function todas(){
 }
 async function setOver(id,campos,expected){return saveShared(id,campos,expected);}
 function avisar(){
-  $('notice').style.display='flex';$('noticeTxt').textContent=sharedReady?'Revisões compartilhadas. O backup local permanece intacto.':'Atenção: sincronização indisponível; dados compartilhados não confirmados. Não utilize os indicadores para fechamento.';$('btnClearLocal').hidden=true;
+  $('notice').style.display='flex';$('noticeTxt').textContent=sharedReady?'Revisões compartilhadas com a equipe.':'Atenção: sincronização indisponível; dados compartilhados não confirmados. Não utilize os indicadores para fechamento.';$('btnClearLocal').hidden=true;
 }
 
 /* ---------- período ---------- */
