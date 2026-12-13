@@ -56,7 +56,22 @@ const server=http.createServer((req,res)=>{
  assert.equal(await a.locator('#periodo').inputValue(),periodoOriginal);
  assert.equal(await a.locator('#btnNew').isVisible(),true);
  await a.locator('#tabPainel').click();
- await a.locator('[data-kpi="veiculos"]').click();
+ // Os rótulos SVG devem manter aproximadamente 12 px visuais em telas distintas.
+ const viewportOriginal=a.viewportSize();
+ for(const width of [1600,1280,390]){
+   await a.setViewportSize({width,height:800});
+   await a.waitForFunction(()=>{
+     const el=document.querySelector('#evoPanel .trend-chart text');
+     if(!el)return false;
+     const m=el.getScreenCTM();
+     return m&&Math.abs(parseFloat(getComputedStyle(el).fontSize)*Math.hypot(m.a,m.b)-12)<0.5;
+   });
+ }
+ await a.setViewportSize(viewportOriginal);
+ assert.equal(await a.locator('#evoPanel .gridline').first().evaluate(el=>getComputedStyle(el).vectorEffect),'non-scaling-stroke');
+ assert.equal(await a.locator('#kpis .kpi').count(),3);
+ assert.equal(await a.locator('[data-kpi="veiculos"]').count(),0);
+ await a.locator('#abrirVeiculos').click();
  assert.equal(await a.locator('#veiculosDetalhe').isVisible(),true);
  await a.locator('[data-veic="Jornal A"]').click();
  assert.equal(await a.locator('#fEditorial').inputValue(),'valida');
