@@ -2773,13 +2773,16 @@
   "termos": [
    "Unifesspa",
    "Universidade Federal do Sul e Sudeste do Pará",
-   "Sitemap de notícias"
+   "Sitemap de notícias",
+   "\"Lucélia Cavalcante\" Unifesspa"
   ],
   "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) anunciou uma mudança na forma de ingresso de novos estudantes. A partir de 2027, ...",
   "dominio": "gazetacarajas.com",
   "fontes": [
    "Alerta do Google",
-   "Gazeta Carajás (sitemap)"
+   "Gazeta Carajás (sitemap)",
+   "Google",
+   "Gazeta Carajás"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -2805,7 +2808,11 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Duplicidade confirmada: mesma publicação da Gazeta Carajás de 05/12/2026, preservada no registro com endereço original e corpo editorial verificado.",
+  "duplicata_de": "https://www.gazetacarajas.com/noticia/unifesspa-deixa-o-sisu-e-abre-1-360-vagas-em-selecao-propria-para-2027"
  },
  {
   "data": "2026-12-05",
@@ -5091,7 +5098,7 @@
   "data": "2026-11-18",
   "veiculo": "Tribuna do Sertão",
   "titulo": "Tensão diplomática entre Argentina e Irã após classificação militar como terrorista",
-  "link": "/",
+  "link": "https://www.tribunadosertao.com.br/geral/2026/11/18/1024520-tensao-diplomatica-entre-argentina-e-ira-apos-classificacao-militar-como-terrorista",
   "termos": [
    "Unifesspa"
   ],
@@ -5106,7 +5113,9 @@
   "descartada": false,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "link_anterior": "/",
+  "recuperacao_link": "Página original conferida em 13/12/2026; título, data e menção na apresentação do especialista confirmados; pertinência editorial preservada como pendente."
  },
  {
   "titulo": "TensÃ£o diplomÃ¡tica entre Argentina e IrÃ£ apÃ³s classificaÃ§Ã£o militar como terrorista",
