@@ -1095,6 +1095,18 @@ class TestHigienizacao(unittest.TestCase):
         self.assertEqual(c.higienizar_registros(regs), 0)
 
 class TestConsolidacao(unittest.TestCase):
+    def test_variantes_oliberal_preservam_id_e_fontes(self):
+        a = {"titulo": "Notícia", "veiculo": "O Liberal", "data": "2026-03-31",
+             "link": "https://www.oliberal.com/maraba/noticia-1.1104203", "fontes": ["Google"], "verificada": True, "situacao_editorial": "valida"}
+        b = dict(a, link="https://www.oliberal.com/maraba/not-cia-1.1104203", fontes=["Auditoria histórica"])
+        distinto = dict(a, link="https://www.oliberal.com/maraba/noticia-1.1104204")
+        pendente = dict(b, situacao_editorial="pendente")
+        out = c.consolidar_urls_iguais([a, b, distinto, pendente])
+        self.assertEqual(len(out), 3)
+        self.assertEqual(out[0]["fontes"], ["Google", "Auditoria histórica"])
+        self.assertEqual(out[0]["titulo"], a["titulo"])
+        self.assertEqual(out[-1]["situacao_editorial"], "pendente")
+
     def test_consolida_identicos_sem_perder_fontes(self):
         a = {"titulo": "Notícia", "veiculo": "Jornal", "data": "2026-10-01", "link": "https://jornal.com/a", "fontes": ["Google"], "termos": ["Unifesspa"]}
         b = dict(a, fontes=["Bing"], termos=["Universidade"])
