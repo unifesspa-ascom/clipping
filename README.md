@@ -27,7 +27,7 @@ O painel combina o acervo do GitHub, revisões legadas e revisões compartilhada
 4. Classifique individualmente ou em lote. O tom não é inferido automaticamente.
 5. Consulte os relatórios ou exporte as notícias validadas pela interface.
 
-As alterações são gravadas no banco compartilhado e consultadas a cada 15 segundos fora do lote. Em caso de conflito, reveja a versão atual antes de editar novamente. A edição fica bloqueada quando não há sincronização confirmada. Não existe modo alternativo de gravação local.
+As alterações são gravadas no banco compartilhado e consultadas a cada 15 segundos fora do lote. Não há botão de sincronização manual nem exportação de revisões na interface; a cópia de segurança privada é uma operação administrativa separada. Avisos de sincronização aparecem apenas em falhas. A exportação de notícias e relatórios continua disponível. Em caso de conflito, reveja a versão atual antes de editar novamente. A edição fica bloqueada quando não há sincronização confirmada. Não existe modo alternativo de gravação local.
 
 Perfis: administrador, editor e visualizador. A administração de usuários e permissões é realizada de forma autorizada no Supabase. A classificação histórica exportada antes da migração deve ser preservada e importada administrativamente após conciliação de IDs e conflitos; não deve ser publicada no GitHub. O login não migra dados legados automaticamente. A importação por arquivo na interface e a alteração global de veículos permanecem desativadas. O piloto permanece disponível para testes isolados e seu registro fictício não entra no acervo.
 
