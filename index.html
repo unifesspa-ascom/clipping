@@ -433,7 +433,8 @@ var ALCANCES=['Local','Regional','Estadual','Nacional'];
 var ORIGENS=['Pauta da ASCOM','Espontânea'];
 var MESES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
 // Alcance inicial de veículos conhecidos. Ajuste pelo painel ou em dados/veiculos.json ({"Nome do veículo":"Alcance"}).
-var VEIC_PADRAO={'Correio de Carajás':'Local','Portal Debate':'Local','O Liberal':'Estadual','Diário do Pará':'Estadual','diariodopara.com.br':'Estadual','DOL':'Estadual','G1':'Nacional','Agência Brasil':'Nacional','UOL Notícias':'Nacional','Valor Econômico':'Nacional'};
+// Abrangência editorial ou âmbito institucional; não equivale a audiência medida.
+var VEIC_PADRAO={"Correio de Carajás":"Local","Portal Debate":"Regional","O Liberal":"Estadual","Diário do Pará":"Estadual","diariodopara.com.br":"Estadual","DOL":"Estadual","G1":"Nacional","Agência Brasil":"Nacional","UOL Notícias":"Nacional","Valor Econômico":"Nacional","Portal Debate Carajás":"Regional","Zé Dudu":"Regional","DOL Carajás":"Regional","Carajás O Jornal":"Regional","Portal Canaã":"Regional","Gazeta Carajás":"Regional","paraonline.com.br":"Estadual","Portal Amazônia":"Regional","G1 Pará":"Estadual","PEBSP Portal de Educação":"Nacional","Carajás em Foco":"Regional","Portal Infopebas":"Regional","Ministério Público Federal":"Nacional","Andifes":"Nacional","Folha de S.Paulo":"Nacional","Terra":"Nacional","Prefeitura de Marabá":"Local","Prefeitura de Parauapebas":"Local","canaadoscarajas.pa.gov.br":"Local"};
 var LS='clipping-ascom-revisoes-v1';
 var $=function(id){return document.getElementById(id);};
 
@@ -706,7 +707,7 @@ function kpis(){
   $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--acervo-validado)'],['Pendentes',rgi.pend,'var(--acervo-pendente)'],['Descartadas',rgi.desc,'var(--acervo-descartado)']],triagem.length,'registros');
   $('tomPanel').innerHTML='<h3>Tom da cobertura</h3><p class="meta">Somente matérias validadas; a classificar não equivale a neutras.</p>'+donutHtml([['Positivas',tons.Positivo,COR.Positivo],['Neutras',tons.Neutro,COR.Neutro],['Negativas',tons.Negativo,COR.Negativo],['A classificar',tons.Pendente,COR.Pendente]],t,'validadas');
   $('rankingPanel').innerHTML='<h3>Veículos que mais citam</h3><p class="meta">Até cinco veículos por número de matérias validadas.</p>'+rankingHtml(vc.slice(0,5),t)+'<button type="button" class="btn small" id="abrirVeiculos" aria-controls="veiculosDetalhe" aria-expanded="'+(!$('veiculosDetalhe').hidden)+'" style="margin-top:12px">Consultar todos os veículos</button>';
-  $('alcancePanel').innerHTML='<h3>Abrangência do veículo</h3><p class="meta">Distribuição das matérias validadas por abrangência.</p>'+rankingHtml(al,t);
+  $('alcancePanel').innerHTML='<h3>Abrangência do veículo</h3><p class="meta">Distribuição das matérias validadas pelo âmbito de atuação da fonte, não por audiência ou localização do assunto.</p>'+rankingHtml(al,t);
 }
 function selOpts(lista,atual,vazio){ return '<option value="">'+vazio+'</option>'+lista.map(function(a){return '<option'+(a===atual?' selected':'')+'>'+a+'</option>';}).join(''); }
 function lista(){
@@ -1255,7 +1256,7 @@ async function restaurarSessao(){
 }
 window.addEventListener('storage',function(e){if(!sync||!shared||!sync.persistId||!(e.key===window.ClippingSync.storageKey||e.key===null))return;try{sync.checkStored();}catch(err){shared=false;sharedReady=false;clearInterval(sharedTimer);syncStatus('Sessão encerrada neste navegador.');atualizar();}});
 syncUi();
-window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase};
+window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase,veicAlcance:veicAlcance};
 })();
 </script>
 </body>
