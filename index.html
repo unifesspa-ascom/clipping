@@ -370,6 +370,7 @@ a{color:var(--accent-ink)}
       <div class="materias-toolbar noprint">
         <div class="count" id="contagem" role="status" aria-live="polite"></div>
         <div class="actions">
+          <button class="btn small" id="btnValidarLote" type="button" hidden>Revisar pertinência</button>
           <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
           <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button>
         </div>
@@ -418,7 +419,7 @@ a{color:var(--accent-ink)}
 
 
 <dialog id="dlgLote" aria-label="Classificar em lote">
-  <div class="dh"><h3>Classificar em lote</h3><button class="btn small" data-close type="button">Fechar</button></div>
+  <div class="dh"><h3 id="loteTitulo">Classificar em lote</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <div class="db" id="loteBody"></div>
   <div class="df" id="loteFoot"></div>
 </dialog>
@@ -455,7 +456,7 @@ var selBol=[], editing={};
    $('syncSubmit').disabled=sharedBusy||!sync;
    $('syncSair').disabled=sharedBusy;
    $('btnNew').disabled=!sharedCanEdit();
-   if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
+   if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;$('btnValidarLote').disabled=!sharedCanEdit()||!pertinenciaNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
    document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
    ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnBol'].forEach(function(id){if($(id))$(id).disabled=!acesso||!sharedReady;});
  }
@@ -739,6 +740,9 @@ function lista(){
   var pend=ativas(its).filter(function(r){return r.tom==='Pendente';}).length;
   $('btnLote').textContent=pend?'Classificar em lote ('+pend+')':'Classificar em lote';
   $('btnLote').disabled=!pend;
+  var revisar=its.filter(function(r){return situacaoEditorial(r)==='pendente';}).length;
+  $('btnValidarLote').hidden=!revisar;$('btnValidarLote').disabled=!revisar;
+  $('btnValidarLote').textContent='Revisar pertinência ('+revisar+')';
   if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; syncUi(); return; }
   $('lista').innerHTML=its.map(function(r){
     var link=safeUrl(r.link), tit=link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo), on=selBol.indexOf(r.id)>=0, open=editing[r.id];
@@ -775,17 +779,21 @@ $('lista').addEventListener('change',async function(e){
 });
 
 /* ---------- classificação em lote ---------- */
-var fila=[], filaPos=0, feitos=0, desfazer=[];
+var fila=[], filaPos=0, feitos=0, desfazer=[], modoLote='tom';
 function pendentesNaTela(){ return ativas(filtrar()).filter(function(r){return r.tom==='Pendente';}); }
-function abrirLote(){
-  if(!sharedCanEdit())return; fila=pendentesNaTela().map(function(r){return Object.assign({},r,{syncVersao:sharedVersion(r.id)});}); filaPos=0; feitos=0; desfazer=[];
+function pertinenciaNaTela(){return filtrar().filter(function(r){return situacaoEditorial(r)==='pendente';});}
+function abrirLote(modo){
+  if(!sharedCanEdit())return; modoLote=modo==='pertinencia'?'pertinencia':'tom';
+  var titulo=modoLote==='pertinencia'?'Revisar pertinência':'Classificar em lote';
+  $('loteTitulo').textContent=titulo;$('dlgLote').setAttribute('aria-label',titulo);
+  fila=(modoLote==='pertinencia'?pertinenciaNaTela():pendentesNaTela()).map(function(r){return Object.assign({},r,{syncVersao:sharedVersion(r.id)});}); filaPos=0; feitos=0; desfazer=[];
   pintarLote(); if(!$('dlgLote').open) $('dlgLote').showModal();
 }
 function pintarLote(){
   var total=fila.length;
   if(filaPos>=total){
-    $('loteBody').innerHTML='<div class="empty">'+(feitos?feitos+' matéria'+(feitos===1?'':'s')+' classificada'+(feitos===1?'':'s')+'. Fim da fila.':'Não há matérias a classificar com os filtros e o período atuais.')+'</div>';
-    $('loteFoot').innerHTML='<button class="btn primary" type="button" data-lote="fim">Concluir</button>';
+    $('loteBody').innerHTML='<div class="empty">Fim da fila. '+feitos+' de '+total+' '+(modoLote==='pertinencia'?'decisões de pertinência':'classificações de tom')+' registradas. '+(total-feitos)+' sem decisão nesta sessão.</div>';
+    $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer (Z)</button><button class="btn primary" type="button" data-lote="fim">Concluir</button>';
     return;
   }
   var r=fila[filaPos], link=safeUrl(r.link);
@@ -794,12 +802,12 @@ function pintarLote(){
     '<div class="cab"><span class="chip veic">'+esc(r.veiculo||'Veículo não informado')+'</span><span>'+fmt(r.data)+'</span>'+'<span class="sp"></span><span>'+(filaPos+1)+' de '+total+'</span></div>'+
     '<h4>'+esc(r.titulo)+'</h4>'+(link?'<p><a class="btn" href="'+esc(link)+'" target="_blank" rel="noopener">Ler matéria original ↗</a></p>':'<p class="meta">Link original indisponível.</p>')+
     '<div class="res">'+(r.resumo?esc(r.resumo):'<span class="meta">Sem resumo guardado para esta matéria. Abra o link para ler.</span>')+'</div>'+
-    '<div class="lotebtn">'+
+    (modoLote==='pertinencia'?'<p class="meta"><strong>Pendência:</strong> '+esc(motivoPendente(r))+'</p><p class="meta">Valide somente se a publicação for pertinente à Unifesspa. Descarte somente se estiver fora do escopo. Se houver dúvida, mantenha pendente.</p><div class="lotebtn"><button type="button" class="p" data-lote="validar">Validar<small>tecla 1</small></button><button type="button" class="g" data-lote="descartar">Descartar<small>tecla 2</small></button><button type="button" class="n" data-lote="pular">Manter pendente<small>tecla 3</small></button></div>':('<div class="lotebtn">'+
       '<button type="button" class="p" data-lote="Positivo">Positiva<small>tecla 1</small></button>'+
       '<button type="button" class="n" data-lote="Neutro">Neutra<small>tecla 2</small></button>'+
       '<button type="button" class="g" data-lote="Negativo">Negativa<small>tecla 3</small></button>'+
-    '</div>'+
-    '<div class="meta">Atalhos: 1, 2 e 3 classificam, barra de espaço pula, Z desfaz, Esc sai.</div>'+
+    '</div>'))+
+    '<div class="meta">Atalhos: 1, 2 e 3 decidem, seta direita pula, Z desfaz, Esc sai.</div>'+
   '</div>';
   $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer (Z)</button>'+
     '<button class="btn" type="button" data-lote="pular">Pular</button>'+
@@ -810,24 +818,34 @@ async function loteAcao(a){
   if(!sharedCanEdit()&&a!=='fim'&&a!=='pular')return;
   if(a==='fim'){ $('dlgLote').close(); return; }
   if(a==='pular'){ if(filaPos<fila.length){filaPos++;pintarLote();} return; }
-  if(a==='desfazer'){ var u=desfazer[desfazer.length-1]; if(u){ if(!await setOver(u.id,{tom:u.tom||'',revisado:!!u.tom},u.versao)){if(shared)$('dlgLote').close();return;} desfazer.pop(); filaPos=u.pos; fila[filaPos].syncVersao=sharedVersion(u.id); feitos=Math.max(0,feitos-1); } pintarLote(); return; }
-  if(TONS.indexOf(a)<0) return;
-  var r=fila[filaPos]; if(!r) return;
-  if(!await setOver(r.id,{tom:a,revisado:true},r.syncVersao)){if(shared)$('dlgLote').close();return;}
-  desfazer.push({id:r.id,pos:filaPos,tom:r.tom==='Pendente'?'':r.tom,versao:sharedVersion(r.id)}); feitos++; filaPos++; pintarLote();
+  if(a==='desfazer'){ var u=desfazer[desfazer.length-1]; if(u){ if(!await setOver(u.id,u.anterior,u.versao)){if(shared)$('dlgLote').close();return;} desfazer.pop(); filaPos=u.pos; fila[filaPos].syncVersao=sharedVersion(u.id); feitos=Math.max(0,feitos-1); } pintarLote(); return; }
+  var r=fila[filaPos]; if(!r)return;
+  var patch,anterior;
+  if(modoLote==='pertinencia'){
+    if(a!=='validar'&&a!=='descartar')return;
+    patch=a==='validar'?{situacao_editorial:'valida',descartada:false}:{descartada:true};
+    anterior={situacao_editorial:'pendente',descartada:false};
+  }else{
+    if(TONS.indexOf(a)<0)return;
+    patch={tom:a,revisado:true};anterior={tom:r.tom==='Pendente'?'':r.tom,revisado:!!r.revisado};
+  }
+  if(!await setOver(r.id,patch,r.syncVersao)){if(shared)$('dlgLote').close();return;}
+  desfazer.push({id:r.id,pos:filaPos,anterior:anterior,versao:sharedVersion(r.id)}); feitos++; filaPos++; pintarLote();
 }
 $('dlgLote').addEventListener('click',function(e){ var b=e.target.closest('[data-lote]'); if(b&&!b.disabled) loteAcao(b.getAttribute('data-lote')); });
 $('dlgLote').addEventListener('keydown',function(e){
-  if(e.key==='1') loteAcao('Positivo');
-  else if(e.key==='2') loteAcao('Neutro');
-  else if(e.key==='3') loteAcao('Negativo');
-  else if(e.key===' '||e.key==='ArrowRight'){ e.preventDefault(); loteAcao('pular'); }
+  if(e.repeat||e.ctrlKey||e.altKey||e.metaKey)return;
+  if(e.key==='1') loteAcao(modoLote==='pertinencia'?'validar':'Positivo');
+  else if(e.key==='2') loteAcao(modoLote==='pertinencia'?'descartar':'Neutro');
+  else if(e.key==='3') loteAcao(modoLote==='pertinencia'?'pular':'Negativo');
+  else if(e.key==='ArrowRight'||(e.key===' '&&!e.target.closest('button,a,input,select,textarea'))){e.preventDefault();loteAcao('pular');}
   else if(e.key==='z'||e.key==='Z') loteAcao('desfazer');
   else return;
   e.stopPropagation();
 });
 $('dlgLote').addEventListener('close',function(){ atualizar(); });
-$('btnLote').onclick=abrirLote;
+$('btnLote').onclick=function(){abrirLote('tom');};
+$('btnValidarLote').onclick=function(){abrirLote('pertinencia');};
 
 /* Repercussão: agrupamento conservador, sem alterar registros ou tom. */
 var PALAVRAS_COMUNS=new Set('a o as os de da do das dos em no na nos nas e ou para por com um uma ao aos que se sua seu sobre entre pelo pela pelos pelas unifesspa universidade federal sul sudeste para brasil'.split(' '));
@@ -905,7 +923,8 @@ function rgiAbrirFila(tipo){
   $('fEditorial').value=tipo==='tom'?'valida':'pendente';
   if(tipo==='tom')$('fTom').value='Pendente';
   $('tabNoticias').click(); $('tabNoticias').focus();
-  if(tipo==='tom'&&pendentesNaTela().length)abrirLote();
+  if(tipo==='tom'&&pendentesNaTela().length)abrirLote('tom');
+  if(tipo!=='tom'&&pertinenciaNaTela().length)abrirLote('pertinencia');
 }
 function rgiProgresso(d){
   if(!d.disponivel)return '<p class="meta">Progresso indisponível enquanto a base e as revisões não estiverem carregadas.</p>';
