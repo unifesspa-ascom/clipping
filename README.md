@@ -41,7 +41,7 @@ Os termos de pesquisa institucional são somente **Unifesspa** e **Universidade 
 | Bing Notícias | Busca recente; janela disponível de até aproximadamente 30 dias. |
 | Google Alertas | RSS dos alertas configurados para os dois termos. |
 | Media Cloud | Pesquisa textual via cliente Python 5.2.0, token em secret; preservar cotas e não repetir retrospectivas concluídas sem justificativa. |
-| GDELT DOC | Janela de aproximadamente 90 dias; consulta OR única, até seis tentativas e orçamento de dez minutos por tarefa, incluindo subdivisões. Respeita Retry-After dentro do orçamento e diferencia resposta inválida de lista vazia válida. |
+| Tavily | Complemento de busca textual, com limites descritos abaixo. |
 | Portais regionais | WordPress, RSS, sitemaps e buscas restritas ao domínio pelo Google/Bing. |
 
 Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal Pebão, Carajás O Jornal e Sudeste Paraense mantêm os canais diretos e contam também com Google e Bing direcionados após falhas observadas em 12/12/2026. O diagnóstico isolado de canais regionais testa HTTPS, WordPress, RSS e sitemaps com e sem www.
@@ -50,7 +50,7 @@ Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal
 
 **Tavily:** fonte complementar da rotina; duas consultas avançadas por janela de oito dias, máximo de quatro chamadas/dia UTC (oito créditos). Usa secret `TAVILY_API_KEY`, sem respostas de IA, imagens ou texto integral. O teto local não inclui uso da conta em outros aplicativos nem o diagnóstico isolado de duas chamadas; mantenha cobrança de excedentes desabilitada. [Teste real](https://github.com/unifesspa-ascom/clipping/actions/runs/49022156225): 99 testes aprovados, duas consultas bem-sucedidas, uma publicação candidata inédita (Diário Contábil), e um registro bibliográfico fora de escopo. Nenhuma notícia importada pelo diagnóstico.
 
-**Fontes fora da rotina:** Currents foi desativado por baixa contribuição observada (teste de sete consultas em 12/12/2026: controles gerais responderam, quatro variantes institucionais e UFPA retornaram zero). Permanece disponível explicitamente com `--fontes currents`, com o teto interno de 200 chamadas/dia UTC; não é chamado pela coleta padrão.  BigQuery/GDELT GKG encontrou duas URLs em 30 dias (12/11–11/12/2026), ambas já no acervo; não adiciona notícias inéditas nesse teste. Não substituir a pesquisa textual DOC por GKG. GNews está fora da rotina por elegibilidade não confirmada; o código diagnóstico tem teto interno de 40 chamadas/dia. World News API, NewsData.io, NewsAPI.ai/Event Registry e The News API ficaram fora da rotina por restrições de termos, plano, histórico, créditos ou falhas de acesso. Não execute testes adicionais sem verificar autorização e limites.
+**Fontes fora da rotina:** GDELT DOC retirado da coleta padrão em 13/12/2026, após recorrência de HTTP 429 e zero resultados na última coleta. Continua disponível apenas por seleção explícita `--fontes gdelt`; preservar código, limites, proveniência e registros históricos. Não repetir testes de acesso sem justificativa. Currents foi desativado por baixa contribuição observada (teste de sete consultas em 12/12/2026: controles gerais responderam, quatro variantes institucionais e UFPA retornaram zero). Permanece disponível explicitamente com `--fontes currents`, com o teto interno de 200 chamadas/dia UTC; não é chamado pela coleta padrão.  BigQuery/GDELT GKG encontrou duas URLs em 30 dias (12/11–11/12/2026), ambas já no acervo; não adiciona notícias inéditas nesse teste. Não substituir a pesquisa textual DOC por GKG. GNews está fora da rotina por elegibilidade não confirmada; o código diagnóstico tem teto interno de 40 chamadas/dia. World News API, NewsData.io, NewsAPI.ai/Event Registry e The News API ficaram fora da rotina por restrições de termos, plano, histórico, créditos ou falhas de acesso. Não execute testes adicionais sem verificar autorização e limites.
 
 ## 4. Coleta, operação e monitoramento
 
@@ -141,7 +141,7 @@ Scripts retirados:
 
 ## 8. Evolução
 
-Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regionais, avaliar cobertura Media Cloud, conciliar duplicidades preservando revisões e concluir a migração de classificações legadas. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.
+Prioridades: diagnosticar canais regionais, avaliar cobertura e contribuição exclusiva de Media Cloud, Tavily e demais fontes ativas, conciliar duplicidades preservando revisões e concluir a migração de classificações legadas. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.
 
 
 **Ampliação regional (12/12/2026):** CKS Online e Ver-o-Fato: WordPress e RSS; Estado do Pará Online: RSS complementar à busca direcionada; Belém.com.br: somente Google/Bing direcionados, acesso direto não confirmado. [Diagnóstico](auditoria/diagnostico-quatro-portais-2026-12-12.md).

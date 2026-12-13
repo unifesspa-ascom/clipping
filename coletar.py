@@ -246,7 +246,7 @@ LIMITE_CACHE = 6000        # endereços guardados no cache de leitura
 CACHE_VERSAO = 7           # mudou o jeito de ler a página: o que foi lido pela regra antiga é lido de novo
 FONTES = ["google", "bing", "gdelt", "currents", "gnews", "locais",
           "sites", "feeds", "sitemaps", "alertas", "mediacloud", "tavily"]
-FONTES_ROTINA = [fonte for fonte in FONTES if fonte not in {"gnews", "currents"}]
+FONTES_ROTINA = [fonte for fonte in FONTES if fonte not in {"gnews", "currents", "gdelt"}]
 # Verificação do texto: a busca (principalmente a do Google e a do GDELT, que às vezes devolvem
 # matéria que não fala da universidade mesmo com o termo entre aspas) traz matérias que não falam da
 # universidade. Antes de entrar no clipping, o texto da matéria é lido e conferido; quando não dá para

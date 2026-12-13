@@ -172,6 +172,11 @@ class TestTermosInstitucionais(unittest.TestCase):
         self.assertIn("currents", c.FONTES)
         self.assertNotIn("currents", c.FONTES_ROTINA)
         self.assertNotIn("gnews", c.FONTES_ROTINA)
+        self.assertIn("gdelt", c.FONTES)
+        self.assertNotIn("gdelt", c.FONTES_ROTINA)
+        hoje = date.today()
+        self.assertFalse(any(t[0] == "GDELT" for t in c.tarefas(c.FONTES_ROTINA, hoje, hoje, 7, hoje)))
+        self.assertTrue(any(t[0] == "GDELT" for t in c.tarefas(["gdelt"], hoje, hoje, 7, hoje)))
         hoje = date.today()
         tarefas = list(c.tarefas(
             ["google", "bing", "gdelt", "currents", "gnews", "locais", "sites"],
