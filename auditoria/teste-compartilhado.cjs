@@ -44,6 +44,32 @@ const server=http.createServer((req,res)=>{
  assert.equal(await a.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1')),local);
  assert.equal(writes,0);
  await login(a);await login(b);
+ // Filtros acima da listagem, com recolhimento acessível e preservação dos valores.
+ const filtrosViewport=a.viewportSize();
+ await a.setViewportSize({width:1600,height:900});
+ assert.equal(await a.locator('#camposFiltros').isVisible(),true);
+ assert.equal(await a.locator('#viewNoticias aside.filters').count(),0);
+ assert.equal(await a.locator('#camposFiltros').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),5);
+ assert.ok(await a.locator('#viewNoticias .layout').evaluate(el=>{
+   const f=el.querySelector('.filters').getBoundingClientRect(),l=el.querySelector('#lista').getBoundingClientRect();
+   return Math.abs(f.width-l.width)<2&&l.top>f.bottom;
+ }));
+ await a.locator('#fVeic').selectOption('Jornal A');
+ assert.equal(await a.locator('.item').count(),1);
+ await a.locator('#toggleFiltros').click();
+ assert.equal(await a.locator('#camposFiltros').isVisible(),false);
+ assert.equal(await a.locator('#toggleFiltros').getAttribute('aria-expanded'),'false');
+ assert.match(await a.locator('#resumoFiltros').innerText(),/Jornal A/);
+ assert.equal(await a.locator('.item').count(),1);
+ await a.locator('#limpar').click();
+ assert.doesNotMatch(await a.locator('#resumoFiltros').innerText(),/Jornal A/);
+ assert.equal(await a.locator('.item').count(),2);
+ await a.locator('#toggleFiltros').click();
+ assert.equal(await a.locator('#fVeic').inputValue(),'');
+ await a.setViewportSize({width:390,height:800});
+ assert.equal(await a.locator('#camposFiltros').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),2);
+ assert.ok(await a.locator('#viewNoticias').evaluate(el=>el.scrollWidth<=el.clientWidth+2));
+ await a.setViewportSize(filtrosViewport);
  // Atalhos dos indicadores e ações contextuais.
  assert.equal(await a.locator('#btnNew').isVisible(),true);
  assert.equal(await a.locator('#btnBol').isVisible(),true);
