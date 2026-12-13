@@ -287,8 +287,8 @@ a{color:var(--accent-ink)}
       </div>
       <div class="actions" style="align-items:center">
         <span class="meta" id="syncModo"></span><button class="btn small" id="syncSair" type="button" hidden>Sair</button>
-        <button class="btn" id="btnNew" type="button" title="Cadastrar notícia no banco compartilhado">+ Cadastrar matéria</button>
-        <button class="btn primary" id="btnBol" type="button"><span>Boletim (<span id="bolN">0</span>)</span></button>
+        <button class="btn" id="btnNew" type="button" hidden title="Cadastrar notícia no banco compartilhado">+ Cadastrar matéria</button>
+        <button class="btn primary" id="btnBol" type="button" hidden><span>Boletim (<span id="bolN">0</span>)</span></button>
       </div>
     </div>
   </div>
@@ -1051,7 +1051,7 @@ $('veiculosLista').addEventListener('click',function(e){
 /* ---------- navegação ---------- */
 Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(t){t.addEventListener('click',function(){
   Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.setAttribute('aria-selected',x===t?'true':'false'); x.tabIndex=x===t?0:-1;});
-  var aba=t.getAttribute('data-tab'); $('viewPainel').style.display=aba==='painel'?'':'none'; $('viewNoticias').style.display=aba==='noticias'?'':'none'; $('viewRelatorio').style.display=aba==='relatorio'?'':'none'; atualizar();
+  var aba=t.getAttribute('data-tab'); $('viewPainel').style.display=aba==='painel'?'':'none'; $('viewNoticias').style.display=aba==='noticias'?'':'none'; $('viewRelatorio').style.display=aba==='relatorio'?'':'none'; $('btnNew').hidden=aba!=='noticias'; $('btnBol').hidden=aba!=='noticias'; atualizar();
 });});
 $('anoPeriodo').addEventListener('change',function(){anoPeriodo=this.value;periodoKey='';$('cIni').value='';$('cFim').value='';montarPeriodos();atualizar();});
 $('tipoPeriodo').addEventListener('change',function(){tipoPeriodo=this.value;periodoKey='';montarPeriodos();atualizar();});
