@@ -80,7 +80,7 @@ Se a publicação da coleta falhar, consulte logs e artefato de recuperação an
 
 ## 5. Relatórios e RGI
 
-Somente publicações externas validadas (imprensa e instituições) entram nos indicadores. Pendentes de validação e descartadas ficam separadas. A origem institucional, isoladamente, não determina a situação editorial. A distribuição de tom usa as matérias classificadas como denominador.
+Somente publicações externas validadas (imprensa e instituições) entram nos indicadores. O relatório RGI também exibe o progresso da triagem (validadas e descartadas sobre todos os registros do exercício) e o progresso da classificação de sentimento (classificadas sobre as validadas). Pendentes de validação e descartadas ficam separadas. A origem institucional, isoladamente, não determina a situação editorial. A distribuição de tom usa as matérias classificadas como denominador.
 
 O indicador **ASCOM-I01 / IN.PDI.81** usa outra fórmula:
 
@@ -162,3 +162,7 @@ Prioridades de manutenção: acompanhar a coleta diária e a classificação edi
 
 
 **Sessão persistente:** a opção Manter-me conectado permite restaurar a sessão local do Supabase sem armazenar a senha, usando tokens de sessão e renovação no armazenamento do navegador, com bloqueio de renovação entre abas compatíveis. A autorização de membro ativo é novamente verificada na restauração e nas consultas. Sair remove a sessão local e solicita revogação da sessão correspondente. Não use a opção em computadores compartilhados. O armazenamento local é acessível a scripts da mesma origem (inclusive outros projetos GitHub Pages dessa origem); a proteção forte requer origem isolada e arquitetura de sessão apropriada. Não altera o prazo dos tokens nem políticas do Supabase.
+
+### Qualidade do acervo — auditoria de 13/12/2026
+
+A exibição usa aliases explícitos por domínio e nome original, sem alterar os IDs das revisões. G1, GOV.BR e MSN não foram fundidos automaticamente, pois podem agregar origens distintas. URLs alternativas de O Liberal são consolidadas somente quando coincidem o código editorial do CMS, título, veículo, data, situação e verificação; as fontes e termos são preservados. A consolidação também é aplicada na leitura do painel, antes de sobrepor as revisões, para não depender de nova coleta. Não se realizou coleta nem consulta aos links externos nesta etapa.
