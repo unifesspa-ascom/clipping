@@ -7,12 +7,13 @@ const fixture = [
  {titulo:'Pesquisa da Unifesspa',veiculo:'Jornal A',data:'2026-11-01',link:'https://example.org/a',termos:['Unifesspa'],verificada:true},
  {titulo:'Calendário da Unifesspa',veiculo:'Jornal B',data:'2026-11-02',link:'https://example.org/b',termos:['Unifesspa'],verificada:true},
  {titulo:'Notícia pendente',veiculo:'Jornal C',data:'2026-11-04',link:'https://example.org/d',termos:['Unifesspa'],verificada:false,motivo:'Página indisponível; vínculo institucional não confirmado.'},
- {titulo:'Comunicado institucional',veiculo:'Prefeitura',data:'2026-11-05',link:'https://example.org/e',termos:['Unifesspa'],verificada:true,situacao_editorial:'institucional'},
+ {titulo:'Comunicado institucional',veiculo:'Prefeitura',data:'2026-11-05',link:'https://example.org/e',termos:['Unifesspa'],verificada:false,situacao_editorial:'institucional'},
  {titulo:'Conteúdo fora do escopo',veiculo:'Diretório',data:'2026-11-03',link:'https://example.org/c',termos:['Unifesspa'],descartada:true,motivo:'Não jornalístico'}
 ];
 const realArchive=JSON.parse(fs.readFileSync('dados/clipping.json','utf8')).filter(r=>{
  if(r.descartada)return false;
- if(['valida','pendente','institucional'].includes(r.situacao_editorial))
+ if(r.situacao_editorial==='institucional')return r.verificada===true&&!/\.pdf(?:[?#]|$)/i.test(r.link||'');
+ if(['valida','pendente'].includes(r.situacao_editorial))
    return r.situacao_editorial==='valida';
  return !(r.verificada===false&&!r.manual);
 });
@@ -67,11 +68,11 @@ const server=http.createServer((req,res)=>{
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
  assert.equal(await page.locator('#btnRgiTom').innerText(),'Classificar tom (2)');
- assert.equal(await page.locator('#btnRgiValidar').innerText(),'Revisar pertinência (1)');
+ assert.equal(await page.locator('#btnRgiValidar').innerText(),'Revisar pertinência (2)');
  await page.locator('#btnRgiValidar').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
  assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
- assert.equal(await page.locator('.item').count(),1);
+ assert.equal(await page.locator('.item').count(),2);
  await page.locator('[data-tab="relatorio"]').click();
  await page.locator('#btnRgiTom').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
@@ -117,11 +118,12 @@ const server=http.createServer((req,res)=>{
    const calc=(rows,loaded=true)=>window.__clip.rgiDados(rows,f,loaded);
    return [
      calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Pendente')]),
-     calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Positivo',{situacao_editorial:'institucional'}),item('Neutro',{descartada:true})]),
+     calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Positivo',{situacao_editorial:'institucional',verificada:false}),item('Neutro',{descartada:true})]),
+     calc([item('Positivo'),item('Neutro',{situacao_editorial:'institucional',verificada:true}),item('Negativo',{situacao_editorial:'institucional',verificada:true,link:'https://gov.br/a.pdf'})]),
      calc([]),calc([item('Negativo')]),calc([item('Positivo')],false)
    ].map(d=>[d.num,d.total,d.resultado,d.situacao]);
  });
- assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Em apuração'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
+ assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Em apuração'],[2,2,100,'Em apuração'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
  const eficiencia=await page.evaluate(()=>window.__clip.eficienciaFontes([
    {fontes:['Google','Google','Bing'],verificada:true},
    {fontes:['Google'],verificada:true},
@@ -146,7 +148,7 @@ const server=http.createServer((req,res)=>{
  await page.locator('#fEditorial').selectOption('pendente');
  assert.equal(await page.locator('.item').count(),2);
  assert.match(await page.locator('.item').filter({hasText:'Notícia pendente'}).innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
- assert.match(await page.locator('.item').filter({hasText:'Comunicado institucional'}).innerText(),/Publicação anteriormente separada como institucional externa/);
+ assert.match(await page.locator('.item').filter({hasText:'Comunicado institucional'}).innerText(),/O conteúdo da página não foi confirmado/);
  assert.equal(await page.locator('#fEditorial option[value="institucional"]').count(),0);
  assert.equal(await page.locator('.item select option[value="institucional"]').count(),0);
  delete fixture.find(r=>r.titulo==='Notícia pendente').motivo;
