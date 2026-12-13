@@ -1315,7 +1315,10 @@ DOMINIOS_EDITORIAL_AMBIGUO = {"agenciapara.com.br", "camara.leg.br", "www12.sena
 def situacao_editorial(reg):
     if reg.get("descartada"):
         return "descartada"
-    if reg.get("situacao_editorial") in ("valida", "pendente", "institucional"):
+    # Categoria institucional suspensa: encaminhar registros legados à triagem.
+    if reg.get("situacao_editorial") == "institucional":
+        return "pendente"
+    if reg.get("situacao_editorial") in ("valida", "pendente"):
         return reg["situacao_editorial"]
     dom = reg.get("dominio") or dominio_de(reg.get("link", ""))
     if urllib.parse.urlsplit(reg.get("link", "")).path.lower().endswith(".pdf"):
@@ -1323,7 +1326,7 @@ def situacao_editorial(reg):
     if not reg.get("verificada") or dom in DOMINIOS_EDITORIAL_AMBIGUO:
         return "pendente"
     if dom == "gov.br" or dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
-        return "institucional"
+        return "pendente"
     return "valida"
 
 
