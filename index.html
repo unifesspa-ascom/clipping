@@ -131,6 +131,12 @@ dialog::backdrop{background:rgba(10,20,15,.55)}
 .repbig div{background:var(--bg);border-radius:12px;padding:12px 14px}
 .repbig b{display:block;font-size:26px;font-weight:800;line-height:1.1}
 .repbig span{font-size:12px;color:var(--muted)}
+.rgi-progresso{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;margin:14px 0}
+.rgi-progresso-item{border:1px solid var(--line);border-radius:10px;padding:12px;min-width:0}
+.rgi-progresso-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:13px}
+.rgi-progresso-top strong{font-weight:600}.rgi-progresso-top b{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.rgi-progresso-item progress{display:block;width:100%;height:7px;margin:8px 0;border:0;border-radius:8px;overflow:hidden;background:var(--line);accent-color:var(--pos)}
+.rgi-progresso-item progress::-webkit-progress-bar{background:var(--line)}.rgi-progresso-item progress::-webkit-progress-value{background:var(--pos);border-radius:8px}.rgi-progresso-item progress::-moz-progress-bar{background:var(--pos);border-radius:8px}
 .negitem{padding:8px 0;border-top:1px solid var(--line);font-size:13px}
 .negitem:first-of-type{border-top:0}
 .printonly{display:none}
@@ -497,6 +503,12 @@ function pad(n){return (n<10?'0':'')+n;}
 function lastDay(y,m){return new Date(y,m,0).getDate();}
 
 /* ---------- dados ---------- */
+// Apelidos de exibição auditados por domínio. O nome original e o ID histórico não são modificados.
+var VEIC_ALIASES={"portalcanaanoticias.com.br":{"portalcanaanoticias.com.br":"Portal Canaã Notícias"},"www12.senado.leg.br":{"www12.senado.leg.br":"Senado Federal","Senado":"Senado Federal"},"correiobraziliense.com.br":{"correiobraziliense.com.br":"Correio Braziliense"},"atlaspublico.com.br":{"atlaspublico.com.br":"atlaspublico"},"vestibulandoweb.com.br":{"vestibulandoweb.com.br":"VestibulandoWeb"},"portalgurupi.com.br":{"portalgurupi.com.br":"Portal & TV Gurupi"},"falaseriocarajas.com.br":{"falaseriocarajas.com.br":"Fala Sério Carajás"},"news.folhadoprogresso.com.br":{"news.folhadoprogresso":"Jornal Folha do Progresso","folhadoprogresso.com.br":"Jornal Folha do Progresso"},"maraba.pa.gov.br":{"maraba.pa.gov.br":"Prefeitura de Marabá"},"uruatapera.com":{"uruatapera.com":"Uruá-Tapera"},"metronews.com.br":{"metronews.com.br":"Metrô News Jornal"},"terra.com.br":{"terra.com.br":"Terra"},"opovo.com.br":{"opovo.com.br":"O POVO"},"revistaamazonia.com.br":{"revistaamazonia.com.br":"Revista Amazônia"},"oimpacto.com.br":{"Jornal O Impacto":"O Impacto"},"conexaoto.com.br":{"conexaoto.com.br":"Conexão Tocantins"}};
+function nomeFonte(r){
+  var mapa=VEIC_ALIASES[r.dominio];
+  return mapa&&Object.prototype.hasOwnProperty.call(mapa,r.veiculo)?mapa[r.veiculo]:r.veiculo;
+}
 function veicAlcance(v){ return repoRev.veiculos[v]||repoVeic[v]||VEIC_PADRAO[v]||''; }
 // Corrige somente sequências de bytes UTF-8 interpretados como Windows-1252.
 // O ID continua derivado do título original, antes da correção de exibição.
@@ -507,17 +519,35 @@ function corrigirTexto(s){
     try{var bytes=Array.from(m,function(ch){var n=ch.charCodeAt(0);if(n<=255)return n;var p=cp.indexOf(ch);if(p<0)throw Error();return 128+p;});return new TextDecoder('utf-8',{fatal:true}).decode(new Uint8Array(bytes));}catch(e){return m;}
   });
 }
+function consolidarCopiasBase(registros){
+  var vistos=new Map(), saida=[];
+  registros.forEach(function(r){
+    var identidade='';
+    try{var u=new URL(r.link||''), m=u.pathname.match(/-(1\.\d+)\/?$/);
+      if(['oliberal.com','www.oliberal.com'].includes(u.hostname)&&m)identidade='oliberal.com:cms:'+m[1];
+    }catch(e){}
+    if(r.descartada||!identidade){saida.push(r);return;}
+    var chave=JSON.stringify([r.titulo,r.veiculo,r.data,identidade,r.situacao_editorial,r.verificada]);
+    var anterior=vistos.get(chave);
+    if(!anterior){anterior=Object.assign({},r);vistos.set(chave,anterior);saida.push(anterior);return;}
+    ['fontes','termos'].forEach(function(c){anterior[c]=Array.from(new Set((anterior[c]||[]).concat(r[c]||[])));});
+    Object.keys(r).forEach(function(c){if(!anterior[c]&&r[c])anterior[c]=r[c];});
+  });
+  return saida;
+}
 function todas(){
   if(!shared||!sync||!sync.token)return [];
   var hoje=hojeLocal();
   var manuais=(repoRev.manuais||[]).concat(Object.values(sync.rows).filter(function(row){return row.campos&&row.campos.cadastro_manual;}).map(function(row){return Object.assign({id:row.noticia_id},row.campos.cadastro_manual,{verificada:true,termos:['Cadastro manual']});}));
-  var arr=base.map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
+  var arr=consolidarCopiasBase(base).map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
   return arr.filter(function(r){return typeof r.data==='string'&&r.data>=INICIO_CLIPPING&&r.data<=hoje;}).map(function(r){
     var o=Object.assign({},repoRev.over[r.id],sync.rows[r.id]?.campos);delete o.cadastro_manual;
     var it=Object.assign({},r,o);
     it.titulo=corrigirTexto(it.titulo);it.resumo=corrigirTexto(it.resumo);
     it.tom=TONS.indexOf(it.tom)>=0?it.tom:'Pendente';
-    it.alcance=it.alcance||veicAlcance(it.veiculo);
+    it.veiculo_original=it.veiculo;
+    it.veiculo=nomeFonte(it);
+    it.alcance=it.alcance||veicAlcance(it.veiculo_original)||veicAlcance(it.veiculo);
     return it;
   });
 }
@@ -619,7 +649,7 @@ function filtrar(){
   var tom=$('fTom').value,as=$('fAssunto').value,al=$('fAlcance').value,ve=$('fVeic').value,or=$('fOrigem').value,desc=$('fDesc').checked;
   return noPeriodo(todas(),f).filter(function(r){
     var editorial=$('fEditorial').value||'valida'; if(editorial!=='todas'&&situacaoEditorial(r)!==editorial&&!(desc&&situacaoEditorial(r)==='descartada'))return false;
-    if(q&&((r.titulo||'')+' '+(r.veiculo||'')).toLowerCase().indexOf(q)<0) return false;
+    if(q&&((r.titulo||'')+' '+(r.veiculo||'')+' '+(r.veiculo_original||'')).toLowerCase().indexOf(q)<0) return false;
     if(tom&&r.tom!==tom) return false;
     if(as&&(as==='-'?r.assunto:r.assunto!==as)) return false;
     if(al&&(al==='-'?r.alcance:r.alcance!==al)) return false;
@@ -832,6 +862,18 @@ function rgiAbrirFila(tipo){
   $('tabNoticias').click(); $('tabNoticias').focus();
   if(tipo==='tom'&&pendentesNaTela().length)abrirLote();
 }
+function rgiProgresso(d){
+  if(!d.disponivel)return '<p class="meta">Progresso indisponível enquanto a base e as revisões não estiverem carregadas.</p>';
+  var total=d.total+d.pend+d.desc;
+  function item(id,titulo,feitos,base,restantes,rotulo){
+    return '<div class="rgi-progresso-item"><div class="rgi-progresso-top"><strong id="'+id+'">'+titulo+'</strong><b>'+pctTom(feitos,base)+'</b></div>'+
+      (base?'<progress aria-labelledby="'+id+'" value="'+feitos+'" max="'+base+'"></progress>':'')+
+      '<div class="meta">'+feitos+' de '+base+' · '+restantes+' '+rotulo+'</div></div>';
+  }
+  return '<div class="rgi-progresso" id="rgiProgresso">'+
+    item('rgiProgressoTriagem','Triagem editorial',d.total+d.desc,total,d.pend,'aguardando validação')+
+    item('rgiProgressoTom','Classificação de sentimento',d.cl,d.total,d.tons.Pendente,'sem tom')+'</div>';
+}
 function rgiSecao(all){
   var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
   var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual utiliza o ano selecionado em Matérias, independentemente dos demais filtros.</p>';
@@ -839,6 +881,7 @@ function rgiSecao(all){
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
   h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva do escopo ampliado (imprensa e instituições externas) é responsabilidade da ASCOM e da área responsável pelo indicador.</p>';
   if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.desc+' descartadas.</p>';
+  h+=rgiProgresso(d);
   if(d.disponivel){
     h+='<div class="noprint" style="margin:12px 0;display:flex;flex-wrap:wrap;gap:8px"><button class="btn" id="btnRgiTom" type="button"'+(d.tons.Pendente?'':' disabled')+'>Classificar tom ('+d.tons.Pendente+')</button><button class="btn" id="btnRgiValidar" type="button"'+(d.pend?'':' disabled')+'>Revisar pertinência ('+d.pend+')</button></div>';
     h+='<p class="meta">As filas abrangem todo o exercício selecionado. A classificação e a validação são manuais; exporte as revisões para consolidar o trabalho da equipe.</p>';
@@ -1191,7 +1234,7 @@ async function restaurarSessao(){
 }
 window.addEventListener('storage',function(e){if(!sync||!shared||!sync.persistId||!(e.key===window.ClippingSync.storageKey||e.key===null))return;try{sync.checkStored();}catch(err){shared=false;sharedReady=false;clearInterval(sharedTimer);syncStatus('Sessão encerrada neste navegador.');atualizar();}});
 syncUi();
-window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes};
+window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase};
 })();
 </script>
 </body>

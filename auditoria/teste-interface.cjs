@@ -104,6 +104,17 @@ const server=http.createServer((req,res)=>{
  assert.match(await page.locator('#viewRelatorio').innerText(),/50%/);
  const rgi=page.locator('#rgiRelatorio');
  assert.match(await rgi.innerText(),/100%/);
+ assert.equal(await page.locator('#rgiProgresso progress').count(),2);
+ assert.deepEqual(await page.locator('#rgiProgresso progress').evaluateAll(es=>es.map(e=>[e.value,e.max])),[[3,5],[2,2]]);
+ const qualidade=await page.evaluate(()=>{
+   const c=window.__clip;
+   const a={titulo:'Notícia',veiculo:'O Liberal',data:'2026-03-31',link:'https://www.oliberal.com/maraba/noticia-1.1104203',fontes:['Google'],verificada:true,situacao_editorial:'valida'};
+   const b={...a,link:'https://www.oliberal.com/maraba/not-cia-1.1104203',fontes:['Auditoria histórica']};
+   const out=c.consolidarCopiasBase([a,b,{...b,situacao_editorial:'pendente'}]);
+   return {n:out.length,fontes:out[0].fontes,originais:a.fontes,
+     nomes:[c.nomeFonte({dominio:'maraba.pa.gov.br',veiculo:'maraba.pa.gov.br'}),c.nomeFonte({dominio:'msn.com',veiculo:'Estadão on MSN'}),c.nomeFonte({dominio:'g1.globo.com',veiculo:'G1 Pará'})]};
+ });
+ assert.deepEqual(qualidade,{n:2,fontes:['Google','Auditoria histórica'],originais:['Google'],nomes:['Prefeitura de Marabá','Estadão on MSN','G1 Pará']});
  assert.match(await rgi.innerText(),/Em apuração/);
  assert.match(await rgi.innerText(),/2 em validação · 1 descartadas/);
  const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();

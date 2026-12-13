@@ -1286,12 +1286,22 @@ def carregar():
     return []
 
 
+def chave_url_editorial(link):
+    """Reconhece URLs alternativas de uma mesma matéria do O Liberal pelo código do CMS."""
+    u = urllib.parse.urlsplit(link or "")
+    if u.hostname in ("oliberal.com", "www.oliberal.com"):
+        m = re.search(r"-(1\.\d+)/?$", u.path)
+        if m:
+            return "oliberal.com:cms:" + m.group(1)
+    return link
+
+
 def consolidar_urls_iguais(regs):
-    """Une cópias com identidade de título, veículo, data e URL, sem alterar IDs de revisão."""
+    """Une cópias com título, veículo, data e identidade de URL, sem alterar IDs de revisão."""
     vistos = {}
     saida = []
     for reg in regs:
-        chave = (reg.get("titulo"), reg.get("veiculo"), reg.get("data"), reg.get("link"))
+        chave = (reg.get("titulo"), reg.get("veiculo"), reg.get("data"), chave_url_editorial(reg.get("link")), reg.get("situacao_editorial"), reg.get("verificada"))
         if reg.get("descartada") or not reg.get("link") or chave not in vistos:
             saida.append(reg)
             if not reg.get("descartada") and reg.get("link"):
