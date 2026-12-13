@@ -171,7 +171,8 @@ const server=http.createServer((req,res)=>{
  assert.equal(rows.size,2);
  for(const id of ['btnExport','btnClearLocal','btnRgiBackup','syncAtualizar'])assert.equal(await page.locator('#'+id).count(),0);
  assert.equal(await page.locator('#notice').isVisible(),false);
- assert.equal(await page.locator('#btnImportRev').isDisabled(),true);
+ assert.equal(await page.locator('#btnImportRev').count(),0);
+ assert.equal(await page.locator('#inputRev').count(),0);
  await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
