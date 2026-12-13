@@ -150,3 +150,6 @@ Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regio
 
 
 **Fala Sério Carajás (13/12/2026):** buscas direcionadas Google/Bing; três publicações históricas verificadas em páginas originais, com URLs e datas distintas. API/RSS/sitemap não confirmados nesta etapa. Nome padronizado para novas coletas conforme notícia de Medicina já existente; nomes históricos não migrados. Revista Amazônia e Carajás de Fato permanecem em avaliação. Ver auditoria/fala-serio-2026-12-13.md.
+
+
+**Precisão de coleta (13/12/2026):** WordPress recebe `after`/`before` inclusivos, ordem decrescente, filtro local adicional e avisos de respostas fora da janela, página repetida ou limite de paginação. O RSS de busca continua como fallback. Em feed geral/sitemap, uma candidata nova cuja única menção vem de uma página sem bloco editorial identificado e cujo título/resumo não menciona a universidade fica no diagnóstico `candidata_sem_evidencia`, sem entrada automática no acervo. Não se trata de descarte definitivo; os metadados ficam em ultima_coleta_resultados.json. Notícias com pista explícita permanecem elegíveis à revisão. Registros existentes e classificações não são alterados por esta mudança.
