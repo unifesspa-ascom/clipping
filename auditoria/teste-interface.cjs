@@ -89,7 +89,7 @@ const server=http.createServer((req,res)=>{
  await page.locator('[data-lote="pular"]').click();
  await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
  await page.locator('[data-lote="desfazer"]').click();
- await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('1 de 2'));
+ await page.locator('#loteBody h4').filter({hasText:primeiro}).waitFor({state:'visible'});
  assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).descartada,primeiro),false);
  assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).tom,primeiro),'Pendente');
  await page.locator('[data-lote="fim"]').click();
