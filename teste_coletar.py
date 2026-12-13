@@ -1130,7 +1130,11 @@ class TestTriagemEditorial(unittest.TestCase):
     def test_categorias(self):
         self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": True}), "valida")
         self.assertEqual(c.situacao_editorial({"dominio": "jornal.com.br", "verificada": False}), "pendente")
-        self.assertEqual(c.situacao_editorial({"dominio": "ufopa.edu.br", "verificada": True}), "institucional")
+        self.assertEqual(c.situacao_editorial({"dominio": "ufopa.edu.br", "verificada": True}), "pendente")
+        self.assertEqual(c.situacao_editorial({"situacao_editorial": "institucional", "verificada": True}), "pendente")
+        self.assertEqual(c.situacao_editorial({"dominio": "rondonoficial.com.br", "verificada": True}), "pendente")
+        self.assertEqual(c.situacao_editorial({"situacao_editorial": "institucional", "descartada": True}), "descartada")
+        self.assertEqual(c.situacao_editorial({"dominio": "ufopa.edu.br", "situacao_editorial": "valida", "verificada": True}), "valida")
         self.assertEqual(c.situacao_editorial({"dominio": "agenciapara.com.br", "verificada": True}), "pendente")
         self.assertEqual(c.situacao_editorial({"descartada": True}), "descartada")
 
