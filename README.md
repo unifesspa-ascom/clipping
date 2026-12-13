@@ -162,3 +162,6 @@ Prioridades de manutenção: acompanhar a coleta diária e a classificação edi
 
 
 **Sessão persistente:** a opção Manter-me conectado permite restaurar a sessão local do Supabase sem armazenar a senha, usando tokens de sessão e renovação no armazenamento do navegador, com bloqueio de renovação entre abas compatíveis. A autorização de membro ativo é novamente verificada na restauração e nas consultas. Sair remove a sessão local e solicita revogação da sessão correspondente. Não use a opção em computadores compartilhados. O armazenamento local é acessível a scripts da mesma origem (inclusive outros projetos GitHub Pages dessa origem); a proteção forte requer origem isolada e arquitetura de sessão apropriada. Não altera o prazo dos tokens nem políticas do Supabase.
+
+
+**Refinamento visual:** fundo #f1f1f1, Montserrat nos títulos, Atkinson Hyperlegible no conteúdo, estilo flat; cores dessaturadas específicas dos gráficos (azul, dourado, lilás e cinza-azulado na situação editorial; verde, cinza-azulado, rosa e dourado no tom). Traço temporal fino, área discreta, tabela de dados compacta com rolagem quando aberta. Cards de matérias com borda por tom, resumo existente com destaque seguro dos termos institucionais, atalhos de filtro e ícones. Nenhum dado simulado, classificação automática, métrica nova ou dependência Bootstrap adicionada.
