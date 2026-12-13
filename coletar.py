@@ -1129,6 +1129,14 @@ def motivo_nao_jornalistico(reg):
             "/chamadas/" in caminho or "/editais/" in caminho or "/anais/" in caminho):
         return "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
     # Regras por tipo de página, não por palavras isoladas do título.
+    if dom == "trabalhopronto.com.br" and caminho.startswith("/graduacao/"):
+        return "Conteúdo não jornalístico: catálogo de cursos de graduação."
+    if dom == "valorfinal.com.br" and caminho.startswith(("/concursos/orgao/", "/concursos/edital/")):
+        return "Conteúdo não jornalístico: cadastro ou reprodução estruturada de edital."
+    if dom == "esabere.com" and caminho.startswith("/index.php/cadips/article/view/"):
+        return "Conteúdo não jornalístico: artigo científico em periódico."
+    if dom == "atlaspublico.com.br" and caminho.startswith("/regulacao/dou/"):
+        return "Conteúdo não jornalístico: reprodução de ato do Diário Oficial da União."
     if (dom in {"revistaedugeo.com.br", "periodicorease.pro.br", "recima21.com.br", "educacaotecnologica.com.br"}
             and "/article/view/" in caminho):
         return "Conteúdo não jornalístico: artigo científico em periódico."
