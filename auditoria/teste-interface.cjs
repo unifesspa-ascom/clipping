@@ -127,6 +127,17 @@ const server=http.createServer((req,res)=>{
  assert.deepEqual(reconciliacao,{n:1,titulo:'Título completo',fontes:['Feed','Google'],originais:['Feed'],protegido:2,datas:2});
  assert.deepEqual(await page.evaluate(()=>['Portal Debate','Portal Debate Carajás','DOL Carajás','G1 Pará','G1','Portal Amazônia','PEBSP Portal de Educação','Prefeitura de Parauapebas','Fonte desconhecida'].map(v=>window.__clip.veicAlcance(v))),['Regional','Regional','Regional','Estadual','Nacional','Regional','Nacional','Local','']);
  assert.deepEqual(await page.evaluate(()=>['Ufopa','UFCA','Fato Regional','O POVO','O Tempo','Hora Brasil','CPT Nacional','xinguara.pa.gov.br','BBC','entretextosassessoria.com.br'].map(v=>window.__clip.veicAlcance(v))),['Regional','Regional','Regional','Estadual','Estadual','Nacional','Nacional','Local','','']);
+ const saude=await page.evaluate(()=>{
+   const c=window.__clip, coleta={quando:'2026-12-13T01:31:48'};
+   return {legado:c.coletaLocal(coleta.quando),utc:c.coletaLocal('2026-12-13T01:31:48+00:00'),
+     antes:c.estadoAtualizacao(coleta,new Date('2026-12-13T10:00:00Z')).alerta,
+     depois:c.estadoAtualizacao(coleta,new Date('2026-12-13T11:18:00Z')).alerta,
+     atual:c.estadoAtualizacao({quando:'2026-12-13T09:45:00Z'},new Date('2026-12-13T11:18:00Z')).alerta,
+     invalida:c.estadoAtualizacao({quando:'inválido'},new Date('2026-12-13T11:18:00Z')).alerta};
+ });
+ assert.match(saude.legado,/12\/12\/2026.*22:31/);
+ assert.equal(saude.legado,saude.utc);
+ assert.deepEqual([saude.antes,saude.depois,saude.atual,saude.invalida],[false,true,false,true]);
  assert.match(await rgi.innerText(),/Em apuração/);
  assert.match(await rgi.innerText(),/2 em validação · 1 descartadas/);
  const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();
