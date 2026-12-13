@@ -153,3 +153,6 @@ Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regio
 
 
 **Precisão de coleta (13/12/2026):** WordPress recebe `after`/`before` inclusivos, ordem decrescente, filtro local adicional e avisos de respostas fora da janela, página repetida ou limite de paginação. O RSS de busca continua como fallback. Em feed geral/sitemap, uma candidata nova cuja única menção vem de uma página sem bloco editorial identificado e cujo título/resumo não menciona a universidade fica no diagnóstico `candidata_sem_evidencia`, sem entrada automática no acervo. Não se trata de descarte definitivo; os metadados ficam em ultima_coleta_resultados.json. Notícias com pista explícita permanecem elegíveis à revisão. Registros existentes e classificações não são alterados por esta mudança.
+
+
+**Triagem de documentos e catálogos (13/12/2026):** regras restritas a caminhos específicos de ACAD (catálogos de graduação), ValorFinal (cadastros e fichas de editais), Cadernos de InterPesquisas (artigos acadêmicos) e Atlas Público (reproduções do DOU). Não bloqueiam notícias dos mesmos domínios. Na próxima gravação, a higienização existente marcará os dez registros pendentes correspondentes como descartados, preservando seus registros e IDs. Não altera Supabase. Ver auditoria/triagem-documentos-2026-12-13.md.
