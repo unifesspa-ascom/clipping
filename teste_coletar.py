@@ -162,6 +162,61 @@ class TestTriagemDocumentosDezembro(unittest.TestCase):
         self.assertEqual({k: reg[k] for k in antes}, antes)
 
 
+class TestTemplateCarajas(unittest.TestCase):
+    def html(self, corpo, titulo="Estudantes desenvolvem jogo de tecnologia", subtitulo=""):
+        return ('<html><body><div class="pos-titulo-subtitulo-post"><h1 class="titulo-post">'
+                + titulo + '</h1><h2 class="subtitulo-post">' + subtitulo + '</h2></div>'
+                '<div class="conteudo-interno"><div class="pos-texto"><div class="texto">'
+                + corpo + ' ' + ENCHE + '<div class="box-comentarios">Unifesspa</div></div>'
+                '<div class="box-comentarios">Unifesspa</div></div>'
+                '<div class="box-relacionadas">Unifesspa</div></div>'
+                '<div class="lateral-interna">Unifesspa</div></body></html>')
+
+    def test_recomendacao_nao_e_mencao_no_corpo(self):
+        url = "https://carajasemfoco.com.br/noticia/10611/jogo"
+        titulo = "Estudantes desenvolvem jogo de tecnologia"
+        c.CACHE_TEXTOS.pop(url, None)
+        reg = {"link": url, "titulo": titulo, "resumo": ""}
+        situacao, leitura = c.verificar(reg, lambda _: self.html("Estudantes da faculdade Serra Dourada.").encode())
+        self.assertEqual(situacao, "nao")
+        self.assertEqual(leitura["m"], 0)
+        self.assertTrue(leitura["corpo_confirmado"])
+        self.assertEqual(leitura["diagnostico_leitura"], "corpo_identificado_template_carajas")
+
+    def test_mencao_no_corpo_preservada_e_cache_antigo_invalidado(self):
+        url = "https://carajasemfoco.com.br/noticia/10607/selecao"
+        titulo = "Universidade divulga processo seletivo"
+        c.CACHE_TEXTOS[url] = {"v": c.CACHE_VERSAO, "final": url, "m": 99}
+        situacao, leitura = c.verificar({"link":url,"titulo":titulo,"resumo":""},
+            lambda _: self.html("A Unifesspa anuncia inscrições.", titulo).encode())
+        self.assertEqual(situacao, "sim")
+        self.assertEqual(leitura["m"], 1)
+        self.assertEqual(leitura["template_carajas_v"], c.VERSAO_TEMPLATE_CARAJAS)
+
+    def test_template_ambiguo_ou_titulo_divergente_nao_confirma(self):
+        pag = self.html("A Unifesspa anuncia inscrições.")
+        self.assertIsNone(c.extrair_carajas(pag, "Rodovia inundada após chuva"))
+        duplo = pag.replace('<div class="pos-texto">', '<div class="pos-texto"><div class="texto">Outro texto</div>')
+        self.assertIsNone(c.extrair_carajas(duplo, "Estudantes desenvolvem jogo de tecnologia"))
+
+    def test_subtitulo_com_pista_permanece_pendente(self):
+        url = "https://carajasemfoco.com.br/noticia/123/subtitulo"
+        c.CACHE_TEXTOS.pop(url, None)
+        titulo = "Estudantes desenvolvem jogo de tecnologia"
+        situacao, leitura = c.verificar({"link":url,"titulo":titulo,"resumo":""},
+            lambda _: self.html("Estudantes desenvolveram a tecnologia.", subtitulo="Parceria com a Unifesspa").encode())
+        self.assertEqual(situacao, "?")
+        self.assertTrue(leitura["margem"])
+
+    def test_outros_dominios_nao_usam_template(self):
+        url = "https://outro.example/noticia/jogo"
+        c.CACHE_TEXTOS.pop(url, None)
+        leitura = c.ler_artigo(url, "Estudantes desenvolvem jogo de tecnologia",
+                               lambda _: self.html("Estudantes da faculdade.").encode())
+        self.assertFalse(leitura["corpo_confirmado"])
+        self.assertNotIn("template_carajas_v", leitura)
+
+
 class TestTermosInstitucionais(unittest.TestCase):
     def test_somente_sigla_e_nome_completo(self):
         esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}
