@@ -31,7 +31,7 @@ const server=http.createServer((req,res)=>{
  return send(404,{});
  };
  async function open(){const page=await browser.newPage({acceptDownloads:true});await page.clock.install();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',mock);await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});return page;}
- async function login(page,email='admin@example.invalid',remember=false){await page.locator('#syncRemember').setChecked(remember);await page.locator('#syncEmail').fill(email);await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});await page.locator('#tipoPeriodo').selectOption('y');await page.locator('#tabNoticias').click();await page.locator('.item').first().waitFor();}
+ async function login(page,email='admin@example.invalid',remember=false){await page.locator('#syncRemember').setChecked(remember);await page.locator('#syncEmail').fill(email);await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});await page.locator('#tabNoticias').click();await page.locator('#tipoPeriodo').selectOption('y');await page.locator('.item').first().waitFor();}
  const a=await open(),b=await open();
  const item=p=>p.locator('.item').filter({hasText:'Pesquisa de teste'});
  const tone=(p,t)=>item(p).locator('[data-v="'+t+'"]');
@@ -75,6 +75,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await a.locator('#btnBol').isVisible(),true);
  const periodoOriginal=await a.locator('#periodo').inputValue();
  await a.locator('#tabPainel').click();
+ assert.equal(await a.locator('.periodbar').isVisible(),false);
  assert.equal(await a.locator('#btnNew').isVisible(),false);
  assert.equal(await a.locator('#btnBol').isVisible(),false);
  await a.locator('[data-kpi="pendente"]').click();
