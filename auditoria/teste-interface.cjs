@@ -221,7 +221,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('.app-nav .tab').count(),3);
  assert.equal(await page.locator('#viewPainel .donut-figure').count(),2);
  assert.equal(await page.locator('#evoPanel .trend-chart').count(),1);
- assert.equal(await page.locator('#evoPanel .trend-line').evaluate(el=>getComputedStyle(el).strokeWidth),'1.45px');
+ assert.equal(await page.locator('#evoPanel .trend-line').evaluate(el=>getComputedStyle(el).strokeWidth),'0.8px');
  assert.equal(await page.locator('#viewPainel .kpi-symbol').count(),4);
  assert.match(await page.evaluate(()=>window.__clip.destacarMencao('<b>Unifesspa</b>')),/^&lt;b&gt;<mark class="clip-highlight">Unifesspa<\/mark>&lt;\/b&gt;$/);
  await page.locator('#tabNoticias').click();await page.locator('#quickFilters button[data-editorial="pendente"]').click();assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');assert.equal(await page.locator('#quickFilters button[data-editorial="pendente"]').getAttribute('aria-pressed'),'true');
