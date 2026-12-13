@@ -156,3 +156,6 @@ Prioridades de manutenção: acompanhar a coleta diária e a classificação edi
 
 
 **Triagem de documentos e catálogos (13/12/2026):** regras restritas a caminhos específicos de ACAD (catálogos de graduação), ValorFinal (cadastros e fichas de editais), Cadernos de InterPesquisas (artigos acadêmicos) e Atlas Público (reproduções do DOU). Não bloqueiam notícias dos mesmos domínios. Os dez registros foram marcados como descartados no PR #52, preservando registros e IDs. Não altera Supabase. Ver auditoria/triagem-documentos-2026-12-13.md.
+
+
+**Interface (13/12/2026):** navegação principal lateral em telas amplas e três botões identificados em telas menores; Visão geral, Matérias e Relatório. A visão geral distingue situação editorial de tom, usa roscas com valores textuais, série temporal de volume a partir de zero com tabela de dados e ranking horizontal de veículos. A metodologia e gráficos dos relatórios existentes permanecem inalterados.
