@@ -211,13 +211,19 @@ const server=http.createServer((req,res)=>{
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
  await page.locator('[data-tab="painel"]').focus();
- await page.keyboard.press('ArrowRight');
+ await page.keyboard.press('ArrowDown');
  assert.equal(await page.locator('[data-tab="noticias"]').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('#viewNoticias').isVisible(),true);
  await page.keyboard.press('End');
  assert.equal(await page.locator('[data-tab="relatorio"]').getAttribute('aria-selected'),'true');
  await page.keyboard.press('Home');
  assert.equal(await page.locator('[data-tab="painel"]').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('.app-nav .tab').count(),3);
+ assert.equal(await page.locator('#viewPainel .donut-figure').count(),2);
+ assert.equal(await page.locator('#evoPanel .trend-chart').count(),1);
+ assert.match(await page.locator('#editorialPanel').innerText(),/Pendentes/);
+ assert.match(await page.locator('#tomPanel').innerText(),/A classificar/);
+ assert.equal(await page.evaluate(()=>{const ev=window.__clip.evolucao([],{ini:'2026-11-01',fim:'2026-11-01'});return /NaN|Infinity/.test(window.__clip.tendenciaHtml(ev));}),false);
  for(const width of [320,390,768,1280]){
    await page.setViewportSize({width,height:900});
    for(const tab of ['painel','noticias','relatorio']){
