@@ -156,3 +156,6 @@ Prioridades: validar a estabilidade real do GDELT DOC, diagnosticar canais regio
 
 
 **Triagem de documentos e catálogos (13/12/2026):** regras restritas a caminhos específicos de ACAD (catálogos de graduação), ValorFinal (cadastros e fichas de editais), Cadernos de InterPesquisas (artigos acadêmicos) e Atlas Público (reproduções do DOU). Não bloqueiam notícias dos mesmos domínios. Na próxima gravação, a higienização existente marcará os dez registros pendentes correspondentes como descartados, preservando seus registros e IDs. Não altera Supabase. Ver auditoria/triagem-documentos-2026-12-13.md.
+
+
+**Extrator específico Carajás em Foco:** diagnóstico HTML de 13/12/2026 confirmou `div.conteudo-interno div.pos-texto > div.texto` e `h1.titulo-post`. O parser exclusivo do domínio reconhece somente um corpo fechado, com título correspondente, ignora comentários, recomendações e laterais. Se o template divergir, mantém a leitura genérica conservadora. A invalidação de cache é restrita ao domínio; título/resumo/subtítulo com pista contraditória continuam pendentes. Diagnóstico https://github.com/unifesspa-ascom/clipping/actions/runs/49149476445. Nenhuma alteração retroativa automática neste PR.
