@@ -225,8 +225,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 22,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: cadastro ou reprodução estruturada de edital.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-11",
@@ -594,8 +596,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: catálogo de cursos de graduação.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -614,8 +618,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: catálogo de cursos de graduação.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -634,8 +640,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 4,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: catálogo de cursos de graduação.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -654,8 +662,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: catálogo de cursos de graduação.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -674,8 +684,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: catálogo de cursos de graduação.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -695,8 +707,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: artigo científico em periódico.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -715,8 +729,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: artigo científico em periódico.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -1060,8 +1076,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 72,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: cadastro ou reprodução estruturada de edital.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-09",
@@ -5015,10 +5033,11 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: reprodução de ato do Diário Oficial da União.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "descartada",
+  "descarte_auditado": true
  },
  {
   "data": "2026-11-18",
