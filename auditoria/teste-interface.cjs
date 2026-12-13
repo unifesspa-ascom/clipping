@@ -7,12 +7,13 @@ const fixture = [
  {titulo:'Pesquisa da Unifesspa',veiculo:'Jornal A',data:'2026-11-01',link:'https://example.org/a',termos:['Unifesspa'],verificada:true},
  {titulo:'Calendário da Unifesspa',veiculo:'Jornal B',data:'2026-11-02',link:'https://example.org/b',termos:['Unifesspa'],verificada:true},
  {titulo:'Notícia pendente',veiculo:'Jornal C',data:'2026-11-04',link:'https://example.org/d',termos:['Unifesspa'],verificada:false,motivo:'Página indisponível; vínculo institucional não confirmado.'},
- {titulo:'Comunicado institucional',veiculo:'Prefeitura',data:'2026-11-05',link:'https://example.org/e',termos:['Unifesspa'],verificada:true,situacao_editorial:'institucional'},
+ {titulo:'Comunicado institucional',veiculo:'Prefeitura',data:'2026-11-05',link:'https://example.org/e',termos:['Unifesspa'],verificada:false,situacao_editorial:'institucional'},
  {titulo:'Conteúdo fora do escopo',veiculo:'Diretório',data:'2026-11-03',link:'https://example.org/c',termos:['Unifesspa'],descartada:true,motivo:'Não jornalístico'}
 ];
 const realArchive=JSON.parse(fs.readFileSync('dados/clipping.json','utf8')).filter(r=>{
  if(r.descartada)return false;
- if(['valida','pendente','institucional'].includes(r.situacao_editorial))
+ if(r.situacao_editorial==='institucional')return r.verificada===true&&!/\.pdf(?:[?#]|$)/i.test(r.link||'');
+ if(['valida','pendente'].includes(r.situacao_editorial))
    return r.situacao_editorial==='valida';
  return !(r.verificada===false&&!r.manual);
 });
@@ -51,7 +52,7 @@ const server=http.createServer((req,res)=>{
  });
  async function entrar(){await page.locator('#syncRemember').uncheck();await page.locator('#syncEmail').fill('admin@example.invalid');await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});}
  await page.goto('http://127.0.0.1:'+server.address().port+'/');
- await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#tabNoticias').click();
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
@@ -67,11 +68,11 @@ const server=http.createServer((req,res)=>{
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
  assert.equal(await page.locator('#btnRgiTom').innerText(),'Classificar tom (2)');
- assert.equal(await page.locator('#btnRgiValidar').innerText(),'Revisar pertinência (1)');
+ assert.equal(await page.locator('#btnRgiValidar').innerText(),'Revisar pertinência (2)');
  await page.locator('#btnRgiValidar').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
  assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
- assert.equal(await page.locator('.item').count(),1);
+ assert.equal(await page.locator('.item').count(),2);
  await page.locator('[data-tab="relatorio"]').click();
  await page.locator('#btnRgiTom').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
@@ -104,7 +105,7 @@ const server=http.createServer((req,res)=>{
  const rgi=page.locator('#rgiRelatorio');
  assert.match(await rgi.innerText(),/100%/);
  assert.match(await rgi.innerText(),/Em apuração/);
- assert.match(await rgi.innerText(),/1 em validação · 1 institucionais · 1 descartadas/);
+ assert.match(await rgi.innerText(),/2 em validação · 1 descartadas/);
  const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();
  const rgiCsv=fs.readFileSync(await (await rgiDownload).path(),'utf8');
  assert(rgiCsv.includes('"G6";"Resultado 2026";"100"'));
@@ -117,11 +118,12 @@ const server=http.createServer((req,res)=>{
    const calc=(rows,loaded=true)=>window.__clip.rgiDados(rows,f,loaded);
    return [
      calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Pendente')]),
-     calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Positivo',{situacao_editorial:'institucional'}),item('Neutro',{descartada:true})]),
+     calc([item('Positivo'),item('Neutro'),item('Negativo'),item('Positivo',{situacao_editorial:'institucional',verificada:false}),item('Neutro',{descartada:true})]),
+     calc([item('Positivo'),item('Neutro',{situacao_editorial:'institucional',verificada:true}),item('Negativo',{situacao_editorial:'institucional',verificada:true,link:'https://gov.br/a.pdf'})]),
      calc([]),calc([item('Negativo')]),calc([item('Positivo')],false)
    ].map(d=>[d.num,d.total,d.resultado,d.situacao]);
  });
- assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Preliminar'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
+ assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Em apuração'],[2,2,100,'Em apuração'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
  const eficiencia=await page.evaluate(()=>window.__clip.eficienciaFontes([
    {fontes:['Google','Google','Bing'],verificada:true},
    {fontes:['Google'],verificada:true},
@@ -134,7 +136,7 @@ const server=http.createServer((req,res)=>{
  assert.deepEqual(eficiencia.cont.Google,{total:2,exclusivas:1});
  assert.deepEqual(eficiencia.cont.Bing,{total:1,exclusivas:0});
  assert.deepEqual(eficiencia.cont.GDELT,{total:0,exclusivas:0});
- assert.match(await page.locator('#eficienciaFontesBody').textContent(),/Contribuição no período selecionado/);
+ assert.match(await page.locator('#eficienciaFontesBody').textContent(),/Contribuição no exercício selecionado/);
  await page.emulateMedia({media:'print'});
  await page.evaluate(()=>document.body.classList.add('rgi-print'));
  assert.equal(await rgi.isVisible(),true);
@@ -144,20 +146,21 @@ const server=http.createServer((req,res)=>{
 
  await page.locator('[data-tab="noticias"]').click();
  await page.locator('#fEditorial').selectOption('pendente');
- assert.equal(await page.locator('.item').count(),1);
- assert.match(await page.locator('.item').innerText(),/Notícia pendente/);
- assert.match(await page.locator('.item').innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
+ assert.equal(await page.locator('.item').count(),2);
+ assert.match(await page.locator('.item').filter({hasText:'Notícia pendente'}).innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
+ assert.match(await page.locator('.item').filter({hasText:'Comunicado institucional'}).innerText(),/O conteúdo da página não foi confirmado/);
+ assert.equal(await page.locator('#fEditorial option[value="institucional"]').count(),0);
+ assert.equal(await page.locator('.item select option[value="institucional"]').count(),0);
  delete fixture.find(r=>r.titulo==='Notícia pendente').motivo;
  await page.reload();
- await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#tabNoticias').click();
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
  await page.locator('[data-tab="noticias"]').click();
  await page.locator('#fEditorial').selectOption('pendente');
- assert.match(await page.locator('.item').innerText(),/O conteúdo da página não foi confirmado/);
- await page.locator('#fEditorial').selectOption('institucional');
- assert.equal(await page.locator('.item').count(),1);
+ assert.match(await page.locator('.item').filter({hasText:'Notícia pendente'}).innerText(),/O conteúdo da página não foi confirmado/);
+ assert.equal(await page.locator('.item').count(),2);
  await page.locator('#fEditorial').selectOption('descartada');
  assert.equal(await page.locator('.item').count(),1);
  await page.locator('#fEditorial').selectOption('todas');
@@ -170,8 +173,9 @@ const server=http.createServer((req,res)=>{
  assert.equal(rows.size,2);
  for(const id of ['btnExport','btnClearLocal','btnRgiBackup','syncAtualizar'])assert.equal(await page.locator('#'+id).count(),0);
  assert.equal(await page.locator('#notice').isVisible(),false);
- assert.equal(await page.locator('#btnImportRev').isDisabled(),true);
- await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
+ assert.equal(await page.locator('#btnImportRev').count(),0);
+ assert.equal(await page.locator('#inputRev').count(),0);
+ await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#tabNoticias').click();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
  await page.locator('[data-tab="painel"]').click();
@@ -204,6 +208,12 @@ const server=http.createServer((req,res)=>{
  assert.match(evo.html,/30\/11: 0 matéria/);
  assert.match(evo.html,/Dados do gráfico em tabela/);
  await page.locator('[data-tab="painel"]').click();
+ assert.equal(await page.locator('.periodbar').isVisible(),false);
+ assert.match(await page.locator('#recortePainel').innerText(),/Exercício 2026/);
+ await page.locator('[data-tab="relatorio"]').click();
+ assert.equal(await page.locator('.periodbar').isVisible(),false);
+ await page.locator('[data-tab="noticias"]').click();
+ assert.equal(await page.locator('.periodbar').isVisible(),true);
  await page.locator('#tipoPeriodo').selectOption('c');
  await page.locator('#cIni').fill('30112026');
  await page.locator('#cFim').fill('01112026');
@@ -222,6 +232,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#viewPainel .donut-figure').count(),2);
  assert.equal(await page.locator('#evoPanel .trend-chart').count(),1);
  assert.match(await page.locator('#editorialPanel').innerText(),/Pendentes/);
+ assert.doesNotMatch(await page.locator('#editorialPanel').innerText(),/Institucionais/);
  assert.match(await page.locator('#tomPanel').innerText(),/A classificar/);
  assert.equal(await page.evaluate(()=>{const ev=window.__clip.evolucao([],{ini:'2026-11-01',fim:'2026-11-01'});return /NaN|Infinity/.test(window.__clip.tendenciaHtml(ev));}),false);
  for(const width of [320,390,768,1280]){
@@ -243,6 +254,8 @@ const server=http.createServer((req,res)=>{
  if(!await page.locator('#appClipping').isVisible())await entrar();
  assert.equal(await page.locator('#anoPeriodo').inputValue(),'2027');
  assert.equal(await page.locator('#anoPeriodo option[value="2026"]').count(),1);
+ assert.match(await page.locator('#recortePainel').innerText(),/Exercício 2027/);
+ await page.locator('#tabNoticias').click();
  await page.locator('#tipoPeriodo').selectOption('m');
  assert.deepEqual(await page.locator('#periodo option').evaluateAll(els=>els.map(e=>e.value)),['m:2027-01']);
  assert.deepEqual(await page.evaluate(()=>{const f=window.__clip.faixa('m:2027-01');return [f.ini,f.fim,f.parcial]}),['2027-01-01','2027-01-01',true]);

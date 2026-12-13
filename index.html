@@ -14,7 +14,7 @@
   --pos:#15803d; --pos-bg:#e3f4e8; --neu:#64748b; --neu-bg:#e9edf1; --neg:#c62828; --neg-bg:#fbe6e6; --pen:#a16207; --pen-bg:#fdf3d6;
   /* Paletas de dados independentes das cores de texto (contraste). */
   --tom-pos:#0f9d58; --tom-neu:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308;
-  --acervo-validado:#0878e8; --acervo-pendente:#f59e0b; --acervo-institucional:#8b5cf6; --acervo-descartado:#d946a6;
+  --acervo-validado:#0878e8; --acervo-pendente:#f59e0b; --acervo-descartado:#d946a6;
   --trend:#0878e8;
   --shadow:0 14px 36px -26px rgba(4,32,16,.45); --font:'Montserrat',Arial,Helvetica,sans-serif;
 }
@@ -318,6 +318,24 @@ a{color:var(--accent-ink)}
   <span id="syncStatus" hidden></span>
   <div class="notice" id="notice"><span id="noticeTxt" role="status" aria-live="polite"></span></div>
 
+
+  <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
+    <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe as publicações da imprensa e de instituições externas. <span id="recortePainel"></span></p>
+    <div class="kpis" id="kpis"></div>
+    <div class="dash-grid"><section class="panel" id="editorialPanel"></section><section class="panel" id="tomPanel"></section></div>
+    <div class="panel" id="evoPanel"></div>
+    <div class="dash-grid"><section class="panel" id="rankingPanel"></section><section class="panel" id="alcancePanel"></section></div>
+    <section class="panel" id="veiculosDetalhe" aria-labelledby="veiculosTitulo" hidden><div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><h3 id="veiculosTitulo" tabindex="-1">Veículos de imprensa do período</h3><button type="button" class="btn small" id="fecharVeiculos">Fechar</button></div><p class="meta">Selecione um veículo para consultar suas matérias validadas no período.</p><div id="veiculosLista" class="veic-grid"></div></section>
+    <div class="panel" id="repercussaoPanel"></div>
+  <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
+    <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
+    <p id="ultimaColeta" class="meta" style="margin:10px 0 0"></p>
+    <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
+    <div id="eficienciaFontesBody" class="meta" style="padding-top:12px"></div>
+  </details>
+  </div>
+  <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
+    <h2 class="page-heading">Matérias</h2><p class="dashboard-intro">Consulte, valide e classifique as notícias do período.</p>
   <div class="periodbar noprint">
     <label for="anoPeriodo">Ano</label>
     <select id="anoPeriodo"></select>
@@ -327,26 +345,7 @@ a{color:var(--accent-ink)}
     <select id="periodo"></select>
     <span id="periodoStatus" class="meta" role="status"></span>
     <span id="custom" style="display:none;gap:8px;align-items:center"><input type="text" id="cIni" aria-label="Data inicial" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"> até <input type="text" id="cFim" aria-label="Data final" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"></span>
-    <span id="ultimaColeta" class="meta" style="margin-left:auto;margin-bottom:0"></span>
   </div>
-
-
-  <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
-    <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe a cobertura jornalística e a situação editorial do período selecionado.</p>
-    <div class="kpis" id="kpis"></div>
-    <div class="dash-grid"><section class="panel" id="editorialPanel"></section><section class="panel" id="tomPanel"></section></div>
-    <div class="panel" id="evoPanel"></div>
-    <div class="dash-grid"><section class="panel" id="rankingPanel"></section><section class="panel" id="alcancePanel"></section></div>
-    <section class="panel" id="veiculosDetalhe" aria-labelledby="veiculosTitulo" hidden><div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><h3 id="veiculosTitulo" tabindex="-1">Veículos de imprensa do período</h3><button type="button" class="btn small" id="fecharVeiculos">Fechar</button></div><p class="meta">Selecione um veículo para consultar suas matérias validadas no período.</p><div id="veiculosLista" class="veic-grid"></div></section>
-    <div class="panel" id="repercussaoPanel"></div>
-  <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
-    <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
-    <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
-    <div id="eficienciaFontesBody" class="meta" style="padding-top:12px"></div>
-  </details>
-  </div>
-  <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
-    <h2 class="page-heading">Matérias</h2><p class="dashboard-intro">Consulte, valide e classifique as notícias do período.</p>
     <div class="layout">
       <section class="filters noprint" aria-labelledby="tituloFiltros">
         <div class="filters-head"><h3 id="tituloFiltros">Filtros</h3><div class="filters-head-actions"><button class="btn small" id="limpar" type="button">Limpar filtros</button><button class="btn small" id="toggleFiltros" type="button" aria-expanded="true" aria-controls="camposFiltros"><span id="toggleFiltrosTexto">Recolher</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 10l5-5 5 5"/></svg></button></div></div>
@@ -358,7 +357,7 @@ a{color:var(--accent-ink)}
         <div class="f"><label for="fAlcance">Abrangência do veículo</label><select id="fAlcance"></select></div>
         <div class="f"><label for="fVeic">Veículo</label><select id="fVeic"></select></div>
         <div hidden><select id="fOrigem" aria-label="Origem (legado)"></select></div>
-        <div class="f"><label for="fEditorial">Situação editorial</label><select id="fEditorial"><option value="valida">Notícias validadas</option><option value="pendente">Aguardando validação</option><option value="institucional">Comunicação institucional externa</option><option value="descartada">Descartadas</option><option value="todas">Todas as situações</option></select></div><input type="checkbox" id="fDesc" hidden aria-hidden="true" tabindex="-1">
+        <div class="f"><label for="fEditorial">Situação editorial</label><select id="fEditorial"><option value="valida">Notícias validadas</option><option value="pendente">Aguardando validação</option><option value="descartada">Descartadas</option><option value="todas">Todas as situações</option></select></div><input type="checkbox" id="fDesc" hidden aria-hidden="true" tabindex="-1">
         </div>
       </section>
       <div class="materias-toolbar noprint">
@@ -366,7 +365,6 @@ a{color:var(--accent-ink)}
         <div class="actions">
           <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
           <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button>
-          <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
         </div>
       </div>
       <section>
@@ -448,7 +446,7 @@ var selBol=[], editing={};
    $('syncSair').hidden=!shared;
    $('syncSubmit').disabled=sharedBusy||!sync;
    $('syncSair').disabled=sharedBusy;
-   $('btnNew').disabled=!sharedCanEdit(); $('btnImportRev').disabled=true;
+   $('btnNew').disabled=!sharedCanEdit();
    if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
    document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
    ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnBol'].forEach(function(id){if($(id))$(id).disabled=!acesso||!sharedReady;});
@@ -576,13 +574,15 @@ function faixa(key){
 function noPeriodo(its,f){ return its.filter(function(r){return r.data>=f.ini&&r.data<=f.fim;}); }
 function situacaoEditorial(r){
   if(r.descartada)return 'descartada';
-  if(['valida','pendente','institucional'].includes(r.situacao_editorial))return r.situacao_editorial;
+  // Categoria legada: aplica o mesmo critério de verificação das fontes externas.
+  if(r.situacao_editorial==='institucional')return r.verificada===true&&!/\.pdf(?:[?#]|$)/i.test(r.link||'')?'valida':'pendente';
+  if(['valida','pendente'].includes(r.situacao_editorial))return r.situacao_editorial;
   return r.verificada===false&&!r.manual?'pendente':'valida';
 }
 function motivoPendente(r){
   if(r.motivo&&String(r.motivo).trim())return String(r.motivo).trim();
   if(r.verificada===false&&!r.manual)return 'O conteúdo da página não foi confirmado; verifique o texto e o vínculo institucional antes de decidir.';
-  return 'Confirme o vínculo com a Unifesspa, a data e se a publicação é jornalística.';
+  return 'Confirme o vínculo com a Unifesspa, a data e se é uma publicação externa de interesse editorial.';
 }
 function ativas(its){ return its.filter(function(r){return situacaoEditorial(r)==='valida';}); }
 
@@ -639,8 +639,10 @@ function donutHtml(items,total,label){
 function rankingHtml(pares,total){
   return pares.length?pares.map(function(x){return '<div class="rank-row"><span>'+esc(x[0])+'</span><b>'+x[1]+' · '+pct1(x[1],total)+'</b><div class="rank-track" aria-hidden="true"><i style="width:'+(total?x[1]/total*100:0)+'%"></i></div></div>';}).join(''):'<p class="meta">Sem matérias no período.</p>';
 }
+function faixaAnual(){return faixa("y:"+(anoPeriodo||hojeLocal().slice(0,4)));}
 function kpis(){
-  var f=faixa(periodoKey), all=todas(), triagem=noPeriodo(all,f), cur=ativas(triagem), t=cur.length, tons=porTom(cur);
+  var f=faixaAnual(), all=todas(), triagem=noPeriodo(all,f), cur=ativas(triagem), t=cur.length, tons=porTom(cur);
+  $('recortePainel').textContent='Exercício '+f.ini.slice(0,4)+(f.parcial?' · dados até '+fmt(f.fim):'')+'.';
   var rgi=rgiDados(all,f,rgiDisponivel()), vc=ordenar(contar(cur,'veiculo')), al=ordenar(contar(cur,'alcance'));
   var card=function(label,value,sub,cor,acao,desc,link){
     if(!acao)return '<div class="kpi" style="--kpi-color:'+cor+'"><h3>'+esc(label)+'</h3><div class="big">'+value+'</div><div class="sub">'+sub+'</div></div>';
@@ -650,7 +652,7 @@ function kpis(){
     card('Aguardando validação',rgi.pend,'Pertinência editorial a revisar','var(--pen)','pendente','Notícias coletadas que ainda precisam ter sua pertinência institucional confirmada.','Consultar pendências')+
     card('IN.PDI.81 · índice positivo',rgiPct(rgi.resultado),(rgi.disponivel?rgi.num+' / '+rgi.total+' validadas · '+rgi.tons.Pendente+' sem tom':'Base indisponível')+'<br>'+esc(rgi.situacao),'var(--pos)');
   $('veiculosLista').innerHTML=vc.length?vc.map(function(p){return '<button type="button" class="btn small veic-link" data-veic="'+esc(p[0]==='(não informado)'?'__sem_veiculo__':p[0])+'"><span>'+esc(p[0]==='(não informado)'?'Veículo não informado':p[0])+'</span><strong>'+p[1]+'<span class="meta"> mat.</span></strong></button>';}).join(''):'<p class="meta">Nenhum veículo no período.</p>';
-  $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--acervo-validado)'],['Pendentes',rgi.pend,'var(--acervo-pendente)'],['Institucionais',rgi.inst,'var(--acervo-institucional)'],['Descartadas',rgi.desc,'var(--acervo-descartado)']],triagem.length,'registros');
+  $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--acervo-validado)'],['Pendentes',rgi.pend,'var(--acervo-pendente)'],['Descartadas',rgi.desc,'var(--acervo-descartado)']],triagem.length,'registros');
   $('tomPanel').innerHTML='<h3>Tom da cobertura</h3><p class="meta">Somente matérias validadas; a classificar não equivale a neutras.</p>'+donutHtml([['Positivas',tons.Positivo,COR.Positivo],['Neutras',tons.Neutro,COR.Neutro],['Negativas',tons.Negativo,COR.Negativo],['A classificar',tons.Pendente,COR.Pendente]],t,'validadas');
   $('rankingPanel').innerHTML='<h3>Veículos que mais citam</h3><p class="meta">Até cinco veículos por número de matérias validadas.</p>'+rankingHtml(vc.slice(0,5),t)+'<button type="button" class="btn small" id="abrirVeiculos" aria-controls="veiculosDetalhe" aria-expanded="'+(!$('veiculosDetalhe').hidden)+'" style="margin-top:12px">Consultar todos os veículos</button>';
   $('alcancePanel').innerHTML='<h3>Abrangência do veículo</h3><p class="meta">Distribuição das matérias validadas por abrangência.</p>'+rankingHtml(al,t);
@@ -676,7 +678,7 @@ function lista(){
       '<div class="foot"><span class="tomctl" role="group" aria-label="Classificar tom">'+TONS.map(function(t){return '<button type="button" data-act="tom" data-v="'+t+'" aria-pressed="'+(r.tom===t)+'" class="'+t+(r.tom===t?' on':'')+'">'+t+'</button>';}).join('')+'</span>'+
       '<span class="sp"></span>'+
       '<button class="btn small" type="button" data-act="bol">'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
-      '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+ '<div class="meta" style="margin-top:8px"><label>Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial" '+(r.descartada?'disabled':'')+'>'+[['valida','Notícia validada'],['pendente','Aguardando validação'],['institucional','Comunicação institucional externa']].map(function(x){return '<option value="'+x[0]+'"'+(situacaoEditorial(r)===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label></div>'+
+      '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+ '<div class="meta" style="margin-top:8px"><label>Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial" '+(r.descartada?'disabled':'')+'>'+[['valida','Notícia validada'],['pendente','Aguardando validação']].map(function(x){return '<option value="'+x[0]+'"'+(situacaoEditorial(r)===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label></div>'+
     '</article>';
   }).join('');
   if(shared)syncUi();
@@ -798,7 +800,7 @@ function htmlRepercussao(its){
   }).join('')+(grupos.length>10?'<p class="meta">Exibindo as 10 pautas de maior repercussão.</p>':'');
 }
 function painelRepercussao(){
-  $('repercussaoPanel').innerHTML='<h3>Notícias de maior repercussão</h3>'+htmlRepercussao(ativas(noPeriodo(todas(),faixa(periodoKey))));
+  $('repercussaoPanel').innerHTML='<h3>Notícias de maior repercussão</h3>'+htmlRepercussao(ativas(noPeriodo(todas(),faixaAnual())));
 }
 
 /* ---------- RGI / IN.PDI.81 ---------- */
@@ -806,20 +808,19 @@ function rgiDados(all,f,disponivel){
   var triagem=noPeriodo(all,f), validas=ativas(triagem), tons=porTom(validas);
   var total=validas.length, num=tons.Positivo+tons.Neutro, cl=num+tons.Negativo;
   var pend=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length;
-  var inst=triagem.filter(function(r){return situacaoEditorial(r)==='institucional';}).length;
   var desc=triagem.filter(function(r){return situacaoEditorial(r)==='descartada';}).length;
   var resultado=disponivel&&total&&cl===total?Math.round(num/total*10000)/100:null;
   var situacao=!disponivel?'Indisponível':(!total||tons.Pendente||pend)?'Em apuração':'Preliminar';
-  return {total:total,num:num,cl:cl,tons:tons,pend:pend,inst:inst,desc:desc,resultado:resultado,situacao:situacao,disponivel:disponivel};
+  return {total:total,num:num,cl:cl,tons:tons,pend:pend,desc:desc,resultado:resultado,situacao:situacao,disponivel:disponivel};
 }
 function rgiPct(n){return n===null?'—':n.toLocaleString('pt-BR',{maximumFractionDigits:2})+'%';}
 function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&shared&&sharedReady;}
 function rgiCampos(d,f){
   var periodo=fmt(f.ini)+' a '+fmt(f.fim);
   var fonte='Clipping institucional da ASCOM (https://unifesspa-ascom.github.io/clipping/); recorte até '+fmt(f.fim)+'; extração em '+hojeBR()+'. '+(dataColeta?'Última coleta registrada: '+dataColeta+'. ':'Data da última coleta indisponível. ')+'Meta: inserir ato ou registro validado, se houver.';
-  var metodo='Contagem das inserções jornalísticas validadas na base de clipping, pela data de publicação, no período de '+periodo+'. Coleta em buscadores, fontes abertas e veículos de imprensa; triagem editorial e classificação manual pela equipe. Numerador: positivas + neutras; denominador: todas as matérias validadas, inclusive sem tom. Pendentes de validação, institucionais e descartadas ficam fora do universo. A cobertura da base não é comprovadamente exaustiva. Revisões locais e compartilhadas são consideradas; consolidar antes da validação.';
-  var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação; '+d.inst+' institucionais e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números e a meta formal com a área responsável antes do fechamento.';
-  return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa; todas as matérias jornalísticas validadas, sem filtros adicionais.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
+  var metodo='Contagem das publicações externas validadas na base de clipping (imprensa e canais institucionais), pela data de publicação, no período de '+periodo+'. Coleta em buscadores, fontes abertas, veículos de imprensa e canais institucionais externos; triagem editorial e classificação manual pela equipe. Numerador: positivas + neutras; denominador: todas as matérias validadas, inclusive sem tom. Pendentes de validação e descartadas ficam fora do universo. A cobertura da base não é comprovadamente exaustiva. Revisões locais e compartilhadas são consideradas; consolidar antes da validação.';
+  var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números, o escopo ampliado e a meta formal com a área responsável antes do fechamento.';
+  return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa e instituições externas; todas as publicações validadas, sem filtros adicionais. Escopo ampliado sujeito à validação formal do indicador.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
 }
 function rgiAbrirFila(tipo){
   if(!sharedCanEdit())return;
@@ -833,11 +834,11 @@ function rgiAbrirFila(tipo){
 }
 function rgiSecao(all){
   var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
-  var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual independe dos filtros de notícias e do período gerencial selecionado.</p>';
+  var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual utiliza o ano selecionado em Matérias, independentemente dos demais filtros.</p>';
   h+='<div class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"><button class="btn primary" id="btnRgiPrint" type="button">Salvar relatório RGI em PDF</button><button class="btn" id="btnRgiCsv" type="button">Baixar campos do RGI (.csv)</button></div>';
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
-  h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva é responsabilidade da ASCOM.</p>';
-  if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.inst+' institucionais · '+d.desc+' descartadas.</p>';
+  h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva do escopo ampliado (imprensa e instituições externas) é responsabilidade da ASCOM e da área responsável pelo indicador.</p>';
+  if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.desc+' descartadas.</p>';
   if(d.disponivel){
     h+='<div class="noprint" style="margin:12px 0;display:flex;flex-wrap:wrap;gap:8px"><button class="btn" id="btnRgiTom" type="button"'+(d.tons.Pendente?'':' disabled')+'>Classificar tom ('+d.tons.Pendente+')</button><button class="btn" id="btnRgiValidar" type="button"'+(d.pend?'':' disabled')+'>Revisar pertinência ('+d.pend+')</button></div>';
     h+='<p class="meta">As filas abrangem todo o exercício selecionado. A classificação e a validação são manuais; exporte as revisões para consolidar o trabalho da equipe.</p>';
@@ -892,7 +893,7 @@ function observarTendencia(){
   }
 }
 function painelEvo(){
-  var f=faixa(periodoKey), its=ativas(noPeriodo(todas(),f)), ev=evolucao(its,f);
+  var f=faixaAnual(), its=ativas(noPeriodo(todas(),f)), ev=evolucao(its,f);
   var tit={dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo];
   $('evoPanel').innerHTML='<h3>Evolução das matérias '+tit+'</h3><p class="meta">Volume de notícias validadas ao longo do período. '+(ev.max?'Pico de '+ev.max+' matéria(s).':'Sem inserções no período.')+'</p>'+tendenciaHtml(ev);
   observarTendencia();
@@ -956,11 +957,11 @@ function blocoDestaques(its){
   }).join('');
 }
 function relatorio(){
-  var f=faixa(periodoKey), all=todas(), ativasTodas=ativas(all);
+  var f=faixaAnual(), all=todas(), ativasTodas=ativas(all);
   var pend=noPeriodo(all,f).filter(function(r){return r.descartada;}).length;
   var its=ativas(noPeriodo(all,f)), t=its.length, tons=porTom(its), cl=tons.Positivo+tons.Neutro+tons.Negativo;
   var naoConf=its.filter(function(r){return r.verificada===false&&!r.manual;}).length;
-  var triagem=noPeriodo(all,f), emValidacao=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length, institucionais=triagem.filter(function(r){return situacaoEditorial(r)==='institucional';}).length;
+  var triagem=noPeriodo(all,f), emValidacao=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length;
 
   var h='<section><div class="capa"><div><h2>Indicadores Assessoria de Imprensa</h2>'+
     '<p>'+esc(f.nome)+'. Gerado em '+fmt(new Date().toISOString().slice(0,10))+'.</p></div>'+
@@ -995,8 +996,8 @@ function relatorio(){
   h+='<section><h2>Matérias negativas ('+neg.length+')</h2><p>Para análise e registro do contexto.</p>'+(neg.length?neg.map(function(r){var l=safeUrl(r.link);return '<div class="negitem"><b>'+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</div>';}).join(''):'<div class="meta">Nenhuma matéria negativa classificada neste período.</div>')+'</section>';
 
   h+='<section><h2>Como estes números foram apurados</h2><p>Para quem lê o relatório sem acompanhar a coleta.</p>'+
-    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada da cobertura jornalística.</p>'+
-    '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação e '+institucionais+' publicação(ões) institucional(is) externa(s) também estão fora dos indicadores. '+
+    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região e de instituições externas, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada das publicações externas.</p>'+
+    '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação também estão fora dos indicadores. '+
     (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, porque o site bloqueia leitura ou exige assinatura, e estão marcadas no painel como texto não conferido.':'Todas as matérias do período tiveram o texto conferido.')+'</p></section>';
 
   var rgi=rgiSecao(all);
@@ -1019,8 +1020,6 @@ function csv(its){
   baixar('clipping-ascom.csv','﻿'+l.map(function(x){return x.map(function(c){return celulaCsv(c);}).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
 }
 $('btnCsv').onclick=function(){csv(ativas(filtrar()));};
-$('btnImportRev').onclick=function(){};
-$('inputRev').onchange=function(){this.value='';};
 function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k)<0;}
 function idSeguro(k){return typeof k==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(k)&&chaveSegura(k);}
 /* ---------- boletim ---------- */
@@ -1059,6 +1058,7 @@ Array.prototype.forEach.call(document.querySelectorAll('[data-close]'),function(
 
 /* ---------- atalhos do painel ---------- */
 function abrirMateriasPainel(editorial,veiculo){
+  tipoPeriodo='y'; periodoKey='y:'+anoPeriodo; montarPeriodos();
   ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});
   $('fDesc').checked=false;
   $('fEditorial').value=editorial;
@@ -1129,9 +1129,9 @@ function eficienciaFontes(its){
 function painelEficiencia(){
   var alvo=$('eficienciaFontesBody');
   if(!baseCarregada||!revisoesCarregadas||!shared||!sharedReady){alvo.textContent='Eficiência do acervo indisponível até carregar a base e as revisões compartilhadas.';return;}
-  var f=faixa(periodoKey),d=eficienciaFontes(noPeriodo(todas(),f));
+  var f=faixaAnual(),d=eficienciaFontes(noPeriodo(todas(),f));
   var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
-  alvo.innerHTML='<p><strong>Contribuição no período selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
+  alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
 }
 function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
 
