@@ -83,6 +83,19 @@ class TestSitemapsRegionaisDezembro(unittest.TestCase):
         self.assertTrue(any("101 entradas" in x for x in avisos))
 
 
+class TestFalaSerioCarajas(unittest.TestCase):
+    def test_busca_direcionada_sem_api_ou_feed(self):
+        dom = "falaseriocarajas.com.br"
+        self.assertEqual(c.LOCAIS_SEM_FEED[dom], "Fala Sério Carajás")
+        self.assertEqual(c.NOMES_POR_DOMINIO[dom], "Fala Sério Carajás")
+        self.assertNotIn("https://" + dom, c.LOCAIS_WORDPRESS)
+        self.assertNotIn("https://" + dom, c.LOCAIS_FEED_EXTRA)
+        hoje = date.today()
+        tarefas = list(c.tarefas(["sites"], hoje, hoje, 7, hoje))
+        self.assertTrue(any(t[0] == "Fala Sério Carajás" for t in tarefas))
+        self.assertTrue(any(t[0] == "Fala Sério Carajás (Bing)" for t in tarefas))
+
+
 class TestTermosInstitucionais(unittest.TestCase):
     def test_somente_sigla_e_nome_completo(self):
         esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}
