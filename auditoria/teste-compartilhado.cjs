@@ -10,13 +10,13 @@ const server=http.createServer((req,res)=>{
 });
 (async()=>{let browser;await new Promise(r=>server.listen(0,'127.0.0.1',r));try{
  browser=await chromium.launch({headless:true});const rows=new Map(),errors=[];
- let writes=0,unavailable=false;
+ let writes=0,unavailable=false,refreshes=0,passwords=0,revoked=false;
  const mock=async route=>{
  const req=route.request(),u=new URL(req.url()),method=req.method(),body=req.postDataJSON(),role=req.headers().authorization;
  const headers={'access-control-allow-origin':'*','access-control-allow-methods':'GET,POST,PATCH,OPTIONS','access-control-allow-headers':'*'};
  const send=(status,data)=>route.fulfill({status,headers,contentType:'application/json',body:JSON.stringify(data)});
  if(method==='OPTIONS')return route.fulfill({status:204,headers});
- if(u.pathname.endsWith('/token'))return send(200,{access_token:body.email?.startsWith('viewer')?'viewer':'admin',refresh_token:'refresh-mock',expires_in:3600});
+ if(u.pathname.endsWith('/token')){if(u.searchParams.get('grant_type')==='refresh_token'){refreshes++;if(revoked)return send(400,{});return send(200,{access_token:'admin',refresh_token:'refresh-new',expires_in:3600});}passwords++;return send(200,{access_token:body.email?.startsWith('viewer')?'viewer':'admin',refresh_token:'refresh-mock',expires_in:3600});}
  if(u.pathname.endsWith('/logout'))return route.fulfill({status:204,headers});
  if(unavailable)return send(503,{});
  if(u.pathname.endsWith('/clipping_membros'))return send(200,[{perfil:role==='Bearer viewer'?'visualizador':'administrador'}]);
@@ -31,7 +31,7 @@ const server=http.createServer((req,res)=>{
  return send(404,{});
  };
  async function open(){const page=await browser.newPage({acceptDownloads:true});await page.clock.install();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',mock);await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});return page;}
- async function login(page,email='admin@example.invalid'){await page.locator('#syncEmail').fill(email);await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});await page.locator('#tipoPeriodo').selectOption('y');await page.locator('#tabNoticias').click();await page.locator('.item').first().waitFor();}
+ async function login(page,email='admin@example.invalid',remember=false){await page.locator('#syncRemember').setChecked(remember);await page.locator('#syncEmail').fill(email);await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});await page.locator('#tipoPeriodo').selectOption('y');await page.locator('#tabNoticias').click();await page.locator('.item').first().waitFor();}
  const a=await open(),b=await open();
  const item=p=>p.locator('.item').filter({hasText:'Pesquisa de teste'});
  const tone=(p,t)=>item(p).locator('[data-v="'+t+'"]');
@@ -71,5 +71,12 @@ const server=http.createServer((req,res)=>{
  assert.equal(await a.locator('#btnExport').count(),0);assert.equal(await a.locator('#syncAtualizar').count(),0);
  await a.locator('#syncSair').click();await a.locator('#acessoClipping').waitFor({state:'visible'});assert.equal(await a.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1')),local);
  assert.equal(await a.evaluate(()=>window.__clip.todas().length),0);assert.equal(await a.locator('#appClipping').isVisible(),false);
+ const remembered=await open();await login(remembered,'admin@example.invalid',true);
+ const saved=await remembered.evaluate(()=>JSON.parse(localStorage.getItem(ClippingSync.storageKey)));assert.equal(saved.refresh,'refresh-mock');assert.equal(Object.hasOwn(saved,'password'),false);
+ const nPasswords=passwords;await remembered.reload();await remembered.locator('#appClipping').waitFor({state:'visible'});assert.equal(passwords,nPasswords);
+ await remembered.evaluate(()=>{const k=ClippingSync.storageKey,v=JSON.parse(localStorage.getItem(k));v.expires=1;localStorage.setItem(k,JSON.stringify(v));});await remembered.reload();await remembered.locator('#appClipping').waitFor({state:'visible'});assert.equal(refreshes,1);assert.equal(passwords,nPasswords);
+ await remembered.locator('#syncSair').click();await remembered.locator('#acessoClipping').waitFor({state:'visible'});assert.equal(await remembered.evaluate(()=>localStorage.getItem(ClippingSync.storageKey)),null);
+ await remembered.reload();await remembered.locator('#syncForm').waitFor();assert.equal(await remembered.locator('#appClipping').isVisible(),false);
+ await login(remembered,'admin@example.invalid',true);revoked=true;await remembered.evaluate(()=>{const k=ClippingSync.storageKey,v=JSON.parse(localStorage.getItem(k));v.expires=1;localStorage.setItem(k,JSON.stringify(v));});await remembered.reload();await remembered.waitForFunction(()=>document.querySelector('#syncLoginStatus').textContent.includes('Sessão expirada'));assert.equal(await remembered.evaluate(()=>localStorage.getItem(ClippingSync.storageKey)),null);
  assert.deepEqual(errors,[]);console.log('OK: modo compartilhado, conflito, lote, RGI, visualizador, falha de rede e preservação do backup local (API simulada).');
  }finally{if(browser)await browser.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
