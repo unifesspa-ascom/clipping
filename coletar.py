@@ -94,6 +94,7 @@ LOCAIS_SEM_FEED = {
     "oliberal.com": "O Liberal",
     "estadodoparaonline.com": "Estado do Pará Online",
     "belem.com.br": "Belém.com.br",  # acesso direto inconclusivo; apenas busca indexada
+    "falaseriocarajas.com.br": "Fala Sério Carajás",  # busca indexada; API/RSS não confirmados
     "rbtv.com.br": "Rede Brasil de Televisão",
     "diariodopara.com.br": "Diário do Pará",
     "portalvocenews.com.br": "Você News",
@@ -169,6 +170,7 @@ NOMES_POR_DOMINIO = {
     "ver-o-fato.com.br": "Ver-o-Fato",
     "cksonline.com.br": "cksonline.com.br",
     "belem.com.br": "Belém.com.br",
+    "falaseriocarajas.com.br": "Fala Sério Carajás",
     "horabrasil.com.br": "Hora Brasil",
     "guaranyjunior.com.br": "Portal Guarany Júnior",
     "pebsp.com": "PEBSP Portal de Educação",
