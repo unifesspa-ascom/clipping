@@ -332,7 +332,7 @@ a{color:var(--accent-ink)}
 
 
   <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
-    <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe a cobertura jornalística e a situação editorial do período selecionado.</p>
+    <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe as publicações da imprensa e de instituições externas e a situação editorial do período selecionado.</p>
     <div class="kpis" id="kpis"></div>
     <div class="dash-grid"><section class="panel" id="editorialPanel"></section><section class="panel" id="tomPanel"></section></div>
     <div class="panel" id="evoPanel"></div>
@@ -575,16 +575,15 @@ function faixa(key){
 function noPeriodo(its,f){ return its.filter(function(r){return r.data>=f.ini&&r.data<=f.fim;}); }
 function situacaoEditorial(r){
   if(r.descartada)return 'descartada';
-  // Categoria histórica suspensa: não altera a revisão armazenada.
-  if(r.situacao_editorial==='institucional')return 'pendente';
+  // Categoria legada: aplica o mesmo critério de verificação das fontes externas.
+  if(r.situacao_editorial==='institucional')return r.verificada===true&&!/\.pdf(?:[?#]|$)/i.test(r.link||'')?'valida':'pendente';
   if(['valida','pendente'].includes(r.situacao_editorial))return r.situacao_editorial;
   return r.verificada===false&&!r.manual?'pendente':'valida';
 }
 function motivoPendente(r){
-  if(r.situacao_editorial==='institucional')return 'Publicação anteriormente separada como institucional externa. Confirme a natureza jornalística e a pertinência à Unifesspa.';
   if(r.motivo&&String(r.motivo).trim())return String(r.motivo).trim();
   if(r.verificada===false&&!r.manual)return 'O conteúdo da página não foi confirmado; verifique o texto e o vínculo institucional antes de decidir.';
-  return 'Confirme o vínculo com a Unifesspa, a data e se a publicação é jornalística.';
+  return 'Confirme o vínculo com a Unifesspa, a data e se é uma publicação externa de interesse editorial.';
 }
 function ativas(its){ return its.filter(function(r){return situacaoEditorial(r)==='valida';}); }
 
@@ -818,9 +817,9 @@ function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&shared&&share
 function rgiCampos(d,f){
   var periodo=fmt(f.ini)+' a '+fmt(f.fim);
   var fonte='Clipping institucional da ASCOM (https://unifesspa-ascom.github.io/clipping/); recorte até '+fmt(f.fim)+'; extração em '+hojeBR()+'. '+(dataColeta?'Última coleta registrada: '+dataColeta+'. ':'Data da última coleta indisponível. ')+'Meta: inserir ato ou registro validado, se houver.';
-  var metodo='Contagem das inserções jornalísticas validadas na base de clipping, pela data de publicação, no período de '+periodo+'. Coleta em buscadores, fontes abertas e veículos de imprensa; triagem editorial e classificação manual pela equipe. Numerador: positivas + neutras; denominador: todas as matérias validadas, inclusive sem tom. Pendentes de validação e descartadas ficam fora do universo. A cobertura da base não é comprovadamente exaustiva. Revisões locais e compartilhadas são consideradas; consolidar antes da validação.';
-  var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números e a meta formal com a área responsável antes do fechamento.';
-  return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa; todas as matérias jornalísticas validadas, sem filtros adicionais.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
+  var metodo='Contagem das publicações externas validadas na base de clipping (imprensa e canais institucionais), pela data de publicação, no período de '+periodo+'. Coleta em buscadores, fontes abertas, veículos de imprensa e canais institucionais externos; triagem editorial e classificação manual pela equipe. Numerador: positivas + neutras; denominador: todas as matérias validadas, inclusive sem tom. Pendentes de validação e descartadas ficam fora do universo. A cobertura da base não é comprovadamente exaustiva. Revisões locais e compartilhadas são consideradas; consolidar antes da validação.';
+  var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números, o escopo ampliado e a meta formal com a área responsável antes do fechamento.';
+  return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa e instituições externas; todas as publicações validadas, sem filtros adicionais. Escopo ampliado sujeito à validação formal do indicador.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
 }
 function rgiAbrirFila(tipo){
   if(!sharedCanEdit())return;
@@ -837,7 +836,7 @@ function rgiSecao(all){
   var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual independe dos filtros de notícias e do período gerencial selecionado.</p>';
   h+='<div class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"><button class="btn primary" id="btnRgiPrint" type="button">Salvar relatório RGI em PDF</button><button class="btn" id="btnRgiCsv" type="button">Baixar campos do RGI (.csv)</button></div>';
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
-  h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva é responsabilidade da ASCOM.</p>';
+  h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva do escopo ampliado (imprensa e instituições externas) é responsabilidade da ASCOM e da área responsável pelo indicador.</p>';
   if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.desc+' descartadas.</p>';
   if(d.disponivel){
     h+='<div class="noprint" style="margin:12px 0;display:flex;flex-wrap:wrap;gap:8px"><button class="btn" id="btnRgiTom" type="button"'+(d.tons.Pendente?'':' disabled')+'>Classificar tom ('+d.tons.Pendente+')</button><button class="btn" id="btnRgiValidar" type="button"'+(d.pend?'':' disabled')+'>Revisar pertinência ('+d.pend+')</button></div>';
@@ -996,7 +995,7 @@ function relatorio(){
   h+='<section><h2>Matérias negativas ('+neg.length+')</h2><p>Para análise e registro do contexto.</p>'+(neg.length?neg.map(function(r){var l=safeUrl(r.link);return '<div class="negitem"><b>'+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</div>';}).join(''):'<div class="meta">Nenhuma matéria negativa classificada neste período.</div>')+'</section>';
 
   h+='<section><h2>Como estes números foram apurados</h2><p>Para quem lê o relatório sem acompanhar a coleta.</p>'+
-    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada da cobertura jornalística.</p>'+
+    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região e de instituições externas, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada das publicações externas.</p>'+
     '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação também estão fora dos indicadores. '+
     (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, porque o site bloqueia leitura ou exige assinatura, e estão marcadas no painel como texto não conferido.':'Todas as matérias do período tiveram o texto conferido.')+'</p></section>';
 
