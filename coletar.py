@@ -2062,13 +2062,15 @@ def principal(argv=None, baixar_fn=baixar):
     salvar(regs); salvar_cache()
     PASTA.mkdir(exist_ok=True)
     RESULTADOS_PATH.write_text(json.dumps({
-        "quando": datetime.now().isoformat(timespec="seconds"),
+        "quando": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "inicio": ini.isoformat(),
         "fim": fim.isoformat(),
         "observacao": "Metadados de resultados; sem texto integral de matérias ou credenciais.",
         "itens": resultados_auditoria,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
-    registrar_resumo({"quando": datetime.now().isoformat(timespec="seconds"), "novas": novos,
+    registrar_resumo({"quando": datetime.now(timezone.utc).isoformat(timespec="seconds"), "novas": novos,
+                      "inicio": ini.isoformat(), "fim": fim.isoformat(),
+                      "tipo_execucao": os.environ.get("GITHUB_EVENT_NAME", "local"),
                       "descartadas": descartadas, "total": len(regs), "consultas": total_consultas,
                       "falhas": falhas, "por_fonte": por_fonte, "saude_fontes": saude_fontes,
                       "avisos": avisos, "consumo_api_diario": USO_APIS if USO_APIS_VALIDO else None,
