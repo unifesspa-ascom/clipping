@@ -787,20 +787,21 @@ function abrirLote(modo){
   var titulo=modoLote==='pertinencia'?'Revisar pertinência':'Classificar em lote';
   $('loteTitulo').textContent=titulo;$('dlgLote').setAttribute('aria-label',titulo);
   fila=(modoLote==='pertinencia'?pertinenciaNaTela():pendentesNaTela()).map(function(r){return Object.assign({},r,{syncVersao:sharedVersion(r.id)});}); filaPos=0; feitos=0; desfazer=[];
-  pintarLote(); if(!$('dlgLote').open) $('dlgLote').showModal();
+  pintarLote(); if(!$('dlgLote').open) $('dlgLote').showModal(); focarLote();
 }
+function focarLote(){var el=$('loteBody').querySelector('[tabindex="-1"]');if(el&&$('dlgLote').open)el.focus();}
 function pintarLote(){
   var total=fila.length;
   if(filaPos>=total){
-    $('loteBody').innerHTML='<div class="empty">Fim da fila. '+feitos+' de '+total+' '+(modoLote==='pertinencia'?'decisões de pertinência':'classificações de tom')+' registradas. '+(total-feitos)+' sem decisão nesta sessão.</div>';
+    $('loteBody').innerHTML='<div class="empty" tabindex="-1">Fim da fila. '+feitos+' de '+total+' '+(modoLote==='pertinencia'?'decisões de pertinência':'classificações de tom')+' registradas. '+(total-feitos)+' sem decisão nesta sessão.</div>';
     $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer (Z)</button><button class="btn primary" type="button" data-lote="fim">Concluir</button>';
-    return;
+    focarLote();return;
   }
   var r=fila[filaPos], link=safeUrl(r.link);
   $('loteBody').innerHTML='<div class="lote">'+
     '<div class="prog"><i style="width:'+pct(filaPos,total)+'%"></i></div>'+
     '<div class="cab"><span class="chip veic">'+esc(r.veiculo||'Veículo não informado')+'</span><span>'+fmt(r.data)+'</span>'+'<span class="sp"></span><span>'+(filaPos+1)+' de '+total+'</span></div>'+
-    '<h4>'+esc(r.titulo)+'</h4>'+(link?'<p><a class="btn" href="'+esc(link)+'" target="_blank" rel="noopener">Ler matéria original ↗</a></p>':'<p class="meta">Link original indisponível.</p>')+
+    '<h4 tabindex="-1">'+esc(r.titulo)+'</h4>'+(link?'<p><a class="btn" href="'+esc(link)+'" target="_blank" rel="noopener">Ler matéria original ↗</a></p>':'<p class="meta">Link original indisponível.</p>')+
     '<div class="res">'+(r.resumo?esc(r.resumo):'<span class="meta">Sem resumo guardado para esta matéria. Abra o link para ler.</span>')+'</div>'+
     (modoLote==='pertinencia'?'<p class="meta"><strong>Pendência:</strong> '+esc(motivoPendente(r))+'</p><p class="meta">Valide somente se a publicação for pertinente à Unifesspa. Descarte somente se estiver fora do escopo. Se houver dúvida, mantenha pendente.</p><div class="lotebtn"><button type="button" class="p" data-lote="validar">Validar<small>tecla 1</small></button><button type="button" class="g" data-lote="descartar">Descartar<small>tecla 2</small></button><button type="button" class="n" data-lote="pular">Manter pendente<small>tecla 3</small></button></div>':('<div class="lotebtn">'+
       '<button type="button" class="p" data-lote="Positivo">Positiva<small>tecla 1</small></button>'+
@@ -810,8 +811,9 @@ function pintarLote(){
     '<div class="meta">Atalhos: 1, 2 e 3 decidem, seta direita pula, Z desfaz, Esc sai.</div>'+
   '</div>';
   $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer (Z)</button>'+
-    '<button class="btn" type="button" data-lote="pular">Pular</button>'+
+    (modoLote==='pertinencia'?'':'<button class="btn" type="button" data-lote="pular">Pular</button>')+
     '<button class="btn primary" type="button" data-lote="fim">Concluir</button>';
+  focarLote();
 }
 async function loteAcao(a){
   if(sharedBusy)return;
