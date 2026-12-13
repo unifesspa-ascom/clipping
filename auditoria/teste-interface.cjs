@@ -126,6 +126,7 @@ const server=http.createServer((req,res)=>{
  });
  assert.deepEqual(reconciliacao,{n:1,titulo:'Título completo',fontes:['Feed','Google'],originais:['Feed'],protegido:2,datas:2});
  assert.deepEqual(await page.evaluate(()=>['Portal Debate','Portal Debate Carajás','DOL Carajás','G1 Pará','G1','Portal Amazônia','PEBSP Portal de Educação','Prefeitura de Parauapebas','Fonte desconhecida'].map(v=>window.__clip.veicAlcance(v))),['Regional','Regional','Regional','Estadual','Nacional','Regional','Nacional','Local','']);
+ assert.deepEqual(await page.evaluate(()=>['Ufopa','UFCA','Fato Regional','O POVO','O Tempo','Hora Brasil','CPT Nacional','xinguara.pa.gov.br','BBC','entretextosassessoria.com.br'].map(v=>window.__clip.veicAlcance(v))),['Regional','Regional','Regional','Estadual','Estadual','Nacional','Nacional','Local','','']);
  assert.match(await rgi.innerText(),/Em apuração/);
  assert.match(await rgi.innerText(),/2 em validação · 1 descartadas/);
  const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();
