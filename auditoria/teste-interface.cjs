@@ -115,6 +115,16 @@ const server=http.createServer((req,res)=>{
      nomes:[c.nomeFonte({dominio:'maraba.pa.gov.br',veiculo:'maraba.pa.gov.br'}),c.nomeFonte({dominio:'msn.com',veiculo:'Estadão on MSN'}),c.nomeFonte({dominio:'g1.globo.com',veiculo:'G1 Pará'})]};
  });
  assert.deepEqual(qualidade,{n:2,fontes:['Google','Auditoria histórica'],originais:['Google'],nomes:['Prefeitura de Marabá','Estadão on MSN','G1 Pará']});
+ const reconciliacao=await page.evaluate(()=>{
+   const c=window.__clip;
+   const a={titulo:'Título completo',veiculo:'Carajás O Jornal',data:'2026-12-11',link:'https://carajasojornal.com.br/noticia',fontes:['Feed'],verificada:true,situacao_editorial:'valida'};
+   const b={...a,titulo:'Título truncado ...',fontes:['Google'],verificada:false,situacao_editorial:'pendente'};
+   const out=c.reconciliarUrlsBase([b,a],()=>false);
+   return {n:out.length,titulo:out[0].titulo,fontes:out[0].fontes,originais:a.fontes,
+     protegido:c.reconciliarUrlsBase([a,b],()=>true).length,
+     datas:c.reconciliarUrlsBase([a,{...b,data:'2026-12-12'}],()=>false).length};
+ });
+ assert.deepEqual(reconciliacao,{n:1,titulo:'Título completo',fontes:['Feed','Google'],originais:['Feed'],protegido:2,datas:2});
  assert.match(await rgi.innerText(),/Em apuração/);
  assert.match(await rgi.innerText(),/2 em validação · 1 descartadas/);
  const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();
