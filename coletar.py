@@ -905,6 +905,89 @@ class ExtratorEditorial(HTMLParser):
             if bloco is not None:
                 bloco[1].append(data)
 
+# Template confirmado no HTML público do Carajás em Foco em 13/12/2026.
+VERSAO_TEMPLATE_CARAJAS = 1
+DOMINIO_TEMPLATE_CARAJAS = "carajasemfoco.com.br"
+
+class ExtratorCarajas(HTMLParser):
+    """Captura apenas corpo e manchete do template confirmado."""
+    ACESSORIOS = {"box-comentarios", "box-relacionadas", "fix-lateral-interna",
+                  "lateral-interna", "mais-lidas", "item-lateral-home", "pos-comentarios"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.pilha = []
+        self.corpos = []
+        self.titulos = []
+        self.subtitulos = []
+        self.fechados = set()
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        tokens = set((a.get("class") or "").split())
+        bloqueado = (tag in ExtratorEditorial.BLOQUEADOS
+                     or bool(tokens & self.ACESSORIOS)
+                     or bool(ExtratorEditorial.ACESSORIOS.search(" ".join(tokens)))
+                     or a.get("aria-hidden") == "true"
+                     or any(x[2] for x in self.pilha))
+        destino = None
+        if not bloqueado:
+            if (tag == "div" and "texto" in tokens and self.pilha
+                    and "pos-texto" in self.pilha[-1][1]
+                    and any("conteudo-interno" in x[1] for x in self.pilha)):
+                destino = []
+                self.corpos.append(destino)
+            elif tag == "h1" and "titulo-post" in tokens:
+                destino = []
+                self.titulos.append(destino)
+            elif tag == "h2" and "subtitulo-post" in tokens:
+                destino = []
+                self.subtitulos.append(destino)
+        if tag not in ExtratorEditorial.VAZIOS:
+            self.pilha.append((tag, tokens, bloqueado, destino))
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.pilha)-1, -1, -1):
+            if self.pilha[i][0] == tag:
+                destino = self.pilha[i][3]
+                if destino is not None:
+                    self.fechados.add(id(destino))
+                del self.pilha[i:]
+                break
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in ExtratorEditorial.VAZIOS:
+            self.handle_endtag(tag)
+
+    def handle_data(self, data):
+        if any(x[2] for x in self.pilha):
+            return
+        for _, _, _, destino in self.pilha:
+            if destino is not None:
+                destino.append(data)
+
+
+def extrair_carajas(pag, titulo):
+    """Não confirma layout incompleto, ambíguo ou sem correspondência de título."""
+    parser = ExtratorCarajas()
+    try:
+        parser.feed(pag)
+        parser.close()
+    except Exception:
+        return None
+    if len(parser.corpos) != 1 or len(parser.titulos) != 1:
+        return None
+    if any(id(x) not in parser.fechados for x in parser.corpos + parser.titulos):
+        return None
+    juntar = lambda partes: " ".join(" ".join(partes).split())
+    corpo = juntar(parser.corpos[0])
+    h1 = juntar(parser.titulos[0])
+    if len(corpo) < 180 or not h1 or not titulo or not leu_de_verdade(titulo, norm(h1)):
+        return None
+    return corpo, h1 + " " + " ".join(juntar(x) for x in parser.subtitulos)
+
+
 def extrair_editorial(pag):
     parser = ExtratorEditorial()
     try:
@@ -976,7 +1059,10 @@ def data_do_html(pag):
 def ler_artigo(link, titulo="", baixar_fn=baixar):
     """Lê a matéria (uma vez só) e devolve o endereço real, o nº de menções, a data e o começo do texto."""
     guardado = CACHE_TEXTOS.get(link)
-    if guardado and guardado.get("v") == CACHE_VERSAO and guardado.get("final") != "/":
+    cache_carajas = (dominio_de(link) == DOMINIO_TEMPLATE_CARAJAS or
+                     dominio_de((guardado or {}).get("final") or "") == DOMINIO_TEMPLATE_CARAJAS)
+    if (guardado and guardado.get("v") == CACHE_VERSAO and guardado.get("final") != "/"
+            and (not cache_carajas or guardado.get("template_carajas_v") == VERSAO_TEMPLATE_CARAJAS)):
         return guardado
     final = link if limpar_url(link) else ""
     if final and "news.google.com" == dominio_de(final):
@@ -994,7 +1080,8 @@ def ler_artigo(link, titulo="", baixar_fn=baixar):
         except Exception as exc:
             pag = ""
             r["diagnostico_leitura"] = ("http_" + str(exc.code) if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__)
-        principal, estrutural = extrair_editorial(pag) if pag else ("", False)
+        template = extrair_carajas(pag, titulo) if pag and dominio_de(final) == DOMINIO_TEMPLATE_CARAJAS else None
+        principal, estrutural = (template[0], True) if template else (extrair_editorial(pag) if pag else ("", False))
         corpo = norm(principal)
         todo = norm(texto_do_html(pag, False)) if pag else ""
         n = mencoes(corpo)
@@ -1004,7 +1091,8 @@ def ler_artigo(link, titulo="", baixar_fn=baixar):
             bruto_ini = principal
             r = {"final": limpar_url(final), "m": n, "pub": data_do_html(pag),
                  "ini": limpar_resumo(trecho_da_mencao(bruto_ini) if n else bruto_ini), "ok": True,
-                 "margem": bool(not n and cita(todo)), "bio": bool(n and mencao_so_na_bio(corpo)),
+                 "margem": bool(not n and cita(norm(template[1]) if template else todo)),
+                 "bio": bool(n and mencao_so_na_bio(corpo)),
                  "corpo_confirmado": estrutural,
                  "v": CACHE_VERSAO}
     if not final:
@@ -1013,6 +1101,10 @@ def ler_artigo(link, titulo="", baixar_fn=baixar):
         r["diagnostico_leitura"] = "corpo_identificado" if r.get("corpo_confirmado") else "sem_bloco_editorial"
     else:
         r.setdefault("diagnostico_leitura", "pagina_insuficiente_ou_incompativel")
+    if dominio_de(final or link) == DOMINIO_TEMPLATE_CARAJAS:
+        r["template_carajas_v"] = VERSAO_TEMPLATE_CARAJAS
+        if r.get("ok") and template:
+            r["diagnostico_leitura"] = "corpo_identificado_template_carajas"
     CACHE_TEXTOS[link] = r
     return r
 
