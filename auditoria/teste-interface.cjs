@@ -52,7 +52,7 @@ const server=http.createServer((req,res)=>{
  });
  async function entrar(){await page.locator('#syncRemember').uncheck();await page.locator('#syncEmail').fill('admin@example.invalid');await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});}
  await page.goto('http://127.0.0.1:'+server.address().port+'/');
- await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#tabNoticias').click();
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
@@ -136,7 +136,7 @@ const server=http.createServer((req,res)=>{
  assert.deepEqual(eficiencia.cont.Google,{total:2,exclusivas:1});
  assert.deepEqual(eficiencia.cont.Bing,{total:1,exclusivas:0});
  assert.deepEqual(eficiencia.cont.GDELT,{total:0,exclusivas:0});
- assert.match(await page.locator('#eficienciaFontesBody').textContent(),/Contribuição no período selecionado/);
+ assert.match(await page.locator('#eficienciaFontesBody').textContent(),/Contribuição no exercício selecionado/);
  await page.emulateMedia({media:'print'});
  await page.evaluate(()=>document.body.classList.add('rgi-print'));
  assert.equal(await rgi.isVisible(),true);
@@ -153,7 +153,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('.item select option[value="institucional"]').count(),0);
  delete fixture.find(r=>r.titulo==='Notícia pendente').motivo;
  await page.reload();
- await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
+ await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#tabNoticias').click();
  await page.locator('#anoPeriodo').selectOption('2026');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
@@ -175,7 +175,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#notice').isVisible(),false);
  assert.equal(await page.locator('#btnImportRev').count(),0);
  assert.equal(await page.locator('#inputRev').count(),0);
- await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
+ await page.reload();await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();await page.locator('#tabNoticias').click();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('m');await page.locator('#periodo').selectOption('m:2026-11');await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
  await page.locator('[data-tab="painel"]').click();
@@ -208,6 +208,12 @@ const server=http.createServer((req,res)=>{
  assert.match(evo.html,/30\/11: 0 matéria/);
  assert.match(evo.html,/Dados do gráfico em tabela/);
  await page.locator('[data-tab="painel"]').click();
+ assert.equal(await page.locator('.periodbar').isVisible(),false);
+ assert.match(await page.locator('#recortePainel').innerText(),/Exercício 2026/);
+ await page.locator('[data-tab="relatorio"]').click();
+ assert.equal(await page.locator('.periodbar').isVisible(),false);
+ await page.locator('[data-tab="noticias"]').click();
+ assert.equal(await page.locator('.periodbar').isVisible(),true);
  await page.locator('#tipoPeriodo').selectOption('c');
  await page.locator('#cIni').fill('30112026');
  await page.locator('#cFim').fill('01112026');
@@ -248,6 +254,8 @@ const server=http.createServer((req,res)=>{
  if(!await page.locator('#appClipping').isVisible())await entrar();
  assert.equal(await page.locator('#anoPeriodo').inputValue(),'2027');
  assert.equal(await page.locator('#anoPeriodo option[value="2026"]').count(),1);
+ assert.match(await page.locator('#recortePainel').innerText(),/Exercício 2027/);
+ await page.locator('#tabNoticias').click();
  await page.locator('#tipoPeriodo').selectOption('m');
  assert.deepEqual(await page.locator('#periodo option').evaluateAll(els=>els.map(e=>e.value)),['m:2027-01']);
  assert.deepEqual(await page.evaluate(()=>{const f=window.__clip.faixa('m:2027-01');return [f.ini,f.fim,f.parcial]}),['2027-01-01','2027-01-01',true]);
