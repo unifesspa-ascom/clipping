@@ -535,11 +535,32 @@ function consolidarCopiasBase(registros){
   });
   return saida;
 }
+// Reconciliacao conservadora de URL: mantém o registro verificado e sua identidade.
+// Uma revisão sobre a cópia pendente impede a consolidação automática.
+function reconciliarUrlsBase(registros,temRevisao){
+  var grupos=new Map(), suprimidas=new Set(), substituicoes=new Map();
+  registros.forEach(function(r){
+    if(r.descartada||!safeUrl(r.link))return;
+    var chave=JSON.stringify([r.link,r.data,r.veiculo]);
+    if(!grupos.has(chave))grupos.set(chave,[]);
+    grupos.get(chave).push(r);
+  });
+  grupos.forEach(function(g){
+    if(g.length!==2)return;
+    var principal=g.find(function(r){return r.verificada===true&&situacaoEditorial(r)==='valida';});
+    var copia=g.find(function(r){return r.verificada===false&&situacaoEditorial(r)==='pendente';});
+    if(!principal||!copia||temRevisao(hash((copia.titulo||'')+'|'+(copia.veiculo||''))))return;
+    var unido=Object.assign({},principal);
+    ['fontes','termos'].forEach(function(c){unido[c]=Array.from(new Set((principal[c]||[]).concat(copia[c]||[])));});
+    substituicoes.set(principal,unido);suprimidas.add(copia);
+  });
+  return registros.filter(function(r){return !suprimidas.has(r);}).map(function(r){return substituicoes.get(r)||r;});
+}
 function todas(){
   if(!shared||!sync||!sync.token)return [];
   var hoje=hojeLocal();
   var manuais=(repoRev.manuais||[]).concat(Object.values(sync.rows).filter(function(row){return row.campos&&row.campos.cadastro_manual;}).map(function(row){return Object.assign({id:row.noticia_id},row.campos.cadastro_manual,{verificada:true,termos:['Cadastro manual']});}));
-  var arr=consolidarCopiasBase(base).map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
+  var arr=reconciliarUrlsBase(consolidarCopiasBase(base),function(id){return !!(repoRev.over[id]||sync.rows[id]);}).map(function(r){return Object.assign({},r,{id:hash((r.titulo||'')+'|'+(r.veiculo||'')),manual:false});}).concat(manuais.map(function(r){return Object.assign({},r,{manual:true,termos:r.termos||['Cadastro manual']});}));
   return arr.filter(function(r){return typeof r.data==='string'&&r.data>=INICIO_CLIPPING&&r.data<=hoje;}).map(function(r){
     var o=Object.assign({},repoRev.over[r.id],sync.rows[r.id]?.campos);delete o.cadastro_manual;
     var it=Object.assign({},r,o);
@@ -1234,7 +1255,7 @@ async function restaurarSessao(){
 }
 window.addEventListener('storage',function(e){if(!sync||!shared||!sync.persistId||!(e.key===window.ClippingSync.storageKey||e.key===null))return;try{sync.checkStored();}catch(err){shared=false;sharedReady=false;clearInterval(sharedTimer);syncStatus('Sessão encerrada neste navegador.');atualizar();}});
 syncUi();
-window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase};
+window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase};
 })();
 </script>
 </body>
