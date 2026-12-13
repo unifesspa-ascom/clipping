@@ -224,7 +224,8 @@ const server=http.createServer((req,res)=>{
  assert(!csv.includes('Conteúdo fora do escopo'));
  assert(!csv.includes('Notícia pendente'));
  assert(!csv.includes('Comunicado institucional'));
- assert.equal(rows.size,2);
+ assert.equal(rows.size,3); // duas classificações e uma revisão de pertinência restaurada, mantida no histórico.
+ assert.equal([...rows.values()].filter(r=>r.campos.situacao_editorial==='pendente'&&r.campos.descartada===false).length,1);
  for(const id of ['btnExport','btnClearLocal','btnRgiBackup','syncAtualizar'])assert.equal(await page.locator('#'+id).count(),0);
  assert.equal(await page.locator('#notice').isVisible(),false);
  assert.equal(await page.locator('#btnImportRev').count(),0);
