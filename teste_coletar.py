@@ -54,6 +54,35 @@ class TestQuatroPortaisDezembro(unittest.TestCase):
         self.assertFalse(any(t[3] == "Belém.com.br" for t in tarefas))
 
 
+class TestSitemapsRegionaisDezembro(unittest.TestCase):
+    def test_canais_e_limites(self):
+        cks = "https://cksonline.com.br/news-sitemap.xml"
+        estado = "https://estadodoparaonline.com/sitemap-noticias.xml"
+        self.assertEqual(c.SITEMAPS_NOTICIAS[cks], "cksonline.com.br")
+        self.assertEqual(c.SITEMAPS_NOTICIAS[estado], "Estado do Pará Online")
+        self.assertEqual(c.LIMITES_LEITURA_SITEMAP[estado], 100)
+        hoje = date.today()
+        tarefas = list(c.tarefas_extras(["sitemaps"], hoje, hoje, hoje))
+        self.assertEqual(sum(x[0] == "cksonline.com.br (sitemap)" for x in tarefas), 1)
+        self.assertEqual(sum(x[0] == "Estado do Pará Online (sitemap)" for x in tarefas), 1)
+
+    def test_limite_especifico_e_aviso_sem_data(self):
+        url = "https://estadodoparaonline.com/sitemap-noticias.xml"
+        itens = "".join(f"<url><loc>https://estadodoparaonline.com/{i}</loc>"
+                        f"<news:news><news:title>Noticia {i}</news:title>"
+                        "<news:publication_date>2026-12-12T10:00:00Z</news:publication_date>"
+                        "</news:news></url>" for i in range(101))
+        itens += "<url><loc>https://estadodoparaonline.com/sem-data</loc><news:news><news:title>Sem data</news:title></news:news></url>"
+        xml = ('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+               'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + itens + '</urlset>')
+        avisos = []
+        with patch.object(c, "filtrar_mencao", return_value=[]) as filtrar:
+            c.consulta_sitemap_news(url, "Estado do Pará Online", lambda _: xml.encode(), avisos)
+            self.assertEqual(len(filtrar.call_args.args[0]), 101)
+            self.assertEqual(filtrar.call_args.kwargs["limite"], 100)
+        self.assertTrue(any("101 entradas" in x for x in avisos))
+
+
 class TestTermosInstitucionais(unittest.TestCase):
     def test_somente_sigla_e_nome_completo(self):
         esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}

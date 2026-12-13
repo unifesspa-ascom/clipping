@@ -204,7 +204,11 @@ NOMES_POR_CAMINHO = {
 # Serve para veículos sem feed, que só apareciam pela busca do Google.
 SITEMAPS_NOTICIAS = {
     "https://www.gazetacarajas.com/sitemap-news.xml": "Gazeta Carajás",
+    "https://cksonline.com.br/news-sitemap.xml": "cksonline.com.br",
+    "https://estadodoparaonline.com/sitemap-noticias.xml": "Estado do Pará Online",
 }
+# Limites por canal: diagnóstico de 12/12 encontrou 13 e 83 entradas, respectivamente.
+LIMITES_LEITURA_SITEMAP = {"https://estadodoparaonline.com/sitemap-noticias.xml": 100}
 # Veículos próprios da universidade: não entram no clipping (é o que a imprensa publica sobre ela).
 DOMINIOS_IGNORADOS = ["unifesspa.edu.br"]
 # Exceções: veículos de dentro da universidade que a ASCOM quer acompanhar mesmo assim.
@@ -683,7 +687,7 @@ def consulta_feed(site, nome, ini, baixar_fn=baixar, avisos=None):
 NS_MAPA = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 NS_NOTICIA = "{http://www.google.com/schemas/sitemap-news/0.9}"
 
-def consulta_sitemap_news(endereco, nome, baixar_fn=baixar):
+def consulta_sitemap_news(endereco, nome, baixar_fn=baixar, avisos=None):
     """Matérias das últimas 48h declaradas pelo próprio site no sitemap de notícias, com título e data.
     É o caminho para veículos sem feed, que hoje só aparecem se o Google indexar."""
     raiz = ET.fromstring(baixar_fn(endereco))
@@ -693,9 +697,12 @@ def consulta_sitemap_news(endereco, nome, baixar_fn=baixar):
         noticia = u.find(NS_NOTICIA + "news")
         titulo = (noticia.findtext(NS_NOTICIA + "title") or "").strip() if noticia is not None else ""
         data = (noticia.findtext(NS_NOTICIA + "publication_date") or "")[:10] if noticia is not None else ""
-        if link and titulo:
+        if link and titulo and data:
             itens.append(_item(titulo, nome, link, data, link))
-    return filtrar_mencao(itens, baixar_fn)
+    limite = LIMITES_LEITURA_SITEMAP.get(endereco, LIMITE_LEITURA_EXTRA)
+    if avisos is not None and len(itens) > limite:
+        avisos.append(f"{nome}: sitemap com {len(itens)} entradas; limite de {limite} leituras novas, além das páginas em cache e títulos pertinentes.")
+    return filtrar_mencao(itens, baixar_fn, limite=limite)
 
 
 # ---- Fonte 8: alertas do Google (entrega em feed RSS) -----------------------
@@ -1755,7 +1762,7 @@ def tarefas_extras(fontes, ini, fim, hoje):
     if "sitemaps" in fontes:
         for endereco, nome in SITEMAPS_NOTICIAS.items():
             yield (nome + " (sitemap)", "últimas 48 horas",
-                   lambda baixar_fn, avisos, e=endereco, nome=nome: consulta_sitemap_news(e, nome, baixar_fn),
+                   lambda baixar_fn, avisos, e=endereco, nome=nome: consulta_sitemap_news(e, nome, baixar_fn, avisos),
                    nome, "Sitemap de notícias")
 
 
