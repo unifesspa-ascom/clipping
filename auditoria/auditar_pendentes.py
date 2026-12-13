@@ -15,9 +15,6 @@ import coletar
 def motivo_pendencia(reg):
     if not reg.get("verificada"):
         return "conteudo_nao_confirmado"
-    dominio = reg.get("dominio") or coletar.dominio_de(reg.get("link", ""))
-    if dominio in coletar.DOMINIOS_EDITORIAL_AMBIGUO:
-        return "veiculo_exige_classificacao_editorial"
     if str(reg.get("link", "")).lower().split("?", 1)[0].endswith(".pdf"):
         return "documento_exige_validacao_editorial"
     if reg.get("situacao_editorial") == "pendente":
