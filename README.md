@@ -159,3 +159,6 @@ Prioridades de manutenção: acompanhar a coleta diária e a classificação edi
 
 
 **Interface (13/12/2026):** navegação principal lateral em telas amplas e três botões identificados em telas menores; Visão geral, Matérias e Relatório. A visão geral distingue situação editorial de tom, usa roscas com valores textuais, série temporal de volume a partir de zero com tabela de dados e ranking horizontal de veículos. A metodologia e gráficos dos relatórios existentes permanecem inalterados.
+
+
+**Sessão persistente:** a opção Manter-me conectado permite restaurar a sessão local do Supabase sem armazenar a senha, usando tokens de sessão e renovação no armazenamento do navegador, com bloqueio de renovação entre abas compatíveis. A autorização de membro ativo é novamente verificada na restauração e nas consultas. Sair remove a sessão local e solicita revogação da sessão correspondente. Não use a opção em computadores compartilhados. O armazenamento local é acessível a scripts da mesma origem (inclusive outros projetos GitHub Pages dessa origem); a proteção forte requer origem isolada e arquitetura de sessão apropriada. Não altera o prazo dos tokens nem políticas do Supabase.

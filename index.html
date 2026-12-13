@@ -254,6 +254,7 @@ a{color:var(--accent-ink)}
       <input id="syncEmail" type="email" autocomplete="username" required style="width:100%;box-sizing:border-box">
       <label for="syncSenha" style="display:block;margin:16px 0 6px">Senha do clipping</label>
       <input id="syncSenha" type="password" autocomplete="current-password" required style="width:100%;box-sizing:border-box">
+      <label class="check" style="margin:14px 0"><input id="syncRemember" type="checkbox" checked> Manter-me conectado neste navegador</label><p class="meta">Desmarque em computadores compartilhados. A senha não é armazenada pelo aplicativo.</p>
       <p id="syncLoginStatus" role="status" aria-live="polite"></p>
       <button class="btn primary" id="syncSubmit" type="submit" style="width:100%;justify-content:center">Entrar</button>
     </form>
@@ -424,7 +425,7 @@ var selBol=[], editing={};
  $('syncForm').onsubmit=async function(e){
    e.preventDefault();if(sharedBusy||!sync)return;sharedBusy=true;$('syncSubmit').disabled=true;$('syncLoginStatus').textContent='Entrando…';
    var email=$('syncEmail').value.trim(),password=$('syncSenha').value;$('syncSenha').value='';
-   try{await sync.login(email,password);shared=true;sharedReady=true;selBol=[];$('bolN').textContent=0;editing={};$('syncLoginStatus').textContent='';clearInterval(sharedTimer);sharedTimer=setInterval(syncLoad,15000);syncStatus('Sincronizado · revisões compartilhadas.');}
+   try{await sync.login(email,password,$('syncRemember').checked);shared=true;sharedReady=true;selBol=[];$('bolN').textContent=0;editing={};$('syncLoginStatus').textContent='';clearInterval(sharedTimer);sharedTimer=setInterval(syncLoad,15000);syncStatus('Sincronizado · revisões compartilhadas.');}
    catch(e){sharedReady=false;$('syncLoginStatus').textContent='Não foi possível entrar. Verifique sua conta, senha e autorização.';if(shared)syncStatus('Sessão indisponível. Entre novamente.');}
    finally{sharedBusy=false;atualizar();}
  };
@@ -1072,9 +1073,17 @@ Promise.all([
   if(r[2]){ repoVeic=r[2]; }
   if(r[0]){ base=r[0]; }
   local.over=local.over||{}; local.manuais=local.manuais||[]; local.veiculos=local.veiculos||{};
-  montarPeriodos(); atualizar();
+  montarPeriodos(); atualizar(); restaurarSessao();
   if(!r[0]&&!todas().length) $('lista').innerHTML='<div class="empty">Ainda não há dados. Rode a coleta (aba Actions do repositório) e recarregue a página.</div>';
 });
+async function restaurarSessao(){
+  if(!sync||shared||sharedBusy)return;
+  sharedBusy=true;syncUi();$('syncLoginStatus').textContent='Verificando sessão neste navegador…';
+  try{if(await sync.restore()){shared=true;sharedReady=true;clearInterval(sharedTimer);sharedTimer=setInterval(syncLoad,15000);syncStatus('Sessão restaurada.');}$('syncLoginStatus').textContent='';}
+  catch(e){shared=false;sharedReady=false;$('syncLoginStatus').textContent=[400,401,403].includes(e.status)?'Sessão expirada. Entre novamente.':'Não foi possível restaurar a sessão. Verifique a conexão e recarregue a página.';}
+  finally{sharedBusy=false;atualizar();}
+}
+window.addEventListener('storage',function(e){if(!sync||!shared||!sync.persistId||!(e.key===window.ClippingSync.storageKey||e.key===null))return;try{sync.checkStored();}catch(err){shared=false;sharedReady=false;clearInterval(sharedTimer);syncStatus('Sessão encerrada neste navegador.');atualizar();}});
 syncUi();
 window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes};
 })();
