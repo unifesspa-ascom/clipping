@@ -73,6 +73,26 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
  assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
  assert.equal(await page.locator('.item').count(),2);
+ assert.equal(await page.locator('#dlgLote').isVisible(),true);
+ assert.match(await page.locator('#loteTitulo').innerText(),/Revisar pertinência/);
+ assert.match(await page.locator('#loteBody').innerText(),/Pendência:/);
+ const primeiro=await page.locator('#loteBody h4').innerText();
+ await page.keyboard.press('1');
+ await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('2 de 2'));
+ assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).situacao_editorial,primeiro),'valida');
+ await page.keyboard.press('z');
+ await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('1 de 2'));
+ assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).situacao_editorial,primeiro),'pendente');
+ await page.locator('[data-lote="descartar"]').click();
+ await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('2 de 2'));
+ assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).descartada,primeiro),true);
+ await page.locator('[data-lote="pular"]').click();
+ await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
+ await page.locator('[data-lote="desfazer"]').click();
+ await page.locator('#loteBody h4').filter({hasText:primeiro}).waitFor({state:'visible'});
+ assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).descartada,primeiro),false);
+ assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).tom,primeiro),'Pendente');
+ await page.locator('[data-lote="fim"]').click();
  await page.locator('[data-tab="relatorio"]').click();
  await page.locator('#btnRgiTom').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
@@ -204,7 +224,8 @@ const server=http.createServer((req,res)=>{
  assert(!csv.includes('Conteúdo fora do escopo'));
  assert(!csv.includes('Notícia pendente'));
  assert(!csv.includes('Comunicado institucional'));
- assert.equal(rows.size,2);
+ assert.equal(rows.size,3); // duas classificações e uma revisão de pertinência restaurada, mantida no histórico.
+ assert.equal([...rows.values()].filter(r=>r.campos.situacao_editorial==='pendente'&&r.campos.descartada===false).length,1);
  for(const id of ['btnExport','btnClearLocal','btnRgiBackup','syncAtualizar'])assert.equal(await page.locator('#'+id).count(),0);
  assert.equal(await page.locator('#notice').isVisible(),false);
  assert.equal(await page.locator('#btnImportRev').count(),0);
