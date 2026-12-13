@@ -22,7 +22,7 @@ O painel combina o acervo do GitHub, revisões legadas e revisões compartilhada
 ## 2. Uso pela equipe
 
 1. Acesse o painel e entre com uma conta autorizada.
-2. Selecione o período. Em Notícias, use a situação editorial para separar validadas, pendentes e descartadas. A categoria de publicações institucionais externas foi unificada ao acervo: registros legados verificados e não descartados são elegíveis como validados, respeitando revisões explícitas; registros sem verificação permanecem pendentes.
+2. Na aba Matérias, selecione o ano e a periodicidade; a Visão geral e o Relatório apresentam o exercício anual do ano selecionado, sem os seletores no topo. Em Matérias, use a situação editorial para separar validadas, pendentes e descartadas. A categoria de publicações institucionais externas foi unificada ao acervo: registros legados verificados e não descartados são elegíveis como validados, respeitando revisões explícitas; registros sem verificação permanecem pendentes.
 3. Antes de validar, confirme a pertinência à universidade, a data e a pertinência editorial da publicação externa. A tela informa motivos de pendência quando registrados.
 4. Classifique individualmente ou em lote. O tom não é inferido automaticamente.
 5. Consulte os relatórios ou exporte as notícias validadas pela interface.
