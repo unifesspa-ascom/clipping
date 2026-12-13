@@ -30,7 +30,7 @@ const server=http.createServer((req,res)=>{
  rows.set(id,row);writes++;return send(200,[row]);}
  return send(404,{});
  };
- async function open(){const page=await browser.newPage({acceptDownloads:true});page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',mock);await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});return page;}
+ async function open(){const page=await browser.newPage({acceptDownloads:true});await page.clock.install();page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',mock);await page.goto('http://127.0.0.1:'+server.address().port+'/');await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});return page;}
  async function login(page,email='admin@example.invalid'){await page.locator('#syncEmail').fill(email);await page.locator('#syncSenha').fill('senha-ficticia');await page.locator('#syncSubmit').click();await page.locator('#appClipping').waitFor({state:'visible'});await page.locator('#tipoPeriodo').selectOption('y');await page.locator('#tabNoticias').click();await page.locator('.item').first().waitFor();}
  const a=await open(),b=await open();
  const item=p=>p.locator('.item').filter({hasText:'Pesquisa de teste'});
@@ -51,11 +51,11 @@ const server=http.createServer((req,res)=>{
  await b.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
  await b.locator('#btnLote').click();await b.locator('[data-lote="Neutro"]').click();await b.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
  assert.equal(writes,2);await b.locator('[data-lote="fim"]').click();
- await a.locator('#syncAtualizar').click();await a.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Neutro'));
+ await a.clock.fastForward(15000);await a.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Neutro'));
  await a.locator('#tabRelatorio').click();assert.match(await a.locator('#rgiRelatorio').innerText(),/100%/);
  const viewer=await open();await login(viewer,'viewer@example.invalid');assert.equal(await tone(viewer,'Negativo').isDisabled(),true);assert.equal(await viewer.locator('#btnNew').isDisabled(),true);
- unavailable=true;await a.locator('#syncAtualizar').click();await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sem conexão'));assert.equal(await a.locator('#btnRgiCsv').isDisabled(),true);
- unavailable=false;await a.locator('#syncAtualizar').click();await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sincronizado'));
+ unavailable=true;await a.clock.fastForward(15000);await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sem conexão'));assert.equal(await a.locator('#btnRgiCsv').isDisabled(),true);assert.equal(await a.locator('#notice').isVisible(),true);
+ unavailable=false;await a.clock.fastForward(15000);await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sincronizado'));assert.equal(await a.locator('#notice').isVisible(),false);
  await a.locator('#btnNew').click();
  await a.locator('#nTitulo').fill('Cadastro manual de teste');
  await a.locator('#nVeic').fill('Jornal manual');
@@ -64,13 +64,11 @@ const server=http.createServer((req,res)=>{
  await a.locator('#nTom').selectOption('Positivo');
  await a.locator('#formNew [type="submit"]').click();
  await a.locator('#dlgNew').waitFor({state:'hidden'});
- await b.locator('#syncAtualizar').click();
+ await b.clock.fastForward(15000);
  await b.waitForFunction(()=>window.__clip.todas().some(x=>x.manual&&x.titulo==='Cadastro manual de teste'&&x.tom==='Positivo'));
  assert.equal([...rows.values()].filter(r=>r.campos.cadastro_manual).length,1);
- const manualExport=a.waitForEvent('download');await a.locator('#btnExport').click();
- const manualData=JSON.parse(fs.readFileSync(await (await manualExport).path(),'utf8'));
- assert.equal(manualData.manuais.find(m=>m.titulo==='Cadastro manual de teste').tom,'Positivo');
- assert.equal(Object.values(manualData.over).some(m=>m.cadastro_manual),false);
+ assert.equal([...rows.values()].find(r=>r.campos.cadastro_manual).campos.tom,'Positivo');
+ assert.equal(await a.locator('#btnExport').count(),0);assert.equal(await a.locator('#syncAtualizar').count(),0);
  await a.locator('#syncSair').click();await a.locator('#acessoClipping').waitFor({state:'visible'});assert.equal(await a.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1')),local);
  assert.equal(await a.evaluate(()=>window.__clip.todas().length),0);assert.equal(await a.locator('#appClipping').isVisible(),false);
  assert.deepEqual(errors,[]);console.log('OK: modo compartilhado, conflito, lote, RGI, visualizador, falha de rede e preservação do backup local (API simulada).');
