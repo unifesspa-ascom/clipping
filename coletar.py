@@ -30,6 +30,14 @@ from html.parser import HTMLParser
 from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
+
+FUSO_CLIPPING = ZoneInfo('America/Belem')
+
+def hoje_local(agora=None):
+    """Data civil de Marabá, independente do fuso do runner; cotas de APIs continuam em UTC."""
+    return (agora if agora is not None else datetime.now(timezone.utc)).astimezone(FUSO_CLIPPING).date()
+
 
 # ---- EDITE AQUI ------------------------------------------------------------
 TERMOS = [
@@ -969,7 +977,7 @@ def data_do_html(pag):
                 achada = date.fromisoformat(d.group(0))
             except ValueError:
                 continue
-            if date(2000, 1, 1) <= achada <= date.today() + timedelta(days=1):
+            if date(2000, 1, 1) <= achada <= hoje_local() + timedelta(days=1):
                 return achada.isoformat()
     return ""
 
@@ -1888,7 +1896,7 @@ def principal(argv=None, baixar_fn=baixar):
     invalidas = [f for f in fontes if f not in FONTES]
     if invalidas:
         ap.error("fonte desconhecida: " + ", ".join(invalidas))
-    hoje = date.today()
+    hoje = hoje_local()
     if a.dias:
         ini, fim = hoje - timedelta(days=a.dias), hoje
     else:
