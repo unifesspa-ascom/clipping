@@ -229,6 +229,26 @@ const server=http.createServer((req,res)=>{
  }
  await page.emulateMedia({colorScheme:'dark'});
  assert.equal(await page.locator('#btnBol').evaluate(el=>getComputedStyle(el).color), 'rgb(16, 20, 15)');
+ // Virada do ano em Marabá: depois da meia-noite de 01/01/2027.
+ await page.clock.setFixedTime(new Date('2027-01-01T03:05:00Z'));
+ fixture.push({titulo:'Notícia de 2027 da Unifesspa',veiculo:'Jornal de teste',data:'2027-01-01',
+   link:'https://example.org/2027',termos:['Unifesspa'],verificada:true,situacao_editorial:'valida'});
+ await page.reload();
+ await page.locator('#anoPeriodo option[value="2027"]').waitFor({state:'attached'});
+ if(!await page.locator('#appClipping').isVisible())await entrar();
+ assert.equal(await page.locator('#anoPeriodo').inputValue(),'2027');
+ assert.equal(await page.locator('#anoPeriodo option[value="2026"]').count(),1);
+ await page.locator('#tipoPeriodo').selectOption('m');
+ assert.deepEqual(await page.locator('#periodo option').evaluateAll(els=>els.map(e=>e.value)),['m:2027-01']);
+ assert.deepEqual(await page.evaluate(()=>{const f=window.__clip.faixa('m:2027-01');return [f.ini,f.fim,f.parcial]}),['2027-01-01','2027-01-01',true]);
+ await page.locator('[data-tab="noticias"]').click();
+ await page.locator('.item').first().waitFor();
+ assert.match(await page.locator('#viewNoticias').innerText(),/Notícia de 2027 da Unifesspa/);
+ assert.doesNotMatch(await page.locator('#viewNoticias').innerText(),/Pesquisa da Unifesspa/);
+ await page.locator('#anoPeriodo').selectOption('2026');
+ await page.locator('#tipoPeriodo').selectOption('m');
+ await page.locator('#periodo').selectOption('m:2026-11');
+ assert.match(await page.locator('#viewNoticias').innerText(),/Pesquisa da Unifesspa/);
  assert.deepEqual(errors,[]);
  console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, persistência compartilhada e bloqueio de importação local.');
  }finally{if(browser)await browser.close();server.close();}
