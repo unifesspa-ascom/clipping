@@ -600,15 +600,19 @@ def consulta_wordpress(site, nome, termo, ini, baixar_fn=baixar):
 
 
 # ---- Fonte 4b: API de busca do WordPress ------------------------------------
-def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar, avisos=None):
+def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar, avisos=None, fim=None):
     """Busca pela API do WordPress (/wp-json), mais confiável que o feed da pesquisa e já paginada.
     Devolve [] quando o site não tem a API aberta, e aí vale a busca antiga."""
     base = termo.strip('"')
     itens, vistos = [], set()
+    fora_intervalo = 0
     for pag in range(1, MAX_PAGINAS_WP + 1):
-        url = f"{site}/wp-json/wp/v2/posts?" + urllib.parse.urlencode(
-            {"search": base, "per_page": 20, "page": pag, "orderby": "date",
-             "_fields": "link,title,date,excerpt"})
+        parametros = {"search": base, "per_page": 20, "page": pag, "orderby": "date", "order": "desc",
+                      "after": ini.isoformat() + "T00:00:00",
+                      "_fields": "link,title,date,excerpt"}
+        if fim is not None:
+            parametros["before"] = fim.isoformat() + "T23:59:59"
+        url = f"{site}/wp-json/wp/v2/posts?" + urllib.parse.urlencode(parametros)
         try:
             dados = json.loads(baixar_fn(url).decode("utf-8", "ignore"))
         except Exception as exc:
@@ -621,26 +625,41 @@ def consulta_wp_rest(site, nome, termo, ini, baixar_fn=baixar, avisos=None):
             break
         if not dados:
             break
-        antes = len(itens)
+        antes = len(vistos)
+        datas_pagina = []
         for a in dados:
             titulo = html.unescape(re.sub(r"(?s)<[^>]+>", " ", (a.get("title") or {}).get("rendered", "")))
             if a.get("link") in vistos:
                 continue
             vistos.add(a.get("link"))
-            itens.append(_item(titulo.strip(), nome, a.get("link"), (a.get("date") or "")[:10],
+            data = (a.get("date") or "")[:10]
+            if data:
+                datas_pagina.append(data)
+            if data and (data < ini.isoformat() or (fim is not None and data > fim.isoformat())):
+                fora_intervalo += 1
+                continue
+            itens.append(_item(titulo.strip(), nome, a.get("link"), data,
                                a.get("link"), (a.get("excerpt") or {}).get("rendered", "")))
-        if len(itens) == antes:   # página repetida
+        if len(vistos) == antes:   # página repetida
+            if avisos is not None:
+                avisos.append(f"{nome}: WordPress repetiu página {pag}; paginação interrompida.")
             break
-        datas = [x["data"] for x in itens if x["data"]]
-        if datas and min(datas) < ini.isoformat():
+        if len(datas_pagina) == len(dados) and max(datas_pagina) < ini.isoformat():
+            break
+        if len(dados) < 20:
             break
         time.sleep(PAUSA if baixar_fn is baixar else 0)
+    else:
+        if avisos is not None:
+            avisos.append(f"{nome}: WordPress atingiu limite de {MAX_PAGINAS_WP} páginas.")
+    if fora_intervalo and avisos is not None:
+        avisos.append(f"{nome}: WordPress devolveu {fora_intervalo} resultados fora do intervalo apesar dos filtros.")
     return itens
 
 
-def consulta_local(site, nome, termo, ini, baixar_fn=baixar, avisos=None):
+def consulta_local(site, nome, termo, ini, baixar_fn=baixar, avisos=None, fim=None):
     """Busca no próprio veículo: tenta a API do WordPress e, se não houver, o feed da pesquisa."""
-    itens = consulta_wp_rest(site, nome, termo, ini, baixar_fn, avisos)
+    itens = consulta_wp_rest(site, nome, termo, ini, baixar_fn, avisos, fim)
     if site in LOCAIS_APENAS_API:
         if not itens and avisos and any(f"{nome}: WordPress" in av for av in avisos):
             raise RuntimeError(f"{nome}: API indisponível")
@@ -1014,6 +1033,16 @@ def filtrar_mencao(itens, baixar_fn=baixar, limite=LIMITE_LEITURA_EXTRA):
         if r["ok"] and r["m"]:
             fica.append(it)
     return fica
+
+def pista_apenas_em_pagina_nao_editorial(reg, fonte):
+    """Candidata de feed geral/sitemap sem pista no título/resumo e sem corpo confirmado.
+    Não é descarte editorial: preservar metadados no diagnóstico para auditoria."""
+    return (fonte.endswith((" (feed)", " (sitemap)"))
+            and not reg.get("descartada") and not reg.get("verificada")
+            and reg.get("diagnostico_leitura") == "sem_bloco_editorial"
+            and bool(reg.get("mencoes"))
+            and not cita(norm(reg["titulo"] + " " + reg.get("resumo", ""))))
+
 
 def verificar(it, baixar_fn=baixar):
     """Confere se a matéria cita a Unifesspa. Devolve (situação, leitura):
@@ -1733,7 +1762,7 @@ def tarefas(fontes, ini, fim, janela, hoje):
         for site, nome in LOCAIS_WORDPRESS.items():
             for termo in TERMOS_BASE:
                 yield (nome, termo[:40],
-                       lambda baixar_fn, avisos, site=site, nome=nome, termo=termo: consulta_local(site, nome, termo, ini, baixar_fn, avisos), nome, termo)
+                       lambda baixar_fn, avisos, site=site, nome=nome, termo=termo: consulta_local(site, nome, termo, ini, baixar_fn, avisos, fim), nome, termo)
     if "sites" in fontes:
         for site, nome in {**LOCAIS_SEM_FEED, **LOCAIS_FALLBACK_BUSCA}.items():
             fonte_google = nome + " (Google direcionado)" if site in LOCAIS_FALLBACK_BUSCA else nome
@@ -1973,6 +2002,11 @@ def principal(argv=None, baixar_fn=baixar):
                 if reg.get("descartada"):
                     descartadas += 1
                     saude["falsos_positivos"] += 1
+            if pista_apenas_em_pagina_nao_editorial(reg, fonte):
+                saude["candidatas_sem_evidencia"] = saude.get("candidatas_sem_evidencia", 0) + 1
+                resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "candidata_sem_evidencia",
+                    "Menção em página sem bloco editorial identificado; título/resumo sem pista. Mantida no diagnóstico, não no acervo."))
+                continue
             if limpar_url(reg.get("link")) in exclusoes:
                 saude["fora_escopo"] += 1
                 resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "fora_escopo", "Exclusão editorial confirmada após resolução de URL."))

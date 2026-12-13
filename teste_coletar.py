@@ -96,6 +96,35 @@ class TestFalaSerioCarajas(unittest.TestCase):
         self.assertTrue(any(t[0] == "Fala Sério Carajás (Bing)" for t in tarefas))
 
 
+class TestPrecisaoColetaDezembro(unittest.TestCase):
+    def test_wordpress_intervalo_inclusivo_e_avisos(self):
+        from urllib.parse import urlsplit, parse_qs
+        avisos = []
+        def baixar(url):
+            q = parse_qs(urlsplit(url).query)
+            self.assertEqual(q["after"], ["2026-12-06T00:00:00"])
+            self.assertEqual(q["before"], ["2026-12-13T23:59:59"])
+            self.assertEqual(q["order"], ["desc"])
+            return json.dumps([{"link": f"https://v.com/{i}", "title": {"rendered": "Unifesspa"},
+                                "date": d + "T10:00:00"} for i, d in enumerate(
+                                    ["2026-12-14", "2026-12-13", "2026-12-06", "2026-12-05"])]).encode()
+        itens = c.consulta_wp_rest("https://v.com", "V", "Unifesspa", date(2026,12,6),
+                                   baixar, avisos, date(2026,12,13))
+        self.assertEqual([x["data"] for x in itens], ["2026-12-13", "2026-12-06"])
+        self.assertTrue(any("2 resultados fora do intervalo" in x for x in avisos))
+
+    def test_pista_sem_corpo_apenas_no_diagnostico(self):
+        reg = {"titulo": "Conta de luz muda", "resumo": "Tarifa de energia",
+               "verificada": False, "mencoes": 2, "diagnostico_leitura": "sem_bloco_editorial"}
+        self.assertTrue(c.pista_apenas_em_pagina_nao_editorial(reg, "V (feed)"))
+        self.assertTrue(c.pista_apenas_em_pagina_nao_editorial(reg, "V (sitemap)"))
+        self.assertFalse(c.pista_apenas_em_pagina_nao_editorial(reg, "Google"))
+        self.assertFalse(c.pista_apenas_em_pagina_nao_editorial(dict(reg, titulo="Unifesspa estuda energia"), "V (feed)"))
+        self.assertFalse(c.pista_apenas_em_pagina_nao_editorial(dict(reg, resumo="Pesquisa da Unifesspa"), "V (feed)"))
+        self.assertFalse(c.pista_apenas_em_pagina_nao_editorial(dict(reg, verificada=True), "V (feed)"))
+        self.assertFalse(c.pista_apenas_em_pagina_nao_editorial(dict(reg, diagnostico_leitura="corpo_identificado"), "V (feed)"))
+
+
 class TestTermosInstitucionais(unittest.TestCase):
     def test_somente_sigla_e_nome_completo(self):
         esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}
