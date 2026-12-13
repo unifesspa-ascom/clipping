@@ -1919,8 +1919,11 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: artigo científico em periódico, edição de 2024 (fora do exercício).",
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "Leitura inconclusiva; aguarda revisão editorial.",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-07",
@@ -4685,7 +4688,11 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: ficha de cadastro de grupo de pesquisa, sem publicação editorial."
  },
  {
   "data": "2026-11-19",
@@ -4702,7 +4709,11 @@
   ],
   "verificada": true,
   "mencoes": 6,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: ficha de cadastro de grupo de pesquisa, sem publicação editorial."
  },
  {
   "data": "2026-11-19",
@@ -4719,7 +4730,11 @@
   ],
   "verificada": true,
   "mencoes": 6,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: ficha de cadastro de grupo de pesquisa, sem publicação editorial."
  },
  {
   "data": "2026-11-19",
@@ -4736,7 +4751,11 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: ficha de cadastro de grupo de pesquisa, sem publicação editorial."
  },
  {
   "data": "2026-11-19",
@@ -4753,7 +4772,11 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: ficha de cadastro de grupo de pesquisa, sem publicação editorial."
  },
  {
   "data": "2026-11-19",
@@ -4770,7 +4793,11 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: ficha de cadastro de grupo de pesquisa, sem publicação editorial."
  },
  {
   "data": "2026-11-19",
@@ -4787,7 +4814,11 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "motivo_automatizado_anterior": "",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Conteúdo não jornalístico: ficha de cadastro de grupo de pesquisa, sem publicação editorial."
  },
  {
   "titulo": "Recursos para segurança e educação na Amazônia e melhorias em presídios federais",

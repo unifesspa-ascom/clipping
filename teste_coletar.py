@@ -133,6 +133,8 @@ class TestTriagemDocumentosDezembro(unittest.TestCase):
             "https://valorfinal.com.br/concursos/edital/universidade__52-2026": "edital",
             "https://esabere.com/index.php/cadips/article/view/362/317": "artigo científico",
             "https://atlaspublico.com.br/regulacao/dou/lei-n-15535": "Diário Oficial",
+            "https://www.entretextosassessoria.com.br/grupos/807423-grupo": "cadastro de grupo",
+            "https://revista.unifacear.edu.br/rem/es/article/view/626": "artigo científico",
         }
         for url, trecho in casos.items():
             with self.subTest(url=url):
@@ -147,6 +149,8 @@ class TestTriagemDocumentosDezembro(unittest.TestCase):
             "https://esabere.com/noticias/projeto-unifesspa",
             "https://trabalhopronto.com.br/blog/projeto-unifesspa",
             "https://jornal.example/graduacao/direito",
+            "https://entretextosassessoria.com.br/blog/noticia-unifesspa",
+            "https://revista.unifacear.edu.br/noticias/projeto-unifesspa",
             "https://pciconcursos.com.br/noticias/unifesspa-abre-edital",
         ):
             self.assertFalse(c.motivo_nao_jornalistico({"link": url, "titulo": "Unifesspa abre edital"}))
