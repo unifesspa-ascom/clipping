@@ -1,22 +1,29 @@
 # Acompanhamento do clipping 2027
 
-Atualizado em 13/12/2026. A seção a seguir reflete a base estática após PR #53; as seções históricas abaixo não representam números atuais.
+Atualizado em 13/12/2026, após PR #73. Os dados desta seção são da base bruta do GitHub, não do painel com as revisões compartilhadas. Evidências históricas abaixo não representam os números atuais.
 
 ## Estado operacional — 13/12/2026
 
-| Situação editorial | Registros |
+| Situação editorial | Base bruta (todos os registros) |
 | --- | ---: |
-| Válida | 738 |
-| Pendente | 172 |
-| Comunicação institucional externa | 49 |
-| Descartada | 65 |
+| Válida, incluindo categoria institucional legada | 779 |
+| Pendente | 171 |
+| Descartada | 74 |
 | Total | 1.024 |
 
-CSV estático: 959 registros não descartados. Não representa revisões compartilhadas atuais no Supabase; a exportação editorial é feita no painel autenticado.
+CSV estático: 950 registros não descartados. No recorte de 2026 até 13/12, a base bruta possui 777 válidos, 171 pendentes e 74 descartados, antes da consolidação de cópias na interface e das revisões compartilhadas. A categoria institucional externa deixou de ser separada. O RGI deve usar a exportação autenticada anual, não a simples contagem do CSV estático. O escopo ampliado requer validação formal.
 
-Coleta diária às 06h17 em Marabá: Google, Bing, Alertas, Media Cloud, Tavily, WordPress, RSS, sitemaps e buscas direcionadas. GDELT DOC removido da rotina pelo PR #53, código manual preservado. Currents/GNews fora da rotina. Sem novas expansões programadas.
+Coleta prevista diariamente às 06h17 em Marabá: Google, Bing, Alertas, Media Cloud, Tavily, WordPress, RSS, sitemaps e buscas direcionadas. GDELT, Currents e GNews fora da rotina. O agendamento pode atrasar; a interface alerta a ausência de atualização após 08h17 e/ou 30h. Não executar novas buscas históricas ou duplicar o cron indiscriminadamente.
 
-### Contribuição histórica registrada (não teste controlado)
+### Procedimento de virada e recuperação
+
+- O coletor determina o dia civil em America/Belem; timestamps de execução e cotas de APIs permanecem em UTC. A janela de sete dias cruza o fim do exercício sem apagar o histórico.
+- No primeiro acesso em 2027, selecionar o novo ano mesmo sem notícias novas; conferir também o recorte de 2026, inclusive o RGI. Testes cobrem os dois lados da meia-noite local.
+- Caso não haja atualização após a tolerância: verificar Actions, resultado de coleta, etapa de gravação e publicação do Pages. Se o evento não rodou ou falhou, decidir por execução manual da rotina usual após confirmar que não há coleta em curso, respeitando as cotas. Se falhar a gravação, recuperar o artefato da execução sem sobrescrever decisões editoriais.
+- Backup editorial lógico em destino privado, com conferência de completude, contagens, integridade e checksum; um run sem arquivo armazenado não é backup concluído. Manter cópia institucional externa restrita e testar restauração em ambiente isolado antes de depender exclusivamente da rotina. Não guardar exportações do banco em repositório público.
+- Antes do fechamento de 2026, resolver pertinência e sentimento, conferir os dados exportados e validar o indicador com a área responsável. Não atribuir automaticamente tom ou meta.
+
+### Contribuição histórica registrada após PR #53 (não teste controlado; números históricos)
 | Fonte | Válidas com a fonte registrada | Válidas com somente essa fonte registrada |
 | --- | ---: | ---: |
 | Google | 314 | 129 |
