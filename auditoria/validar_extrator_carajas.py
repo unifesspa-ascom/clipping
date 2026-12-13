@@ -20,8 +20,10 @@ def main():
         with urllib.request.urlopen(urllib.request.Request(ORIGIN+"/robots.txt", headers={"User-Agent":coletar.UA}), timeout=20) as res:
             robot.parse(res.read(500000).decode("utf-8","replace").splitlines())
     except Exception as exc:
-        print(json.dumps({"robots":"indisponível","erro":coletar.diagnostico_erro(exc)},ensure_ascii=False))
-        return
+        report = {"robots":"indisponível","erro":coletar.diagnostico_erro(exc), "controles":{}, "itens":[], "validacao_confirmada":False}
+        Path("validacao-carajas.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
+        print(json.dumps(report,ensure_ascii=False,indent=2))
+        raise SystemExit("Robots indisponível: validação não executada.")
     regs = json.loads((ROOT/"dados/clipping.json").read_text(encoding="utf-8"))
     itens = []
     for reg in regs:
@@ -52,8 +54,9 @@ def main():
             esperado = CONTROLES[item["id"]]
             controles[item["id"]] = (item.get("diagnostico") == "corpo_identificado_template_carajas"
                 and item.get("corpo_confirmado") and bool(item.get("mencoes")) == bool(esperado)
-                and item["resultado"] == ("sim" if esperado else "nao" if item["situacao_anterior"] != "pendente" and item.get("resultado")=="nao" else item["resultado"]))
-    report = {"controles":controles,"resumo":dict(Counter(x["resultado"] for x in itens)),"itens":itens}
+                and item["resultado"] == ("sim" if esperado else "nao"))
+    report = {"controles":controles,"resumo":dict(Counter(x["resultado"] for x in itens)),"itens":itens,
+              "validacao_confirmada":set(controles) == set(CONTROLES) and all(controles.values())}
     print(json.dumps(report,ensure_ascii=False,indent=2))
     Path("validacao-carajas.json").write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding="utf-8")
     if set(controles) != set(CONTROLES) or not all(controles.values()):
