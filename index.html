@@ -336,6 +336,7 @@ a{color:var(--accent-ink)}
   <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
     <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
     <p id="ultimaColeta" class="meta" style="margin:10px 0 0"></p>
+    <p id="estadoColeta" class="meta" role="status"></p>
     <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
     <div id="eficienciaFontesBody" class="meta" style="padding-top:12px"></div>
   </details>
@@ -583,6 +584,28 @@ function avisar(){
 var INICIO_CLIPPING='2026-01-01', periodoKey='', anoPeriodo='', tipoPeriodo='t';
 var formatoLocal=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Belem',year:'numeric',month:'2-digit',day:'2-digit'});
 function hojeLocal(){return formatoLocal.format(new Date());}
+ // Registros antigos foram gerados no runner UTC sem indicador de fuso.
+ function instanteColeta(valor){
+   if(typeof valor!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})?$/.test(valor))return null;
+   var d=new Date(/(?:Z|[+-]\d{2}:\d{2})$/.test(valor)?valor:valor+'Z');
+   return Number.isFinite(d.getTime())?d:null;
+ }
+ var formatoColeta=new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Belem',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+ function coletaLocal(valor){
+   var d=instanteColeta(valor);return d?formatoColeta.format(d):'';
+ }
+ function estadoAtualizacao(coleta,agora){
+   var d=instanteColeta(coleta&&coleta.quando);
+   if(!d)return {texto:'Data da última coleta indisponível.',alerta:true};
+   agora=agora||new Date();
+   var idade=(agora-d)/3600000;
+   if(idade<0)return {texto:'Horário da coleta posterior ao relógio atual; confira os dados.',alerta:true};
+   var hoje=formatoLocal.format(agora), dia=formatoLocal.format(d);
+   var limite=new Date(hoje+'T08:17:00-03:00');
+   if(dia!==hoje&&agora>=limite)return {texto:'Sem coleta registrada hoje após a tolerância de 2h do horário previsto (06h17).',alerta:true};
+   if(idade>30)return {texto:'Mais de 30 horas sem atualização registrada.',alerta:true};
+   return {texto:dia===hoje?'Há coleta registrada hoje.':'Aguardando a atualização prevista para hoje.',alerta:false};
+ }
 function montarPeriodos(){
   var hoje=hojeLocal(), anos={}, yAtual=+hoje.slice(0,4), mAtual=+hoje.slice(5,7);
   for(var y=2026;y<=yAtual;y++)anos[y]=1;
@@ -869,7 +892,7 @@ function rgiPct(n){return n===null?'—':n.toLocaleString('pt-BR',{maximumFracti
 function rgiDisponivel(){return baseCarregada&&revisoesCarregadas&&shared&&sharedReady;}
 function rgiCampos(d,f){
   var periodo=fmt(f.ini)+' a '+fmt(f.fim);
-  var fonte='Clipping institucional da ASCOM (https://unifesspa-ascom.github.io/clipping/); recorte até '+fmt(f.fim)+'; extração em '+hojeBR()+'. '+(dataColeta?'Última coleta registrada: '+dataColeta+'. ':'Data da última coleta indisponível. ')+'Meta: inserir ato ou registro validado, se houver.';
+  var fonte='Clipping institucional da ASCOM (https://unifesspa-ascom.github.io/clipping/); recorte até '+fmt(f.fim)+'; extração em '+hojeBR()+'. '+(dataColeta?'Última coleta registrada: '+(coletaLocal(dataColeta)||dataColeta)+' (Marabá). ':'Data da última coleta indisponível. ')+'Meta: inserir ato ou registro validado, se houver.';
   var metodo='Contagem das publicações externas validadas na base de clipping (imprensa e canais institucionais), pela data de publicação, no período de '+periodo+'. Coleta em buscadores, fontes abertas, veículos de imprensa e canais institucionais externos; triagem editorial e classificação manual pela equipe. Numerador: positivas + neutras; denominador: todas as matérias validadas, inclusive sem tom. Pendentes de validação e descartadas ficam fora do universo. A cobertura da base não é comprovadamente exaustiva. Revisões locais e compartilhadas são consideradas; consolidar antes da validação.';
   var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números, o escopo ampliado e a meta formal com a área responsável antes do fechamento.';
   return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa e instituições externas; todas as publicações validadas, sem filtros adicionais. Escopo ampliado sujeito à validação formal do indicador.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
@@ -1230,16 +1253,20 @@ Promise.all([
     } else resumo+='<p>Detalhamento por fonte disponível após uma coleta com a nova versão do coletor.</p>';
     $('saudeColetaBody').innerHTML=resumo;
   }
-  if(r[3]&&r[3].quando){
-    var q=String(r[3].quando), dia=fmt(q.slice(0,10)), hora=q.slice(11,16);
-    var dias=Math.floor((new Date().setHours(0,0,0,0)-new Date(q.slice(0,10)+'T00:00:00').getTime())/864e5);
-    var txt='Última coleta: '+dia+(hora?' às '+hora:'');
-    if(typeof r[3].novas==='number') txt+=' · '+r[3].novas+(r[3].novas===1?' matéria nova':' matérias novas');
-    if(r[3].falhas) txt+=' · '+r[3].falhas+' consulta(s) com falha';
-    if(dias>2) txt+=' · coleta atrasada há '+dias+' dias';
+  var estado=estadoAtualizacao(coleta);
+  if(coleta&&instanteColeta(coleta.quando)){
+    var txt='Última coleta: '+coletaLocal(coleta.quando)+' (Marabá)';
+    if(coleta.tipo_execucao==='schedule')txt+=' · agendada';
+    else if(coleta.tipo_execucao==='workflow_dispatch')txt+=' · manual';
+    else if(coleta.tipo_execucao==='local')txt+=' · local';
+    else txt+=' · origem não registrada';
+    if(typeof coleta.novas==='number')txt+=' · '+coleta.novas+(coleta.novas===1?' matéria nova':' matérias novas');
+    if(coleta.falhas)txt+=' · '+coleta.falhas+' consulta(s) com falha';
+    if(coleta.inicio&&coleta.fim)txt+=' · recorte '+fmt(coleta.inicio)+' a '+fmt(coleta.fim);
     $('ultimaColeta').textContent=txt;
-    $('ultimaColeta').className=dias>2?'meta atrasada':'meta';
-  }
+  }else $('ultimaColeta').textContent='Última coleta: data indisponível.';
+  $('estadoColeta').textContent=estado.texto+' A atualização do arquivo não comprova que o cron ocorreu no horário previsto.';
+  $('estadoColeta').className=estado.alerta?'meta atrasada':'meta';
   if(r[1]){ repoRev={over:r[1].over||{},manuais:r[1].manuais||[],veiculos:r[1].veiculos||{}}; }
   if(r[2]){ repoVeic=r[2]; }
   if(r[0]){ base=r[0]; }
@@ -1256,7 +1283,7 @@ async function restaurarSessao(){
 }
 window.addEventListener('storage',function(e){if(!sync||!shared||!sync.persistId||!(e.key===window.ClippingSync.storageKey||e.key===null))return;try{sync.checkStored();}catch(err){shared=false;sharedReady=false;clearInterval(sharedTimer);syncStatus('Sessão encerrada neste navegador.');atualizar();}});
 syncUi();
-window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase,veicAlcance:veicAlcance};
+window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase,veicAlcance:veicAlcance,coletaLocal:coletaLocal,estadoAtualizacao:estadoAtualizacao};
 })();
 </script>
 </body>
