@@ -1,10 +1,6 @@
 name: Validar extrator Carajás em Foco
 on:
-  push:
-    branches: [validar-extrator-carajas-20261213]
-    paths:
-      - '.github/workflows/validar-extrator-carajas.yml'
-      - 'auditoria/validar_extrator_carajas.py'
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
