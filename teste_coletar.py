@@ -1095,6 +1095,12 @@ class TestHigienizacao(unittest.TestCase):
         self.assertEqual(c.higienizar_registros(regs), 0)
 
 class TestConsolidacao(unittest.TestCase):
+    def test_indice_url_prefere_validada(self):
+        a = {"titulo": "Título completo", "veiculo": "Carajás O Jornal", "data": "2026-12-11", "link": "https://carajasojornal.com.br/noticia", "dominio": "carajasojornal.com.br", "verificada": True, "situacao_editorial": "valida"}
+        b = dict(a, titulo="Título truncado", verificada=False, situacao_editorial="pendente")
+        self.assertIs(c.Indice([a, b]).achar(b), a)
+        self.assertIs(c.Indice([b, a]).achar(b), a)
+
     def test_variantes_oliberal_preservam_id_e_fontes(self):
         a = {"titulo": "Notícia", "veiculo": "O Liberal", "data": "2026-03-31",
              "link": "https://www.oliberal.com/maraba/noticia-1.1104203", "fontes": ["Google"], "verificada": True, "situacao_editorial": "valida"}
