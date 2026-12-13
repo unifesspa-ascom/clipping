@@ -366,7 +366,6 @@ a{color:var(--accent-ink)}
         <div class="actions">
           <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
           <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button>
-          <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
         </div>
       </div>
       <section>
@@ -448,7 +447,7 @@ var selBol=[], editing={};
    $('syncSair').hidden=!shared;
    $('syncSubmit').disabled=sharedBusy||!sync;
    $('syncSair').disabled=sharedBusy;
-   $('btnNew').disabled=!sharedCanEdit(); $('btnImportRev').disabled=true;
+   $('btnNew').disabled=!sharedCanEdit();
    if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
    document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
    ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnBol'].forEach(function(id){if($(id))$(id).disabled=!acesso||!sharedReady;});
@@ -1021,8 +1020,6 @@ function csv(its){
   baixar('clipping-ascom.csv','﻿'+l.map(function(x){return x.map(function(c){return celulaCsv(c);}).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
 }
 $('btnCsv').onclick=function(){csv(ativas(filtrar()));};
-$('btnImportRev').onclick=function(){};
-$('inputRev').onchange=function(){this.value='';};
 function chaveSegura(k){return ['__proto__','prototype','constructor'].indexOf(k)<0;}
 function idSeguro(k){return typeof k==='string'&&/^[a-zA-Z0-9_-]{1,100}$/.test(k)&&chaveSegura(k);}
 /* ---------- boletim ---------- */
