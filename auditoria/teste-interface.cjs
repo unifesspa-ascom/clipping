@@ -104,7 +104,7 @@ const server=http.createServer((req,res)=>{
  const rgi=page.locator('#rgiRelatorio');
  assert.match(await rgi.innerText(),/100%/);
  assert.match(await rgi.innerText(),/Em apuração/);
- assert.match(await rgi.innerText(),/1 em validação · 1 institucionais · 1 descartadas/);
+ assert.match(await rgi.innerText(),/2 em validação · 1 descartadas/);
  const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();
  const rgiCsv=fs.readFileSync(await (await rgiDownload).path(),'utf8');
  assert(rgiCsv.includes('"G6";"Resultado 2026";"100"'));
@@ -121,7 +121,7 @@ const server=http.createServer((req,res)=>{
      calc([]),calc([item('Negativo')]),calc([item('Positivo')],false)
    ].map(d=>[d.num,d.total,d.resultado,d.situacao]);
  });
- assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Preliminar'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
+ assert.deepEqual(checks,[[2,4,null,'Em apuração'],[2,3,66.67,'Em apuração'],[0,0,null,'Em apuração'],[0,1,0,'Preliminar'],[1,1,null,'Indisponível']]);
  const eficiencia=await page.evaluate(()=>window.__clip.eficienciaFontes([
    {fontes:['Google','Google','Bing'],verificada:true},
    {fontes:['Google'],verificada:true},
@@ -144,9 +144,11 @@ const server=http.createServer((req,res)=>{
 
  await page.locator('[data-tab="noticias"]').click();
  await page.locator('#fEditorial').selectOption('pendente');
- assert.equal(await page.locator('.item').count(),1);
- assert.match(await page.locator('.item').innerText(),/Notícia pendente/);
- assert.match(await page.locator('.item').innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
+ assert.equal(await page.locator('.item').count(),2);
+ assert.match(await page.locator('.item').filter({hasText:'Notícia pendente'}).innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
+ assert.match(await page.locator('.item').filter({hasText:'Comunicado institucional'}).innerText(),/Publicação anteriormente separada como institucional externa/);
+ assert.equal(await page.locator('#fEditorial option[value="institucional"]').count(),0);
+ assert.equal(await page.locator('.item select option[value="institucional"]').count(),0);
  delete fixture.find(r=>r.titulo==='Notícia pendente').motivo;
  await page.reload();
  await page.locator('#anoPeriodo option').first().waitFor({state:'attached'});await entrar();
@@ -155,9 +157,8 @@ const server=http.createServer((req,res)=>{
  await page.locator('#periodo').selectOption('m:2026-11');
  await page.locator('[data-tab="noticias"]').click();
  await page.locator('#fEditorial').selectOption('pendente');
- assert.match(await page.locator('.item').innerText(),/O conteúdo da página não foi confirmado/);
- await page.locator('#fEditorial').selectOption('institucional');
- assert.equal(await page.locator('.item').count(),1);
+ assert.match(await page.locator('.item').filter({hasText:'Notícia pendente'}).innerText(),/O conteúdo da página não foi confirmado/);
+ assert.equal(await page.locator('.item').count(),2);
  await page.locator('#fEditorial').selectOption('descartada');
  assert.equal(await page.locator('.item').count(),1);
  await page.locator('#fEditorial').selectOption('todas');
@@ -222,6 +223,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#viewPainel .donut-figure').count(),2);
  assert.equal(await page.locator('#evoPanel .trend-chart').count(),1);
  assert.match(await page.locator('#editorialPanel').innerText(),/Pendentes/);
+ assert.doesNotMatch(await page.locator('#editorialPanel').innerText(),/Institucionais/);
  assert.match(await page.locator('#tomPanel').innerText(),/A classificar/);
  assert.equal(await page.evaluate(()=>{const ev=window.__clip.evolucao([],{ini:'2026-11-01',fim:'2026-11-01'});return /NaN|Infinity/.test(window.__clip.tendenciaHtml(ev));}),false);
  for(const width of [320,390,768,1280]){
