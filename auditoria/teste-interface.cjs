@@ -300,8 +300,22 @@ const server=http.createServer((req,res)=>{
  }
  await page.emulateMedia({colorScheme:'dark'});
  assert.equal(await page.locator('#btnBol').evaluate(el=>getComputedStyle(el).color), 'rgb(16, 20, 15)');
- // Virada do ano em Marabá: depois da meia-noite de 01/01/2027.
+ // O ano UTC muda três horas antes do ano civil de Marabá.
+ await page.clock.setFixedTime(new Date('2027-01-01T02:59:00Z'));
+ await page.reload();
+ await page.locator('#anoPeriodo option[value="2026"]').waitFor({state:'attached'});
+ if(!await page.locator('#appClipping').isVisible())await entrar();
+ assert.equal(await page.locator('#anoPeriodo').inputValue(),'2026');
+ assert.equal(await page.locator('#anoPeriodo option[value="2027"]').count(),0);
+ // O painel deve iniciar 2027 mesmo antes da primeira coleta do ano.
  await page.clock.setFixedTime(new Date('2027-01-01T03:05:00Z'));
+ await page.reload();
+ await page.locator('#anoPeriodo option[value="2027"]').waitFor({state:'attached'});
+ if(!await page.locator('#appClipping').isVisible())await entrar();
+ assert.equal(await page.locator('#anoPeriodo').inputValue(),'2027');
+ await page.locator('#tabNoticias').click();
+ assert.equal(await page.locator('.item').count(),0);
+ // A primeira notícia do novo exercício não altera o histórico de 2026.
  fixture.push({titulo:'Notícia de 2027 da Unifesspa',veiculo:'Jornal de teste',data:'2027-01-01',
    link:'https://example.org/2027',termos:['Unifesspa'],verificada:true,situacao_editorial:'valida'});
  await page.reload();
