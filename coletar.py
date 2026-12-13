@@ -1376,7 +1376,9 @@ class Indice:
         t = norm(r["titulo"])
         url = limpar_url(r.get("link"))
         if url:
-            self.por_url[url] = r
+            anterior = self.por_url.get(url)
+            if not anterior or not (anterior.get("verificada") and not anterior.get("descartada") and situacao_editorial(anterior) == "valida"):
+                self.por_url[url] = r
         self.por_veic[t + "|" + norm(r["veiculo"])] = r
         if r.get("dominio"):
             self.por_dom[t + "|" + r["dominio"]] = r
@@ -2020,6 +2022,20 @@ def principal(argv=None, baixar_fn=baixar):
             if limpar_url(reg.get("link")) in exclusoes:
                 saude["fora_escopo"] += 1
                 resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "fora_escopo", "Exclusão editorial confirmada após resolução de URL."))
+                continue
+            # A verificação pode resolver um redirecionamento para uma URL já indexada.
+            # Não substituir uma decisão anterior nem criar outra cópia de uma notícia validada.
+            url_final = limpar_url(reg.get("link"))
+            anterior = indice.por_url.get(url_final) if url_final else None
+            if (anterior and not anterior.get("descartada") and anterior.get("verificada")
+                    and situacao_editorial(anterior) == "valida"
+                    and anterior.get("data") == reg.get("data")
+                    and anterior.get("veiculo") == reg.get("veiculo")
+                    and not reg.get("descartada")):
+                for campo in ("fontes", "termos"):
+                    anterior[campo] = list(dict.fromkeys(anterior.get(campo, []) + reg.get(campo, [])))
+                saude["duplicadas"] += 1
+                resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "duplicada", "URL final já validada."))
                 continue
             indice.add(reg); regs.append(reg); novos += 1; achou += 1
             situacao = situacao_editorial(reg)
