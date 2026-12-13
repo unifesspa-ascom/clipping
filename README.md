@@ -22,7 +22,7 @@ O painel combina o acervo do GitHub, revisões legadas e revisões compartilhada
 ## 2. Uso pela equipe
 
 1. Acesse o painel e entre com uma conta autorizada.
-2. Selecione o período. Em Notícias, use a situação editorial para separar validadas, pendentes, institucionais e descartadas.
+2. Selecione o período. Em Notícias, use a situação editorial para separar validadas, pendentes e descartadas. A categoria de publicações institucionais externas está suspensa até avaliação da equipe de jornalismo. Registros legados dessa categoria são encaminhados à fila de validação, sem inclusão automática nos indicadores.
 3. Antes de validar, confirme a pertinência à universidade, a data e a natureza jornalística. A tela informa motivos de pendência quando registrados.
 4. Classifique individualmente ou em lote. O tom não é inferido automaticamente.
 5. Consulte os relatórios ou exporte as notícias validadas pela interface.
@@ -80,7 +80,7 @@ Se a publicação da coleta falhar, consulte logs e artefato de recuperação an
 
 ## 5. Relatórios e RGI
 
-Somente matérias jornalísticas validadas entram nos indicadores. Pendentes de validação, institucionais e descartadas ficam separadas. A distribuição de tom usa as matérias classificadas como denominador.
+Somente matérias jornalísticas validadas entram nos indicadores. Pendentes de validação e descartadas ficam separadas. Publicações antes classificadas como institucionais externas permanecem pendentes até decisão editorial. A distribuição de tom usa as matérias classificadas como denominador.
 
 O indicador **ASCOM-I01 / IN.PDI.81** usa outra fórmula:
 
