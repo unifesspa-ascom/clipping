@@ -125,6 +125,43 @@ class TestPrecisaoColetaDezembro(unittest.TestCase):
         self.assertFalse(c.pista_apenas_em_pagina_nao_editorial(dict(reg, diagnostico_leitura="corpo_identificado"), "V (feed)"))
 
 
+class TestTriagemDocumentosDezembro(unittest.TestCase):
+    def test_caminhos_de_documentos_e_catalogos(self):
+        casos = {
+            "https://trabalhopronto.com.br/graduacao/direito": "catálogo",
+            "https://valorfinal.com.br/concursos/orgao/universidade": "edital",
+            "https://valorfinal.com.br/concursos/edital/universidade__52-2026": "edital",
+            "https://esabere.com/index.php/cadips/article/view/362/317": "artigo científico",
+            "https://atlaspublico.com.br/regulacao/dou/lei-n-15535": "Diário Oficial",
+        }
+        for url, trecho in casos.items():
+            with self.subTest(url=url):
+                reg = {"link": url, "titulo": "Unifesspa"}
+                self.assertIn(trecho, c.motivo_nao_jornalistico(reg))
+
+    def test_nao_bloqueia_noticias_por_dominio_ou_assunto(self):
+        for url in (
+            "https://atlaspublico.com.br/noticias/unifesspa-abre-selecao",
+            "https://atlaspublico.com.br/senado/noticias/credito-especial",
+            "https://valorfinal.com.br/noticias/concurso-unifesspa",
+            "https://esabere.com/noticias/projeto-unifesspa",
+            "https://trabalhopronto.com.br/blog/projeto-unifesspa",
+            "https://jornal.example/graduacao/direito",
+            "https://pciconcursos.com.br/noticias/unifesspa-abre-edital",
+        ):
+            self.assertFalse(c.motivo_nao_jornalistico({"link": url, "titulo": "Unifesspa abre edital"}))
+
+    def test_preserva_registro_e_marca_descarte(self):
+        reg = {"link": "https://trabalhopronto.com.br/graduacao/direito",
+               "titulo": "Onde tem Direito", "data": "2026-12-10",
+               "situacao_editorial": "pendente"}
+        antes = dict(reg)
+        self.assertEqual(c.higienizar_registros([reg]), 1)
+        self.assertTrue(reg["descartada"])
+        self.assertEqual(c.situacao_editorial(reg), "descartada")
+        self.assertEqual({k: reg[k] for k in antes}, antes)
+
+
 class TestTermosInstitucionais(unittest.TestCase):
     def test_somente_sigla_e_nome_completo(self):
         esperados = {"Unifesspa", "Universidade Federal do Sul e Sudeste do Pará"}
