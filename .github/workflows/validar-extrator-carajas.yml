@@ -1,0 +1,26 @@
+name: Validar extrator Carajás em Foco
+on:
+  push:
+    branches: [validar-extrator-carajas-20261213]
+    paths:
+      - '.github/workflows/validar-extrator-carajas.yml'
+      - 'auditoria/validar_extrator_carajas.py'
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m py_compile auditoria/validar_extrator_carajas.py
+      - run: python auditoria/validar_extrator_carajas.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: validacao-carajas
+          path: validacao-carajas.json
+          retention-days: 7
