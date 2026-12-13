@@ -318,6 +318,26 @@ a{color:var(--accent-ink)}
   <span id="syncStatus" hidden></span>
   <div class="notice" id="notice"><span id="noticeTxt" role="status" aria-live="polite"></span></div>
 
+>
+
+
+  <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
+    <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe as publicações da imprensa e de instituições externas. <span id="recortePainel"></span></p>
+    <div class="kpis" id="kpis"></div>
+    <div class="dash-grid"><section class="panel" id="editorialPanel"></section><section class="panel" id="tomPanel"></section></div>
+    <div class="panel" id="evoPanel"></div>
+    <div class="dash-grid"><section class="panel" id="rankingPanel"></section><section class="panel" id="alcancePanel"></section></div>
+    <section class="panel" id="veiculosDetalhe" aria-labelledby="veiculosTitulo" hidden><div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><h3 id="veiculosTitulo" tabindex="-1">Veículos de imprensa do período</h3><button type="button" class="btn small" id="fecharVeiculos">Fechar</button></div><p class="meta">Selecione um veículo para consultar suas matérias validadas no período.</p><div id="veiculosLista" class="veic-grid"></div></section>
+    <div class="panel" id="repercussaoPanel"></div>
+  <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
+    <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
+    <p id="ultimaColeta" class="meta" style="margin:10px 0 0"></p>
+    <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
+    <div id="eficienciaFontesBody" class="meta" style="padding-top:12px"></div>
+  </details>
+  </div>
+  <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
+    <h2 class="page-heading">Matérias</h2><p class="dashboard-intro">Consulte, valide e classifique as notícias do período.</p>
   <div class="periodbar noprint">
     <label for="anoPeriodo">Ano</label>
     <select id="anoPeriodo"></select>
@@ -327,26 +347,7 @@ a{color:var(--accent-ink)}
     <select id="periodo"></select>
     <span id="periodoStatus" class="meta" role="status"></span>
     <span id="custom" style="display:none;gap:8px;align-items:center"><input type="text" id="cIni" aria-label="Data inicial" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"> até <input type="text" id="cFim" aria-label="Data final" inputmode="numeric" placeholder="dd/mm/aaaa" maxlength="10" style="width:125px"></span>
-    <span id="ultimaColeta" class="meta" style="margin-left:auto;margin-bottom:0"></span>
-  </div>
-
-
-  <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
-    <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe as publicações da imprensa e de instituições externas e a situação editorial do período selecionado.</p>
-    <div class="kpis" id="kpis"></div>
-    <div class="dash-grid"><section class="panel" id="editorialPanel"></section><section class="panel" id="tomPanel"></section></div>
-    <div class="panel" id="evoPanel"></div>
-    <div class="dash-grid"><section class="panel" id="rankingPanel"></section><section class="panel" id="alcancePanel"></section></div>
-    <section class="panel" id="veiculosDetalhe" aria-labelledby="veiculosTitulo" hidden><div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><h3 id="veiculosTitulo" tabindex="-1">Veículos de imprensa do período</h3><button type="button" class="btn small" id="fecharVeiculos">Fechar</button></div><p class="meta">Selecione um veículo para consultar suas matérias validadas no período.</p><div id="veiculosLista" class="veic-grid"></div></section>
-    <div class="panel" id="repercussaoPanel"></div>
-  <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
-    <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
-    <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
-    <div id="eficienciaFontesBody" class="meta" style="padding-top:12px"></div>
-  </details>
-  </div>
-  <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
-    <h2 class="page-heading">Matérias</h2><p class="dashboard-intro">Consulte, valide e classifique as notícias do período.</p>
+  </div
     <div class="layout">
       <section class="filters noprint" aria-labelledby="tituloFiltros">
         <div class="filters-head"><h3 id="tituloFiltros">Filtros</h3><div class="filters-head-actions"><button class="btn small" id="limpar" type="button">Limpar filtros</button><button class="btn small" id="toggleFiltros" type="button" aria-expanded="true" aria-controls="camposFiltros"><span id="toggleFiltrosTexto">Recolher</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 10l5-5 5 5"/></svg></button></div></div>
@@ -640,8 +641,10 @@ function donutHtml(items,total,label){
 function rankingHtml(pares,total){
   return pares.length?pares.map(function(x){return '<div class="rank-row"><span>'+esc(x[0])+'</span><b>'+x[1]+' · '+pct1(x[1],total)+'</b><div class="rank-track" aria-hidden="true"><i style="width:'+(total?x[1]/total*100:0)+'%"></i></div></div>';}).join(''):'<p class="meta">Sem matérias no período.</p>';
 }
+function faixaAnual(){return faixa("y:"+(anoPeriodo||hojeLocal().slice(0,4)));}
 function kpis(){
-  var f=faixa(periodoKey), all=todas(), triagem=noPeriodo(all,f), cur=ativas(triagem), t=cur.length, tons=porTom(cur);
+  var f=faixaAnual(), all=todas(), triagem=noPeriodo(all,f), cur=ativas(triagem), t=cur.length, tons=porTom(cur);
+  $('recortePainel').textContent='Exercício '+f.ini.slice(0,4)+(f.parcial?' · dados até '+fmt(f.fim):'')+'.';
   var rgi=rgiDados(all,f,rgiDisponivel()), vc=ordenar(contar(cur,'veiculo')), al=ordenar(contar(cur,'alcance'));
   var card=function(label,value,sub,cor,acao,desc,link){
     if(!acao)return '<div class="kpi" style="--kpi-color:'+cor+'"><h3>'+esc(label)+'</h3><div class="big">'+value+'</div><div class="sub">'+sub+'</div></div>';
@@ -799,7 +802,7 @@ function htmlRepercussao(its){
   }).join('')+(grupos.length>10?'<p class="meta">Exibindo as 10 pautas de maior repercussão.</p>':'');
 }
 function painelRepercussao(){
-  $('repercussaoPanel').innerHTML='<h3>Notícias de maior repercussão</h3>'+htmlRepercussao(ativas(noPeriodo(todas(),faixa(periodoKey))));
+  $('repercussaoPanel').innerHTML='<h3>Notícias de maior repercussão</h3>'+htmlRepercussao(ativas(noPeriodo(todas(),faixaAnual())));
 }
 
 /* ---------- RGI / IN.PDI.81 ---------- */
@@ -833,7 +836,7 @@ function rgiAbrirFila(tipo){
 }
 function rgiSecao(all){
   var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
-  var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual independe dos filtros de notícias e do período gerencial selecionado.</p>';
+  var h='<section id="rgiRelatorio"><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual utiliza o ano selecionado em Matérias, independentemente dos demais filtros.</p>';
   h+='<div class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"><button class="btn primary" id="btnRgiPrint" type="button">Salvar relatório RGI em PDF</button><button class="btn" id="btnRgiCsv" type="button">Baixar campos do RGI (.csv)</button></div>';
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
   h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva do escopo ampliado (imprensa e instituições externas) é responsabilidade da ASCOM e da área responsável pelo indicador.</p>';
@@ -892,7 +895,7 @@ function observarTendencia(){
   }
 }
 function painelEvo(){
-  var f=faixa(periodoKey), its=ativas(noPeriodo(todas(),f)), ev=evolucao(its,f);
+  var f=faixaAnual(), its=ativas(noPeriodo(todas(),f)), ev=evolucao(its,f);
   var tit={dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo];
   $('evoPanel').innerHTML='<h3>Evolução das matérias '+tit+'</h3><p class="meta">Volume de notícias validadas ao longo do período. '+(ev.max?'Pico de '+ev.max+' matéria(s).':'Sem inserções no período.')+'</p>'+tendenciaHtml(ev);
   observarTendencia();
@@ -956,7 +959,7 @@ function blocoDestaques(its){
   }).join('');
 }
 function relatorio(){
-  var f=faixa(periodoKey), all=todas(), ativasTodas=ativas(all);
+  var f=faixaAnual(), all=todas(), ativasTodas=ativas(all);
   var pend=noPeriodo(all,f).filter(function(r){return r.descartada;}).length;
   var its=ativas(noPeriodo(all,f)), t=its.length, tons=porTom(its), cl=tons.Positivo+tons.Neutro+tons.Negativo;
   var naoConf=its.filter(function(r){return r.verificada===false&&!r.manual;}).length;
@@ -1057,6 +1060,7 @@ Array.prototype.forEach.call(document.querySelectorAll('[data-close]'),function(
 
 /* ---------- atalhos do painel ---------- */
 function abrirMateriasPainel(editorial,veiculo){
+  tipoPeriodo='y'; periodoKey='y:'+anoPeriodo; montarPeriodos();
   ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});
   $('fDesc').checked=false;
   $('fEditorial').value=editorial;
@@ -1127,9 +1131,9 @@ function eficienciaFontes(its){
 function painelEficiencia(){
   var alvo=$('eficienciaFontesBody');
   if(!baseCarregada||!revisoesCarregadas||!shared||!sharedReady){alvo.textContent='Eficiência do acervo indisponível até carregar a base e as revisões compartilhadas.';return;}
-  var f=faixa(periodoKey),d=eficienciaFontes(noPeriodo(todas(),f));
+  var f=faixaAnual(),d=eficienciaFontes(noPeriodo(todas(),f));
   var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
-  alvo.innerHTML='<p><strong>Contribuição no período selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
+  alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
 }
 function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
 
