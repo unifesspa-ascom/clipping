@@ -2,7 +2,7 @@
 
 [Acessar o painel](https://unifesspa-ascom.github.io/clipping/) · [Execuções da coleta](https://github.com/unifesspa-ascom/clipping/actions/workflows/clipping.yml)
 
-Ferramenta institucional para acompanhar notícias de imprensa sobre a Universidade Federal do Sul e Sudeste do Pará. A coleta é automatizada; a validação editorial e a classificação do tom (positivo, neutro ou negativo) são atribuições da equipe de jornalismo. Não são captadas postagens de redes sociais.
+Ferramenta institucional para acompanhar publicações da imprensa e de instituições externas sobre a Universidade Federal do Sul e Sudeste do Pará. A coleta é automatizada; a validação editorial e a classificação do tom (positivo, neutro ou negativo) são atribuições da equipe de jornalismo. Não são captadas postagens de redes sociais.
 
 ## 1. Arquitetura e responsabilidades
 
@@ -22,8 +22,8 @@ O painel combina o acervo do GitHub, revisões legadas e revisões compartilhada
 ## 2. Uso pela equipe
 
 1. Acesse o painel e entre com uma conta autorizada.
-2. Selecione o período. Em Notícias, use a situação editorial para separar validadas, pendentes e descartadas. A categoria de publicações institucionais externas está suspensa até avaliação da equipe de jornalismo. Registros legados dessa categoria são encaminhados à fila de validação, sem inclusão automática nos indicadores.
-3. Antes de validar, confirme a pertinência à universidade, a data e a natureza jornalística. A tela informa motivos de pendência quando registrados.
+2. Selecione o período. Em Notícias, use a situação editorial para separar validadas, pendentes e descartadas. A categoria de publicações institucionais externas foi unificada ao acervo: registros legados verificados e não descartados são elegíveis como validados, respeitando revisões explícitas; registros sem verificação permanecem pendentes.
+3. Antes de validar, confirme a pertinência à universidade, a data e a pertinência editorial da publicação externa. A tela informa motivos de pendência quando registrados.
 4. Classifique individualmente ou em lote. O tom não é inferido automaticamente.
 5. Consulte os relatórios ou exporte as notícias validadas pela interface.
 
@@ -80,13 +80,13 @@ Se a publicação da coleta falhar, consulte logs e artefato de recuperação an
 
 ## 5. Relatórios e RGI
 
-Somente matérias jornalísticas validadas entram nos indicadores. Pendentes de validação e descartadas ficam separadas. Publicações antes classificadas como institucionais externas permanecem pendentes até decisão editorial. A distribuição de tom usa as matérias classificadas como denominador.
+Somente publicações externas validadas (imprensa e instituições) entram nos indicadores. Pendentes de validação e descartadas ficam separadas. A origem institucional, isoladamente, não determina a situação editorial. A distribuição de tom usa as matérias classificadas como denominador.
 
 O indicador **ASCOM-I01 / IN.PDI.81** usa outra fórmula:
 
-`(positivas + neutras) / todas as matérias jornalísticas validadas × 100`
+`(positivas + neutras) / todas as publicações externas validadas × 100`
 
-Na aba Relatório, a seção RGI apura o exercício selecionado independentemente dos filtros da lista e oferece PDF e CSV com os campos G6–O6 e Q6 do modelo RGI 2026. O resultado fica em branco se houver matérias válidas sem tom, base igual a zero ou dados/revisões indisponíveis. Pendências mantêm a situação **Em apuração**; a situação **Preliminar** não equivale a fechamento oficial. Meta e tema de materialidade devem ser validados pela área responsável. A cobertura da imprensa não é comprovadamente exaustiva.
+Na aba Relatório, a seção RGI apura o exercício selecionado independentemente dos filtros da lista e oferece PDF e CSV com os campos G6–O6 e Q6 do modelo RGI 2026. O resultado fica em branco se houver matérias válidas sem tom, base igual a zero ou dados/revisões indisponíveis. Pendências mantêm a situação **Em apuração**; a situação **Preliminar** não equivale a fechamento oficial. O escopo ampliado do indicador, a meta e o tema de materialidade devem ser validados pela área responsável antes do fechamento oficial. A cobertura de publicações externas não é comprovadamente exaustiva.
 
 ## 6. Manutenção e testes
 
