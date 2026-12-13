@@ -1,5 +1,50 @@
 # Acompanhamento do clipping 2027
 
+Atualizado em 13/12/2026. A seção a seguir reflete a base estática após PR #53; as seções históricas abaixo não representam números atuais.
+
+## Estado operacional — 13/12/2026
+
+| Situação editorial | Registros |
+| --- | ---: |
+| Válida | 738 |
+| Pendente | 172 |
+| Comunicação institucional externa | 49 |
+| Descartada | 65 |
+| Total | 1.024 |
+
+CSV estático: 959 registros não descartados. Não representa revisões compartilhadas atuais no Supabase; a exportação editorial é feita no painel autenticado.
+
+Coleta diária às 06h17 em Marabá: Google, Bing, Alertas, Media Cloud, Tavily, WordPress, RSS, sitemaps e buscas direcionadas. GDELT DOC removido da rotina pelo PR #53, código manual preservado. Currents/GNews fora da rotina. Sem novas expansões programadas.
+
+### Contribuição histórica registrada (não teste controlado)
+| Fonte | Válidas com a fonte registrada | Válidas com somente essa fonte registrada |
+| --- | ---: | ---: |
+| Google | 314 | 129 |
+| Alerta do Google | 155 | 65 |
+| Correio de Carajás | 151 | 70 |
+| Media Cloud | 88 | 78 |
+| Bing | 67 | 15 |
+| Portal Debate Carajás | 44 | 22 |
+| Zé Dudu | 32 | 20 |
+| Tavily | 1 | 0 |
+| GDELT | 0 | 0 |
+
+As fontes se sobrepõem; exclusividade é proveniência gravada, não garantia de que outras fontes seriam incapazes de localizar a matéria. Não somar linhas. Portais com múltiplos rótulos de canais não foram agrupados nesta tabela. Tavily permanece com teto baixo como complemento, sem evidência de ganho exclusivo até o momento.
+
+### Critérios de fechamento e manutenção
+
+- Rotina de coleta ativa e sem GDELT; sem repetir coletas extraordinárias.
+- Pendências de conteúdo são fila editorial normal, não requisito para reescrever o software. Tom é exclusivamente humano.
+- Virada de ano dinâmica em America/Belem; teste de regressão do painel incluído neste PR.
+- PR #51 experimental não integrado: teste sintético aprovado, mas validação real bloqueada por HTTP 403 no robots.txt; não tentar contornar. O extrator atual permanece em uso.
+- Login e revisão compartilhada no Supabase; testes automatizados simulados não substituem verificação com conta autorizada. Arquivos estáticos e revisões legadas no repositório público não são protegidos pelo login.
+- Manter backup privado, acompanhar falhas e uso de cotas. Nenhuma alteração de Supabase, credenciais, classificação editorial ou nova coleta nesta etapa.
+- Verificar publicação do Pages e confirmar login, classificação e relatório com conta autorizada antes de declarar aceite institucional.
+
+---
+
+## Histórico — estado de 06/12/2026 (não vigente)
+
 Atualizado em 06/12/2026. Esta página começa pelo estado atual; as seções seguintes preservam evidências históricas identificadas como tal. Os relatórios de execução permanecem em seus arquivos de origem.
 
 ## Situação atual — revisão final
