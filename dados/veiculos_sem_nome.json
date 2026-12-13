@@ -9,14 +9,6 @@
   "exemplo": "Unifesspa abre inscrições gratuitas para 30 vagas na primeira turma de Medicina "
  },
  {
-  "dominio": "paraonline.com.br",
-  "materias": 7,
-  "nomes": [
-   "paraonline.com.br"
-  ],
-  "exemplo": "Jovem veterinário de 25 anos morre em acidente na BR-222, em Marabá"
- },
- {
   "dominio": "news.folhadoprogresso.com.br",
   "materias": 7,
   "nomes": [
@@ -88,14 +80,6 @@
   "exemplo": "Senado encerra programa Conexão Lilás com desenvolvimento de aplicativo para com"
  },
  {
-  "dominio": "portalpara24horas.com.br",
-  "materias": 5,
-  "nomes": [
-   "portalpara24horas.com.br"
-  ],
-  "exemplo": "Estudantes de Jornalismo da Unifesspa levam seis prêmios em simpósio no Maranhão"
- },
- {
   "dominio": "gov.br",
   "materias": 5,
   "nomes": [
@@ -103,14 +87,6 @@
    "gov.br"
   ],
   "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
- },
- {
-  "dominio": "ocafezinho.com",
-  "materias": 4,
-  "nomes": [
-   "O Cafezinho"
-  ],
-  "exemplo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá"
  },
  {
   "dominio": "terra.com.br",
@@ -153,15 +129,6 @@
    "Tribuna do Agreste"
   ],
   "exemplo": "Programa Conexão Lilás forma alunas e cria aplicativo de combate à violência"
- },
- {
-  "dominio": "ufrn.br",
-  "materias": 3,
-  "nomes": [
-   "ufrn.br",
-   "Portal da UFRN"
-  ],
-  "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação - UFRN"
  },
  {
   "dominio": "blogdovestibular.com",
@@ -255,14 +222,6 @@
   "exemplo": "Unifesspa abre seleção para 20 professores substitutos"
  },
  {
-  "dominio": "paineldeempregospara.com.br",
-  "materias": 2,
-  "nomes": [
-   "paineldeempregospara.com.br"
-  ],
-  "exemplo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abre seleção com 20 va"
- },
- {
   "dominio": "pciconcursos.com.br",
   "materias": 2,
   "nomes": [
@@ -287,6 +246,14 @@
   "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
  {
+  "dominio": "ocafezinho.com",
+  "materias": 2,
+  "nomes": [
+   "O Cafezinho"
+  ],
+  "exemplo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá"
+ },
+ {
   "dominio": "sisu.pro.br",
   "materias": 2,
   "nomes": [
@@ -304,6 +271,14 @@
   "exemplo": "Inscrições do Vestibular Unifesspa 2027: saiba como escolher até dois cursos"
  },
  {
+  "dominio": "ufrn.br",
+  "materias": 2,
+  "nomes": [
+   "Portal da UFRN"
+  ],
+  "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação"
+ },
+ {
   "dominio": "falaseriocarajas.com.br",
   "materias": 2,
   "nomes": [
@@ -311,14 +286,6 @@
    "falaseriocarajas.com.br"
   ],
   "exemplo": "Medicina na Unifesspa: universidade abre vagas para primeira turma em Marabá"
- },
- {
-  "dominio": "aprovinciadopara.com.br",
-  "materias": 2,
-  "nomes": [
-   "A Província do Pará"
-  ],
-  "exemplo": "Curso gratuito de Medicina em Marabá terá acréscimo de 15% na nota para estudant"
  },
  {
   "dominio": "portalf5.com.br",
@@ -387,6 +354,14 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "mapaeducacional.com.br",
+  "materias": 1,
+  "nomes": [
+   "mapaeducacional.com.br"
+  ],
+  "exemplo": "Unifesspa abre 1.330 vagas em 5 campi para quem fez o ENEM - Mapa Educacional"
+ },
+ {
   "dominio": "jornalfolhadoestado.com",
   "materias": 1,
   "nomes": [
@@ -409,14 +384,6 @@
    "deolhonacfem.org"
   ],
   "exemplo": "Cartilha reúne experiências de seis municípios para pensar a economia para além "
- },
- {
-  "dominio": "radiocarajasfm.com.br",
-  "materias": 1,
-  "nomes": [
-   "radiocarajasfm.com.br"
-  ],
-  "exemplo": "Unifesspa 2027: veja os cursos e as vagas em Xinguara, Rondon do Pará, Santana d"
  },
  {
   "dominio": "passeicursos.com.br",
@@ -571,14 +538,6 @@
   "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
  },
  {
-  "dominio": "cksonline.com.br",
-  "materias": 1,
-  "nomes": [
-   "cksonline.com.br"
-  ],
-  "exemplo": "Unifesspa lança edital para a primeira turma de Medicina em Marabá - CKS Online"
- },
- {
   "dominio": "portalbrasil.com.br",
   "materias": 1,
   "nomes": [
@@ -601,14 +560,6 @@
    "jornaldosertao.com.br"
   ],
   "exemplo": "Gestores debatem interiorização das universidades em encontro na Ufob - Jornal d"
- },
- {
-  "dominio": "redenoticiasdamazonia.com.br",
-  "materias": 1,
-  "nomes": [
-   "redenoticiasdamazonia.com.br"
-  ],
-  "exemplo": "E-book com reflexões do 14º Muticom, realizado na Amazônia, está disponível grat"
  },
  {
   "dominio": "rondonoficial.com.br",
@@ -817,14 +768,6 @@
    "Combate Racismo Ambiental"
   ],
   "exemplo": "Mexilhão-dourado avança na Amazônia e ameaça o sustento de pescadores"
- },
- {
-  "dominio": "paramais.com.br",
-  "materias": 1,
-  "nomes": [
-   "paramais.com.br"
-  ],
-  "exemplo": "Seminário em Santarém revela desafios e oportunidades da bioeconomia amazônica -"
  },
  {
   "dominio": "oeste360.com",
