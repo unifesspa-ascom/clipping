@@ -1306,26 +1306,15 @@ def consolidar_urls_iguais(regs):
     return saida
 
 
-DOMINIOS_INSTITUCIONAIS = {"andifes.org.br", "cptnacional.org.br", "cnbb.org.br",
-    "cfn.org.br", "site.cff.org.br", "sindjuf-paap.org.br", "adunifesspa.org.br",
-    "sindtifes.org.br", "abde.org.br", "consed.org.br", "ipam.org.br", "consecti.org.br",
-    "arqrio.org.br", "anpur.org.br", "rondonoficial.com.br", "mpf.mp.br"}
-DOMINIOS_EDITORIAL_AMBIGUO = {"agenciapara.com.br", "camara.leg.br", "www12.senado.leg.br"}
-
 def situacao_editorial(reg):
     if reg.get("descartada"):
         return "descartada"
-    # Categoria institucional suspensa: encaminhar registros legados à triagem.
-    if reg.get("situacao_editorial") == "institucional":
-        return "pendente"
     if reg.get("situacao_editorial") in ("valida", "pendente"):
         return reg["situacao_editorial"]
-    dom = reg.get("dominio") or dominio_de(reg.get("link", ""))
+    # Imprensa e canais de instituições externas seguem o mesmo critério.
     if urllib.parse.urlsplit(reg.get("link", "")).path.lower().endswith(".pdf"):
         return "pendente"
-    if not reg.get("verificada") or dom in DOMINIOS_EDITORIAL_AMBIGUO:
-        return "pendente"
-    if dom == "gov.br" or dom in DOMINIOS_INSTITUCIONAIS or dom.endswith((".gov.br", ".edu.br")):
+    if not reg.get("verificada"):
         return "pendente"
     return "valida"
 
@@ -1984,7 +1973,7 @@ def principal(argv=None, baixar_fn=baixar):
             if eh_proprio(it) or not eh_materia(it["link"]) or eh_rede_social(it["link"]):
                 saude["fora_escopo"] += 1
                 resultados_auditoria.append(resultado_coleta(
-                    it, fonte, desc, "fora_escopo", "Domínio não jornalístico, institucional ou rede social."))
+                    it, fonte, desc, "fora_escopo", "Canal próprio, endereço fora do formato de publicação ou rede social."))
                 continue
             if limpar_url(it.get("link")) in exclusoes:
                 saude["fora_escopo"] += 1
