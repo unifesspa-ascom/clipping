@@ -242,8 +242,8 @@ a{color:var(--accent-ink)}
 
 
 /* Refinamento flat: cores de dados independentes das cores de ação. */
-:root{--chart-blue:#5682ad;--chart-gold:#c39b61;--chart-lilac:#9385b6;--chart-slate:#8293a3;--chart-green:#569780;--chart-rose:#c87989;--chart-line:#527da8;--soft:#f8f9fa}
-@media(prefers-color-scheme:dark){:root{--chart-blue:#83acd4;--chart-gold:#dab67e;--chart-lilac:#b5a3d8;--chart-slate:#99a9bc;--chart-green:#82bea7;--chart-rose:#e29ba9;--chart-line:#92b9e2;--soft:#202822}}
+:root{--chart-blue:#0077f5;--chart-gold:#ffb000;--chart-lilac:#9333ea;--chart-slate:#94a3b8;--chart-green:#00b878;--chart-rose:#f43f68;--chart-line:#0077f5;--chart-neutral:#16a6c4;--soft:#f8f9fa}
+@media(prefers-color-scheme:dark){:root{--chart-blue:#329bff;--chart-gold:#ffc145;--chart-lilac:#b36bff;--chart-slate:#a2b2c8;--chart-green:#19d99a;--chart-rose:#ff668b;--chart-line:#329bff;--chart-neutral:#27c3de;--soft:#202822}}
 h1,h2,h3,h4,h5,.kpi .big,.repbig b,.donut-center strong{font-family:var(--heading)}
 body{font-size:14px;line-height:1.5}
 .kpi,.panel,.rep section,.item{box-shadow:none;border-radius:12px}
@@ -260,8 +260,8 @@ body{font-size:14px;line-height:1.5}
 .donut-legend{gap:6px;font-size:13px}
 .donut-dot{border-radius:50%;width:9px;height:9px}
 .trend-chart .gridline{stroke-width:.65;vector-effect:non-scaling-stroke}
-.trend-chart .trend-line{stroke:var(--chart-line);stroke-width:1.45;vector-effect:non-scaling-stroke}
-.trend-chart .trend-area{fill:var(--chart-line);opacity:.055}
+.trend-chart .trend-line{stroke:var(--chart-line);stroke-width:.8;vector-effect:non-scaling-stroke}
+.trend-chart .trend-area{fill:var(--chart-line);opacity:0}
 .trend-chart .trend-point{fill:var(--chart-line);stroke-width:.75;vector-effect:non-scaling-stroke}
 #evoPanel .trend-chart{max-height:205px;min-width:430px}
 #viewPainel .panel table,.rep table{font-size:13px;line-height:1.35}
@@ -676,7 +676,7 @@ function kpis(){
     card('Veículos de imprensa',vc.length,'Com matérias validadas','var(--neu)','news')+
     card('IN.PDI.81 · índice positivo',rgiPct(rgi.resultado),(rgi.disponivel?rgi.num+' / '+rgi.total+' validadas · '+rgi.tons.Pendente+' sem tom':'Base indisponível')+'<br>'+esc(rgi.situacao),'var(--pos)','trend');
   $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--chart-blue)'],['Pendentes',rgi.pend,'var(--chart-gold)'],['Institucionais',rgi.inst,'var(--chart-lilac)'],['Descartadas',rgi.desc,'var(--chart-slate)']],triagem.length,'registros');
-  $('tomPanel').innerHTML='<h3>Tom da cobertura</h3><p class="meta">Somente matérias validadas; a classificar não equivale a neutras.</p>'+donutHtml([['Positivas',tons.Positivo,'var(--chart-green)'],['Neutras',tons.Neutro,'var(--chart-slate)'],['Negativas',tons.Negativo,'var(--chart-rose)'],['A classificar',tons.Pendente,'var(--chart-gold)']],t,'validadas');
+  $('tomPanel').innerHTML='<h3>Tom da cobertura</h3><p class="meta">Somente matérias validadas; a classificar não equivale a neutras.</p>'+donutHtml([['Positivas',tons.Positivo,'var(--chart-green)'],['Neutras',tons.Neutro,'var(--chart-neutral)'],['Negativas',tons.Negativo,'var(--chart-rose)'],['A classificar',tons.Pendente,'var(--chart-gold)']],t,'validadas');
   $('rankingPanel').innerHTML='<h3>Veículos que mais citam</h3><p class="meta">Até cinco veículos por número de matérias validadas.</p>'+rankingHtml(vc.slice(0,5),t);
   $('alcancePanel').innerHTML='<h3>Abrangência do veículo</h3><p class="meta">Distribuição das matérias validadas por abrangência.</p>'+rankingHtml(al,t);
 }
@@ -898,7 +898,7 @@ function tendenciaHtml(ev){
   var linhas=[0,1,2,3,4].map(function(i){var n=max*i/4,y=yy(n);return '<line class="gridline" x1="'+left+'" x2="'+(w-right)+'" y1="'+y+'" y2="'+y+'"/><text x="'+(left-8)+'" y="'+(y+4)+'" text-anchor="end">'+n+'</text>';}).join('');
   var labels=s.map(function(o,i){return i===0||i===s.length-1||i%Math.ceil(s.length/8)===0?'<text x="'+xx(i)+'" y="178" text-anchor="'+(i===0?'start':i===s.length-1?'end':'middle')+'">'+esc(o.label)+'</text>':'';}).join('');
   var area=s.length>1?'<polygon class="trend-area" points="'+xx(0)+','+base+' '+pontos.join(' ')+' '+xx(s.length-1)+','+base+'"/>':'';
-  var circles=s.map(function(o,i){return '<circle class="trend-point" cx="'+xx(i)+'" cy="'+yy(o.n)+'" r="'+(s.length>45?1.25:2.3)+'"><title>'+esc(o.label)+': '+o.n+' matéria(s)</title></circle>';}).join('');
+  var circles=s.map(function(o,i){return '<circle class="trend-point" cx="'+xx(i)+'" cy="'+yy(o.n)+'" r="'+(s.length>45?.8:1.5)+'"><title>'+esc(o.label)+': '+o.n+' matéria(s)</title></circle>';}).join('');
   return '<div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico de evolução das matérias validadas"><svg class="trend-chart" viewBox="0 0 '+w+' '+ht+'" role="img" aria-label="Evolução das matérias validadas, escala iniciada em zero">'+linhas+area+'<polyline class="trend-line" points="'+pontos.join(' ')+'"/>'+circles+labels+'</svg></div>'+ev.tabela;
 }
 function painelEvo(){
