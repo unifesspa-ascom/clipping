@@ -56,7 +56,9 @@ const server=http.createServer((req,res)=>{
  assert.equal(await a.locator('#periodo').inputValue(),periodoOriginal);
  assert.equal(await a.locator('#btnNew').isVisible(),true);
  await a.locator('#tabPainel').click();
- await a.locator('[data-kpi="veiculos"]').click();
+ assert.equal(await a.locator('#kpis .kpi').count(),3);
+ assert.equal(await a.locator('[data-kpi="veiculos"]').count(),0);
+ await a.locator('#abrirVeiculos').click();
  assert.equal(await a.locator('#veiculosDetalhe').isVisible(),true);
  await a.locator('[data-veic="Jornal A"]').click();
  assert.equal(await a.locator('#fEditorial').inputValue(),'valida');
