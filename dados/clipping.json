@@ -15120,6 +15120,26 @@
   "situacao_editorial": "valida"
  },
  {
+  "data": "2026-04-23",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Canaã dos Carajás abre inscrições para cursos gratuitos de Direito e Engenharias; veja como participar",
+  "link": "https://falaseriocarajas.com.br/noticia/27614/canaa-dos-carajas-abre-inscricoes-para-cursos-gratuitos-de-direito-e-engenharias-veja-como-participar",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Portal anuncia abertura efetiva das inscrições para quatro cursos de graduação em parceria com a prefeitura.",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-04-22",
   "veiculo": "Portal Canaã",
   "titulo": "Encontro regional de astronomia será realizado em Canaã dos Carajás",
@@ -15430,6 +15450,26 @@
   ],
   "verificada": true,
   "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-04-16",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Unifesspa abre seleção para cursos de graduação em Canaã dos Carajás",
+  "link": "https://falaseriocarajas.com.br/noticia/27476/unifesspa-abre-selecao-para-cursos-de-graduacao-em-canaa-dos-carajas",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Divulgação prévia do edital, dos quatro cursos e do cronograma de inscrições.",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
@@ -16604,6 +16644,26 @@
   "verificada": true,
   "mencoes": 1,
   "resumo": "📅 Publicado em 17/03/2026 08h25 Neste mês da mulher, para continuar com abordagem de romances de autoria feminina e temas relevantes para todas nós, mulheres, esta coluna vai viajar até a Inglaterra do século XIX, Era Vitoriana, para...",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-03-17",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Unifesspa divulga resultado da prova escrita do Mestrado em Letras em Canaã dos Carajás",
+  "link": "https://falaseriocarajas.com.br/noticia/26839/unifesspa-divulga-resultado-da-prova-escrita-do-mestrado-em-letras-em-canaa-dos-carajas",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Portal informa divulgação do resultado da avaliação escrita do mestrado, no processo seletivo em parceria com o município.",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
