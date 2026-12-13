@@ -188,6 +188,58 @@ a{color:var(--accent-ink)}
   .rep section{padding:14px}
   .repbig{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Navegação principal e visão geral */
+#appClipping{display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-rows:auto 1fr;min-height:100vh}
+#appClipping>header.top{grid-column:1/-1}
+#appClipping>header.top>.wrap{max-width:1600px}
+#appClipping>main.wrap{width:100%;max-width:1450px;min-width:0;padding:24px 24px 36px}
+.app-nav{background:var(--surface);border-right:1px solid var(--line);padding:24px 14px;min-width:0}
+.app-nav-inner{position:sticky;top:20px}
+.app-nav-label{margin:0 12px 12px;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.app-nav .tabs{display:flex;flex-direction:column;gap:8px;margin:0}
+.app-nav .tab{display:flex;align-items:center;gap:10px;text-align:left;padding:13px 12px;border:1px solid transparent;border-radius:10px;min-height:48px;color:var(--fg);font-size:13px}
+.app-nav .tab svg{width:21px;height:21px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.app-nav .tab:hover{background:var(--accent-bg)}
+.app-nav .tab[aria-selected=true]{background:var(--accent-bg);border-color:var(--accent);color:var(--accent-ink);font-weight:800}
+.page-heading{margin:0 0 4px;font-size:24px;line-height:1.25;font-weight:800}
+.dashboard-intro{margin:0 0 16px;color:var(--muted);font-size:12.5px}
+.periodbar{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:22px}
+#viewPainel .kpis{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#viewPainel .kpi{border-top:4px solid var(--kpi-color,var(--accent));padding:14px 16px;min-width:0}
+#viewPainel .kpi .big{color:var(--kpi-color,var(--accent-ink));font-variant-numeric:tabular-nums}
+#viewPainel .kpi h3{line-height:1.4}
+.dash-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:14px;margin-bottom:14px}
+.dash-grid>.panel{margin:0;padding:18px;min-width:0}
+.dash-grid h3,#evoPanel h3{font-size:15px;margin-bottom:4px}
+.donut-layout{display:grid;grid-template-columns:minmax(105px,140px) minmax(0,1fr);align-items:center;gap:14px;margin-top:12px}
+.donut-figure{position:relative;aspect-ratio:1;border-radius:50%;width:100%;background:var(--line)}
+.donut-center{position:absolute;inset:19%;background:var(--surface);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.donut-center strong{font-size:clamp(15px,2vw,24px);line-height:1.15;font-variant-numeric:tabular-nums}
+.donut-center span{font-size:10px;color:var(--muted)}
+.donut-legend{display:grid;gap:8px;font-size:12px}
+.donut-row{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:6px;align-items:start}
+.donut-dot{width:10px;height:10px;border-radius:3px;margin-top:4px;background:var(--c)}
+.donut-value{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.trend-chart{width:100%;height:auto;display:block;overflow:visible}
+.trend-chart text{font-family:var(--font);font-size:12px;fill:var(--muted)}
+.trend-chart .gridline{stroke:var(--line);stroke-width:1}
+.trend-chart .trend-line{stroke:var(--accent);stroke-width:3;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.trend-chart .trend-area{fill:var(--accent);opacity:.12}
+.trend-chart .trend-point{fill:var(--accent);stroke:var(--surface);stroke-width:1.5}
+#evoPanel .chart-scroll{max-width:100%;overflow-x:auto}
+#evoPanel .trend-chart{min-width:470px}
+#viewPainel .panel table{border-collapse:collapse;width:100%;font-size:12px}
+#viewPainel .panel th,#viewPainel .panel td{padding:5px 7px;border-bottom:1px solid var(--line);text-align:left}
+.rank-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;margin-top:12px;font-size:12px}
+.rank-track{grid-column:1/-1;height:7px;border-radius:8px;background:var(--line);overflow:hidden}
+.rank-track i{height:100%;background:var(--accent);display:block;border-radius:8px}
+@media(max-width:1200px){#viewPainel .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.donut-layout{grid-template-columns:1fr}.donut-figure{width:130px;justify-self:center}}
+@media(max-width:850px){#appClipping{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr}.app-nav{border-right:0;border-bottom:1px solid var(--line);padding:10px 16px}.app-nav-inner{position:static}.app-nav-label{display:none}.app-nav .tabs{flex-direction:row;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.app-nav .tab{justify-content:center;padding:10px 6px;gap:6px;font-size:12px}.app-nav .tab svg{width:18px;height:18px}#appClipping>main.wrap{padding:16px}}
+@media(max-width:560px){.dash-grid{grid-template-columns:minmax(0,1fr)}.donut-layout{grid-template-columns:minmax(95px,120px) minmax(0,1fr);gap:10px}.donut-figure{width:100%}.donut-row{font-size:11px}.app-nav .tab{flex-direction:column;gap:4px;font-size:11px}#viewPainel .kpis{gap:8px}#viewPainel .kpi{padding:11px}#viewPainel .kpi .big{font-size:24px}.periodbar{padding:10px}.page-heading{font-size:21px}}
+@media(max-width:350px){.donut-layout{grid-template-columns:minmax(0,1fr)}.donut-figure{width:120px}}
+@media print{#appClipping{display:block;min-height:0}.app-nav{display:none!important}#appClipping>main.wrap{max-width:none;padding:0}.periodbar{border:0}}
+
 </style>
 </head>
 <body>
@@ -222,13 +274,15 @@ a{color:var(--accent-ink)}
         <button class="btn primary" id="btnBol" type="button"><span>Boletim (<span id="bolN">0</span>)</span></button>
       </div>
     </div>
-    <div class="tabs" role="tablist" aria-label="Seções do clipping">
-      <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel">Painel</button>
-      <button class="tab" role="tab" id="tabNoticias" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="noticias">Notícias</button>
-      <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio">Relatório</button>
-    </div>
   </div>
 </header>
+<aside class="app-nav noprint" aria-label="Navegação principal"><div class="app-nav-inner"><p class="app-nav-label">Navegação</p>
+    <div class="tabs" role="tablist" aria-label="Seções do clipping" aria-orientation="vertical">
+      <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Visão geral</span></button>
+      <button class="tab" role="tab" id="tabNoticias" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="noticias"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span>Matérias</span></button>
+      <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 16v-3m3 3v-5m3 5v-2"/></svg><span>Relatório</span></button>
+    </div>
+</div></aside>
 
 <main class="wrap">
   <span id="syncStatus" hidden></span>
@@ -248,9 +302,11 @@ a{color:var(--accent-ink)}
 
 
   <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
-    <p class="meta">Indicadores de todas as notícias validadas do período. Os filtros da aba Notícias afetam apenas a lista.</p>
+    <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe a cobertura jornalística e a situação editorial do período selecionado.</p>
     <div class="kpis" id="kpis"></div>
+    <div class="dash-grid"><section class="panel" id="editorialPanel"></section><section class="panel" id="tomPanel"></section></div>
     <div class="panel" id="evoPanel"></div>
+    <div class="dash-grid"><section class="panel" id="rankingPanel"></section><section class="panel" id="alcancePanel"></section></div>
     <div class="panel" id="repercussaoPanel"></div>
   <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
     <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
@@ -259,6 +315,7 @@ a{color:var(--accent-ink)}
   </details>
   </div>
   <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
+    <h2 class="page-heading">Matérias</h2><p class="dashboard-intro">Consulte, valide e classifique as notícias do período.</p>
     <div class="layout">
       <aside class="filters">
         <h2>Filtros <button class="btn small" id="limpar" type="button">Limpar</button></h2>
@@ -532,19 +589,27 @@ function filtrar(){
 }
 
 /* ---------- painel ---------- */
+function donutHtml(items,total,label){
+  var pos=0, stops=[];
+  items.forEach(function(x){if(!x[1]||!total)return;var end=pos+x[1]/total*100;stops.push(x[2]+' '+pos+'% '+end+'%');pos=end;});
+  var fundo=stops.length?'conic-gradient('+stops.join(',')+')':'var(--line)';
+  return '<div class="donut-layout"><div class="donut-figure" aria-hidden="true" style="background:'+fundo+'"><div class="donut-center"><strong>'+total+'</strong><span>'+esc(label)+'</span></div></div><div class="donut-legend" role="list" aria-label="'+esc(label)+'">'+items.map(function(x){return '<div class="donut-row" role="listitem"><span class="donut-dot" style="--c:'+x[2]+'" aria-hidden="true"></span><span>'+esc(x[0])+'</span><span class="donut-value">'+x[1]+' · '+pct1(x[1],total)+'</span></div>';}).join('')+'</div></div>';
+}
+function rankingHtml(pares,total){
+  return pares.length?pares.map(function(x){return '<div class="rank-row"><span>'+esc(x[0])+'</span><b>'+x[1]+' · '+pct1(x[1],total)+'</b><div class="rank-track" aria-hidden="true"><i style="width:'+(total?x[1]/total*100:0)+'%"></i></div></div>';}).join(''):'<p class="meta">Sem matérias no período.</p>';
+}
 function kpis(){
-  var f=faixa(periodoKey), all=todas(), cur=ativas(noPeriodo(all,f)), t=cur.length, tons=porTom(cur);
-  var classif=tons.Positivo+tons.Neutro+tons.Negativo, prevHtml='';
-  if(f.prev){ var pn=ativas(noPeriodo(all,f.prev)).length; prevHtml=pn?(function(){var d=Math.round((t-pn)/pn*100);return '<span class="'+(d>=0?'up':'down')+'">'+(d>=0?'▲ +':'▼ ')+d+'%</span> em relação ao período anterior ('+pn+')';})():'Sem dados do período anterior'; }
-  var vc=ordenar(contar(cur,'veiculo')).slice(0,3), al=contar(cur,'alcance');
-  var h='<div class="kpi"><h3>Matérias no período</h3><div class="big">'+t+'</div><div class="sub">'+esc(f.nome)+(prevHtml?'<br>'+prevHtml:'')+'</div></div>';
-  h+='<div class="kpi"><h3>Tom da cobertura</h3>'+(t?stackHtml(tons,t):'<div class="sub">Sem matérias</div>')+(classif?'<div class="sub">'+pct1(tons.Positivo,classif)+' positivas, '+pct1(tons.Neutro,classif)+' neutras e '+pct1(tons.Negativo,classif)+' negativas entre as '+classif+' classificadas</div>':'')+'</div>';
-  h+='<div class="kpi"><h3>Abrangência do veículo</h3>'+(t?ALCANCES.concat(['(não informado)']).filter(function(a){return al[a];}).map(function(a){return '<div class="meta" style="display:flex;justify-content:space-between"><span>'+a+'</span><b>'+al[a]+'</b></div>';}).join(''):'<div class="sub">Sem matérias</div>')+'</div>';
-  h+='<div class="kpi"><h3>Veículos que mais citam</h3>'+(vc.length?vc.map(function(x){return '<div class="meta" style="display:flex;justify-content:space-between;gap:8px"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(x[0])+'</span><b>'+x[1]+'</b></div>';}).join(''):'<div class="sub">Sem matérias</div>')+'</div>';
-  var rgi=rgiDados(all,f,rgiDisponivel());
-  h+='<div class="kpi"><h3>IN.PDI.81 · índice positivo na mídia</h3><div class="big">'+rgiPct(rgi.resultado)+'</div><div class="sub">'+(rgi.disponivel?rgi.num+' / '+rgi.total+' matérias validadas · '+rgi.tons.Pendente+' sem tom · '+rgi.pend+' em validação':'Base indisponível')+'<br>'+esc(rgi.situacao)+' · recorte selecionado</div></div>';
-  $('kpis').innerHTML=h;
-  $('periodoStatus').textContent=f.parcial?'Dados parciais até '+fmt(f.fim):'';
+  var f=faixa(periodoKey), all=todas(), triagem=noPeriodo(all,f), cur=ativas(triagem), t=cur.length, tons=porTom(cur);
+  var rgi=rgiDados(all,f,rgiDisponivel()), vc=ordenar(contar(cur,'veiculo')), al=ordenar(contar(cur,'alcance'));
+  var card=function(label,value,sub,cor){return '<div class="kpi" style="--kpi-color:'+cor+'"><h3>'+esc(label)+'</h3><div class="big">'+value+'</div><div class="sub">'+sub+'</div></div>';};
+  $('kpis').innerHTML=card('Matérias validadas',t,esc(f.nome),'var(--accent-ink)')+
+    card('Aguardando validação',rgi.pend,'Pertinência editorial a revisar','var(--pen)')+
+    card('Veículos de imprensa',vc.length,'Com matérias validadas','var(--neu)')+
+    card('IN.PDI.81 · índice positivo',rgiPct(rgi.resultado),(rgi.disponivel?rgi.num+' / '+rgi.total+' validadas · '+rgi.tons.Pendente+' sem tom':'Base indisponível')+'<br>'+esc(rgi.situacao),'var(--pos)');
+  $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--accent)'],['Pendentes',rgi.pend,'var(--pen)'],['Institucionais',rgi.inst,'var(--neu)'],['Descartadas',rgi.desc,'var(--neg)']],triagem.length,'registros');
+  $('tomPanel').innerHTML='<h3>Tom da cobertura</h3><p class="meta">Somente matérias validadas; a classificar não equivale a neutras.</p>'+donutHtml([['Positivas',tons.Positivo,'var(--pos)'],['Neutras',tons.Neutro,'var(--neu)'],['Negativas',tons.Negativo,'var(--neg)'],['A classificar',tons.Pendente,'var(--pen)']],t,'validadas');
+  $('rankingPanel').innerHTML='<h3>Veículos que mais citam</h3><p class="meta">Até cinco veículos por número de matérias validadas.</p>'+rankingHtml(vc.slice(0,5),t);
+  $('alcancePanel').innerHTML='<h3>Abrangência do veículo</h3><p class="meta">Distribuição das matérias validadas por abrangência.</p>'+rankingHtml(al,t);
 }
 function selOpts(lista,atual,vazio){ return '<option value="">'+vazio+'</option>'+lista.map(function(a){return '<option'+(a===atual?' selected':'')+'>'+a+'</option>';}).join(''); }
 function lista(){
@@ -753,12 +818,23 @@ function evolucao(its,f){
   var maior=Math.max(0,...keys.map(function(k){return bk[k].n;})), mx=maior||1, step=Math.ceil(keys.length/12);
   var h='<div class="evo" aria-hidden="true">'+keys.map(function(k,i){var o=bk[k];return '<div class="col" title="'+rot[k]+(modo==='semana'?' (semana)':'')+': '+o.n+' matéria'+(o.n===1?'':'s')+'"><div class="bars">'+['Positivo','Neutro','Negativo','Pendente'].map(function(t){return o[t]?'<i style="height:'+(o[t]/mx*110)+'px;background:'+COR[t]+'"></i>':'';}).join('')+'</div><div class="l">'+(i%step===0?rot[k]:'&nbsp;')+'</div></div>';}).join('')+'</div>';
   var tabela='<details class="meta"><summary>Dados do gráfico em tabela</summary><div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de evolução da cobertura"><table><thead><tr><th scope="col">Período</th><th scope="col">Positivas</th><th scope="col">Neutras</th><th scope="col">Negativas</th><th scope="col">A classificar</th><th scope="col">Total</th></tr></thead><tbody>'+keys.map(function(k){var o=bk[k];return '<tr><th scope="row">'+rot[k]+'</th><td>'+o.Positivo+'</td><td>'+o.Neutro+'</td><td>'+o.Negativo+'</td><td>'+o.Pendente+'</td><td>'+o.n+'</td></tr>';}).join('')+'</tbody></table></div></details>';
-  return {html:h+tabela,modo:modo,max:maior};
+  return {html:h+tabela,modo:modo,max:maior,serie:keys.map(function(k){return {label:rot[k],n:bk[k].n};}),tabela:tabela};
+}
+function tendenciaHtml(ev){
+  if(!ev.serie||!ev.serie.length)return ev.html;
+  var s=ev.serie,w=760,ht=235,left=42,right=16,top=16,base=198;
+  var max=Math.max(4,Math.ceil(ev.max/4)*4), xx=function(i){return s.length===1?(left+w-right)/2:left+i*(w-left-right)/(s.length-1);}, yy=function(n){return base-n/max*(base-top);};
+  var pontos=s.map(function(o,i){return xx(i).toFixed(2)+','+yy(o.n).toFixed(2);});
+  var linhas=[0,1,2,3,4].map(function(i){var n=max*i/4,y=yy(n);return '<line class="gridline" x1="'+left+'" x2="'+(w-right)+'" y1="'+y+'" y2="'+y+'"/><text x="'+(left-8)+'" y="'+(y+4)+'" text-anchor="end">'+n+'</text>';}).join('');
+  var labels=s.map(function(o,i){return i===0||i===s.length-1||i%Math.ceil(s.length/8)===0?'<text x="'+xx(i)+'" y="220" text-anchor="'+(i===0?'start':i===s.length-1?'end':'middle')+'">'+esc(o.label)+'</text>':'';}).join('');
+  var area=s.length>1?'<polygon class="trend-area" points="'+xx(0)+','+base+' '+pontos.join(' ')+' '+xx(s.length-1)+','+base+'"/>':'';
+  var circles=s.map(function(o,i){return '<circle class="trend-point" cx="'+xx(i)+'" cy="'+yy(o.n)+'" r="'+(s.length>45?2:3.5)+'"><title>'+esc(o.label)+': '+o.n+' matéria(s)</title></circle>';}).join('');
+  return '<div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico de evolução das matérias validadas"><svg class="trend-chart" viewBox="0 0 '+w+' '+ht+'" role="img" aria-label="Evolução das matérias validadas, escala iniciada em zero">'+linhas+area+'<polyline class="trend-line" points="'+pontos.join(' ')+'"/>'+circles+labels+'</svg></div>'+ev.tabela;
 }
 function painelEvo(){
   var f=faixa(periodoKey), its=ativas(noPeriodo(todas(),f)), ev=evolucao(its,f);
   var tit={dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo];
-  $('evoPanel').innerHTML='<h3>Evolução das matérias '+tit+'</h3><div class="meta">'+(ev.max?'Maior movimento: '+ev.max+' matéria'+(ev.max===1?'':'s')+' em um '+({dia:'dia',semana:'período de 7 dias',mes:'mês'}[ev.modo])+'. ':'')+'Cores: verde positivas, cinza neutras, vermelho negativas, claro a classificar.</div>'+ev.html;
+  $('evoPanel').innerHTML='<h3>Evolução das matérias '+tit+'</h3><p class="meta">Volume de notícias validadas ao longo do período. '+(ev.max?'Pico de '+ev.max+' matéria(s).':'Sem inserções no período.')+'</p>'+tendenciaHtml(ev);
 }
 function mesesEntre(ini,fim){
   var out=[], y=+ini.slice(0,4), m=+ini.slice(5,7), yf=+fim.slice(0,4), mf=+fim.slice(5,7);
@@ -953,11 +1029,11 @@ function painelEficiencia(){
 function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
 
 document.querySelector('.tabs').addEventListener('keydown',function(e){
-  if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;
+  if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
   var tabs=Array.from(this.querySelectorAll('[role="tab"]')), i=tabs.indexOf(document.activeElement);
   if(i<0)return;
   e.preventDefault();
-  var next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;
+  var next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1)+tabs.length)%tabs.length;
   tabs[next].click();tabs[next].focus();
 });
 
@@ -1000,7 +1076,7 @@ Promise.all([
   if(!r[0]&&!todas().length) $('lista').innerHTML='<div class="empty">Ainda não há dados. Rode a coleta (aba Actions do repositório) e recarregue a página.</div>';
 });
 syncUi();
-window.__clip={todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes};
+window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes};
 })();
 </script>
 </body>
