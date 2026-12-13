@@ -62,11 +62,22 @@ select,input[type=text],input[type=search],input[type=date],input[type=url]{padd
 .stack i{display:block;height:100%}
 .legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted)}
 .legend span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;background:var(--c)}
-.layout{display:grid;grid-template-columns:260px 1fr;gap:18px;align-items:start}
-@media(max-width:860px){.layout{grid-template-columns:1fr}}
-aside.filters{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;position:sticky;top:12px}
-@media(max-width:860px){aside.filters{position:static}}
-aside h2{margin:0;font-size:14px;font-weight:800;display:flex;justify-content:space-between;align-items:center}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.filters{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.filters-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.filters-head h3{margin:0;font-size:14px;font-weight:700}
+.filters-head-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-left:auto}
+.filters-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:9px 12px;align-items:end;margin-top:10px}
+.filters-grid .f{min-width:0}
+.filters-grid input,.filters-grid select{font-size:12.5px;padding:7px 9px;border-radius:8px;min-height:36px}
+.filters-grid .f label{font-size:12px;font-weight:600}
+#toggleFiltros svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.6;transition:transform .15s}
+#toggleFiltros[aria-expanded="false"] svg{transform:rotate(180deg)}
+#resumoFiltros{margin:8px 0 0;overflow-wrap:anywhere}
+.materias-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+.materias-toolbar .actions{justify-content:flex-end;min-width:0}
+@media(max-width:560px){.filters-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.filters-grid .f-busca{grid-column:1/-1}.materias-toolbar .actions{justify-content:flex-start}.filters-head-actions{margin-left:auto}}
+@media(max-width:350px){.filters-grid{grid-template-columns:minmax(0,1fr)}}
 .f label{display:block;font-size:12px;font-weight:700;color:var(--muted);margin-bottom:4px}
 .check{display:flex;gap:8px;align-items:center;font-size:12.5px}
 .check input{width:auto}
@@ -336,19 +347,27 @@ a{color:var(--accent-ink)}
   <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
     <h2 class="page-heading">Matérias</h2><p class="dashboard-intro">Consulte, valide e classifique as notícias do período.</p>
     <div class="layout">
-      <aside class="filters">
-        <h2>Filtros <button class="btn small" id="limpar" type="button">Limpar</button></h2>
-        <div class="f"><label for="q">Palavra-chave</label><input type="search" id="q" placeholder="Título ou veículo"></div>
+      <section class="filters noprint" aria-labelledby="tituloFiltros">
+        <div class="filters-head"><h3 id="tituloFiltros">Filtros</h3><div class="filters-head-actions"><button class="btn small" id="limpar" type="button">Limpar filtros</button><button class="btn small" id="toggleFiltros" type="button" aria-expanded="true" aria-controls="camposFiltros"><span id="toggleFiltrosTexto">Recolher</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 10l5-5 5 5"/></svg></button></div></div>
+        <div id="resumoFiltros" class="meta" hidden></div>
+        <div class="filters-grid" id="camposFiltros">
+        <div class="f f-busca"><label for="q">Palavra-chave</label><input type="search" id="q" placeholder="Título ou veículo"></div>
         <div class="f"><label for="fTom">Tom</label><select id="fTom"></select></div>
         <div hidden><select id="fAssunto" aria-label="Assunto (legado)"></select></div>
         <div class="f"><label for="fAlcance">Abrangência do veículo</label><select id="fAlcance"></select></div>
         <div class="f"><label for="fVeic">Veículo</label><select id="fVeic"></select></div>
         <div hidden><select id="fOrigem" aria-label="Origem (legado)"></select></div>
         <div class="f"><label for="fEditorial">Situação editorial</label><select id="fEditorial"><option value="valida">Notícias validadas</option><option value="pendente">Aguardando validação</option><option value="institucional">Comunicação institucional externa</option><option value="descartada">Descartadas</option><option value="todas">Todas as situações</option></select></div><input type="checkbox" id="fDesc" hidden aria-hidden="true" tabindex="-1">
+        </div>
+      </section>
+      <div class="materias-toolbar noprint">
         <div class="count" id="contagem" role="status" aria-live="polite"></div>
-        <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
-        <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button> <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
-      </aside>
+        <div class="actions">
+          <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
+          <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button>
+          <button class="btn small" id="btnImportRev" type="button">Importar revisões</button><input id="inputRev" type="file" accept=".json,application/json" hidden>
+        </div>
+      </div>
       <section>
         <div class="list" id="lista"></div>
       </section>
@@ -637,6 +656,7 @@ function kpis(){
 }
 function selOpts(lista,atual,vazio){ return '<option value="">'+vazio+'</option>'+lista.map(function(a){return '<option'+(a===atual?' selected':'')+'>'+a+'</option>';}).join(''); }
 function lista(){
+  atualizarResumoFiltros();
   var its=filtrar(); $('contagem').textContent=its.length+(its.length===1?' matéria':' matérias');
   var pend=ativas(its).filter(function(r){return r.tom==='Pendente';}).length;
   $('btnLote').textContent=pend?'Classificar em lote ('+pend+')':'Classificar em lote';
@@ -1076,6 +1096,23 @@ $('periodo').addEventListener('change',function(){periodoKey=this.value;atualiza
 ['cIni','cFim'].forEach(function(id){mascara($(id));$(id).addEventListener('input',atualizar);});
 mascara($('nData'));
 ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem','fDesc','fEditorial'].forEach(function(id){$(id).addEventListener('input',function(){lista();});$(id).addEventListener('change',function(){lista();});});
+function atualizarResumoFiltros(){
+  var partes=[], q=$('q').value.trim();
+  if(q)partes.push('Busca: '+q);
+  ['fTom','fAlcance','fVeic','fEditorial'].forEach(function(id){
+    var el=$(id), opt=el.selectedOptions[0];
+    if(el.value&&opt)partes.push(opt.textContent);
+  });
+  $('resumoFiltros').textContent=partes.length?'Filtros aplicados: '+partes.join(' · '):'Sem filtros adicionais.';
+}
+$('toggleFiltros').onclick=function(){
+  var aberto=this.getAttribute('aria-expanded')==='true';
+  this.setAttribute('aria-expanded',String(!aberto));
+  $('camposFiltros').hidden=aberto;
+  $('resumoFiltros').hidden=!aberto;
+  $('toggleFiltrosTexto').textContent=aberto?'Expandir':'Recolher';
+  atualizarResumoFiltros();
+};
 $('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;$('fEditorial').value='valida';lista();};
 
 function eficienciaFontes(its){
