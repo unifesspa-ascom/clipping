@@ -1,0 +1,14 @@
+# Carajás em Foco — amostra revisada em 13/12/2026
+
+Das 35 pendências do portal, oito páginas originais foram lidas até o aviso de comentários, excluindo recomendações e demais elementos. Sete sem menção institucional no corpo; uma sobre o PSR confirmada. A notícia sobre jogo de tecnologia é da Faculdade Serra Dourada, e a menção recuperada aparece na recomendação de uma matéria distinta. Não inferir pertinência pelo título isolado.
+
+- [dolescente é apreendido com drogas no Residencial Magalhães II, em Marabá](https://carajasemfoco.com.br/noticia/10636/dolescente-e-apreendido-com-drogas-no-residencial-magalhaes-ii-em-maraba) — descartada por ausência de menção no corpo.
+- [Vereador é alvo de tiros enquanto trafegava por rodovia no interior do Pará](https://carajasemfoco.com.br/noticia/10635/vereador-e-alvo-de-tiros-enquanto-trafegava-por-rodovia-no-interior-do-para) — descartada por ausência de menção no corpo.
+- [Senado aprova proposta que torna feminicídio e estupro imprescritíveis](https://carajasemfoco.com.br/noticia/10632/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis) — descartada por ausência de menção no corpo.
+- [Prefeitura de Marabá leva programação de Natal à Praça dos Sonhos, em São Félix](https://carajasemfoco.com.br/noticia/10634/prefeitura-de-maraba-leva-programacao-de-natal-a-praca-dos-sonhos-em-sao-felix) — descartada por ausência de menção no corpo.
+- [Polícia recupera motocicleta furtada e prende suspeito após negociação pela internet em Marabá](https://carajasemfoco.com.br/noticia/10638/policia-recupera-motocicleta-furtada-e-prende-suspeito-apos-negociacao-pela-internet-em-maraba) — descartada por ausência de menção no corpo.
+- [Governo reconhece mais oito cidades do Pará afetadas por desastres](https://carajasemfoco.com.br/noticia/10633/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres) — descartada por ausência de menção no corpo.
+- [Universitários de Canaã desenvolvem jogo para ensinar tecnologia](https://carajasemfoco.com.br/noticia/10611/universitarios-de-canaa-desenvolvem-jogo-para-ensinar-tecnologia) — descartada por ausência de menção no corpo.
+- [Unifesspa deixa o Sisu e anuncia seleção própria com 1.360 vagas para 2027](https://carajasemfoco.com.br/noticia/10607/unifesspa-deixa-o-sisu-e-anuncia-selecao-propria-com-1-360-vagas-para-2027) — válida: texto confirma cobertura do processo seletivo da Unifesspa.
+
+Outras 27 pendências do portal não alteradas; página 10540 inacessível pelo navegador de pesquisa. Não alterado extrator sem evidência do HTML bruto e teste real do template. Os registros descartados são preservados com descarte_auditado; não foram apagados. Supabase e classificação de tom não consultados nem alterados. Base 1024, válidas 737, pendentes 191, institucionais 49, descartadas 47, CSV 977. As dez pendências de documentos do PR #48 ainda constam na base; sua aplicação é independente.

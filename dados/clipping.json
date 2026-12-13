@@ -841,12 +841,14 @@
   "fontes": [
    "Carajás em Foco"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
+  "diagnostico_leitura": "leitura_manual_corpo_sem_mencao",
+  "verificada": true,
   "evidencia_corpo": false,
-  "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "mencoes": 0,
+  "motivo": "Auditoria manual da publicação original: corpo da matéria sem menção à Unifesspa; referências externas ao texto não constituem cobertura institucional.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -861,12 +863,14 @@
   "fontes": [
    "Carajás em Foco"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
+  "diagnostico_leitura": "leitura_manual_corpo_sem_mencao",
+  "verificada": true,
   "evidencia_corpo": false,
-  "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "mencoes": 0,
+  "motivo": "Auditoria manual da publicação original: corpo da matéria sem menção à Unifesspa; referências externas ao texto não constituem cobertura institucional.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -881,12 +885,14 @@
   "fontes": [
    "Carajás em Foco"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
+  "diagnostico_leitura": "leitura_manual_corpo_sem_mencao",
+  "verificada": true,
   "evidencia_corpo": false,
-  "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "mencoes": 0,
+  "motivo": "Auditoria manual da publicação original: corpo da matéria sem menção à Unifesspa; referências externas ao texto não constituem cobertura institucional.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -901,12 +907,14 @@
   "fontes": [
    "Carajás em Foco"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
+  "diagnostico_leitura": "leitura_manual_corpo_sem_mencao",
+  "verificada": true,
   "evidencia_corpo": false,
-  "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "mencoes": 0,
+  "motivo": "Auditoria manual da publicação original: corpo da matéria sem menção à Unifesspa; referências externas ao texto não constituem cobertura institucional.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -921,12 +929,14 @@
   "fontes": [
    "Carajás em Foco"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
+  "diagnostico_leitura": "leitura_manual_corpo_sem_mencao",
+  "verificada": true,
   "evidencia_corpo": false,
-  "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "mencoes": 0,
+  "motivo": "Auditoria manual da publicação original: corpo da matéria sem menção à Unifesspa; referências externas ao texto não constituem cobertura institucional.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -941,12 +951,14 @@
   "fontes": [
    "Carajás em Foco"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
+  "diagnostico_leitura": "leitura_manual_corpo_sem_mencao",
+  "verificada": true,
   "evidencia_corpo": false,
-  "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "mencoes": 0,
+  "motivo": "Auditoria manual da publicação original: corpo da matéria sem menção à Unifesspa; referências externas ao texto não constituem cobertura institucional.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -2370,12 +2382,14 @@
    "Carajás em Foco",
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
+  "diagnostico_leitura": "leitura_manual_corpo_sem_mencao",
+  "verificada": true,
   "evidencia_corpo": false,
-  "mencoes": 7,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "mencoes": 0,
+  "motivo": "Auditoria manual da publicação original: corpo da matéria sem menção à Unifesspa; referências externas ao texto não constituem cobertura institucional.",
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-07",
@@ -2392,12 +2406,11 @@
    "Carajás em Foco",
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 13,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-07",
