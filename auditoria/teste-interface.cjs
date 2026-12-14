@@ -149,7 +149,23 @@ const server=http.createServer((req,res)=>{
  assert.match(await page.locator('#relatorioGeral').evaluate(el=>getComputedStyle(el).fontFamily),/^Montserrat/);
  assert.equal(await page.locator('link[href*="Atkinson"]').count(),0);
  assert.match(await page.locator('#relatorioTom .donut-legend').innerText(),/Positivas[\s\S]*50%/);
- assert.equal(await page.locator('#relatorioEvolucao .trend-chart').count(),1);
+ assert.equal(await page.locator('#relatorioEvolucao .tom-chart').count(),1);
+ assert.equal(await page.locator('#relatorioEvolucao .trend-line').count(),0);
+ assert.match(await page.locator('#relatorioEvolucao').innerText(),/Distribuição do tom por mês/);
+ assert.equal(await page.locator('#relatorioEvolucao .tom-bar').count(),36);
+ assert.equal(await page.locator('#relatorioEvolucao .tom-bar[data-tom="Positivo"][data-valor="1"]').count(),1);
+ assert.equal(await page.locator('#relatorioEvolucao .tom-bar[data-tom="Neutro"][data-valor="1"]').count(),1);
+ assert.equal(await page.locator('#relatorioEvolucao .tom-bar[data-tom="Negativo"][data-valor="0"]').count(),12);
+ const mensal=await page.evaluate(()=>{
+   const c=window.__clip;
+   const ev=c.evolucao([{data:'2027-01-02',tom:'Positivo'},{data:'2027-01-03',tom:'Positivo'},{data:'2027-01-04',tom:'Negativo'},{data:'2027-01-05',tom:'Pendente'}],{ini:'2027-01-01',fim:'2027-01-10'},'mes');
+   return {modo:ev.modo,serie:ev.serie,html:c.tomMensalHtml(ev)};
+ });
+ assert.equal(mensal.modo,'mes');
+ assert.deepEqual(mensal.serie,[{label:'jan/27',n:4,Positivo:2,Neutro:0,Negativo:1,Pendente:1}]);
+ assert.match(mensal.html,/data-tom="Negativo" data-valor="1"/);
+ assert.doesNotMatch(mensal.html,/data-tom="Pendente"/);
+ assert.doesNotMatch(mensal.html,/NaN|Infinity/);
  assert.equal(await page.locator('#relatorioEvolucao details').getAttribute('open'),null);
  assert.equal(await page.locator('#viewRelatorio .section-number').count(),8);
  await page.locator('#relatorioEvolucao details summary').click();
