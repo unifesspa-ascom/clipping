@@ -156,6 +156,19 @@ dialog::backdrop{background:rgba(10,20,15,.55)}
 .rep .destaque h4 a:hover{text-decoration:underline}
 .rep .capa{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .lote{display:grid;gap:10px}
+#dlgLote.multiplo{max-width:980px}
+.avaliacao-linha{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:7px;min-width:0}
+.avaliacao-linha:focus{outline:2px solid var(--accent);outline-offset:2px}
+.avaliacao-linha:focus-within{border-color:var(--accent)}
+.multi-atalhos{padding:8px 10px;background:var(--bg);border-radius:8px;line-height:1.7}
+.multi-atalhos kbd{font:inherit;font-weight:700;border:1px solid var(--line);border-radius:4px;padding:1px 4px;background:var(--surface)}
+.avaliacao-linha h4{font-size:15px;margin:0;overflow-wrap:anywhere}
+.avaliacao-linha h4 a{color:inherit}
+.avaliacao-linha label{display:grid;gap:4px;font-size:13px;font-weight:700}
+.avaliacao-linha select{width:100%;max-width:360px}
+.avaliacao-linha .resumo{font-size:13px;line-height:1.5;overflow-wrap:anywhere}
+#dlgLote.multiplo .df{flex-wrap:wrap}
+#avaliacaoStatus{font-weight:700}
 .lote .cab{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
 .lote h4{margin:0;font-size:17px;font-weight:700;line-height:1.35}
 .lote h4 a{color:inherit}
@@ -371,7 +384,8 @@ a{color:var(--accent-ink)}
         <div class="count" id="contagem" role="status" aria-live="polite"></div>
         <div class="actions">
           <button class="btn small" id="btnValidarLote" type="button" hidden>Revisar pertinência</button>
-          <button class="btn small" id="btnLote" type="button">Classificar em lote</button>
+          <button class="btn small" id="btnLote" type="button">Classificar uma a uma</button>
+          <button class="btn small primary" id="btnMultiLote" type="button">Avaliar em lotes</button>
           <button class="btn small" id="btnCsv" type="button">Baixar planilha (.csv)</button>
         </div>
       </div>
@@ -456,7 +470,7 @@ var selBol=[], editing={};
    $('syncSubmit').disabled=sharedBusy||!sync;
    $('syncSair').disabled=sharedBusy;
    $('btnNew').disabled=!sharedCanEdit();
-   if(shared){$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;$('btnValidarLote').disabled=!sharedCanEdit()||!pertinenciaNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
+   if(shared){$('btnMultiLote').disabled=!sharedCanEdit()||!avaliaveisNaTela().length;$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;$('btnValidarLote').disabled=!sharedCanEdit()||!pertinenciaNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
    document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
    ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnBol'].forEach(function(id){if($(id))$(id).disabled=!acesso||!sharedReady;});
  }
@@ -738,9 +752,11 @@ function lista(){
   atualizarResumoFiltros();
   var its=filtrar(); $('contagem').textContent=its.length+(its.length===1?' matéria':' matérias');
   var pend=ativas(its).filter(function(r){return r.tom==='Pendente';}).length;
-  $('btnLote').textContent=pend?'Classificar em lote ('+pend+')':'Classificar em lote';
+  $('btnLote').textContent=pend?'Classificar uma a uma ('+pend+')':'Classificar uma a uma';
   $('btnLote').disabled=!pend;
   var revisar=its.filter(function(r){return situacaoEditorial(r)==='pendente';}).length;
+  $('btnMultiLote').textContent='Avaliar em lotes ('+(pend+revisar)+')';
+  $('btnMultiLote').disabled=!sharedCanEdit()||!(pend+revisar);
   $('btnValidarLote').hidden=!revisar;$('btnValidarLote').disabled=!revisar;
   $('btnValidarLote').textContent='Revisar pertinência ('+revisar+')';
   if(!its.length){ $('lista').innerHTML='<div class="empty">Nenhuma matéria encontrada neste período com esses filtros.</div>'; syncUi(); return; }
@@ -783,7 +799,7 @@ var fila=[], filaPos=0, feitos=0, desfazer=[], modoLote='tom';
 function pendentesNaTela(){ return ativas(filtrar()).filter(function(r){return r.tom==='Pendente';}); }
 function pertinenciaNaTela(){return filtrar().filter(function(r){return situacaoEditorial(r)==='pendente';});}
 function abrirLote(modo){
-  if(!sharedCanEdit())return; modoLote=modo==='pertinencia'?'pertinencia':'tom';
+  if(!sharedCanEdit())return; $('dlgLote').classList.remove('multiplo'); modoLote=modo==='pertinencia'?'pertinencia':'tom';
   var titulo=modoLote==='pertinencia'?'Revisar pertinência':'Classificar em lote';
   $('loteTitulo').textContent=titulo;$('dlgLote').setAttribute('aria-label',titulo);
   fila=(modoLote==='pertinencia'?pertinenciaNaTela():pendentesNaTela()).map(function(r){return Object.assign({},r,{syncVersao:sharedVersion(r.id)});}); filaPos=0; feitos=0; desfazer=[];
@@ -836,7 +852,7 @@ async function loteAcao(a){
 }
 $('dlgLote').addEventListener('click',function(e){ var b=e.target.closest('[data-lote]'); if(b&&!b.disabled) loteAcao(b.getAttribute('data-lote')); });
 $('dlgLote').addEventListener('keydown',function(e){
-  if(e.repeat||e.ctrlKey||e.altKey||e.metaKey)return;
+  if(modoLote==='multiplo'||e.repeat||e.ctrlKey||e.altKey||e.metaKey)return;
   if(e.key==='1') loteAcao(modoLote==='pertinencia'?'validar':'Positivo');
   else if(e.key==='2') loteAcao(modoLote==='pertinencia'?'descartar':'Neutro');
   else if(e.key==='3') loteAcao(modoLote==='pertinencia'?'pular':'Negativo');
@@ -848,6 +864,141 @@ $('dlgLote').addEventListener('keydown',function(e){
 $('dlgLote').addEventListener('close',function(){ atualizar(); });
 $('btnLote').onclick=function(){abrirLote('tom');};
 $('btnValidarLote').onclick=function(){abrirLote('pertinencia');};
+
+/* Avaliação em páginas: decisões explícitas, persistência individual com controle de versão. */
+var multiFila=[],multiInicio=0,multiSalvos=0,multiGravando=false;
+var MULTI_TAMANHO=10;
+function avaliaveisNaTela(){
+  var ids=new Set();
+  return filtrar().filter(function(r){
+    var sit=situacaoEditorial(r);
+    if(ids.has(r.id)||!(sit==='pendente'||(sit==='valida'&&r.tom==='Pendente')))return false;
+    ids.add(r.id);return true;
+  });
+}
+function multiOpcoes(r){
+  return situacaoEditorial(r)==='pendente'?
+    [['validar','Validar (tom a classificar)'],['validar:Positivo','Validar e classificar: positiva'],['validar:Neutro','Validar e classificar: neutra'],['validar:Negativo','Validar e classificar: negativa'],['descartar','Descartar — fora do escopo']]:
+    [['Positivo','Positiva'],['Neutro','Neutra'],['Negativo','Negativa']];
+}
+function multiPatch(r,acao){
+  if(!multiOpcoes(r).some(function(o){return o[0]===acao;}))return null;
+  if(acao==='descartar')return {descartada:true};
+  if(acao==='validar')return {situacao_editorial:'valida',descartada:false};
+  if(acao.startsWith('validar:'))return {situacao_editorial:'valida',descartada:false,tom:acao.split(':')[1],revisado:true};
+  return {tom:acao,revisado:true};
+}
+function abrirMultiLote(){
+  if(!sharedCanEdit())return;
+  multiFila=avaliaveisNaTela().map(function(r){return Object.assign({},r,{syncVersao:sharedVersion(r.id)});});
+  if(!multiFila.length)return;
+  multiInicio=0;multiSalvos=0;multiGravando=false;modoLote='multiplo';
+  $('dlgLote').classList.add('multiplo');$('dlgLote').setAttribute('aria-label','Avaliar em lotes');
+  $('loteTitulo').textContent='Avaliar em lotes';pintarMultiLote();
+  if(!$('dlgLote').open)$('dlgLote').showModal();
+  focarMulti(0);
+}
+function focarMulti(i){
+  var linhas=$('loteBody').querySelectorAll('.avaliacao-linha');
+  if(linhas.length)linhas[Math.max(0,Math.min(i,linhas.length-1))].focus();
+}
+function multiEscolhas(){
+  return Array.from($('loteBody').querySelectorAll('[data-multi-pos]')).filter(function(s){return !!s.value;});
+}
+function multiStatus(){
+  var n=multiEscolhas().length;
+  $('avaliacaoStatus').textContent=n+(n===1?' decisão':' decisões')+' para salvar · '+multiSalvos+' confirmada'+(multiSalvos===1?'':'s')+' nesta sessão';
+  $('multiSalvar').disabled=multiGravando||!n||!sharedCanEdit();
+  $('multiProximo').disabled=multiGravando||n>0;
+}
+function pintarMultiLote(){
+  var total=multiFila.length,fim=Math.min(total,multiInicio+MULTI_TAMANHO);
+  if(multiInicio>=total){
+    $('loteBody').innerHTML='<div class="empty" tabindex="-1">Fim da fila. '+multiSalvos+' decisões confirmadas. Matérias sem decisão permanecem disponíveis na lista.</div>';
+    $('loteFoot').innerHTML='<button type="button" class="btn primary" data-multi="fechar">Concluir</button>';
+    focarLote();return;
+  }
+  $('loteBody').innerHTML='<div class="meta">Matérias '+(multiInicio+1)+'–'+fim+' de '+total+' nos filtros atuais. Leia o resumo e, quando necessário, a publicação original. Escolha apenas decisões que você revisou. As opções vazias não são gravadas. Os títulos com seta abrem a publicação em outra aba.</div>'+
+    '<div class="meta multi-atalhos" id="multiAtalhos"><strong>Atalhos no cartão em foco:</strong> <kbd>1</kbd> positiva · <kbd>2</kbd> neutra · <kbd>3</kbd> negativa (validam a pendência junto com o tom) · <kbd>4</kbd> só validar · <kbd>5</kbd> descartar pendência · <kbd>0</kbd> limpar decisão · <kbd>↑</kbd>/<kbd>↓</kbd> navegar · <kbd>O</kbd> abrir notícia · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> salvar. Use Tab para acessar os controles normalmente.</div>'+
+    multiFila.slice(multiInicio,fim).map(function(r,i){
+      var pos=multiInicio+i,link=safeUrl(r.link),pend=situacaoEditorial(r)==='pendente';
+      return '<article class="avaliacao-linha" tabindex="0" aria-label="Matéria '+(pos+1)+': '+esc(r.titulo)+'" aria-describedby="multiAtalhos"><div class="meta">'+esc(r.veiculo||'Veículo não informado')+' · '+fmt(r.data)+' · '+(pend?'Aguardando validação':'Tom a classificar')+'</div>'+
+        '<h4>'+(link?'<a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(r.titulo)+' (abre em nova aba)">'+esc(r.titulo)+' ↗</a>':esc(r.titulo))+'</h4>'+
+        '<div class="resumo">'+esc(r.resumo||'Resumo indisponível. Consulte a matéria original antes de decidir.')+'</div>'+
+        (pend?'<div class="meta"><strong>Pendência:</strong> '+esc(motivoPendente(r))+'</div>':'')+
+        '<label>Decisão <select data-multi-pos="'+pos+'" aria-label="Decisão: '+esc(r.titulo)+'"><option value="">Sem decisão nesta sessão</option>'+multiOpcoes(r).map(function(o){return '<option value="'+esc(o[0])+'">'+esc(o[1])+'</option>';}).join('')+'</select></label></article>';
+    }).join('');
+  $('loteFoot').innerHTML='<span id="avaliacaoStatus" class="meta" role="status" aria-live="polite"></span><span class="sp"></span>'+
+    '<button type="button" class="btn" data-multi="proximo" id="multiProximo">Próximo lote</button>'+
+    '<button type="button" class="btn primary" data-multi="salvar" id="multiSalvar" disabled>Salvar decisões</button>';
+  multiStatus();if($('dlgLote').open)focarMulti(0);
+}
+async function salvarMultiLote(){
+  if(multiGravando||!sharedCanEdit())return;
+  var decisoes=multiEscolhas().map(function(s){return {r:multiFila[Number(s.dataset.multiPos)],acao:s.value};});
+  if(!decisoes.length)return;
+  if(!confirm('Gravar '+decisoes.length+' decisões editoriais? As matérias sem decisão não serão alteradas.'))return;
+  multiGravando=true;
+  $('dlgLote').querySelector('[data-close]').disabled=true;
+  $('loteBody').querySelectorAll('select').forEach(function(s){s.disabled=true;});
+  multiStatus();
+  var confirmados=0,falhou=false;
+  try{
+    for(var d of decisoes){
+      var patch=multiPatch(d.r,d.acao);
+      if(!patch||!await setOver(d.r.id,patch,d.r.syncVersao)){falhou=true;break;}
+      confirmados++;multiSalvos++;
+      if($('avaliacaoStatus'))$('avaliacaoStatus').textContent=confirmados+' de '+decisoes.length+' decisões confirmadas neste lote';
+    }
+  }finally{
+    multiGravando=false;$('dlgLote').querySelector('[data-close]').disabled=false;
+    if(falhou||!sharedReady){
+      if($('dlgLote').open)$('dlgLote').close();
+      alert(confirmados+' de '+decisoes.length+' decisões confirmadas. As demais não foram confirmadas. Confira o estado atualizado antes de reabrir o lote.');
+    }else{multiInicio+=MULTI_TAMANHO;pintarMultiLote();}
+  }
+}
+$('btnMultiLote').onclick=abrirMultiLote;
+$('dlgLote').addEventListener('keydown',function(e){
+  if(modoLote!=='multiplo'||multiGravando||e.repeat||e.altKey)return;
+  if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){
+    e.preventDefault();if($('multiSalvar')&&!$('multiSalvar').disabled)salvarMultiLote();return;
+  }
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+  // Só intercepta teclas no cartão em foco; links e selects mantêm a navegação nativa.
+  var linha=e.target.closest('.avaliacao-linha');
+  if(!linha||e.target!==linha)return;
+  var linhas=Array.from($('loteBody').querySelectorAll('.avaliacao-linha')),i=linhas.indexOf(linha);
+  var select=linha.querySelector('[data-multi-pos]'),r=multiFila[Number(select.dataset.multiPos)];
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    e.preventDefault();focarMulti(i+(e.key==='ArrowDown'?1:-1));return;
+  }
+  if(e.key.toLowerCase()==='o'){
+    var link=linha.querySelector('h4 a');if(link){e.preventDefault();link.click();}return;
+  }
+  var acao={'1':'Positivo','2':'Neutro','3':'Negativo','4':'validar','5':'descartar','0':''}[e.key];
+  if(acao===undefined)return;
+  e.preventDefault();
+  if(situacaoEditorial(r)==='pendente'&&['Positivo','Neutro','Negativo'].includes(acao))acao='validar:'+acao;
+  if(acao&&!multiPatch(r,acao))return;
+  select.value=acao;multiStatus();
+  if(acao&&i<linhas.length-1)focarMulti(i+1);
+});
+$('dlgLote').addEventListener('change',function(e){if(modoLote==='multiplo'&&e.target.matches('[data-multi-pos]'))multiStatus();});
+$('dlgLote').addEventListener('click',function(e){
+  if(modoLote!=='multiplo')return;
+  var b=e.target.closest('[data-multi]');if(!b||b.disabled||multiGravando)return;
+  if(b.dataset.multi==='salvar')salvarMultiLote();
+  else if(b.dataset.multi==='proximo'){if(!multiEscolhas().length){multiInicio+=MULTI_TAMANHO;pintarMultiLote();}}
+  else if(b.dataset.multi==='fechar')$('dlgLote').close();
+});
+$('dlgLote').addEventListener('cancel',function(e){
+  if(modoLote==='multiplo'&&(multiGravando||(multiEscolhas().length&&!confirm('Sair sem salvar as decisões deste lote?'))))e.preventDefault();
+});
+$('dlgLote').addEventListener('click',function(e){
+  if(modoLote==='multiplo'&&e.target.closest('[data-close]')&&(multiGravando||(multiEscolhas().length&&!confirm('Sair sem salvar as decisões deste lote?')))){e.preventDefault();e.stopImmediatePropagation();}
+},true);
+
 
 /* Repercussão: agrupamento conservador, sem alterar registros ou tom. */
 var PALAVRAS_COMUNS=new Set('a o as os de da do das dos em no na nos nas e ou para por com um uma ao aos que se sua seu sobre entre pelo pela pelos pelas unifesspa universidade federal sul sudeste para brasil'.split(' '));
