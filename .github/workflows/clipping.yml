@@ -2,7 +2,7 @@ name: Clipping
 
 on:
   schedule:
-    - cron: "17 9 * * *"      # todo dia, 06h17 em Marabá (09h17 UTC)
+    - cron: "43 23 * * *"     # todo dia, 20h43 em Marabá (23h43 UTC)
   workflow_dispatch:           # botão "Run workflow" para rodar na hora
     inputs:
       inicio:
