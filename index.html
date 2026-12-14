@@ -898,7 +898,7 @@ function multiEscolhas(){
 }
 function multiStatus(){
   var n=multiEscolhas().length;
-  $('avaliacaoStatus').textContent=n+' decisão'+(n===1?'':'ões')+' para salvar · '+multiSalvos+' confirmada'+(multiSalvos===1?'':'s')+' nesta sessão';
+  $('avaliacaoStatus').textContent=n+(n===1?' decisão':' decisões')+' para salvar · '+multiSalvos+' confirmada'+(multiSalvos===1?'':'s')+' nesta sessão';
   $('multiSalvar').disabled=multiGravando||!n||!sharedCanEdit();
   $('multiProximo').disabled=multiGravando||n>0;
 }
