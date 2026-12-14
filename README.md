@@ -54,7 +54,7 @@ Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal
 
 ## 4. Coleta, operação e monitoramento
 
-O workflow **Clipping** roda diariamente às 09:17 UTC (06:17 em Marabá), com o parâmetro `--dias 7`. Também pode ser executado manualmente com datas e fontes selecionadas. O intervalo de datas do coletor é inclusivo. Não repita coletas indiscriminadamente.
+O workflow **Clipping** está programado diariamente para 09:17 UTC (06:17 em Marabá), com o parâmetro `--dias 7`. Também pode ser executado manualmente com datas e fontes selecionadas. O intervalo de datas do coletor é inclusivo. Não repita coletas indiscriminadamente.
 
 ```bash
 python -m unittest -v teste_coletar
@@ -143,6 +143,8 @@ Scripts retirados:
 
 Prioridades de manutenção: acompanhar a coleta diária e a classificação editorial, preservar revisões e conciliar duplicidades somente quando necessário. Não ampliar fontes nem repetir retrospectivas sem evidência de lacuna. O extrator experimental Carajás em Foco (PR #51) fica fora da rotina enquanto a validação real estiver bloqueada. Avaliar com a CTIC autenticação institucional via OIDC/SSO, governança de acesso e, se for necessário restringir o acervo estático, hospedagem/API com autorização efetiva. O Supabase já centraliza revisões, contas e histórico; não é necessário migrar novamente essa função.
 
+**Backup editorial:** as avaliações confirmadas ficam no Supabase e não dependem de exportação pela equipe de jornalismo. A cópia de segurança é uma tarefa administrativa independente do banco de produção. Está previsto avaliar o Google Drive da conta institucional da ASCOM como destino privado, com acesso restrito, política de retenção, verificação de integridade e teste de restauração isolado. Essa integração ainda não foi configurada; não considerar um backup concluído sem confirmar que o arquivo foi armazenado. Não publicar cópias editoriais no GitHub público.
+
 
 **Ampliação regional (12/12/2026):** CKS Online e Ver-o-Fato: WordPress e RSS; Estado do Pará Online: RSS complementar à busca direcionada; Belém.com.br: somente Google/Bing direcionados, acesso direto não confirmado. [Diagnóstico](auditoria/diagnostico-quatro-portais-2026-12-12.md).
 
@@ -158,7 +160,7 @@ Prioridades de manutenção: acompanhar a coleta diária e a classificação edi
 **Triagem de documentos e catálogos (13/12/2026):** regras restritas a caminhos específicos de ACAD (catálogos de graduação), ValorFinal (cadastros e fichas de editais), Cadernos de InterPesquisas (artigos acadêmicos) e Atlas Público (reproduções do DOU). Não bloqueiam notícias dos mesmos domínios. Os dez registros foram marcados como descartados no PR #52, preservando registros e IDs. Não altera Supabase. Ver auditoria/triagem-documentos-2026-12-13.md.
 
 
-**Interface (13/12/2026):** navegação principal lateral em telas amplas e três botões identificados em telas menores; Visão geral, Matérias e Relatório. A visão geral distingue situação editorial de tom, usa roscas com valores textuais, série temporal de volume a partir de zero com tabela de dados e ranking horizontal de veículos. A metodologia e gráficos dos relatórios existentes permanecem inalterados.
+**Interface (13/12/2026):** navegação principal lateral em telas amplas e três botões identificados em telas menores; Visão geral, Matérias e Relatório. A visão geral distingue situação editorial de tom, usa roscas com valores textuais, série temporal de volume a partir de zero com tabela de dados e ranking horizontal de veículos. O relatório geral usa rosca de distribuição de tom, série temporal de volume e tabela de dados, mantendo as fórmulas dos indicadores. Os PDFs do relatório geral e do RGI são independentes.
 
 
 **Sessão persistente:** a opção Manter-me conectado permite restaurar a sessão local do Supabase sem armazenar a senha, usando tokens de sessão e renovação no armazenamento do navegador, com bloqueio de renovação entre abas compatíveis. A autorização de membro ativo é novamente verificada na restauração e nas consultas. Sair remove a sessão local e solicita revogação da sessão correspondente. Não use a opção em computadores compartilhados. O armazenamento local é acessível a scripts da mesma origem (inclusive outros projetos GitHub Pages dessa origem); a proteção forte requer origem isolada e arquitetura de sessão apropriada. Não altera o prazo dos tokens nem políticas do Supabase.
