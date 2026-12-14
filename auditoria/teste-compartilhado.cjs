@@ -149,18 +149,34 @@ const server=http.createServer((req,res)=>{
  await remembered.reload();await remembered.locator('#syncForm').waitFor();assert.equal(await remembered.locator('#appClipping').isVisible(),false);
  await login(remembered,'admin@example.invalid',true);revoked=true;await remembered.evaluate(()=>{const k=ClippingSync.storageKey,v=JSON.parse(localStorage.getItem(k));v.expires=1;localStorage.setItem(k,JSON.stringify(v));});await remembered.reload();await remembered.waitForFunction(()=>document.querySelector('#syncLoginStatus').textContent.includes('Sessão expirada'));assert.equal(await remembered.evaluate(()=>localStorage.getItem(ClippingSync.storageKey)),null);
  // Avaliação simultânea: respeita os filtros, não salva decisões vazias e usa versões individuais.
- rows.clear();fixture.push({titulo:'Pendência de teste',veiculo:'Jornal C',data:'2026-11-03',verificada:false,situacao_editorial:'pendente'});
+ rows.clear();fixture.push({titulo:'Pendência de teste',veiculo:'Jornal C',data:'2026-11-03',link:'https://example.invalid/pendencia',verificada:false,situacao_editorial:'pendente'});
  const multi=await open();await login(multi);await multi.locator('#fEditorial').selectOption('todas');
  await multi.locator('#btnMultiLote').click();
  assert.equal(await multi.locator('[data-multi-pos]').count(),3);
  assert.equal(await multi.locator('#multiSalvar').isDisabled(),true);
  const nAntes=writes;
  const escolha=(nome)=>multi.locator('.avaliacao-linha').filter({hasText:nome}).locator('select');
- await escolha('Pendência de teste').selectOption('validar:Neutro');
- await escolha('Extensão de teste').selectOption('Positivo');
+ // O cartão recebe foco inicial; O abre a matéria original sem fechar o lote.
+ assert.match(await multi.evaluate(()=>document.activeElement.textContent),/Pendência de teste/);
+ const original=multi.locator('.avaliacao-linha').first().locator('h4 a');
+ assert.equal(await original.getAttribute('target'),'_blank');
+ await multi.context().route('https://example.invalid/pendencia',route=>route.fulfill({status:200,contentType:'text/html',body:'<h1>Matéria de teste</h1>'}));
+ const novaAba=multi.waitForEvent('popup');await multi.keyboard.press('o');
+ const aberta=await novaAba;await aberta.waitForURL('https://example.invalid/pendencia');
+ await aberta.close();assert.equal(await multi.locator('#dlgLote').isVisible(),true);
+ await multi.locator('.avaliacao-linha').first().focus();
+ await multi.keyboard.press('5');assert.equal(await escolha('Pendência de teste').inputValue(),'descartar');
+ await multi.keyboard.press('ArrowUp');await multi.keyboard.press('0');
+ assert.equal(await escolha('Pendência de teste').inputValue(),'');
+ await multi.keyboard.press('4');assert.equal(await escolha('Pendência de teste').inputValue(),'validar');
+ await multi.keyboard.press('ArrowUp');await multi.keyboard.press('2');
+ assert.equal(await escolha('Pendência de teste').inputValue(),'validar:Neutro');
+ assert.match(await multi.evaluate(()=>document.activeElement.textContent),/Extensão de teste/);
+ await multi.keyboard.press('1');assert.equal(await escolha('Extensão de teste').inputValue(),'Positivo');
+ assert.match(await multi.evaluate(()=>document.activeElement.textContent),/Pesquisa de teste/);
  assert.match(await multi.locator('#avaliacaoStatus').innerText(),/2 decisões/);
  assert.equal(writes,nAntes);
- await multi.locator('#multiSalvar').click();
+ await multi.keyboard.press('Control+Enter');
  await multi.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
  assert.equal(writes,nAntes+2);
  assert.equal([...rows.values()].some(r=>r.campos.tom==='Neutro'&&r.campos.situacao_editorial==='valida'),true);
