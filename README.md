@@ -90,7 +90,7 @@ O indicador **ASCOM-I01 / IN.PDI.81** usa outra fórmula:
 
 `(positivas + neutras) / todas as publicações externas validadas × 100`
 
-Na aba Relatório, a seção RGI apura o exercício selecionado independentemente dos filtros da lista e oferece PDF e CSV com os campos G6–O6 e Q6 do modelo RGI 2026. O resultado fica em branco se houver matérias válidas sem tom, base igual a zero ou dados/revisões indisponíveis. Pendências mantêm a situação **Em apuração**; a situação **Preliminar** não equivale a fechamento oficial. O escopo ampliado do indicador, a meta e o tema de materialidade devem ser validados pela área responsável antes do fechamento oficial. A cobertura de publicações externas não é comprovadamente exaustiva.
+Na aba Relatório, a seção RGI apura o exercício selecionado independentemente dos filtros da lista e oferece PDF e CSV com os campos G6–O6 e Q6 do modelo RGI 2026. O resultado fica em branco se houver matérias válidas sem tom, base igual a zero ou dados/revisões indisponíveis. A seção apresenta a fórmula em fração, com valores apurados e situação; os cartões de progresso abrem a avaliação em lotes ou a revisão individual. Os botões Copiar transferem o valor exato da célula oficial, sem rótulos; campos vazios e dados indisponíveis não podem ser copiados. A nota metodológica distingue coleta, validação/classificação e limitações. Os botões interativos não são impressos. Pendências mantêm a situação **Em apuração**; a situação **Preliminar** não equivale a fechamento oficial. O escopo ampliado do indicador, a meta e o tema de materialidade devem ser validados pela área responsável antes do fechamento oficial. A cobertura de publicações externas não é comprovadamente exaustiva.
 
 ## 6. Manutenção e testes
 
