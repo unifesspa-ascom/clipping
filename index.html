@@ -331,6 +331,11 @@ a{color:var(--accent-ink)}
 .rep .donut-layout{max-width:560px;grid-template-columns:minmax(100px,150px) minmax(0,1fr);margin:16px 0}
 .rep .donut-row{font-size:13px}
 .rep .trend-chart{min-width:420px}
+.rep .tom-chart{min-width:690px}
+.rep .tom-chart-legenda{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:16px 0 8px;font-size:12px;color:var(--fg)}
+.rep .tom-chart-legenda span{display:inline-flex;align-items:center;gap:7px}
+.rep .tom-chart-legenda i{width:10px;height:10px;border-radius:2px}
+.rep .tom-chart-empty{text-align:center;margin:8px 0}
 .rep .report-section-link{display:inline-flex;align-items:center;font-weight:700;font-size:13px}
 .rep .report-table-note{margin:9px 0 0;color:var(--muted);font-size:12px}
 .rep .report-identity{display:none}
@@ -415,7 +420,8 @@ a{color:var(--accent-ink)}
   .rep .table-scroll,.rep .chart-scroll{overflow:visible}
   .rep table{width:100%;max-width:100%;font-size:10px}
   .rep thead{display:table-header-group}.rep tr{break-inside:avoid}
-  .rep .trend-chart{min-width:0;width:100%;max-height:65mm}
+  .rep .trend-chart,.rep .tom-chart{min-width:0;width:100%;max-height:65mm}
+  .rep .tom-chart-legenda{margin:8px 0;gap:12px;break-after:avoid}
   .rep .donut-layout{max-width:420px;grid-template-columns:110px 1fr}
   .rep a{color:var(--fg);text-decoration:underline}
 }
@@ -1287,11 +1293,11 @@ function rgiSecao(all){
 }
 /* ---------- relatório ---------- */
 function barras(pares,total,cor){ return pares.map(function(p){return '<div class="bar"><span class="lab" title="'+esc(p[0])+'">'+esc(p[0])+'</span><span class="tr"><i style="width:'+pct(p[1],total)+'%;background:'+(cor||'var(--accent)')+'"></i></span><span class="val">'+p[1]+' · '+pct1(p[1],total)+'</span></div>';}).join('')||'<div class="meta">Sem dados.</div>'; }
-function evolucao(its,f){
+function evolucao(its,f,modoFixo){
   if(!f||f.ini>f.fim) return {html:'<div class="meta">Período inválido.</div>',modo:''};
   var min=f.ini,max=f.fim;
   var d0=new Date(min+'T00:00:00'), d1=new Date(max+'T00:00:00'), span=Math.round((d1-d0)/864e5);
-  var modo=span<=35?'dia':span<=150?'semana':'mes', keys=[], rot={};
+  var modo=modoFixo==='mes'?'mes':span<=35?'dia':span<=150?'semana':'mes', keys=[], rot={};
   function dia(dt){return dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate());}
   if(modo==='dia'){ for(var i=0;i<=span;i++){var dt=new Date(d0.getTime()+i*864e5),k=dia(dt);keys.push(k);rot[k]=pad(dt.getDate())+'/'+pad(dt.getMonth()+1);} }
   else if(modo==='semana'){ for(var w=0;w<=Math.floor(span/7);w++){var dt2=new Date(d0.getTime()+w*7*864e5);keys.push(String(w));rot[w]=pad(dt2.getDate())+'/'+pad(dt2.getMonth()+1);} }
@@ -1301,7 +1307,7 @@ function evolucao(its,f){
   var maior=Math.max(0,...keys.map(function(k){return bk[k].n;})), mx=maior||1, step=Math.ceil(keys.length/12);
   var h='<div class="evo" aria-hidden="true">'+keys.map(function(k,i){var o=bk[k];return '<div class="col" title="'+rot[k]+(modo==='semana'?' (semana)':'')+': '+o.n+' matéria'+(o.n===1?'':'s')+'"><div class="bars">'+['Positivo','Neutro','Negativo','Pendente'].map(function(t){return o[t]?'<i style="height:'+(o[t]/mx*110)+'px;background:'+COR[t]+'"></i>':'';}).join('')+'</div><div class="l">'+(i%step===0?rot[k]:'&nbsp;')+'</div></div>';}).join('')+'</div>';
   var tabela='<details class="meta"><summary>Dados do gráfico em tabela</summary><div class="table-scroll" tabindex="0" role="region" aria-label="Tabela de evolução da cobertura"><table><thead><tr><th scope="col">Período</th><th scope="col">Positivas</th><th scope="col">Neutras</th><th scope="col">Negativas</th><th scope="col">A classificar</th><th scope="col">Total</th></tr></thead><tbody>'+keys.map(function(k){var o=bk[k];return '<tr><th scope="row">'+rot[k]+'</th><td>'+o.Positivo+'</td><td>'+o.Neutro+'</td><td>'+o.Negativo+'</td><td>'+o.Pendente+'</td><td>'+o.n+'</td></tr>';}).join('')+'</tbody></table></div></details>';
-  return {html:h+tabela,modo:modo,max:maior,serie:keys.map(function(k){return {label:rot[k],n:bk[k].n};}),tabela:tabela};
+  return {html:h+tabela,modo:modo,max:maior,serie:keys.map(function(k){return {label:rot[k],n:bk[k].n,Positivo:bk[k].Positivo,Neutro:bk[k].Neutro,Negativo:bk[k].Negativo,Pendente:bk[k].Pendente};}),tabela:tabela};
 }
 function tendenciaHtml(ev){
   if(!ev.serie||!ev.serie.length)return ev.html;
@@ -1313,6 +1319,25 @@ function tendenciaHtml(ev){
   var area=s.length>1?'<polygon class="trend-area" points="'+xx(0)+','+base+' '+pontos.join(' ')+' '+xx(s.length-1)+','+base+'"/>':'';
   var circles=s.map(function(o,i){return '<circle class="trend-point" cx="'+xx(i)+'" cy="'+yy(o.n)+'" r="'+(s.length>45?1.4:2.2)+'"><title>'+esc(o.label)+': '+o.n+' matéria(s)</title></circle>';}).join('');
   return '<div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico de evolução das matérias validadas"><svg class="trend-chart" viewBox="0 0 '+w+' '+ht+'" role="img" aria-label="Evolução das matérias validadas, escala iniciada em zero">'+linhas+area+'<polyline class="trend-line" points="'+pontos.join(' ')+'"/>'+circles+labels+'</svg></div>'+ev.tabela;
+}
+function tomMensalHtml(ev){
+  if(!ev.serie||!ev.serie.length)return ev.html;
+  var tipos=['Positivo','Neutro','Negativo'], nomes=['Positivas','Neutras','Negativas'], s=ev.serie;
+  var maior=Math.max(0,...s.map(function(o){return Math.max(o.Positivo,o.Neutro,o.Negativo);}));
+  var max=Math.max(4,Math.ceil(maior/4)*4), w=760,ht=235,left=42,right=16,top=16,base=198;
+  var largura=(w-left-right)/s.length, bw=Math.min(18,largura*.22), gap=Math.min(3,largura*.04);
+  function yy(n){return base-n/max*(base-top);}
+  var linhas=[0,1,2,3,4].map(function(i){var n=max*i/4,y=yy(n);return '<line class="gridline" x1="'+left+'" x2="'+(w-right)+'" y1="'+y+'" y2="'+y+'"/><text x="'+(left-8)+'" y="'+y+'" dy=".32em" text-anchor="end">'+n+'</text>';}).join('');
+  var grupos=s.map(function(o,i){
+    var centro=left+largura*(i+.5);
+    return '<g>'+tipos.map(function(t,j){
+      var n=o[t]||0,x=centro+(j-1)*(bw+gap)-bw/2,y=yy(n);
+      return '<rect class="tom-bar" data-tom="'+t+'" data-valor="'+n+'" x="'+x.toFixed(2)+'" y="'+y.toFixed(2)+'" width="'+bw.toFixed(2)+'" height="'+(base-y).toFixed(2)+'" rx="1.5" fill="'+COR[t]+'"><title>'+esc(o.label)+' · '+nomes[j]+': '+n+'</title></rect>';
+    }).join('')+'<text x="'+centro.toFixed(2)+'" y="220" text-anchor="middle">'+esc(o.label)+'</text></g>';
+  }).join('');
+  var legenda='<div class="tom-chart-legenda" aria-label="Legenda do gráfico">'+tipos.map(function(t,i){return '<span><i style="background:'+COR[t]+'" aria-hidden="true"></i>'+nomes[i]+'</span>';}).join('')+'</div>';
+  return legenda+(!maior?'<p class="meta tom-chart-empty">Nenhuma matéria com tom classificado neste exercício até o momento.</p>':'')+
+    '<div class="chart-scroll" tabindex="0" role="region" aria-label="Gráfico mensal de tom das matérias"><svg class="trend-chart tom-chart" viewBox="0 0 '+w+' '+ht+'" role="img" aria-label="Barras agrupadas de matérias positivas, neutras e negativas por mês, escala iniciada em zero. Consulte a tabela para os valores exatos.">'+linhas+grupos+'</svg></div>'+ev.tabela;
 }
 /* Mantém o tamanho visual dos rótulos em CSS px, independentemente da escala do SVG. */
 var trendResizeObserver=null;
@@ -1418,7 +1443,7 @@ function relatorio(){
     donutHtml([['Positivas',tons.Positivo,COR.Positivo],['Neutras',tons.Neutro,COR.Neutro],['Negativas',tons.Negativo,COR.Negativo]],cl,'classificadas')+
     '<p class="report-table-note">A cobertura de classificação é '+pctTom(cl,t)+' das '+t+' matérias validadas. O indicador oficial RGI utiliza outro denominador: todas as matérias validadas.</p></section>';
 
-  var ev=evolucao(its,f); h+='<section id="relatorioEvolucao"><h2>Evolução das inserções '+({dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo])+'</h2><p>Volume de matérias validadas ao longo do exercício, com escala iniciada em zero.</p>'+tendenciaHtml(ev)+'</section>';
+  var ev=evolucao(its,f,'mes'); h+='<section id="relatorioEvolucao"><h2>Distribuição do tom por mês</h2><p>Matérias validadas classificadas como positivas, neutras e negativas em cada mês do exercício. A escala começa em zero.</p>'+tomMensalHtml(ev)+'<p class="report-table-note">Matérias sem classificação aparecem apenas na tabela. Barras zeradas indicam ausência de matérias com aquele tom registrado, não necessariamente ausência de cobertura. '+(f.parcial?'O último mês pode estar incompleto.':'')+'</p></section>';
 
   h+='<section><h2>Abrangência dos veículos</h2><p>Classificação geográfica dos veículos, não audiência medida.</p>'+blocoAlcance(its,t)+'</section>';
   h+='<section><h2>Ranking de veículos</h2><p>Quem mais citou a universidade no período. Pos: positivas; Neu: neutras; Neg: negativas; Sem tom: a classificar.</p>'+ '<div class="table-scroll" tabindex="0" role="region" aria-label="Ranking de veículos">'+tabelaVeiculos(its,t)+'</div></section>';
@@ -1652,7 +1677,7 @@ async function restaurarSessao(){
 }
 window.addEventListener('storage',function(e){if(!sync||!shared||!sync.persistId||!(e.key===window.ClippingSync.storageKey||e.key===null))return;try{sync.checkStored();}catch(err){shared=false;sharedReady=false;clearInterval(sharedTimer);syncStatus('Sessão encerrada neste navegador.');atualizar();}});
 syncUi();
-window.__clip={tendenciaHtml:tendenciaHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase,veicAlcance:veicAlcance,coletaLocal:coletaLocal,estadoAtualizacao:estadoAtualizacao};
+window.__clip={tendenciaHtml:tendenciaHtml,tomMensalHtml:tomMensalHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase,veicAlcance:veicAlcance,coletaLocal:coletaLocal,estadoAtualizacao:estadoAtualizacao};
 })();
 </script>
 </body>
