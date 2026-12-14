@@ -67,6 +67,11 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('.item').count(),2);
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
+ assert.equal(await page.locator('#viewRelatorio #rgiRelatorio').count(),0);
+ await page.locator('#btnIrRgi').click();
+ assert.equal(await page.locator('#tabRgi').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#viewRgi').isVisible(),true);
+ assert.equal(await page.locator('#viewRelatorio').isVisible(),false);
  assert.equal(await page.locator('#btnRgiTom').innerText(),'Classificar tom (2)');
  assert.equal(await page.locator('#btnRgiValidar').innerText(),'Revisar pertinência (2)');
  assert.match(await page.locator('.rgi-formula').innerText(),/Todas as matérias validadas/);
@@ -78,13 +83,13 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#loteTitulo').innerText(),'Avaliar em lotes');
  assert.equal(await page.locator('#loteBody .avaliacao-linha').count(),2);
  await page.keyboard.press('Escape');
- await page.locator('[data-tab="relatorio"]').click();
+ await page.locator('[data-tab="rgi"]').click();
  await page.locator('#btnRgiTomLote').click();
  assert.equal(await page.locator('#fEditorial').inputValue(),'valida');
  assert.equal(await page.locator('#fTom').inputValue(),'Pendente');
  assert.equal(await page.locator('#loteBody .avaliacao-linha').count(),2);
  await page.keyboard.press('Escape');
- await page.locator('[data-tab="relatorio"]').click();
+ await page.locator('[data-tab="rgi"]').click();
  await page.locator('#btnRgiValidar').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
  assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
@@ -109,7 +114,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).descartada,primeiro),false);
  assert.equal(await page.evaluate(t=>window.__clip.todas().find(r=>r.titulo===t).tom,primeiro),'Pendente');
  await page.locator('[data-lote="fim"]').click();
- await page.locator('[data-tab="relatorio"]').click();
+ await page.locator('[data-tab="rgi"]').click();
  await page.locator('#btnRgiTom').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
  assert.equal(await page.locator('#fEditorial').inputValue(),'valida');
@@ -142,12 +147,11 @@ const server=http.createServer((req,res)=>{
  assert.match(await page.locator('#relatorioGeral').innerText(),/as avaliações são salvas no banco compartilhado/i);
  assert.equal(await page.locator('#relatorioTom .donut-figure').count(),1);
  assert.match(await page.locator('#relatorioGeral').evaluate(el=>getComputedStyle(el).fontFamily),/^Montserrat/);
- assert.match(await page.locator('#rgiRelatorio').evaluate(el=>getComputedStyle(el).fontFamily),/^Montserrat/);
  assert.equal(await page.locator('link[href*="Atkinson"]').count(),0);
  assert.match(await page.locator('#relatorioTom .donut-legend').innerText(),/Positivas[\s\S]*50%/);
  assert.equal(await page.locator('#relatorioEvolucao .trend-chart').count(),1);
  assert.equal(await page.locator('#relatorioEvolucao details').getAttribute('open'),null);
- assert.equal(await page.locator('#viewRelatorio .section-number').count(),9);
+ assert.equal(await page.locator('#viewRelatorio .section-number').count(),8);
  await page.locator('#relatorioEvolucao details summary').click();
  const materiasDownload=page.waitForEvent('download');await page.locator('#btnCsv2').click();
  const materiasCsv=fs.readFileSync(await (await materiasDownload).path(),'utf8');
@@ -163,6 +167,11 @@ const server=http.createServer((req,res)=>{
  assert(pdfGeral.length>10000);
  await page.evaluate(()=>document.body.classList.remove('geral-print'));
  await page.emulateMedia({media:'screen'});
+ await page.locator('#tabRgi').click();
+ assert.equal(await page.locator('#viewRelatorio').isVisible(),false);
+ assert.equal(await page.locator('#viewRgi').isVisible(),true);
+ assert.equal(await page.locator('.periodbar').isVisible(),false);
+ assert.match(await page.locator('#rgiRelatorio').evaluate(el=>getComputedStyle(el).fontFamily),/^Montserrat/);
  const rgi=page.locator('#rgiRelatorio');
  assert.match(await rgi.innerText(),/100%/);
  assert.equal(await page.locator('.rgi-resultado b').innerText(),'100%');
@@ -349,10 +358,11 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('[data-tab="noticias"]').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('#viewNoticias').isVisible(),true);
  await page.keyboard.press('End');
- assert.equal(await page.locator('[data-tab="relatorio"]').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('[data-tab="rgi"]').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#viewRgi').isVisible(),true);
  await page.keyboard.press('Home');
  assert.equal(await page.locator('[data-tab="painel"]').getAttribute('aria-selected'),'true');
- assert.equal(await page.locator('.app-nav .tab').count(),3);
+ assert.equal(await page.locator('.app-nav .tab').count(),4);
  assert.equal(await page.locator('#viewPainel .donut-figure').count(),2);
  assert.equal(await page.locator('#evoPanel .trend-chart').count(),1);
  assert.match(await page.locator('#editorialPanel').innerText(),/Pendentes/);
@@ -361,7 +371,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>{const ev=window.__clip.evolucao([],{ini:'2026-11-01',fim:'2026-11-01'});return /NaN|Infinity/.test(window.__clip.tendenciaHtml(ev));}),false);
  for(const width of [320,390,768,1280]){
    await page.setViewportSize({width,height:900});
-   for(const tab of ['painel','noticias','relatorio']){
+   for(const tab of ['painel','noticias','relatorio','rgi']){
      await page.locator('[data-tab="'+tab+'"]').click();
      const size=await page.evaluate(()=>({w:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
      assert(size.scroll<=size.w+1,'Overflow '+width+'px '+tab+': '+JSON.stringify(size));
