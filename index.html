@@ -158,6 +158,10 @@ dialog::backdrop{background:rgba(10,20,15,.55)}
 .lote{display:grid;gap:10px}
 #dlgLote.multiplo{max-width:980px}
 .avaliacao-linha{border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:7px;min-width:0}
+.avaliacao-linha:focus{outline:2px solid var(--accent);outline-offset:2px}
+.avaliacao-linha:focus-within{border-color:var(--accent)}
+.multi-atalhos{padding:8px 10px;background:var(--bg);border-radius:8px;line-height:1.7}
+.multi-atalhos kbd{font:inherit;font-weight:700;border:1px solid var(--line);border-radius:4px;padding:1px 4px;background:var(--surface)}
 .avaliacao-linha h4{font-size:15px;margin:0;overflow-wrap:anywhere}
 .avaliacao-linha h4 a{color:inherit}
 .avaliacao-linha label{display:grid;gap:4px;font-size:13px;font-weight:700}
@@ -892,6 +896,11 @@ function abrirMultiLote(){
   $('dlgLote').classList.add('multiplo');$('dlgLote').setAttribute('aria-label','Avaliar em lotes');
   $('loteTitulo').textContent='Avaliar em lotes';pintarMultiLote();
   if(!$('dlgLote').open)$('dlgLote').showModal();
+  focarMulti(0);
+}
+function focarMulti(i){
+  var linhas=$('loteBody').querySelectorAll('.avaliacao-linha');
+  if(linhas.length)linhas[Math.max(0,Math.min(i,linhas.length-1))].focus();
 }
 function multiEscolhas(){
   return Array.from($('loteBody').querySelectorAll('[data-multi-pos]')).filter(function(s){return !!s.value;});
@@ -909,11 +918,12 @@ function pintarMultiLote(){
     $('loteFoot').innerHTML='<button type="button" class="btn primary" data-multi="fechar">Concluir</button>';
     focarLote();return;
   }
-  $('loteBody').innerHTML='<div class="meta">Matérias '+(multiInicio+1)+'–'+fim+' de '+total+' nos filtros atuais. Leia o resumo e, quando necessário, a publicação original. Escolha apenas decisões que você revisou. As opções vazias não são gravadas.</div>'+
+  $('loteBody').innerHTML='<div class="meta">Matérias '+(multiInicio+1)+'–'+fim+' de '+total+' nos filtros atuais. Leia o resumo e, quando necessário, a publicação original. Escolha apenas decisões que você revisou. As opções vazias não são gravadas. Os títulos com seta abrem a publicação em outra aba.</div>'+
+    '<div class="meta multi-atalhos" id="multiAtalhos"><strong>Atalhos no cartão em foco:</strong> <kbd>1</kbd> positiva · <kbd>2</kbd> neutra · <kbd>3</kbd> negativa (validam a pendência junto com o tom) · <kbd>4</kbd> só validar · <kbd>5</kbd> descartar pendência · <kbd>0</kbd> limpar decisão · <kbd>↑</kbd>/<kbd>↓</kbd> navegar · <kbd>O</kbd> abrir notícia · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> salvar. Use Tab para acessar os controles normalmente.</div>'+
     multiFila.slice(multiInicio,fim).map(function(r,i){
       var pos=multiInicio+i,link=safeUrl(r.link),pend=situacaoEditorial(r)==='pendente';
-      return '<article class="avaliacao-linha"><div class="meta">'+esc(r.veiculo||'Veículo não informado')+' · '+fmt(r.data)+' · '+(pend?'Aguardando validação':'Tom a classificar')+'</div>'+
-        '<h4>'+(link?'<a href="'+esc(link)+'" target="_blank" rel="noopener">'+esc(r.titulo)+' ↗</a>':esc(r.titulo))+'</h4>'+
+      return '<article class="avaliacao-linha" tabindex="0" aria-label="Matéria '+(pos+1)+': '+esc(r.titulo)+'" aria-describedby="multiAtalhos"><div class="meta">'+esc(r.veiculo||'Veículo não informado')+' · '+fmt(r.data)+' · '+(pend?'Aguardando validação':'Tom a classificar')+'</div>'+
+        '<h4>'+(link?'<a href="'+esc(link)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(r.titulo)+' (abre em nova aba)">'+esc(r.titulo)+' ↗</a>':esc(r.titulo))+'</h4>'+
         '<div class="resumo">'+esc(r.resumo||'Resumo indisponível. Consulte a matéria original antes de decidir.')+'</div>'+
         (pend?'<div class="meta"><strong>Pendência:</strong> '+esc(motivoPendente(r))+'</div>':'')+
         '<label>Decisão <select data-multi-pos="'+pos+'" aria-label="Decisão: '+esc(r.titulo)+'"><option value="">Sem decisão nesta sessão</option>'+multiOpcoes(r).map(function(o){return '<option value="'+esc(o[0])+'">'+esc(o[1])+'</option>';}).join('')+'</select></label></article>';
@@ -921,7 +931,7 @@ function pintarMultiLote(){
   $('loteFoot').innerHTML='<span id="avaliacaoStatus" class="meta" role="status" aria-live="polite"></span><span class="sp"></span>'+
     '<button type="button" class="btn" data-multi="proximo" id="multiProximo">Próximo lote</button>'+
     '<button type="button" class="btn primary" data-multi="salvar" id="multiSalvar" disabled>Salvar decisões</button>';
-  multiStatus();
+  multiStatus();if($('dlgLote').open)focarMulti(0);
 }
 async function salvarMultiLote(){
   if(multiGravando||!sharedCanEdit())return;
@@ -949,6 +959,31 @@ async function salvarMultiLote(){
   }
 }
 $('btnMultiLote').onclick=abrirMultiLote;
+$('dlgLote').addEventListener('keydown',function(e){
+  if(modoLote!=='multiplo'||multiGravando||e.repeat||e.altKey)return;
+  if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){
+    e.preventDefault();if($('multiSalvar')&&!$('multiSalvar').disabled)salvarMultiLote();return;
+  }
+  if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+  // Só intercepta teclas no cartão em foco; links e selects mantêm a navegação nativa.
+  var linha=e.target.closest('.avaliacao-linha');
+  if(!linha||e.target!==linha)return;
+  var linhas=Array.from($('loteBody').querySelectorAll('.avaliacao-linha')),i=linhas.indexOf(linha);
+  var select=linha.querySelector('[data-multi-pos]'),r=multiFila[Number(select.dataset.multiPos)];
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    e.preventDefault();focarMulti(i+(e.key==='ArrowDown'?1:-1));return;
+  }
+  if(e.key.toLowerCase()==='o'){
+    var link=linha.querySelector('h4 a');if(link){e.preventDefault();link.click();}return;
+  }
+  var acao={'1':'Positivo','2':'Neutro','3':'Negativo','4':'validar','5':'descartar','0':''}[e.key];
+  if(acao===undefined)return;
+  e.preventDefault();
+  if(situacaoEditorial(r)==='pendente'&&['Positivo','Neutro','Negativo'].includes(acao))acao='validar:'+acao;
+  if(acao&&!multiPatch(r,acao))return;
+  select.value=acao;multiStatus();
+  if(acao&&i<linhas.length-1)focarMulti(i+1);
+});
 $('dlgLote').addEventListener('change',function(e){if(modoLote==='multiplo'&&e.target.matches('[data-multi-pos]'))multiStatus();});
 $('dlgLote').addEventListener('click',function(e){
   if(modoLote!=='multiplo')return;
