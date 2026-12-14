@@ -16,7 +16,9 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 1,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo)."
  },
  {
   "data": "2026-12-13",
@@ -35,8 +37,9 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo).",
+  "situacao_editorial": "descartada",
+  "descartada": true
  },
  {
   "data": "2026-12-13",
@@ -55,8 +58,9 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo).",
+  "situacao_editorial": "descartada",
+  "descartada": true
  },
  {
   "data": "2026-12-13",
@@ -75,8 +79,9 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo).",
+  "situacao_editorial": "descartada",
+  "descartada": true
  },
  {
   "data": "2026-12-13",
@@ -95,8 +100,9 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo).",
+  "situacao_editorial": "descartada",
+  "descartada": true
  },
  {
   "data": "2026-12-13",
@@ -115,7 +121,9 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 1,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo)."
  },
  {
   "data": "2026-12-13",
@@ -134,7 +142,9 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 1,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo)."
  },
  {
   "data": "2026-12-13",
@@ -153,7 +163,9 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 1,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "descartada",
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo)."
  },
  {
   "data": "2026-12-13",
@@ -172,8 +184,9 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo).",
+  "situacao_editorial": "descartada",
+  "descartada": true
  },
  {
   "data": "2026-12-13",
@@ -192,8 +205,9 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Conteúdo não jornalístico: banco de questões de concursos (Volitivo).",
+  "situacao_editorial": "descartada",
+  "descartada": true
  },
  {
   "data": "2026-12-13",
