@@ -397,9 +397,12 @@ a{color:var(--accent-ink)}
 @media(max-width:560px){.rep section,.rep .report-head{padding:14px}.rep .report-recap{grid-template-columns:1fr 1fr}.rep .donut-layout{grid-template-columns:minmax(90px,115px) minmax(0,1fr);gap:10px}.rep .donut-figure{width:100%}}
 @media(max-width:350px){.rep .donut-layout{grid-template-columns:1fr}.rep .donut-figure{width:115px}}
 @media print{
-  @page{size:A4;margin:18mm 18mm 19mm;@bottom-left{content:"ASCOM · Unifesspa";font:9pt Montserrat,Arial,sans-serif;color:#586a5e}@bottom-right{content:"Página " counter(page) " / " counter(pages);font:9pt Montserrat,Arial,sans-serif;color:#586a5e}}
+  /* 8 mm de margem lateral da folha + 10 mm de proteção interna = 18 mm.
+     O padding lateral continua presente mesmo se a margem da folha for zerada.
+     As margens verticais de cada página e os rodapés dependem do @page. */
+  @page{size:A4;margin:18mm 8mm 19mm;@bottom-left{content:"ASCOM · Unifesspa";font:9pt Montserrat,Arial,sans-serif;color:#586a5e;padding-left:10mm}@bottom-right{content:"Página " counter(page) " / " counter(pages);font:9pt Montserrat,Arial,sans-serif;color:#586a5e;padding-right:10mm}}
   :root{--bg:#f4f5f4;--surface:#fff;--fg:#17251d;--muted:#46564a;--line:#d7dcd8;--accent:#1d4ed8;--accent-ink:#163fb0;--pos:#15803d;--neu:#475569;--neg:#c62828;--pen:#a16207;--pen-bg:#fdf3d6;--pos-bg:#e3f4e8;--trend:#0878e8}
-  #appClipping{display:block;min-height:0}.app-nav{display:none!important}#appClipping>main.wrap{max-width:none;padding:0}.periodbar{border:0}
+  #appClipping{display:block;min-height:0}.app-nav{display:none!important}#appClipping>main.wrap{max-width:none;width:100%;box-sizing:border-box;padding:4mm 10mm}.periodbar{border:0}
   body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
   body.geral-print #viewRgi,body.rgi-print #viewRelatorio{display:none!important}
   .rep section,.rep section:not(.report-head){break-inside:auto;box-shadow:none;border:0;padding:4mm 0;margin:0 0 3mm;border-bottom:1px solid var(--line);background:#fff}
@@ -1280,7 +1283,7 @@ function rgiSecao(all){
   var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
   var h=reportIntro('Indicador RGI','ASCOM-I01 / IN.PDI.81 · Exercício '+anoPeriodo+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá).')+
     '<section id="rgiRelatorio" class="report-jump"><p class="meta">Prestação de contas institucional. O recorte anual utiliza o ano selecionado em Matérias, independentemente dos demais filtros.</p>';
-  h+='<div class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"><button class="btn primary" id="btnRgiPrint" type="button">Salvar relatório RGI em PDF</button><button class="btn" id="btnRgiCsv" type="button">Baixar campos do RGI (.csv)</button></div>';
+  h+='<div class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"><button class="btn primary" id="btnRgiPrint" type="button">Salvar relatório RGI em PDF</button><button class="btn" id="btnRgiCsv" type="button">Baixar campos do RGI (.csv)</button></div><p class="meta noprint">Para salvar em PDF, use papel A4 e margens Padrão na janela de impressão, preservando as margens de cada página e a paginação.</p>';
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
   h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva do escopo ampliado (imprensa e instituições externas) é responsabilidade da ASCOM e da área responsável pelo indicador.</p>';
   if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.desc+' descartadas.</p>';
@@ -1412,7 +1415,7 @@ function relatorio(){
   var d=rgiDados(all,f,rgiDisponivel());
   var h=reportIntro('Relatório de cobertura na imprensa',f.nome+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · gerado em '+hojeBR()+' (Marabá). '+(f.parcial?'Exercício em andamento.':''))+
     '<section class="report-head" id="relatorioGeral">';
-  h+='<div class="noprint report-actions"><button class="btn primary" id="btnPrint" type="button">Salvar relatório geral em PDF</button><button type="button" class="btn report-section-link" id="btnIrRgi">Abrir indicador RGI →</button><button class="btn" id="btnCsv2" type="button">Baixar matérias (.csv)</button></div><p class="meta noprint">O CSV é uma relação das matérias validadas no exercício, com classificação e link original. É opcional; as avaliações são salvas no banco compartilhado.</p>';
+  h+='<div class="noprint report-actions"><button class="btn primary" id="btnPrint" type="button">Salvar relatório geral em PDF</button><button type="button" class="btn report-section-link" id="btnIrRgi">Abrir indicador RGI →</button><button class="btn" id="btnCsv2" type="button">Baixar matérias (.csv)</button></div><p class="meta noprint">O CSV é uma relação das matérias validadas no exercício, com classificação e link original. É opcional; as avaliações são salvas no banco compartilhado.</p><p class="meta noprint">Para salvar em PDF, use papel A4 e margens Padrão na janela de impressão, preservando as margens de cada página e a paginação.</p>';
   h+='<div class="report-status'+(d.disponivel&&!d.pend&&!d.tons.Pendente?' ready':'')+'" role="status"><strong>'+(!d.disponivel?'Dados indisponíveis para fechamento':d.situacao==='Em apuração'?'Relatório em apuração':'Relatório preliminar')+'</strong> · '+(!d.disponivel?'As revisões não estão sincronizadas; não use os números para fechamento.':d.pend+' aguardando validação · '+d.tons.Pendente+' sem tom. A cobertura depende das fontes monitoradas.')+'</div>';
   if(tons.Pendente) h+='<p class="meta" style="margin:8px 0"><strong>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</strong> Os percentuais de tom consideram apenas as '+cl+' classificadas.</p>';
   h+='<div class="repbig"><div><b>'+t+'</b><span>inserções na mídia</span></div>'+

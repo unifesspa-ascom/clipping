@@ -177,6 +177,11 @@ const server=http.createServer((req,res)=>{
  assert.match(materiasCsv,/"Link"/);assert.match(materiasCsv,/Pesquisa da Unifesspa/);
  await page.emulateMedia({media:'print'});
  await page.evaluate(()=>document.body.classList.add('geral-print'));
+ const margensgeral=await page.locator('#appClipping > main.wrap').evaluate(el=>{
+   const css=getComputedStyle(el);
+   return [css.paddingTop,css.paddingRight,css.paddingBottom,css.paddingLeft].map(parseFloat);
+ });
+ assert(margensgeral.every((n,i)=>Math.abs(n-([4,10,4,10][i]*96/25.4))<0.2),JSON.stringify(margensgeral));
  assert.equal(await page.locator('#relatorioGeral').isVisible(),true);
  assert.equal(await page.locator('#rgiRelatorio').isVisible(),false);
  assert.equal(await page.locator('#relatorioEvolucao table').isVisible(),true);
@@ -285,6 +290,11 @@ const server=http.createServer((req,res)=>{
  assert.match(await page.locator('#eficienciaFontesBody').textContent(),/Contribuição no exercício selecionado/);
  await page.emulateMedia({media:'print'});
  await page.evaluate(()=>document.body.classList.add('rgi-print'));
+ const margensrgi=await page.locator('#appClipping > main.wrap').evaluate(el=>{
+   const css=getComputedStyle(el);
+   return [css.paddingTop,css.paddingRight,css.paddingBottom,css.paddingLeft].map(parseFloat);
+ });
+ assert(margensrgi.every((n,i)=>Math.abs(n-([4,10,4,10][i]*96/25.4))<0.2),JSON.stringify(margensrgi));
  assert.equal(await rgi.isVisible(),true);
  assert.equal(await page.getByRole('heading',{name:'Tom da cobertura',exact:true}).isVisible(),false);
  const pdfRgi=await page.pdf({preferCSSPageSize:true,printBackground:true});
