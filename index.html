@@ -307,8 +307,6 @@ a{color:var(--accent-ink)}
 .rep{font-family:var(--font)}
 .rep h2,.rep h3,.rep .page-heading,.rep .report-label,.rep .repbig b{font-family:var(--font)}
 .rep .report-head{padding:20px 22px}
-.rep .report-label{font-size:10px;letter-spacing:.075em;text-transform:uppercase;font-weight:700;color:var(--muted)}
-.rep .report-head h2{font-size:23px;line-height:1.3;margin:4px 0 6px}
 .rep .report-actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
 .rep .report-actions .btn{white-space:normal;text-align:left}
 .rep .report-recap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0 0}
@@ -339,6 +337,8 @@ a{color:var(--accent-ink)}
 .rep .report-section-link{display:inline-flex;align-items:center;font-weight:700;font-size:13px}
 .rep .report-table-note{margin:9px 0 0;color:var(--muted);font-size:12px}
 .rep .report-identity{display:none}
+.rep .report-page-intro{background:transparent;padding:0;border:0;margin:0;min-width:0}
+.rep .report-page-intro .page-heading{overflow-wrap:anywhere}
 .rep .report-jump{scroll-margin-top:20px}
 .rep .rgi-subheading{font-size:15px;margin:22px 0 10px;line-height:1.45}
 .rep .rgi-progresso-item{background:var(--bg);padding:16px;border-radius:12px;display:flex;flex-direction:column;gap:7px}
@@ -389,7 +389,7 @@ a{color:var(--accent-ink)}
 @media(max-width:560px){.rep section:not(.report-head){padding:15px}.rep section:not(.report-head)>h2{font-size:16px}.rep .donut-layout{grid-template-columns:105px minmax(0,1fr);gap:10px}.rep .bar{grid-template-columns:85px minmax(0,1fr) 63px;gap:6px}.rep th,.rep td{padding:6px}}
 @media(max-width:350px){.rep .donut-layout{grid-template-columns:1fr}.rep .donut-figure{width:115px}}
 
-@media(max-width:560px){.rep section,.rep .report-head{padding:14px}.rep .report-head h2{font-size:19px}.rep .report-recap{grid-template-columns:1fr 1fr}.rep .donut-layout{grid-template-columns:minmax(90px,115px) minmax(0,1fr);gap:10px}.rep .donut-figure{width:100%}}
+@media(max-width:560px){.rep section,.rep .report-head{padding:14px}.rep .report-recap{grid-template-columns:1fr 1fr}.rep .donut-layout{grid-template-columns:minmax(90px,115px) minmax(0,1fr);gap:10px}.rep .donut-figure{width:100%}}
 @media(max-width:350px){.rep .donut-layout{grid-template-columns:1fr}.rep .donut-figure{width:115px}}
 @media print{
   @page{size:A4;margin:18mm 18mm 19mm;@bottom-left{content:"ASCOM · Unifesspa";font:9pt Montserrat,Arial,sans-serif;color:#586a5e}@bottom-right{content:"Página " counter(page) " / " counter(pages);font:9pt Montserrat,Arial,sans-serif;color:#586a5e}}
@@ -414,6 +414,9 @@ a{color:var(--accent-ink)}
   .rep tbody tr:nth-child(even){background:#f4f5f4}
   .rep section>h2,.rep section>h3,.rep h4{break-after:avoid}
   .rep .report-head{padding:0 0 12px}
+  .rep .report-page-intro{break-inside:avoid;break-after:avoid}
+  .rep .report-page-intro .page-heading{font-size:18pt}
+  .rep .report-page-intro .dashboard-intro{font-size:9pt}
   .rep .report-identity{display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--accent);padding-bottom:4mm;font-size:9pt;color:var(--muted);margin-bottom:4mm}
   .rep .report-identity img{width:42mm;height:auto;max-width:42mm;object-fit:contain}
   .rep .repbig,.rep .report-recap,.rep .donut-layout,.rep .chart-scroll,.rep .rgi-progresso,.rep .negitem,.rep .destaque{break-inside:avoid}
@@ -1277,9 +1280,13 @@ function rgiMetodologia(d,f){
     '<div class="metodo-item"><h3>2. Validação e classificação</h3><p>A equipe confirma a pertinência e classifica manualmente o tom. Pendências de pertinência e descartes ficam fora do universo. '+(d.disponivel?d.pend+' aguardando validação; '+d.desc+' descartadas; '+d.tons.Pendente+' validadas sem tom. ':'Os números não estão disponíveis para apuração. ')+'Revisões confirmadas são gravadas no banco compartilhado. O escopo ampliado, a meta e os números devem ser validados pela área responsável.</p></div>'+
     '<div class="metodo-item"><h3>3. Limitações da cobertura</h3><p>A base não comprova a totalidade das publicações externas. Conteúdo sem indexação, protegido ou inacessível, rádio e TV sem registro textual disponível e jornais impressos sem versão digital podem ficar de fora. Não se coletam postagens de redes sociais nem se medem audiência ou engajamento.</p></div>';
 }
+function reportIntro(titulo,subtitulo){
+  return '<div class="report-page-intro"><div class="report-identity">Universidade Federal do Sul e Sudeste do Pará · Assessoria de Comunicação</div><h2 class="page-heading">'+esc(titulo)+'</h2><p class="dashboard-intro">'+esc(subtitulo)+'</p></div>';
+}
 function rgiSecao(all){
   var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
-  var h='<section id="rgiRelatorio" class="report-jump"><div class="report-identity">Universidade Federal do Sul e Sudeste do Pará · Assessoria de Comunicação</div><div class="report-label">Prestação de contas institucional</div><h2>Relatório para o RGI · ASCOM-I01 / IN.PDI.81</h2><p>Exercício '+esc(anoPeriodo)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá). O recorte anual utiliza o ano selecionado em Matérias, independentemente dos demais filtros.</p>';
+  var h=reportIntro('Indicador RGI','ASCOM-I01 / IN.PDI.81 · Exercício '+anoPeriodo+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · extraído em '+hojeBR()+' (Marabá).')+
+    '<section id="rgiRelatorio" class="report-jump"><p class="meta">Prestação de contas institucional. O recorte anual utiliza o ano selecionado em Matérias, independentemente dos demais filtros.</p>';
   h+='<div class="noprint" style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px"><button class="btn primary" id="btnRgiPrint" type="button">Salvar relatório RGI em PDF</button><button class="btn" id="btnRgiCsv" type="button">Baixar campos do RGI (.csv)</button></div>';
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
   h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva do escopo ampliado (imprensa e instituições externas) é responsabilidade da ASCOM e da área responsável pelo indicador.</p>';
@@ -1427,8 +1434,8 @@ function relatorio(){
   var triagem=noPeriodo(all,f), emValidacao=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length;
 
   var d=rgiDados(all,f,rgiDisponivel());
-  var h='<section class="report-head" id="relatorioGeral"><div class="report-identity">Universidade Federal do Sul e Sudeste do Pará · Assessoria de Comunicação</div><div class="report-label">Clipping institucional · ASCOM / Unifesspa</div>'+
-    '<h2>Relatório de cobertura na imprensa</h2><p>'+esc(f.nome)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · gerado em '+hojeBR()+' (Marabá). '+(f.parcial?'Exercício em andamento.':'')+'</p>';
+  var h=reportIntro('Relatório de cobertura na imprensa',f.nome+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · gerado em '+hojeBR()+' (Marabá). '+(f.parcial?'Exercício em andamento.':''))+
+    '<section class="report-head" id="relatorioGeral">';
   h+='<div class="noprint report-actions"><button class="btn primary" id="btnPrint" type="button">Salvar relatório geral em PDF</button><button type="button" class="btn report-section-link" id="btnIrRgi">Abrir indicador RGI →</button><button class="btn" id="btnCsv2" type="button">Baixar matérias (.csv)</button></div><p class="meta noprint">O CSV é uma relação das matérias validadas no exercício, com classificação e link original. É opcional; as avaliações são salvas no banco compartilhado.</p>';
   h+='<div class="report-status'+(d.disponivel&&!d.pend&&!d.tons.Pendente?' ready':'')+'" role="status"><strong>'+(!d.disponivel?'Dados indisponíveis para fechamento':d.situacao==='Em apuração'?'Relatório em apuração':'Relatório preliminar')+'</strong> · '+(!d.disponivel?'As revisões não estão sincronizadas; não use os números para fechamento.':d.pend+' aguardando validação · '+d.tons.Pendente+' sem tom. A cobertura depende das fontes monitoradas.')+'</div>';
   if(tons.Pendente) h+='<p class="meta" style="margin:8px 0"><strong>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</strong> Os percentuais de tom consideram apenas as '+cl+' classificadas.</p>';
@@ -1473,8 +1480,7 @@ function relatorio(){
 function renderRgi(){
   var rgi=rgiSecao(todas());
   $('viewRgi').innerHTML=rgi.html;
-  var sec=$('rgiRelatorio'), label=document.createElement('span');label.className='section-number';label.textContent='Indicador institucional';sec.prepend(label);
-  var marca=document.querySelector('.brand img'),ident=sec.querySelector('.report-identity');
+  var marca=document.querySelector('.brand img'),ident=$('viewRgi').querySelector('.report-identity');
   if(marca&&ident){var img=marca.cloneNode(true);img.alt='Unifesspa';ident.prepend(img);}
   $('btnRgiCsv').onclick=function(){
     var linhas=[['Célula','Campo','Valor']].concat(rgi.campos);
