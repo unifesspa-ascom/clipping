@@ -69,6 +69,22 @@ const server=http.createServer((req,res)=>{
  assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
  assert.equal(await page.locator('#btnRgiTom').innerText(),'Classificar tom (2)');
  assert.equal(await page.locator('#btnRgiValidar').innerText(),'Revisar pertinência (2)');
+ assert.match(await page.locator('.rgi-formula').innerText(),/Todas as matérias validadas/);
+ assert.equal(await page.locator('.rgi-resultado b').innerText(),'—');
+ assert.equal(await page.getByRole('button',{name:'Copiar campo G6',exact:true}).isDisabled(),true);
+ assert.equal(await page.getByRole('button',{name:'Copiar campo H6',exact:true}).isDisabled(),true);
+ await page.locator('#btnRgiValidarLote').click();
+ assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
+ assert.equal(await page.locator('#loteTitulo').innerText(),'Avaliar em lotes');
+ assert.equal(await page.locator('#loteBody .avaliacao-linha').count(),2);
+ await page.keyboard.press('Escape');
+ await page.locator('[data-tab="relatorio"]').click();
+ await page.locator('#btnRgiTomLote').click();
+ assert.equal(await page.locator('#fEditorial').inputValue(),'valida');
+ assert.equal(await page.locator('#fTom').inputValue(),'Pendente');
+ assert.equal(await page.locator('#loteBody .avaliacao-linha').count(),2);
+ await page.keyboard.press('Escape');
+ await page.locator('[data-tab="relatorio"]').click();
  await page.locator('#btnRgiValidar').click();
  assert.equal(await page.locator('#tipoPeriodo').inputValue(),'y');
  assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
@@ -149,6 +165,19 @@ const server=http.createServer((req,res)=>{
  await page.emulateMedia({media:'screen'});
  const rgi=page.locator('#rgiRelatorio');
  assert.match(await rgi.innerText(),/100%/);
+ assert.equal(await page.locator('.rgi-resultado b').innerText(),'100%');
+ assert.match(await page.locator('.rgi-formula').innerText(),/\(1 \+ 1\) ÷ 2 × 100/);
+ assert.equal(await page.locator('#rgiRelatorio .metodo-item').count(),3);
+ await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__copiedRgi=text;}}});});
+ await page.getByRole('button',{name:'Copiar campo G6',exact:true}).click();
+ assert.equal(await page.evaluate(()=>window.__copiedRgi),'100');
+ assert.match(await page.locator('#rgiCopyFeedback').innerText(),/G6 copiado/);
+ await page.getByRole('button',{name:'Copiar campo I6',exact:true}).click();
+ assert.equal(await page.evaluate(()=>window.__copiedRgi),'2');
+ await page.evaluate(()=>{navigator.clipboard.writeText=async()=>{throw Error('bloqueio simulado');};});
+ await page.getByRole('button',{name:'Copiar campo J6',exact:true}).click();
+ assert.match(await page.locator('#rgiCopyFeedback').innerText(),/Não foi possível copiar/);
+
  assert.equal(await page.locator('#rgiProgresso progress').count(),2);
  assert.deepEqual(await page.locator('#rgiProgresso progress').evaluateAll(es=>es.map(e=>[e.value,e.max])),[[3,5],[2,2]]);
  const qualidade=await page.evaluate(()=>{
