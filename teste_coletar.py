@@ -6,14 +6,14 @@ O trecho mais frágil é o que descobre o endereço real dos links do Google Not
 o formato, é aqui que se percebe, e não com o clipping já cheio de matérias erradas.
 """
 import base64, email.message, json, os, shutil, tempfile, unittest
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import MagicMock, Mock, patch
 
 import coletar as c
 from auditoria import auditar_pendentes
 
-HOJE = date.today().isoformat()
+HOJE = c.hoje_local().isoformat()
 ENCHE = "Este é o corpo da matéria com texto suficiente para a verificação levar a sério. " * 8
 
 
@@ -22,6 +22,18 @@ def pagina(corpo, data=None, titulo="Matéria de teste do clipping"):
     return (f"<html><head>{meta}</head><body><nav>Unifesspa menu</nav>"
             f"<article><h1>{titulo}</h1>{corpo} {ENCHE}</article>"
             f"<footer>Unifesspa rodapé</footer></body></html>")
+
+
+class TestViradaExercicio(unittest.TestCase):
+    def test_data_local_na_virada_utc_e_maraba(self):
+        self.assertEqual(c.hoje_local(datetime(2027, 1, 1, 0, 5, tzinfo=timezone.utc)), date(2026, 12, 31))
+        self.assertEqual(c.hoje_local(datetime(2027, 1, 1, 2, 59, tzinfo=timezone.utc)), date(2026, 12, 31))
+        self.assertEqual(c.hoje_local(datetime(2027, 1, 1, 3, 0, tzinfo=timezone.utc)), date(2027, 1, 1))
+
+    def test_janela_de_sete_dias_preserva_exercicio_anterior(self):
+        hoje = c.hoje_local(datetime(2027, 1, 1, 9, 17, tzinfo=timezone.utc))
+        self.assertEqual(hoje - timedelta(days=7), date(2026, 12, 25))
+        self.assertEqual(hoje, date(2027, 1, 1))
 
 
 class TestExclusoesConfirmadas(unittest.TestCase):
@@ -47,7 +59,7 @@ class TestQuatroPortaisDezembro(unittest.TestCase):
         self.assertEqual(c.LOCAIS_SEM_FEED["belem.com.br"], "Belém.com.br")
         self.assertNotIn("https://belem.com.br", c.LOCAIS_WORDPRESS)
         self.assertNotIn("https://belem.com.br", c.LOCAIS_FEED_EXTRA)
-        hoje = date.today()
+        hoje = c.hoje_local()
         tarefas = list(c.tarefas_extras(["feeds"], hoje, hoje, hoje))
         for nome in ("cksonline.com.br", "Ver-o-Fato", "Estado do Pará Online"):
             self.assertEqual(sum(t[0] == nome + " (feed)" for t in tarefas), 1)
@@ -61,7 +73,7 @@ class TestSitemapsRegionaisDezembro(unittest.TestCase):
         self.assertEqual(c.SITEMAPS_NOTICIAS[cks], "cksonline.com.br")
         self.assertEqual(c.SITEMAPS_NOTICIAS[estado], "Estado do Pará Online")
         self.assertEqual(c.LIMITES_LEITURA_SITEMAP[estado], 100)
-        hoje = date.today()
+        hoje = c.hoje_local()
         tarefas = list(c.tarefas_extras(["sitemaps"], hoje, hoje, hoje))
         self.assertEqual(sum(x[0] == "cksonline.com.br (sitemap)" for x in tarefas), 1)
         self.assertEqual(sum(x[0] == "Estado do Pará Online (sitemap)" for x in tarefas), 1)
@@ -90,7 +102,7 @@ class TestFalaSerioCarajas(unittest.TestCase):
         self.assertEqual(c.NOMES_POR_DOMINIO[dom], "Fala Sério Carajás")
         self.assertNotIn("https://" + dom, c.LOCAIS_WORDPRESS)
         self.assertNotIn("https://" + dom, c.LOCAIS_FEED_EXTRA)
-        hoje = date.today()
+        hoje = c.hoje_local()
         tarefas = list(c.tarefas(["sites"], hoje, hoje, 7, hoje))
         self.assertTrue(any(t[0] == "Fala Sério Carajás" for t in tarefas))
         self.assertTrue(any(t[0] == "Fala Sério Carajás (Bing)" for t in tarefas))
@@ -178,10 +190,10 @@ class TestTermosInstitucionais(unittest.TestCase):
         self.assertNotIn("gnews", c.FONTES_ROTINA)
         self.assertIn("gdelt", c.FONTES)
         self.assertNotIn("gdelt", c.FONTES_ROTINA)
-        hoje = date.today()
+        hoje = c.hoje_local()
         self.assertFalse(any(t[0] == "GDELT" for t in c.tarefas(c.FONTES_ROTINA, hoje, hoje, 7, hoje)))
         self.assertTrue(any(t[0] == "GDELT" for t in c.tarefas(["gdelt"], hoje, hoje, 7, hoje)))
-        hoje = date.today()
+        hoje = c.hoje_local()
         tarefas = list(c.tarefas(
             ["google", "bing", "gdelt", "currents", "gnews", "locais", "sites"],
             hoje, hoje, 7, hoje))
@@ -285,7 +297,7 @@ class TestLeitura(Base):
         self.assertEqual(c.data_do_html("<html>sem data</html>"), "")
 
     def test_data_absurda_e_ignorada(self):
-        futuro = (date.today() + timedelta(days=400)).isoformat()
+        futuro = (c.hoje_local() + timedelta(days=400)).isoformat()
         self.assertEqual(c.data_do_html(pagina("x", futuro)), "")
         self.assertEqual(c.data_do_html(pagina("x", "1998-01-01")), "")
 
@@ -759,21 +771,21 @@ class TestFontes(Base):
 
     def test_feed_indisponivel_registra_falha(self):
         with self.assertRaisesRegex(RuntimeError, "feed indisponível"):
-            c.consulta_feed("https://v.com", "Veículo", date.today(), self.baixar)
+            c.consulta_feed("https://v.com", "Veículo", c.hoje_local(), self.baixar)
 
     def test_feed_html_nao_e_rss(self):
         self.paginas["/feed/"] = "<html><body>Bloqueado</body></html>"
         with self.assertRaisesRegex(ValueError, "formato RSS inválido"):
-            c.consulta_feed("https://v.com", "Veículo", date.today(), self.baixar)
+            c.consulta_feed("https://v.com", "Veículo", c.hoje_local(), self.baixar)
 
     def test_feed_valido_vazio(self):
         self.paginas["/feed/"] = "<rss><channel></channel></rss>"
-        self.assertEqual(c.consulta_feed("https://v.com", "Veículo", date.today(), self.baixar), [])
+        self.assertEqual(c.consulta_feed("https://v.com", "Veículo", c.hoje_local(), self.baixar), [])
 
     def test_api_indisponivel_avisa_e_busca_feed(self):
         self.paginas["feed=rss2"] = "<rss><channel></channel></rss>"
         avisos = []
-        self.assertEqual(c.consulta_local("https://v.com", "Veículo", "Unifesspa", date.today(), self.baixar, avisos), [])
+        self.assertEqual(c.consulta_local("https://v.com", "Veículo", "Unifesspa", c.hoje_local(), self.baixar, avisos), [])
         self.assertEqual(len(avisos), 1)
         self.assertIn("WordPress API indisponível", avisos[0])
 
@@ -791,12 +803,12 @@ class TestFontes(Base):
         self.assertNotIn("http://www.an10.com.br", c.LOCAIS_WORDPRESS)
         self.assertEqual(c.LOCAIS_SEM_FEED["an10.com.br"], "Jornal A Notícia (AN10)")
         self.assertIn("https://portalamazonia.com", c.LOCAIS_APENAS_API)
-        tarefas = list(c.tarefas_extras(["feeds"], date.today(), date.today(), date.today()))
+        tarefas = list(c.tarefas_extras(["feeds"], c.hoje_local(), c.hoje_local(), c.hoje_local()))
         self.assertFalse(any(x[0] == "Portal Amazônia (feed)" for x in tarefas))
 
     def test_ampliacao_regional_preserva_nomes_historicos(self):
         dominios = ("paraonline.com.br", "portalpara24horas.com.br", "radiocarajasfm.com.br", "paramais.com.br")
-        tarefas = list(c.tarefas_extras(["feeds"], date.today(), date.today(), date.today()))
+        tarefas = list(c.tarefas_extras(["feeds"], c.hoje_local(), c.hoje_local(), c.hoje_local()))
         for dominio in dominios:
             self.assertEqual(c.LOCAIS_WORDPRESS["https://" + dominio], dominio)
             self.assertEqual(c.NOMES_POR_DOMINIO[dominio], dominio)
@@ -808,7 +820,7 @@ class TestFontes(Base):
 
     def test_segunda_etapa_regional_preserva_nomes_historicos(self):
         portais = (("aprovinciadopara.com.br","A Província do Pará"),("redenoticiasdamazonia.com.br","redenoticiasdamazonia.com.br"),("paineldeempregospara.com.br","paineldeempregospara.com.br"))
-        tarefas = list(c.tarefas_extras(["feeds"], date.today(), date.today(), date.today()))
+        tarefas = list(c.tarefas_extras(["feeds"], c.hoje_local(), c.hoje_local(), c.hoje_local()))
         for dominio, nome in portais:
             self.assertEqual(c.LOCAIS_WORDPRESS["https://" + dominio], nome)
             self.assertEqual(c.NOMES_POR_DOMINIO[dominio], nome)
@@ -819,7 +831,7 @@ class TestFontes(Base):
 
     def test_amazonia_api_vazia_nao_tenta_rss(self):
         self.paginas["wp-json/wp/v2/posts"] = "[]"
-        self.assertEqual(c.consulta_local("https://portalamazonia.com", "Portal Amazônia", "Unifesspa", date.today(), self.baixar, []), [])
+        self.assertEqual(c.consulta_local("https://portalamazonia.com", "Portal Amazônia", "Unifesspa", c.hoje_local(), self.baixar, []), [])
         self.assertEqual(len(self.baixados), 1)
 
     def test_feed_respeita_o_limite_de_leituras(self):
@@ -1025,11 +1037,11 @@ class TestRotina(Base):
             self.paginas["news.google.com/rss/search"] = f"""<rss><channel>
                 <item><title>Unifesspa lança curso - Correio de Carajás</title>
                   <link>https://correiodecarajas.com.br/novo</link>
-                  <pubDate>{date.today().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
+                  <pubDate>{c.hoje_local().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
                   <source url="https://correiodecarajas.com.br">Correio de Carajás</source></item>
                 <item><title>Vestibular Unifesp 2027 - Blog do Vestibular</title>
                   <link>https://blog.com/unifesp</link>
-                  <pubDate>{date.today().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
+                  <pubDate>{c.hoje_local().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
                   <source url="https://blog.com">Blog do Vestibular</source></item>
                 </channel></rss>"""
             self.paginas["correiodecarajas.com.br/novo"] = pagina("A Unifesspa lançou o curso.", titulo="Unifesspa lança curso")
@@ -1043,7 +1055,7 @@ class TestRotina(Base):
         numeros = json.loads(c.RESUMO_PATH.read_text(encoding="utf-8"))
         self.assertEqual(numeros["novas"], 2)
         self.assertTrue(numeros["quando"].endswith("+00:00"))
-        self.assertEqual(numeros["fim"], date.today().isoformat())
+        self.assertEqual(numeros["fim"], c.hoje_local().isoformat())
         self.assertIn("tipo_execucao", numeros)
         self.assertEqual(numeros["descartadas"], 1)
         auditoria = json.loads(c.RESULTADOS_PATH.read_text(encoding="utf-8"))
@@ -1058,11 +1070,11 @@ class TestRotina(Base):
             self.paginas["news.google.com/rss/search"] = f"""<rss><channel>
                 <item><title>Unifesspa lança curso - Correio de Carajás</title>
                   <link>https://correiodecarajas.com.br/novo</link>
-                  <pubDate>{date.today().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
+                  <pubDate>{c.hoje_local().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
                   <source url="https://correiodecarajas.com.br">Correio de Carajás</source></item>
                 <item><title>Foto da Unifesspa - Instagram</title>
                   <link>https://www.instagram.com/p/xyz987/</link>
-                  <pubDate>{date.today().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
+                  <pubDate>{c.hoje_local().strftime('%a, %d %b %Y')} 12:00:00 GMT</pubDate>
                   <source url="https://www.instagram.com">Instagram</source></item>
                 </channel></rss>"""
             self.paginas["correiodecarajas.com.br/novo"] = pagina("A Unifesspa lançou o curso.", titulo="Unifesspa lança curso")
@@ -1219,9 +1231,9 @@ class TestMediaCloud(unittest.TestCase):
     def test_secret_ausente_e_fonte_visivel(self):
         from unittest.mock import patch
         with patch.dict(c.os.environ, {}, clear=True):
-            self.assertEqual(len(list(c.tarefas(["mediacloud"],date.today(),date.today(),7,date.today()))),1)
+            self.assertEqual(len(list(c.tarefas(["mediacloud"],c.hoje_local(),c.hoje_local(),7,c.hoje_local()))),1)
             with self.assertRaisesRegex(RuntimeError,"secret ausente"):
-                c.consulta_mediacloud(date.today(),date.today())
+                c.consulta_mediacloud(c.hoje_local(),c.hoje_local())
 
     def test_paginacao_e_metadados(self):
         from unittest.mock import patch, Mock
@@ -1248,7 +1260,7 @@ class TestMediaCloud(unittest.TestCase):
         package.api=api
         with patch.dict(c.os.environ,{"MEDIACLOUD_API_TOKEN":"TOKEN_SECRETO"}), patch.dict(c.sys.modules,{"mediacloud":package,"mediacloud.api":api}):
             with self.assertRaisesRegex(RuntimeError,"^Media Cloud: ValueError$"):
-                c.consulta_mediacloud(date.today(),date.today())
+                c.consulta_mediacloud(c.hoje_local(),c.hoje_local())
 
 
 if __name__ == "__main__":
