@@ -117,7 +117,7 @@ const server=http.createServer((req,res)=>{
  await b.locator('#btnLote').click();await b.locator('[data-lote="Neutro"]').click();await b.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
  assert.equal(writes,2);await b.locator('[data-lote="fim"]').click();
  await a.clock.fastForward(15000);await a.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Neutro'));
- await a.locator('#tabRelatorio').click();assert.match(await a.locator('#rgiRelatorio').innerText(),/100%/);
+ await a.locator('#tabRgi').click();assert.match(await a.locator('#rgiRelatorio').innerText(),/100%/);
  assert.equal(await a.locator('#btnNew').isVisible(),false);
  assert.equal(await a.locator('#btnBol').isVisible(),false);
  const viewer=await open();await login(viewer,'viewer@example.invalid');assert.equal(await tone(viewer,'Negativo').isDisabled(),true);assert.equal(await viewer.locator('#btnNew').isDisabled(),true);
