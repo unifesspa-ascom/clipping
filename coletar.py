@@ -1133,6 +1133,8 @@ def motivo_nao_jornalistico(reg):
     dom = (reg.get("dominio") or dominio_de(reg.get("link", ""))).lower()
     titulo = norm(reg.get("titulo", ""))
     caminho = urllib.parse.unquote(urllib.parse.urlsplit(reg.get("link", "")).path).lower()
+    if dom == "volitivo.com.br" or dom.endswith(".volitivo.com.br"):
+        return "Conteúdo não jornalístico: banco de questões de concursos (Volitivo)."
     if caminho.endswith(".pdf") and (
             "/chamadas/" in caminho or "/editais/" in caminho or "/anais/" in caminho):
         return "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
@@ -1994,6 +1996,10 @@ def principal(argv=None, baixar_fn=baixar):
                     it, fonte, desc, "fora_intervalo", "Data fora do intervalo solicitado."))
                 continue
             it = padronizar(it, nome)
+            if dominio_de(it["link"]) == "volitivo.com.br" or dominio_de(it["link"]).endswith(".volitivo.com.br"):
+                saude["fora_escopo"] += 1
+                resultados_auditoria.append(resultado_coleta(it, fonte, desc, "fora_escopo", "Banco de questões de concursos (Volitivo)."))
+                continue
             if eh_proprio(it) or not eh_materia(it["link"]) or eh_rede_social(it["link"]):
                 saude["fora_escopo"] += 1
                 resultados_auditoria.append(resultado_coleta(
