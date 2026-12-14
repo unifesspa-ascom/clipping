@@ -1235,10 +1235,10 @@ function tabelaVeiculos(its,t){
     var doVeic=its.filter(function(r){return (r.veiculo||'(não informado)')===p[0];}), tons=porTom(doVeic);
     return '<tr><td class="n">'+(i+1)+'</td><td>'+esc(p[0])+'</td><td>'+esc(veicAlcance(p[0])||'não definido')+'</td>'+
       '<td class="n">'+p[1]+'</td><td class="n">'+pct1(p[1],t)+'</td>'+
-      '<td class="n"><span class="pos">'+tons.Positivo+'</span> · '+tons.Neutro+' · <span class="neg">'+tons.Negativo+'</span></td></tr>';
+      '<td class="n"><span class="pos">'+tons.Positivo+'</span> · '+tons.Neutro+' · <span class="neg">'+tons.Negativo+'</span> · '+tons.Pendente+'</td></tr>';
   }).join('');
   var somaResto=resto.reduce(function(a,p){return a+p[1];},0);
-  return '<table class="larga"><thead><tr><th class="n">#</th><th>Veículo</th><th>Alcance</th><th class="n">Inserções</th><th class="n">Participação</th><th class="n">Pos · Neu · Neg</th></tr></thead><tbody>'+linhas+
+  return '<table class="larga"><thead><tr><th class="n">#</th><th>Veículo</th><th>Alcance</th><th class="n">Inserções</th><th class="n">Participação</th><th class="n">Pos · Neu · Neg · Sem tom</th></tr></thead><tbody>'+linhas+
     (resto.length?'<tr><td></td><td>Demais '+resto.length+' veículos</td><td></td><td class="n">'+somaResto+'</td><td class="n">'+pct1(somaResto,t)+'</td><td></td></tr>':'')+
     '</tbody></table>';
 }
@@ -1279,7 +1279,7 @@ function relatorio(){
   var d=rgiDados(all,f,rgiDisponivel());
   var h='<section class="report-head" id="relatorioGeral"><div class="report-identity">Universidade Federal do Sul e Sudeste do Pará · Assessoria de Comunicação</div><div class="report-label">Clipping institucional · ASCOM / Unifesspa</div>'+
     '<h2>Relatório de cobertura na imprensa</h2><p>'+esc(f.nome)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · gerado em '+hojeBR()+' (Marabá). '+(f.parcial?'Exercício em andamento.':'')+'</p>';
-  h+='<div class="noprint report-actions"><button class="btn primary" id="btnPrint" type="button">Salvar relatório geral em PDF</button><button class="btn" id="btnCsv2" type="button">Baixar matérias (.csv)</button><a class="btn report-section-link" href="#rgiRelatorio">Ir para o relatório RGI ↓</a></div>';
+  h+='<div class="noprint report-actions"><button class="btn primary" id="btnPrint" type="button">Salvar relatório geral em PDF</button><a class="btn report-section-link" href="#rgiRelatorio">Ir para o relatório RGI ↓</a><button class="btn" id="btnCsv2" type="button">Baixar matérias (.csv)</button></div><p class="meta noprint">O CSV é uma relação das matérias validadas no exercício, com classificação e link original. É opcional; as avaliações são salvas no banco compartilhado.</p>';
   h+='<div class="report-status'+(d.disponivel&&!d.pend&&!d.tons.Pendente?' ready':'')+'" role="status"><strong>'+(!d.disponivel?'Dados indisponíveis para fechamento':d.situacao==='Em apuração'?'Relatório em apuração':'Relatório preliminar')+'</strong> · '+(!d.disponivel?'As revisões não estão sincronizadas; não use os números para fechamento.':d.pend+' aguardando validação · '+d.tons.Pendente+' sem tom. A cobertura depende das fontes monitoradas.')+'</div>';
   if(tons.Pendente) h+='<p class="meta" style="margin:8px 0"><strong>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</strong> Os percentuais de tom consideram apenas as '+cl+' classificadas.</p>';
   h+='<div class="repbig"><div><b>'+t+'</b><span>inserções na mídia</span></div>'+
@@ -1293,10 +1293,10 @@ function relatorio(){
     donutHtml([['Positivas',tons.Positivo,COR.Positivo],['Neutras',tons.Neutro,COR.Neutro],['Negativas',tons.Negativo,COR.Negativo]],cl,'classificadas')+
     '<p class="report-table-note">A cobertura de classificação é '+pctTom(cl,t)+' das '+t+' matérias validadas. O indicador oficial RGI utiliza outro denominador: todas as matérias validadas.</p></section>';
 
-  var ev=evolucao(its,f); h+='<section id="relatorioEvolucao"><h2>Evolução das inserções '+({dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo])+'</h2><p>Volume de matérias validadas ao longo do exercício, com escala iniciada em zero.</p>'+tendenciaHtml(ev)+'</section>';
+  var ev=evolucao(its,f); h+='<section id="relatorioEvolucao"><h2>Evolução das inserções '+({dia:'por dia',semana:'por semana',mes:'por mês','':''}[ev.modo])+'</h2><p>Volume de matérias validadas ao longo do exercício, com escala iniciada em zero.</p>'+tendenciaHtml(ev).replace('<details class="meta">','<details class="meta" open>')+'</section>';
 
   h+='<section><h2>Abrangência dos veículos</h2><p>Classificação geográfica dos veículos, não audiência medida.</p>'+blocoAlcance(its,t)+'</section>';
-  h+='<section><h2>Ranking de veículos</h2><p>Quem mais citou a universidade no período.</p>'+tabelaVeiculos(its,t)+'</section>';
+  h+='<section><h2>Ranking de veículos</h2><p>Quem mais citou a universidade no período. Pos: positivas; Neu: neutras; Neg: negativas; Sem tom: a classificar.</p>'+ '<div class="table-scroll" tabindex="0" role="region" aria-label="Ranking de veículos">'+tabelaVeiculos(its,t)+'</div></section>';
   h+='<section><h2>Notícias de maior repercussão</h2>'+htmlRepercussao(its)+'</section>';
 
 
