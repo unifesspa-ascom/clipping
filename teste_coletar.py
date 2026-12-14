@@ -31,7 +31,7 @@ class TestViradaExercicio(unittest.TestCase):
         self.assertEqual(c.hoje_local(datetime(2027, 1, 1, 3, 0, tzinfo=timezone.utc)), date(2027, 1, 1))
 
     def test_janela_de_sete_dias_preserva_exercicio_anterior(self):
-        hoje = c.hoje_local(datetime(2027, 1, 1, 9, 17, tzinfo=timezone.utc))
+        hoje = c.hoje_local(datetime(2027, 1, 1, 23, 43, tzinfo=timezone.utc))
         self.assertEqual(hoje - timedelta(days=7), date(2026, 12, 25))
         self.assertEqual(hoje, date(2027, 1, 1))
 
