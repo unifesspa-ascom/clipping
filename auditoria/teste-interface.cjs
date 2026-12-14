@@ -198,7 +198,7 @@ const server=http.createServer((req,res)=>{
  await page.locator('#btnMetodologiaRgi').click();
  assert.equal(await page.locator('#tabRelatorio').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('#relatorioMetodologia .metodo-item').count(),3);
- assert.equal(await page.locator('#relatorioMetodologia .section-number').innerText(),'Seção 07');
+ assert.equal(await page.locator('#relatorioMetodologia .section-number').textContent(),'Seção 07');
  assert.equal(await page.locator('#relatorioMetodologia').evaluate(el=>document.activeElement===el),true);
  await page.locator('#tabRgi').click();
  await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__copiedRgi=text;}}});});
