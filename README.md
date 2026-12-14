@@ -82,6 +82,10 @@ Se a publicação da coleta falhar, consulte logs e artefato de recuperação an
 
 Somente publicações externas validadas (imprensa e instituições) entram nos indicadores. O relatório RGI também exibe o progresso da triagem (validadas e descartadas sobre todos os registros do exercício) e o progresso da classificação de sentimento (classificadas sobre as validadas). Pendentes de validação e descartadas ficam separadas. A origem institucional, isoladamente, não determina a situação editorial. A distribuição de tom usa as matérias classificadas como denominador.
 
+**Repercussão:** agrupamento estimado de publicações validadas sobre a mesma pauta, sem alterar o acervo. Ordenação por número de veículos/domínios distintos e, em caso de empate, URLs únicas; não mede audiência, visualizações, engajamento ou pessoas alcançadas. Intermediários de busca não contam como veículo quando há identificação editorial. Separa pautas com Unifesspa identificada no título ou consolidação editorial explícita das demais pautas com vínculo institucional. A regra restrita à divulgação do edital de Medicina de 04–12/12/2026 foi conferida no acervo bruto validado (14 URLs, 13 domínios), evitando fragmentação por títulos distintos; não agrupa o PSR geral nem atribui tom. Os totais autenticados podem variar com as revisões. As demais pautas usam similaridade de títulos/resumos e janela máxima de sete dias; não há garantia de agrupamento perfeito. Os links permitem conferir cada inserção.
+
+**Apresentação:** seções numeradas, margens A4 de 18 mm (19 mm inferior), identificação institucional, paginação no Chromium compatível, tabelas e hierarquia visual em Montserrat. O PDF geral inclui a tabela da evolução mesmo quando recolhida na tela; o RGI é exportado separadamente.
+
 O indicador **ASCOM-I01 / IN.PDI.81** usa outra fórmula:
 
 `(positivas + neutras) / todas as publicações externas validadas × 100`
