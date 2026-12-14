@@ -191,7 +191,7 @@ dialog::backdrop{background:rgba(10,20,15,.55)}
 .evo .l{font-size:11px;color:var(--muted);text-align:center;margin-top:4px;white-space:nowrap}
 footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
 @media print{
-  body.rgi-print #viewRelatorio > section:not(#rgiRelatorio){display:none!important}
+  body.rgi-print #viewRelatorio{display:none!important}
   body.rgi-print #rgiRelatorio{break-inside:auto}
   body{background:#fff;color:#000}
   header.top,.periodbar .noprint,.noprint,.notice,footer.pg,.tabs{display:none!important}
@@ -283,7 +283,7 @@ a{color:var(--accent-ink)}
 .rank-track{grid-column:1/-1;height:5px;border-radius:8px;background:var(--line);overflow:hidden}
 .rank-track i{height:100%;background:var(--accent);display:block;border-radius:8px}
 @media(max-width:1200px){.donut-layout{grid-template-columns:1fr}.donut-figure{width:130px;justify-self:center}}
-@media(max-width:850px){#appClipping{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr}.app-nav{border-right:0;border-bottom:1px solid var(--line);padding:10px 16px}.app-nav-inner{position:static}.app-nav-label{display:none}.app-nav .tabs{flex-direction:row;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.app-nav .tab{justify-content:center;padding:10px 6px;gap:6px;font-size:12px}.app-nav .tab svg{width:18px;height:18px}#appClipping>main.wrap{padding:16px}}
+@media(max-width:850px){#appClipping{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto 1fr}.app-nav{border-right:0;border-bottom:1px solid var(--line);padding:10px 16px}.app-nav-inner{position:static}.app-nav-label{display:none}.app-nav .tabs{flex-direction:row;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.app-nav .tab{justify-content:center;padding:10px 6px;gap:6px;font-size:12px}.app-nav .tab svg{width:18px;height:18px}#appClipping>main.wrap{padding:16px}}
 @media(max-width:560px){#viewPainel .kpis{grid-template-columns:minmax(0,1fr)}.dash-grid{grid-template-columns:minmax(0,1fr)}.donut-layout{grid-template-columns:minmax(95px,120px) minmax(0,1fr);gap:10px}.donut-figure{width:100%}.donut-row{font-size:12px}.app-nav .tab{flex-direction:column;gap:4px;font-size:11px}#viewPainel .kpis{gap:8px}#viewPainel .kpi{padding:11px}#viewPainel .kpi .big{font-size:24px}.periodbar{padding:10px}.page-heading{font-size:21px}}
 @media(max-width:350px){.donut-layout{grid-template-columns:minmax(0,1fr)}.donut-figure{width:120px}}
 /* Pautas: métricas explícitas, leitura hierárquica e links verificáveis. */
@@ -391,8 +391,7 @@ a{color:var(--accent-ink)}
   :root{--bg:#f4f5f4;--surface:#fff;--fg:#17251d;--muted:#46564a;--line:#d7dcd8;--accent:#1d4ed8;--accent-ink:#163fb0;--pos:#15803d;--neu:#475569;--neg:#c62828;--pen:#a16207;--pen-bg:#fdf3d6;--pos-bg:#e3f4e8;--trend:#0878e8}
   #appClipping{display:block;min-height:0}.app-nav{display:none!important}#appClipping>main.wrap{max-width:none;padding:0}.periodbar{border:0}
   body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
-  body.geral-print #rgiRelatorio{display:none!important}
-  body.rgi-print #viewRelatorio>section:not(#rgiRelatorio){display:none!important}
+  body.geral-print #viewRgi,body.rgi-print #viewRelatorio{display:none!important}
   .rep section,.rep section:not(.report-head){break-inside:auto;box-shadow:none;border:0;padding:4mm 0;margin:0 0 3mm;border-bottom:1px solid var(--line);background:#fff}
   .rep section:not(.report-head)>h2{font-size:13pt;margin-bottom:2mm}
   .rep .section-number{font-size:8pt}
@@ -462,7 +461,8 @@ a{color:var(--accent-ink)}
     <div class="tabs" role="tablist" aria-label="Seções do clipping" aria-orientation="vertical">
       <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Visão geral</span></button>
       <button class="tab" role="tab" id="tabNoticias" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="noticias"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span>Matérias</span></button>
-      <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 16v-3m3 3v-5m3 5v-2"/></svg><span>Relatório</span></button>
+      <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 16v-3m3 3v-5m3 5v-2"/></svg><span>Relatório de imprensa</span></button>
+      <button class="tab" role="tab" id="tabRgi" aria-controls="viewRgi" aria-selected="false" tabindex="-1" data-tab="rgi"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6v3H9zM8 5H5v16h14V5h-3M8 11l2 2 5-5M8 17h8"/></svg><span>Indicador RGI</span></button>
     </div>
 </div></aside>
 
@@ -529,6 +529,7 @@ a{color:var(--accent-ink)}
   </div>
 
   <div id="viewRelatorio" role="tabpanel" aria-labelledby="tabRelatorio" class="rep" style="display:none"></div>
+  <div id="viewRgi" role="tabpanel" aria-labelledby="tabRgi" class="rep" style="display:none"></div>
 
   <footer class="pg">Ferramenta desenvolvida pela ASCOM. Os links levam à matéria no site do veículo.</footer>
 </main>
@@ -1403,7 +1404,7 @@ function relatorio(){
   var d=rgiDados(all,f,rgiDisponivel());
   var h='<section class="report-head" id="relatorioGeral"><div class="report-identity">Universidade Federal do Sul e Sudeste do Pará · Assessoria de Comunicação</div><div class="report-label">Clipping institucional · ASCOM / Unifesspa</div>'+
     '<h2>Relatório de cobertura na imprensa</h2><p>'+esc(f.nome)+' · '+fmt(f.ini)+' a '+fmt(f.fim)+' · gerado em '+hojeBR()+' (Marabá). '+(f.parcial?'Exercício em andamento.':'')+'</p>';
-  h+='<div class="noprint report-actions"><button class="btn primary" id="btnPrint" type="button">Salvar relatório geral em PDF</button><a class="btn report-section-link" href="#rgiRelatorio">Ir para o relatório RGI ↓</a><button class="btn" id="btnCsv2" type="button">Baixar matérias (.csv)</button></div><p class="meta noprint">O CSV é uma relação das matérias validadas no exercício, com classificação e link original. É opcional; as avaliações são salvas no banco compartilhado.</p>';
+  h+='<div class="noprint report-actions"><button class="btn primary" id="btnPrint" type="button">Salvar relatório geral em PDF</button><button type="button" class="btn report-section-link" id="btnIrRgi">Abrir indicador RGI →</button><button class="btn" id="btnCsv2" type="button">Baixar matérias (.csv)</button></div><p class="meta noprint">O CSV é uma relação das matérias validadas no exercício, com classificação e link original. É opcional; as avaliações são salvas no banco compartilhado.</p>';
   h+='<div class="report-status'+(d.disponivel&&!d.pend&&!d.tons.Pendente?' ready':'')+'" role="status"><strong>'+(!d.disponivel?'Dados indisponíveis para fechamento':d.situacao==='Em apuração'?'Relatório em apuração':'Relatório preliminar')+'</strong> · '+(!d.disponivel?'As revisões não estão sincronizadas; não use os números para fechamento.':d.pend+' aguardando validação · '+d.tons.Pendente+' sem tom. A cobertura depende das fontes monitoradas.')+'</div>';
   if(tons.Pendente) h+='<p class="meta" style="margin:8px 0"><strong>'+tons.Pendente+' matéria'+(tons.Pendente>1?'s':'')+' ainda sem classificação.</strong> Os percentuais de tom consideram apenas as '+cl+' classificadas.</p>';
   h+='<div class="repbig"><div><b>'+t+'</b><span>inserções na mídia</span></div>'+
@@ -1434,15 +1435,22 @@ function relatorio(){
     '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação também estão fora dos indicadores. '+
     (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, e estão marcadas no painel como texto não conferido; a validação editorial pode ter sido feita manualmente.':'Não há matérias validadas marcadas como texto não conferido.')+'</p></section>';
 
-  var rgi=rgiSecao(all);
-  $('viewRelatorio').innerHTML=h+rgi.html;
+  $('viewRelatorio').innerHTML=h;
   Array.from($('viewRelatorio').querySelectorAll(':scope > section:not(.report-head)')).forEach(function(sec,i){
-    var label=document.createElement('span');label.className='section-number';label.textContent=sec.id==='rgiRelatorio'?'Indicador institucional':('Seção '+String(i+1).padStart(2,'0'));sec.prepend(label);
+    var label=document.createElement('span');label.className='section-number';label.textContent='Seção '+String(i+1).padStart(2,'0');sec.prepend(label);
   });
   var marca=document.querySelector('.brand img');
   if(marca)$('viewRelatorio').querySelectorAll('.report-identity').forEach(function(el){var img=marca.cloneNode(true);img.alt='Unifesspa';el.prepend(img);});
   observarTendencia();
   $('btnPrint').onclick=function(){var tabela=$('relatorioEvolucao').querySelector('details');var aberto=tabela&&tabela.open;if(tabela)tabela.open=true;document.body.classList.add('geral-print');try{window.print();}finally{document.body.classList.remove('geral-print');if(tabela)tabela.open=aberto;}}; $('btnCsv2').onclick=function(){csv(its);};
+  $('btnIrRgi').onclick=function(){$('tabRgi').click();$('tabRgi').focus();};
+}
+function renderRgi(){
+  var rgi=rgiSecao(todas());
+  $('viewRgi').innerHTML=rgi.html;
+  var sec=$('rgiRelatorio'), label=document.createElement('span');label.className='section-number';label.textContent='Indicador institucional';sec.prepend(label);
+  var marca=document.querySelector('.brand img'),ident=sec.querySelector('.report-identity');
+  if(marca&&ident){var img=marca.cloneNode(true);img.alt='Unifesspa';ident.prepend(img);}
   $('btnRgiCsv').onclick=function(){
     var linhas=[['Célula','Campo','Valor']].concat(rgi.campos);
     baixar('RGI-ASCOM-I01-'+anoPeriodo+'.csv','\uFEFF'+linhas.map(function(row){return row.map(celulaCsv).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
@@ -1538,7 +1546,7 @@ $('veiculosLista').addEventListener('click',function(e){
 /* ---------- navegação ---------- */
 Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(t){t.addEventListener('click',function(){
   Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(x){x.setAttribute('aria-selected',x===t?'true':'false'); x.tabIndex=x===t?0:-1;});
-  var aba=t.getAttribute('data-tab'); $('viewPainel').style.display=aba==='painel'?'':'none'; $('viewNoticias').style.display=aba==='noticias'?'':'none'; $('viewRelatorio').style.display=aba==='relatorio'?'':'none'; $('btnNew').hidden=aba!=='noticias'; $('btnBol').hidden=aba!=='noticias'; atualizar();
+  var aba=t.getAttribute('data-tab'); $('viewPainel').style.display=aba==='painel'?'':'none'; $('viewNoticias').style.display=aba==='noticias'?'':'none'; $('viewRelatorio').style.display=aba==='relatorio'?'':'none'; $('viewRgi').style.display=aba==='rgi'?'':'none'; $('btnNew').hidden=aba!=='noticias'; $('btnBol').hidden=aba!=='noticias'; atualizar();
 });});
 $('anoPeriodo').addEventListener('change',function(){anoPeriodo=this.value;periodoKey='';$('cIni').value='';$('cFim').value='';montarPeriodos();atualizar();});
 $('tipoPeriodo').addEventListener('change',function(){tipoPeriodo=this.value;periodoKey='';montarPeriodos();atualizar();});
@@ -1582,7 +1590,7 @@ function painelEficiencia(){
   var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
   alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
 }
-function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
+function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); if($('viewRgi').style.display!=='none')renderRgi(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
 
 document.querySelector('.tabs').addEventListener('keydown',function(e){
   if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
