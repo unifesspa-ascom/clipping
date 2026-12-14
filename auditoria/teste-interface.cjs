@@ -125,6 +125,9 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#viewRelatorio>section').first().getAttribute('id'),'relatorioGeral');
  assert.match(await page.locator('#relatorioGeral').innerText(),/as avaliações são salvas no banco compartilhado/i);
  assert.equal(await page.locator('#relatorioTom .donut-figure').count(),1);
+ assert.match(await page.locator('#relatorioGeral').evaluate(el=>getComputedStyle(el).fontFamily),/^Montserrat/);
+ assert.match(await page.locator('#rgiRelatorio').evaluate(el=>getComputedStyle(el).fontFamily),/^Montserrat/);
+ assert.equal(await page.locator('link[href*="Atkinson"]').count(),0);
  assert.match(await page.locator('#relatorioTom .donut-legend').innerText(),/Positivas[\s\S]*50%/);
  assert.equal(await page.locator('#relatorioEvolucao .trend-chart').count(),1);
  assert.equal(await page.locator('#relatorioEvolucao details').getAttribute('open'),'');

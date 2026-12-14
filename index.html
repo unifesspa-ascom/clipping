@@ -6,7 +6,7 @@
 <title>Clipping ASCOM</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
 <style>
 :root{
   --bg:#eef0ef; --surface:#fff; --fg:#17251d; --muted:#586a5e; --line:#d7dcd8;
@@ -287,7 +287,7 @@ a{color:var(--accent-ink)}
 @media(max-width:560px){#viewPainel .kpis{grid-template-columns:minmax(0,1fr)}.dash-grid{grid-template-columns:minmax(0,1fr)}.donut-layout{grid-template-columns:minmax(95px,120px) minmax(0,1fr);gap:10px}.donut-figure{width:100%}.donut-row{font-size:12px}.app-nav .tab{flex-direction:column;gap:4px;font-size:11px}#viewPainel .kpis{gap:8px}#viewPainel .kpi{padding:11px}#viewPainel .kpi .big{font-size:24px}.periodbar{padding:10px}.page-heading{font-size:21px}}
 @media(max-width:350px){.donut-layout{grid-template-columns:minmax(0,1fr)}.donut-figure{width:120px}}
 /* Relatório: hierarquia editorial, leitura de dados e impressão separada. */
-.rep{font-family:'Atkinson Hyperlegible',Arial,sans-serif}
+.rep{font-family:var(--font)}
 .rep h2,.rep h3,.rep .page-heading,.rep .report-label,.rep .repbig b{font-family:var(--font)}
 .rep .report-head{padding:20px 22px}
 .rep .report-label{font-size:10px;letter-spacing:.075em;text-transform:uppercase;font-weight:700;color:var(--muted)}
@@ -1348,7 +1348,7 @@ function abrirBolRefresh(){ var d=$('dlgBol'); var o=d.open; if(!o) return; var 
 $('bolLimpar').onclick=function(){selBol=[];$('bolN').textContent=0;abrirBolRefresh();atualizar();};
 $('bolCopiar').onclick=function(){
   var its=bolItens(); if(!its.length) return; var f=faixa(periodoKey);
-  var html='<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#222"><p style="margin:0 0 4px"><b>UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ</b></p><p style="margin:0 0 14px;color:#555">Assessoria de Comunicação · Clipping: '+esc(f.nome)+'</p>'+its.map(function(r,i){var l=safeUrl(r.link);return '<p style="margin:0 0 12px"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b>, '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</p>';}).join('')+'</div>';
+  var html='<div style="font-family:Montserrat,Arial,Helvetica,sans-serif;font-size:14px;color:#222"><p style="margin:0 0 4px"><b>UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ</b></p><p style="margin:0 0 14px;color:#555">Assessoria de Comunicação · Clipping: '+esc(f.nome)+'</p>'+its.map(function(r,i){var l=safeUrl(r.link);return '<p style="margin:0 0 12px"><b>['+(i+1)+'] '+esc(r.veiculo)+'</b>, '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</p>';}).join('')+'</div>';
   var txt='UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ\nAssessoria de Comunicação · Clipping: '+f.nome+'\n\n'+its.map(function(r,i){return '['+(i+1)+'] '+r.veiculo+', '+fmt(r.data)+'\n'+r.titulo+'\n'+(r.link||'');}).join('\n\n');
   var ok=function(){ $('bolCopiar').textContent='Copiado'; setTimeout(function(){$('bolCopiar').textContent='Copiar para e-mail';},1600); };
   if(window.ClipboardItem&&navigator.clipboard&&navigator.clipboard.write){ navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([txt],{type:'text/plain'})})]).then(ok,function(){ navigator.clipboard.writeText(txt).then(ok); }); }
