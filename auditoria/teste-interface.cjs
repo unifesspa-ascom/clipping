@@ -379,6 +379,23 @@ const server=http.createServer((req,res)=>{
  await page.keyboard.press('Home');
  assert.equal(await page.locator('[data-tab="painel"]').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('.app-nav .tab').count(),4);
+ const cabecalhos=[];
+ for(const [tab,id] of [['painel','viewPainel'],['noticias','viewNoticias'],['relatorio','viewRelatorio'],['rgi','viewRgi']]){
+   await page.locator('[data-tab="'+tab+'"]').click();
+   const topo=await page.locator('#'+id).evaluate(el=>{
+     const h=el.querySelector('.page-heading'),p=el.querySelector('.dashboard-intro'),hs=getComputedStyle(h),ps=getComputedStyle(p),a=el.getBoundingClientRect(),b=h.getBoundingClientRect();
+     return {titulo:h.textContent,fonte:hs.fontFamily,tamanho:hs.fontSize,peso:hs.fontWeight,linha:hs.lineHeight,margem:hs.marginBottom,subFonte:ps.fontFamily,subTamanho:ps.fontSize,subCor:ps.color,subMargem:ps.marginBottom,x:Math.round(b.left-a.left),y:Math.round(b.top-a.top)};
+   });
+   cabecalhos.push(topo);
+ }
+ assert.deepEqual(cabecalhos.map(x=>x.titulo),['Visão geral','Matérias','Relatório de cobertura na imprensa','Indicador RGI']);
+ const estilos=cabecalhos.map(({titulo,...resto})=>resto);
+ assert(estilos.every(x=>JSON.stringify(x)===JSON.stringify(estilos[0])),JSON.stringify(cabecalhos));
+ assert.equal(await page.locator('#viewRgi .report-identity').isVisible(),false);
+ await page.emulateMedia({media:'print'});
+ assert.equal(await page.locator('#viewRgi .report-identity').isVisible(),true);
+ await page.emulateMedia({media:'screen'});
+ await page.locator('#tabPainel').click();
  assert.equal(await page.locator('#viewPainel .donut-figure').count(),2);
  assert.equal(await page.locator('#evoPanel .trend-chart').count(),1);
  assert.match(await page.locator('#editorialPanel').innerText(),/Pendentes/);
