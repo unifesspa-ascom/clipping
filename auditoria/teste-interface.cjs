@@ -130,7 +130,9 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('link[href*="Atkinson"]').count(),0);
  assert.match(await page.locator('#relatorioTom .donut-legend').innerText(),/Positivas[\s\S]*50%/);
  assert.equal(await page.locator('#relatorioEvolucao .trend-chart').count(),1);
- assert.equal(await page.locator('#relatorioEvolucao details').getAttribute('open'),'');
+ assert.equal(await page.locator('#relatorioEvolucao details').getAttribute('open'),null);
+ assert.equal(await page.locator('#viewRelatorio .section-number').count(),9);
+ await page.locator('#relatorioEvolucao details summary').click();
  const materiasDownload=page.waitForEvent('download');await page.locator('#btnCsv2').click();
  const materiasCsv=fs.readFileSync(await (await materiasDownload).path(),'utf8');
  assert.match(materiasCsv,/"Data";"Veículo";"Título";"Tom"/);
@@ -140,6 +142,9 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#relatorioGeral').isVisible(),true);
  assert.equal(await page.locator('#rgiRelatorio').isVisible(),false);
  assert.equal(await page.locator('#relatorioEvolucao table').isVisible(),true);
+ const pdfGeral=await page.pdf({preferCSSPageSize:true,printBackground:true});
+ assert.equal(pdfGeral.subarray(0,5).toString(),'%PDF-');
+ assert(pdfGeral.length>10000);
  await page.evaluate(()=>document.body.classList.remove('geral-print'));
  await page.emulateMedia({media:'screen'});
  const rgi=page.locator('#rgiRelatorio');
@@ -220,6 +225,9 @@ const server=http.createServer((req,res)=>{
  await page.evaluate(()=>document.body.classList.add('rgi-print'));
  assert.equal(await rgi.isVisible(),true);
  assert.equal(await page.getByRole('heading',{name:'Tom da cobertura',exact:true}).isVisible(),false);
+ const pdfRgi=await page.pdf({preferCSSPageSize:true,printBackground:true});
+ assert.equal(pdfRgi.subarray(0,5).toString(),'%PDF-');
+ assert(pdfRgi.length>10000);
  await page.evaluate(()=>document.body.classList.remove('rgi-print'));
  await page.emulateMedia({media:'screen'});
 
@@ -277,6 +285,13 @@ const server=http.createServer((req,res)=>{
    return g&&{n:g.registros.length,v:g.veiculos,links:new Set(g.registros.map(r=>r.link)).size};
  },realArchive);
  assert.deepEqual(repercussaoReal,{n:3,v:3,links:3});
+ const medicina=await page.evaluate(rows=>{const g=window.__clip.gruposRepercussao(rows).find(x=>x.titulo==='Unifesspa · edital da primeira turma de Medicina (2027)');return g&&{n:g.registros.length,v:g.veiculos,direta:g.direta,links:new Set(g.registros.map(r=>r.link)).size};},realArchive);
+ assert.deepEqual(medicina,{n:14,v:13,direta:true,links:14});
+ const intermediarios=await page.evaluate(()=>window.__clip.gruposRepercussao([
+ {titulo:'Unifesspa anuncia seleção própria com 1360 vagas',data:'2026-12-04',veiculo:'Jornal A',dominio:'news.google.com',link:'https://news.google.com/rss/articles/A'},
+ {titulo:'Unifesspa anuncia seleção própria com 1360 vagas',data:'2026-12-05',veiculo:'Jornal B',dominio:'news.google.com',link:'https://news.google.com/rss/articles/B'}
+ ]).map(g=>({n:g.registros.length,v:g.veiculos})));
+ assert.deepEqual(intermediarios,[{n:2,v:2}]);
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/Notícias de maior repercussão/);
  assert.equal(await page.evaluate(()=>window.__clip.corrigirTexto("mistÃ©rio por trÃ¡s de ApolÃ´nio")),"mistério por trás de Apolônio");
