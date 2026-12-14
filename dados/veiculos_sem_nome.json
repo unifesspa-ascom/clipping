@@ -1,5 +1,13 @@
 [
  {
+  "dominio": "volitivo.com.br",
+  "materias": 10,
+  "nomes": [
+   "volitivo.com.br"
+  ],
+  "exemplo": "Referência bibliográfica · CEPS-UFPA 2014 UNIFESSPA (Q185964) - Volitivo"
+ },
+ {
   "dominio": "portalgurupi.com.br",
   "materias": 8,
   "nomes": [
@@ -19,14 +27,6 @@
   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
  },
  {
-  "dominio": "entretextosassessoria.com.br",
-  "materias": 7,
-  "nomes": [
-   "entretextosassessoria.com.br"
-  ],
-  "exemplo": "Tratamento de Resíduos Sólidos da Amazônia Oriental (UNIFESSPA) · Grupos de pesq"
- },
- {
   "dominio": "www12.senado.leg.br",
   "materias": 6,
   "nomes": [
@@ -35,15 +35,6 @@
    "Senado"
   ],
   "exemplo": "Aplicativo para ajudar vítimas de violência doméstica é apresentado pelo Program"
- },
- {
-  "dominio": "atlaspublico.com.br",
-  "materias": 6,
-  "nomes": [
-   "atlaspublico.com.br",
-   "atlaspublico"
-  ],
-  "exemplo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscriç"
  },
  {
   "dominio": "maraba.pa.gov.br",
@@ -64,20 +55,21 @@
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },
  {
-  "dominio": "trabalhopronto.com.br",
-  "materias": 5,
-  "nomes": [
-   "trabalhopronto.com.br"
-  ],
-  "exemplo": "Sistemas de informação: onde tem | ACAD - Monografia, TCC, artigos e revisão ABN"
- },
- {
   "dominio": "destakjornal.com.br",
   "materias": 5,
   "nomes": [
    "destakjornal.com.br"
   ],
   "exemplo": "Senado encerra programa Conexão Lilás com desenvolvimento de aplicativo para com"
+ },
+ {
+  "dominio": "atlaspublico.com.br",
+  "materias": 5,
+  "nomes": [
+   "atlaspublico.com.br",
+   "atlaspublico"
+  ],
+  "exemplo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscriç"
  },
  {
   "dominio": "gov.br",
@@ -182,14 +174,6 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
-  "dominio": "valorfinal.com.br",
-  "materias": 2,
-  "nomes": [
-   "valorfinal.com.br"
-  ],
-  "exemplo": "Processos seletivos UNIFESSPA 2026 - ValorFinal"
- },
- {
   "dominio": "inovaconcurso.com.br",
   "materias": 2,
   "nomes": [
@@ -204,14 +188,6 @@
    "fies.pro.br"
   ],
   "exemplo": "Unifesspa (Imagem IA) - FIES 2027"
- },
- {
-  "dominio": "esabere.com",
-  "materias": 2,
-  "nomes": [
-   "esabere.com"
-  ],
-  "exemplo": "Vista do Suficiência amostral das análises dos parâmetros de qualidade da água f"
  },
  {
   "dominio": "brasilemfolhas.com.br",
@@ -277,15 +253,6 @@
    "Portal da UFRN"
   ],
   "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação"
- },
- {
-  "dominio": "falaseriocarajas.com.br",
-  "materias": 2,
-  "nomes": [
-   "Fala Sério Carajás",
-   "falaseriocarajas.com.br"
-  ],
-  "exemplo": "Medicina na Unifesspa: universidade abre vagas para primeira turma em Marabá"
  },
  {
   "dominio": "portalf5.com.br",
@@ -354,6 +321,22 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "prof.mazziotti.com.br",
+  "materias": 1,
+  "nomes": [
+   "prof.mazziotti.com.br"
+  ],
+  "exemplo": "ARQUIVISTA (Nível E) — Universidade Federal do Sul e Sudeste do Pará — CEPS/UFPA"
+ },
+ {
+  "dominio": "estudantespirita.com.br",
+  "materias": 1,
+  "nomes": [
+   "estudantespirita.com.br"
+  ],
+  "exemplo": "universidade pública: Universidades e institutos · Tipos de instituição - Estuda"
+ },
+ {
   "dominio": "mapaeducacional.com.br",
   "materias": 1,
   "nomes": [
@@ -384,6 +367,14 @@
    "deolhonacfem.org"
   ],
   "exemplo": "Cartilha reúne experiências de seis municípios para pensar a economia para além "
+ },
+ {
+  "dominio": "mppa.mp.br",
+  "materias": 1,
+  "nomes": [
+   "mppa.mp.br"
+  ],
+  "exemplo": "MPPA e Unifesspa lançam cartilha para ampliar o acesso ..."
  },
  {
   "dominio": "passeicursos.com.br",
@@ -458,6 +449,14 @@
   "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
  {
+  "dominio": "scielo.br",
+  "materias": 1,
+  "nomes": [
+   "scielo.br"
+  ],
+  "exemplo": "Brasil - Chico Mendes Lives: Amazon women in defense of life Chico Mendes Lives:"
+ },
+ {
   "dominio": "irecereporter.com.br",
   "materias": 1,
   "nomes": [
@@ -488,14 +487,6 @@
    "ufra.edu.br"
   ],
   "exemplo": "Ufra sedia primeiro encontro das corregedorias das instituições federais de ensi"
- },
- {
-  "dominio": "revista.unifacear.edu.br",
-  "materias": 1,
-  "nomes": [
-   "revista.unifacear.edu.br"
-  ],
-  "exemplo": "Interconexões entre Direito, Educação e Sustentabilidade: Análise da Ecologia Ju"
  },
  {
   "dominio": "prouni.pro.br",
@@ -536,6 +527,14 @@
    "globoplay.globo.com"
   ],
   "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
+ },
+ {
+  "dominio": "diariocontabil.com",
+  "materias": 1,
+  "nomes": [
+   "diariocontabil.com"
+  ],
+  "exemplo": "Inscrições do Vestibular Unifesspa 2027: confira os prazos previstos"
  },
  {
   "dominio": "portalbrasil.com.br",
@@ -1010,7 +1009,7 @@
   "exemplo": "A raiz da violência urbana e a omissão estatal: uma análise a partir da ótica .."
  },
  {
-  "dominio": "t.co",
+  "dominio": "adurn.org.br",
   "materias": 1,
   "nomes": [
    "Howl.link"
@@ -1360,14 +1359,6 @@
    "Qconcursos Folha Dirigida"
   ],
   "exemplo": "Unifesspa PA abre processo seletivo com 34 vagas para professores"
- },
- {
-  "dominio": "news.google.com",
-  "materias": 1,
-  "nomes": [
-   "DOL"
-  ],
-  "exemplo": "Unifesspa abre processo seletivo para professores substitutos"
  },
  {
   "dominio": "concursonews.com",

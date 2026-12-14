@@ -1,5 +1,364 @@
 [
  {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Referência bibliográfica · CEPS-UFPA 2014 UNIFESSPA (Q185964) - Volitivo",
+  "link": "https://volitivo.com.br/questions/q185964-biblioteconomia-referencia-bibliografica",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Referência bibliográfica · CEPS-UFPA 2014 UNIFESSPA (Q185964) | Volitivo.",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Processos Técnicos · CEPS-UFPA 2014 UNIFESSPA (Q185962) - Volitivo",
+  "link": "https://volitivo.com.br/questions/q185962-biblioteconomia-processos-tecnicos",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "BiblioteconomiaCEPS-UFPA 2014 · UNIFESSPA · Bibliotecário - Documentalista. Q185962. Processos Técnicos. Riscar Marcar Nota Revisar A− A+ 0:05. Dica ...",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "TimeoutError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Processos Técnicos · CEPS-UFPA 2014 UNIFESSPA (Q150261) - Volitivo",
+  "link": "https://volitivo.com.br/questions/q150261-biblioteconomia-processos-tecnicos",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "BiblioteconomiaCEPS-UFPA 2014 · UNIFESSPA · Bibliotecário - Documentalista. Q150261. Processos Técnicos. Riscar Marcar Nota Revisar A− A+ 0:05. Dica ...",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "TimeoutError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Metadados · CEPS-UFPA 2014 UNIFESSPA (Q150260) - Volitivo",
+  "link": "https://volitivo.com.br/questions/q150260-biblioteconomia-metadados",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Metadados · CEPS-UFPA 2014 UNIFESSPA (Q150260) | Volitivo.",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "TimeoutError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Mecânica dos Sólidos · CEPS-UFPA 2018 UNIFESSPA (Q924783) - Volitivo",
+  "link": "https://volitivo.com.br/questions/q924783-engenharia-mecanica-mecanica-dos-solidos",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Mecânica dos Sólidos · CEPS-UFPA 2018 UNIFESSPA (Q924783) | Volitivo.",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "TimeoutError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Interpretação de Textos · CEPS-UFPA 2018 UNIFESSPA (Q924859) - Volitivo",
+  "link": "https://volitivo.com.br/questions/q924859-portugues-interpretacao-de-textos",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "PortuguêsCEPS-UFPA 2018 · UNIFESSPA · Técnico de Laboratório - Tecnologia ... VUNESP 2023 · PC-SP Interpretação de TextosCEPS-UFPA UNIFESSPA 2018.",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Interpretação de Textos · CEPS-UFPA 2014 UNIFESSPA (Q185943) | Volitivo",
+  "link": "https://volitivo.com.br/questions/q185943-portugues-interpretacao-de-textos",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "PortuguêsCEPS-UFPA 2014 · UNIFESSPA · Bibliotecário - Documentalista. Q185943. Interpretação de Textos. Riscar Marcar Nota Revisar A− A+ 0:05. Dica ...",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Gestão de Competências · CEPS-UFPA 2018 UNIFESSPA (Q924749) | Volitivo",
+  "link": "https://volitivo.com.br/questions/q924749-gestao-de-pessoas-gestao-de-competencias",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Gestão de Competências · CEPS-UFPA 2018 UNIFESSPA (Q924749) | Volitivo.",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Gestão Estratégica · CEPS-UFPA 2018 UNIFESSPA (Q924729) - Volitivo",
+  "link": "https://volitivo.com.br/questions/q924729-administracao-geral-gestao-estrategica",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Q924729. Administração GeralCEPS-UFPA 2018 · UNIFESSPA · Administrador. Q924729. Gestão Estratégica. Riscar Marcar Nota Revisar A− A+ 0:05",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "IncompleteRead",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "volitivo.com.br",
+  "titulo": "Código de Ética dos Profissionais de Administração · CEPS-UFPA 2018 UNIFESSPA (Q924721)",
+  "link": "https://volitivo.com.br/questions/q924721-administracao-geral-codigo-de-etica-dos-profissionais-de-administracao",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Código de Ética dos Profissionais de Administração · CEPS-UFPA 2018 UNIFESSPA (Q924721) | Volitivo.",
+  "dominio": "volitivo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "TimeoutError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "prof.mazziotti.com.br",
+  "titulo": "ARQUIVISTA (Nível E) — Universidade Federal do Sul e Sudeste do Pará — CEPS/UFPA 2016",
+  "link": "https://prof.mazziotti.com.br/provas/e53a76479fb53fce9ec751661957cf04-gabarito-definitivo-arquivista-nivel-e-universidade-federal-do-sul-e-sudeste-do-para-ceps-ufpa-2016",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Gabarito definitivo — ARQUIVISTA (Nível E) — Universidade Federal do Sul e Sudeste do Pará — CEPS/UFPA 2016. Gabarito.",
+  "dominio": "prof.mazziotti.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Portal Canaã",
+  "titulo": "Emprego em Carajás: Vale, Sotreq e concursos têm vagas abertas em Canaã, Parauapebas e Marabá",
+  "link": "https://portalcanaa.com.br/oportunidades/emprego/emprego-em-carajas-vale-sotreq-e-concursos-tem-vagas-abertas-em-canaa-parauapebas-e-maraba",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) taxa de R$ 115. O salário-base inicial é de R$ 2.076,40, mais vantagens, e a prova objetiva está prevista para 24 de janeiro de 2027. Já a Unifesspa abre, a partir de 15 de dezembro, seleção para 20 professores substitutos nos campi de...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Portal Canaã",
+  "titulo": "Concursos na região de Carajás: Ufra, Guarda de Marabá e Unifesspa somam 166 vagas",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/concursos-na-regiao-de-carajas-ufra-guarda-de-maraba-e-unifesspa-somam-166-vagas",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) aneiro de 2027, em Marabá, seguida de teste físico e avaliação psicológica. Link oficial de inscrição — Guarda Municipal de Marabá (Fadesp) Unifesspa — 20 vagas de professor substituto A Universidade Federal do Sul e Sudeste do Pará...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Pará registra o menor número de pontos com ar ruim desde o início do monitoramento diário",
+  "link": "https://falaseriocarajas.com.br/noticia/31278/para-registra-o-menor-numero-de-pontos-com-ar-ruim-desde-o-inicio-do-monitoramento-diario",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
+  "link": "https://falaseriocarajas.com.br/noticia/31282/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Michelle Bolsonaro rebate fala de Flávio e reafirma lealdade a Jair Bolsonaro",
+  "link": "https://falaseriocarajas.com.br/noticia/31279/michelle-bolsonaro-rebate-fala-de-flavio-e-reafirma-lealdade-a-jair-bolsonaro",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Governo do Pará garante atendimento especializado a 731 estudantes com deficiência visual",
+  "link": "https://falaseriocarajas.com.br/noticia/31280/governo-do-para-garante-atendimento-especializado-a-731-estudantes-com-deficiencia-visual",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+  "link": "https://falaseriocarajas.com.br/noticia/31281/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
   "data": "2026-12-12",
   "veiculo": "querolicitacao.com.br",
   "titulo": "Aquisição de 02 (dois) bebedouros industriais… · Marabá/PA - Quero Licitação",
@@ -33,6 +392,26 @@
   "evidencia_corpo": true,
   "mencoes": 1,
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-12",
+  "veiculo": "estudantespirita.com.br",
+  "titulo": "universidade pública: Universidades e institutos · Tipos de instituição - Estudantespirita",
+  "link": "https://estudantespirita.com.br/tipos/universidade-publica",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará · Marabá, 2013. Universidade ...",
+  "dominio": "estudantespirita.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-12",
@@ -135,7 +514,8 @@
   "fontes": [
    "Portal Debate Carajás",
    "Portal Debate Carajás (feed)",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -496,6 +876,26 @@
  },
  {
   "data": "2026-12-11",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Motocicleta é recuperada pela PM no bairro Araguaia, em Marabá",
+  "link": "https://carajasemfoco.com.br/noticia/10640/motocicleta-e-recuperada-pela-pm-no-bairro-araguaia-em-maraba",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
   "veiculo": "Carajás O Jornal",
   "titulo": "Unifesspa abre inscrições para 1.330 vagas em 42 cursos e deixa o Sisu na seleção de 2027 em Marabá.",
   "link": "https://carajasojornal.com.br/unifesspa-abre-inscricoes-para-1-330-vagas-em-42-cursos-e-deixa-o-sisu-na-selecao-de-2027-em-maraba",
@@ -509,7 +909,8 @@
   "fontes": [
    "Carajás O Jornal (Google direcionado)",
    "Carajás O Jornal (feed)",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Carajás O Jornal"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -688,6 +1089,26 @@
   "situacao_editorial": "descartada",
   "descartada": true,
   "descarte_auditado": true
+ },
+ {
+  "data": "2026-12-10",
+  "veiculo": "mppa.mp.br",
+  "titulo": "MPPA e Unifesspa lançam cartilha para ampliar o acesso ...",
+  "link": "https://www.mppa.mp.br/noticias/mppa-e-unifesspa-lancam-cartilha-para-ampliar-o-acesso-a-informacao-e-combater-o-preconceito-contra-pessoas-que-vivem-com-hiv-durante-a-jornada-academica-em-maraba.htm",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "MPPA e Unifesspa lançam cartilha para ampliar o acesso à informação e combater o preconceito contra pessoas que vivem com HIV. Por: BRUNO FERREIRA. Revisado por",
+  "dominio": "mppa.mp.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-10",
@@ -1585,6 +2006,26 @@
  },
  {
   "data": "2026-12-08",
+  "veiculo": "scielo.br",
+  "titulo": "Brasil - Chico Mendes Lives: Amazon women in defense of life Chico Mendes Lives: Amazon women in defense of life",
+  "link": "https://www.scielo.br/j/asoc/a/ssVXWHHvTkzcBpDS9rbpYsn/abstract?lang=es&ilang=es",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Esta narración es el resultado de la ronda de charlas “Chico Mendes Vive”, celebrada durante el III Congreso Latinoamericano de Ecología Política. Es una experiencia viva de cuatro mujeres amazónicas, Angela Mendes, Claudelice Santos, Edel...",
+  "dominio": "scielo.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-08",
   "veiculo": "irecereporter.com.br",
   "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
   "link": "https://irecereporter.com.br/noticia/6608/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
@@ -1742,7 +2183,8 @@
   "dominio": "www12.senado.leg.br",
   "fontes": [
    "Google",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
@@ -2049,6 +2491,26 @@
  },
  {
   "data": "2026-12-07",
+  "veiculo": "diariocontabil.com",
+  "titulo": "Inscrições do Vestibular Unifesspa 2027: confira os prazos previstos",
+  "link": "https://diariocontabil.com/educacao/vestibular-unifesspa-2027-inscricoes-vagas",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) vai adotar vestibular próprio para o ingresso em 2027. A seleção ofertará 1.360 vagas em 41 cursos de graduação, e a classificação continuará usando as notas do Exame Nacional do...",
+  "dominio": "diariocontabil.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
   "veiculo": "cksonline.com.br",
   "titulo": "Unifesspa lança edital para a primeira turma de Medicina em Marabá - CKS Online",
   "link": "https://cksonline.com.br/unifesspa-lanca-edital-para-a-primeira-turma-de-medicina-em-maraba-inscricoes-comecam-em-16-de-dezembro",
@@ -2149,7 +2611,8 @@
   "dominio": "ufrn.br",
   "fontes": [
    "Google",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
   "verificada": false,
@@ -2374,6 +2837,26 @@
  {
   "data": "2026-12-07",
   "veiculo": "Fala Sério Carajás",
+  "titulo": "PSRM compartilha boas práticas de qualidade e segurança do paciente com equipe do PSM do Guamá",
+  "link": "https://falaseriocarajas.com.br/noticia/31152/psrm-compartilha-boas-praticas-de-qualidade-e-seguranca-do-paciente-com-equipe-do-psm-do-guama",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-07",
+  "veiculo": "Fala Sério Carajás",
   "titulo": "Medicina na Unifesspa: universidade abre vagas para primeira turma em Marabá",
   "link": "https://falaseriocarajas.com.br/noticia/31148/medicina-na-unifesspa-universidade-abre-vagas-para-primeira-turma-em-maraba",
   "termos": [
@@ -2384,7 +2867,8 @@
   "dominio": "falaseriocarajas.com.br",
   "fontes": [
    "Google",
-   "Bing"
+   "Bing",
+   "Fala Sério Carajás (Bing)"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -3219,7 +3703,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-02",
@@ -3239,7 +3723,7 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-02",
@@ -3312,7 +3796,7 @@
   ],
   "verificada": true,
   "mencoes": 13,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-01",
@@ -3559,7 +4043,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-30",
@@ -3595,7 +4079,7 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-29",
@@ -3630,7 +4114,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-27",
@@ -4161,7 +4645,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-26",
@@ -4240,7 +4724,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "titulo": "UFSB assina memorandos de entendimento com duas universidades chinesas - Jornal Alerta",
@@ -5257,7 +5741,7 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-17",
@@ -5479,7 +5963,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-13",
@@ -5729,7 +6213,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-12",
@@ -6259,7 +6743,7 @@
   ],
   "verificada": true,
   "mencoes": 6,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-10",
@@ -6464,7 +6948,7 @@
   ],
   "verificada": true,
   "mencoes": 0,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-07",
@@ -6613,7 +7097,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-11-05",
@@ -7188,7 +7672,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-10-29",
@@ -7205,7 +7689,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-10-29",
@@ -7293,7 +7777,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional",
+  "situacao_editorial": "valida",
   "motivo_validacao": "Publicação de órgão público em portal institucional."
  },
  {
@@ -7329,7 +7813,7 @@
   ],
   "verificada": true,
   "mencoes": 8,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-10-28",
@@ -7517,7 +8001,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-10-27",
@@ -7578,7 +8062,7 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-10-27",
@@ -7840,7 +8324,7 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "institucional",
+  "situacao_editorial": "valida",
   "motivo_validacao": "Publicação de órgão público em portal institucional."
  },
  {
@@ -7894,7 +8378,7 @@
   ],
   "verificada": true,
   "mencoes": 3,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-10-23",
@@ -7911,7 +8395,7 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-10-23",
@@ -7983,7 +8467,7 @@
   ],
   "verificada": true,
   "mencoes": 1,
-  "situacao_editorial": "institucional",
+  "situacao_editorial": "valida",
   "motivo_validacao": "Publicação de órgão público em portal institucional."
  },
  {
@@ -9031,6 +9515,26 @@
  },
  {
   "data": "2026-10-05",
+  "veiculo": "cksonline.com.br",
+  "titulo": "Canaã dos Carajás comemora 32 anos e prefeita celebra investimentos em infraestrutura, educação e saúde",
+  "link": "https://cksonline.com.br/canaa-dos-carajas-comemora-32-anos-e-prefeita-celebra-investimentos-em-infraestrutura-educacao-e-saude",
+  "dominio": "cksonline.com.br",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Balanço municipal de aniversário destaca a implantação do campus da Unifesspa entre os investimentos educacionais.",
+  "mencoes": 2,
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-10-05",
   "veiculo": "Portal Debate Carajás",
   "titulo": "Veja os 20 estados onde o governador foi eleito no 1º turno",
   "link": "https://debatecarajas.com.br/veja-os-20-estados-onde-o-governador-foi-eleito-no-1o-turno",
@@ -9122,26 +9626,6 @@
   "verificada": true,
   "mencoes": 5,
   "resumo": "(…) va Indígena Fazenda Mabel, localizadas no sudeste do Pará. O projeto é uma parceria entre a Fundação Guamá (FG) e a Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA), e conta com o apoio do Banco Nacional de Desenvolvimento...",
-  "situacao_editorial": "valida"
- },
- {
-  "data": "2026-10-05",
-  "veiculo": "cksonline.com.br",
-  "titulo": "Canaã dos Carajás comemora 32 anos e prefeita celebra investimentos em infraestrutura, educação e saúde",
-  "link": "https://cksonline.com.br/canaa-dos-carajas-comemora-32-anos-e-prefeita-celebra-investimentos-em-infraestrutura-educacao-e-saude",
-  "dominio": "cksonline.com.br",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Balanço municipal de aniversário destaca a implantação do campus da Unifesspa entre os investimentos educacionais.",
-  "mencoes": 2,
-  "fontes": [
-   "Revisão manual — página original"
-  ],
-  "verificada": true,
-  "evidencia_corpo": true,
-  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
@@ -9615,7 +10099,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Universidade Federal do Oeste do Pará Ir para o conteúdo [1] Ir para o menu [2] Ir para a busca [3] Ir para o rodapé [4] Alto contraste Mapa do site A A- A+ Acessar Portal do Governo Brasileiro Atualize sua Barra de Governo Início -...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-09-25",
@@ -9960,7 +10444,7 @@
   "verificada": true,
   "mencoes": 11,
   "resumo": "chevron_left Postada em 21 setembro 2026 Unifesspa ganha Polo da Rede EducaNorte e expande a oferta de Doutorado em Educação no Sul e Sudeste do Pará Na manhã da última sexta-feira (04/09), a Universidade Federal do Sul e Sudeste do Pará...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-09-17",
@@ -10014,7 +10498,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Departamento de Teologia da PUC-Rio promove XVII Semana da Cultura Religiosa sobre a Magnifica Humanitas e a inteligência artificial – Arquidiocese de São Sebastião do Rio de Janeiro Ir para o conteúdo Departamento de Teologia da PUC-Rio...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-09-16",
@@ -10144,7 +10628,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Foto: Juan Moyano/Canva A Universidade Federal do Pará (UFPA) confirmou ao Ministério Público Federal (MPF) que vai aderir à Rede Nacional de Promoção, Proteção e Defesa das Pessoas LGBTQIA+. A decisão atende de forma integral a uma...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-09-16",
@@ -10372,6 +10856,25 @@
  },
  {
   "data": "2026-09-12",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "Airton Faleiro tem R$ 142,3 milhões em emendas empenhadas desde 2023; saúde, campo e infraestrutura estão entre prioridades",
+  "link": "https://ver-o-fato.com.br/airton-faleiro-tem-r-1423-milhoes-em-emendas-empenhadas-desde-2023-saude-campo-e-infraestrutura-estao-entre-prioridades",
+  "dominio": "ver-o-fato.com.br",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Levantamento de emendas parlamentares inclui indicação de R$ 500 mil em 2023 para reestruturação e modernização de campus da Unifesspa; indicação não equivale a pagamento.",
+  "mencoes": 2,
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-09-12",
   "veiculo": "Portal Canaã",
   "titulo": "Canaã avança para receber a UFRA e projeta implantação do curso de Medicina",
   "link": "https://portalcanaa.com.br/para/canaa-avanca-para-receber-a-ufra-e-projeta-implantacao-do-curso-de-medicina",
@@ -10460,25 +10963,6 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "valida"
- },
- {
-  "data": "2026-09-12",
-  "veiculo": "Ver-o-Fato",
-  "titulo": "Airton Faleiro tem R$ 142,3 milhões em emendas empenhadas desde 2023; saúde, campo e infraestrutura estão entre prioridades",
-  "link": "https://ver-o-fato.com.br/airton-faleiro-tem-r-1423-milhoes-em-emendas-empenhadas-desde-2023-saude-campo-e-infraestrutura-estao-entre-prioridades",
-  "dominio": "ver-o-fato.com.br",
-  "termos": [
-   "Unifesspa"
-  ],
-  "resumo": "Levantamento de emendas parlamentares inclui indicação de R$ 500 mil em 2023 para reestruturação e modernização de campus da Unifesspa; indicação não equivale a pagamento.",
-  "mencoes": 2,
-  "fontes": [
-   "Revisão manual — página original"
-  ],
-  "verificada": true,
-  "evidencia_corpo": true,
-  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
@@ -11013,7 +11497,7 @@
   "verificada": true,
   "mencoes": 3,
   "resumo": "RENAP-PA reúne advocacia popular em Marabá - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar Carrinho R$ 0,00 0 DOE AGORA Menu RENAP-PA reúne advocacia popular em Marabá Encontro Estadual permite mapear...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-08-24",
@@ -11193,7 +11677,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Imagem ilustrativa: Keitma/Adobe Stock A Universidade Federal Rural da Amazônia (Ufra) acatou integralmente uma recomendação do Ministério Público Federal (MPF) para avaliar a adesão à Rede Nacional de Promoção, Proteção e Defesa das...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-08-21",
@@ -12113,7 +12597,7 @@
   "verificada": true,
   "mencoes": 3,
   "resumo": "Foto: Comunicação/MPF O Ministério Público Federal (MPF) recomendou ao governo do estado do Pará formalizar a adesão à Política Nacional dos Direitos das Pessoas LGBTQIA+, instituída pelo Ministério dos Direitos Humanos e da Cidadania...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-07-30",
@@ -12223,7 +12707,7 @@
   "verificada": true,
   "mencoes": 3,
   "resumo": "Foto ilustrativa: Canva O Ministério Público Federal (MPF) recomendou às universidades federais do Pará que passem a aderir à Rede Nacional de Promoção, Proteção e Defesa das Pessoas LGBTQIA+. O documento foi enviado à Universidade Federal...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-07-29",
@@ -12336,7 +12820,7 @@
   "verificada": true,
   "mencoes": 5,
   "resumo": "Fotos: MPF Na última terça-feira (21), o Ministério Público Federal (MPF) realizou uma visita técnica à Universidade Federal do Sul e Sudeste do Pará (Unifesspa), em Marabá (PA). O objetivo da diligência foi conhecer e avaliar as condições...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-07-27",
@@ -12478,6 +12962,26 @@
  },
  {
   "data": "2026-07-23",
+  "veiculo": "cksonline.com.br",
+  "titulo": "Canaã dos Carajás: Unifesspa anuncia resultado final do processo seletivo 2026",
+  "link": "https://cksonline.com.br/canaa-dos-carajas-unifesspa-anuncia-resultado-final-do-processo-seletivo-2026",
+  "dominio": "cksonline.com.br",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Portal divulga resultado final da seleção de quatro cursos de graduação ofertados em parceria com a Prefeitura de Canaã dos Carajás.",
+  "mencoes": 3,
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-07-23",
   "veiculo": "Portal Pebão",
   "titulo": "Braz apresenta balanço de mandato com ações em áreas estratégicas de Parauapebas e região",
   "link": "https://portalpebao.com.br/braz-apresenta-balanco-de-mandato-com-acoes-em-areas-estrategicas-de-parauapebas-e-regiao",
@@ -12528,26 +13032,6 @@
   ],
   "verificada": true,
   "mencoes": 5,
-  "situacao_editorial": "valida"
- },
- {
-  "data": "2026-07-23",
-  "veiculo": "cksonline.com.br",
-  "titulo": "Canaã dos Carajás: Unifesspa anuncia resultado final do processo seletivo 2026",
-  "link": "https://cksonline.com.br/canaa-dos-carajas-unifesspa-anuncia-resultado-final-do-processo-seletivo-2026",
-  "dominio": "cksonline.com.br",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Portal divulga resultado final da seleção de quatro cursos de graduação ofertados em parceria com a Prefeitura de Canaã dos Carajás.",
-  "mencoes": 3,
-  "fontes": [
-   "Revisão manual — página original"
-  ],
-  "verificada": true,
-  "evidencia_corpo": true,
-  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
@@ -13236,7 +13720,7 @@
   "verificada": true,
   "mencoes": 8,
   "resumo": "Arte: Comunicação MPF O Ministério Público Federal (MPF) recomendou à Universidade Federal do Sul e Sudeste do Pará (Unifesspa) que elabore um cronograma objetivo de ações voltado à efetivação dos direitos fundamentais e à inclusão de...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-06-25",
@@ -13254,7 +13738,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alimentação e na saúde - CFN - Conselho Federal de Nutrição CFN promove 3º webinário da série sobre mudança do clima e seus impactos na alimentação e na saúde...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-06-24",
@@ -13476,7 +13960,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Ação promovida pela Prefeitura, por meio da Semma, fortalece políticas de bem-estar animal e saúde pública no município A Prefeitura de Parauapebas, por meio da Secretaria Municipal de Meio Ambiente (Semma), abriu as inscrições para mais...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-06-19",
@@ -13770,7 +14254,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Apresentação Rede Ciência Rede Clima Rede Sinapse O Programa Redes para Internacionalização Institucional – CAPES-Global.Edu com a finalidade de fomentar a criação de redes de cooperação entre instituições nacionais com estágios de...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-06-08",
@@ -13952,7 +14436,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Página inicial > Últimas Notícias > IFPA realiza seu VI Encontro de Internacionalização com foco em trajetórias e desafios Menu Início do menu principal Fim do menu principal Início do conteúdo da página Últimas notícias IFPA realiza seu...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-05-28",
@@ -14024,7 +14508,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Projeto inédito da Prefeitura de Parauapebas oferecerá serviços gratuitos, ações educativas e atendimento voltado ao bem-estar animal, fortalecendo a saúde pública e a guarda responsável no município. A Prefeitura de Parauapebas, por meio...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-05-26",
@@ -14076,7 +14560,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Criação de abelha sem ferrão contribui para produção sustentável de açaí Criação de abelha sem ferrão contribui para produção sustentável de açaí No Pará, curso reúne produtores de comunidades amazônicas para troca de experiências sobre...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-05-26",
@@ -14929,7 +15413,7 @@
   "verificada": true,
   "mencoes": 4,
   "resumo": "« Todos Eventos Este evento já passou. Entre os dias 5 e 8 de maio de 2026, a Universidade Federal do Cariri sediará o quarto Seminário Nacional de Ensino em Extensão Rural , que será realizado no campus Juazeiro do Norte, no Auditório...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-05-05",
@@ -15186,6 +15670,26 @@
  },
  {
   "data": "2026-04-23",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Canaã dos Carajás abre inscrições para cursos gratuitos de Direito e Engenharias; veja como participar",
+  "link": "https://falaseriocarajas.com.br/noticia/27614/canaa-dos-carajas-abre-inscricoes-para-cursos-gratuitos-de-direito-e-engenharias-veja-como-participar",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Portal anuncia abertura efetiva das inscrições para quatro cursos de graduação em parceria com a prefeitura.",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-04-23",
   "veiculo": "Correio de Carajás",
   "titulo": "Galeria Vitória Barros abre nesta sexta-feira o Ver-a-Cidade 2026",
   "link": "https://correiodecarajas.com.br/galeria-vitoria-barros-abre-nesta-sexta-feira-o-ver-a-cidade-2026",
@@ -15218,26 +15722,6 @@
   "verificada": true,
   "mencoes": 2,
   "data_feed": "2026-04-22",
-  "situacao_editorial": "valida"
- },
- {
-  "data": "2026-04-23",
-  "veiculo": "Fala Sério Carajás",
-  "titulo": "Canaã dos Carajás abre inscrições para cursos gratuitos de Direito e Engenharias; veja como participar",
-  "link": "https://falaseriocarajas.com.br/noticia/27614/canaa-dos-carajas-abre-inscricoes-para-cursos-gratuitos-de-direito-e-engenharias-veja-como-participar",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Portal anuncia abertura efetiva das inscrições para quatro cursos de graduação em parceria com a prefeitura.",
-  "dominio": "falaseriocarajas.com.br",
-  "fontes": [
-   "Revisão manual — página original"
-  ],
-  "verificada": true,
-  "evidencia_corpo": true,
-  "mencoes": 2,
-  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
@@ -15329,7 +15813,7 @@
   "verificada": true,
   "mencoes": 6,
   "resumo": "Mulheres defensoras dos Direitos Humanos são homenageadas no VI Prêmio Frei Henri des Roziers; Agente histórica da CPT recebe título de Doutora Honoris Causa - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-04-19",
@@ -15479,6 +15963,26 @@
   "situacao_editorial": "valida"
  },
  {
+  "data": "2026-04-16",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Unifesspa abre seleção para cursos de graduação em Canaã dos Carajás",
+  "link": "https://falaseriocarajas.com.br/noticia/27476/unifesspa-abre-selecao-para-cursos-de-graduacao-em-canaa-dos-carajas",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Divulgação prévia do edital, dos quatro cursos e do cronograma de inscrições.",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Revisão manual — página original"
+  ],
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
   "titulo": "Professor temporário tem direito ao piso salarial do magistério",
   "veiculo": "DOL Carajás",
   "dominio": "dol.com.br",
@@ -15551,26 +16055,6 @@
   ],
   "verificada": true,
   "mencoes": 7,
-  "situacao_editorial": "valida"
- },
- {
-  "data": "2026-04-16",
-  "veiculo": "Fala Sério Carajás",
-  "titulo": "Unifesspa abre seleção para cursos de graduação em Canaã dos Carajás",
-  "link": "https://falaseriocarajas.com.br/noticia/27476/unifesspa-abre-selecao-para-cursos-de-graduacao-em-canaa-dos-carajas",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Divulgação prévia do edital, dos quatro cursos e do cronograma de inscrições.",
-  "dominio": "falaseriocarajas.com.br",
-  "fontes": [
-   "Revisão manual — página original"
-  ],
-  "verificada": true,
-  "evidencia_corpo": true,
-  "mencoes": 2,
-  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
   "situacao_editorial": "valida"
  },
  {
@@ -15984,7 +16468,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Universidade Federal do Oeste do Pará Ir para o conteúdo [1] Ir para o menu [2] Ir para a busca [3] Ir para o rodapé [4] Alto contraste Mapa do site A A- A+ Acessar Portal do Governo Brasileiro Atualize sua Barra de Governo Início -...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-04-09",
@@ -16417,27 +16901,12 @@
   ],
   "dominio": "oliberal.com",
   "fontes": [
-   "Google"
+   "Google",
+   "Auditoria histórica"
   ],
   "verificada": true,
   "mencoes": 10,
   "resumo": "CIDADANIA TRANS Marabá recebe mutirão de retificação de nome e gênero Ação é realizada pela Unifesspa, em parceria com a Defensoria Pública do Estado e movimentos sociais Tay Marquioro 31 de março de 2026 às 17:25 Para pessoas trans, a...",
-  "situacao_editorial": "valida"
- },
- {
-  "data": "2026-03-31",
-  "veiculo": "O Liberal",
-  "dominio": "oliberal.com",
-  "titulo": "Marabá recebe mutirão de retificação de nome e gênero",
-  "link": "https://www.oliberal.com/maraba/maraba-recebe-mutir-o-de-retificac-o-de-nome-e-genero-1.1104203",
-  "resumo": "A Unifesspa e parceiros promovem campanha de cidadania e retificação de documentos.",
-  "termos": [
-   "Unifesspa"
-  ],
-  "fontes": [
-   "Auditoria histórica"
-  ],
-  "verificada": true,
   "situacao_editorial": "valida"
  },
  {
@@ -16525,7 +16994,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "chevron_left Postada em 27 março 2026 Andifes participa do I Fórum Nacional de Ações Afirmativas, em Brasília A Andifes participou, representada por reitoras e reitores de todas as regiões, do I Fórum Nacional de Ações Afirmativas (FNAA),...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-03-26",
@@ -16735,23 +17204,6 @@
  },
  {
   "data": "2026-03-17",
-  "veiculo": "Correio de Carajás",
-  "titulo": "Anne Brontë:  uma voz feminista no século XIX",
-  "link": "https://correiodecarajas.com.br/anne-bronte-uma-voz-feminista-no-seculo-xix",
-  "termos": [
-   "Unifesspa"
-  ],
-  "dominio": "correiodecarajas.com.br",
-  "fontes": [
-   "Correio de Carajás"
-  ],
-  "verificada": true,
-  "mencoes": 1,
-  "resumo": "📅 Publicado em 17/03/2026 08h25 Neste mês da mulher, para continuar com abordagem de romances de autoria feminina e temas relevantes para todas nós, mulheres, esta coluna vai viajar até a Inglaterra do século XIX, Era Vitoriana, para...",
-  "situacao_editorial": "valida"
- },
- {
-  "data": "2026-03-17",
   "veiculo": "Fala Sério Carajás",
   "titulo": "Unifesspa divulga resultado da prova escrita do Mestrado em Letras em Canaã dos Carajás",
   "link": "https://falaseriocarajas.com.br/noticia/26839/unifesspa-divulga-resultado-da-prova-escrita-do-mestrado-em-letras-em-canaa-dos-carajas",
@@ -16768,6 +17220,23 @@
   "evidencia_corpo": true,
   "mencoes": 2,
   "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-03-17",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Anne Brontë:  uma voz feminista no século XIX",
+  "link": "https://correiodecarajas.com.br/anne-bronte-uma-voz-feminista-no-seculo-xix",
+  "termos": [
+   "Unifesspa"
+  ],
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás"
+  ],
+  "verificada": true,
+  "mencoes": 1,
+  "resumo": "📅 Publicado em 17/03/2026 08h25 Neste mês da mulher, para continuar com abordagem de romances de autoria feminina e temas relevantes para todas nós, mulheres, esta coluna vai viajar até a Inglaterra do século XIX, Era Vitoriana, para...",
   "situacao_editorial": "valida"
  },
  {
@@ -16929,7 +17398,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "chevron_left Postada em 09 março 2026 Andifes apoia campanha Banco Vermelho e incentiva adesão das universidades federais A Andifes aprovou, na última reunião do Conselho Pleno, a adesão institucional à campanha Banco Vermelho , iniciativa...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-03-08",
@@ -17195,7 +17664,7 @@
   "verificada": true,
   "mencoes": 12,
   "resumo": "chevron_left Postada em 03 março 2026 Unifesspa: Em visita histórica, ministro da Educação oficializa curso de Medicina, entrega instalações e anuncia novos investimentos Camilo Santana assina a portaria que autoriza a criação do curso de...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "titulo": "Fóssil de dinossauro pescoçudo com mais de 20 metros de comprimento é descoberto em obra de ferrovia no Maranhão",
@@ -17611,7 +18080,7 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Portal Consed Educação do Pará entrega benefício do programa \"Bora Estudar\" em Redenção Pará 26.02.2026 O governo do Estado entregou, nesta quarta-feira (25), mais 130 benefícios do programa \"Bora Estudar\" a estudantes do município de...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-02-26",
@@ -17741,7 +18210,7 @@
   "verificada": true,
   "mencoes": 1,
   "resumo": "chevron_left Postada em 25 fevereiro 2026 Andifes debate fortalecimento das universidades novíssimas e supernovas A Diretoria da Andifes realizou reunião, na tarde dessa terça-feira, com reitores e reitoras das universidades novíssimas e...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-02-24",
@@ -18259,7 +18728,7 @@
   "verificada": true,
   "mencoes": 3,
   "resumo": "Semana Nacional de Combate ao Trabalho Escravo é marcada por ações da CPT - Comissão Pastoral da Terra - CPT Pular para o conteúdo Siga também: Pesquisar Carrinho R$ 0,00 0 DOE AGORA Menu Semana Nacional de Combate ao Trabalho Escravo é...",
-  "situacao_editorial": "institucional"
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-02-02",
