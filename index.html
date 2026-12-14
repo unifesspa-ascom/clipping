@@ -667,11 +667,14 @@ function hojeLocal(){return formatoLocal.format(new Date());}
    agora=agora||new Date();
    var idade=(agora-d)/3600000;
    if(idade<0)return {texto:'Horário da coleta posterior ao relógio atual; confira os dados.',alerta:true};
-   var hoje=formatoLocal.format(agora), dia=formatoLocal.format(d);
-   var limite=new Date(hoje+'T08:17:00-03:00');
-   if(dia!==hoje&&agora>=limite)return {texto:'Sem coleta registrada hoje após a tolerância de 2h do horário previsto (06h17).',alerta:true};
+   var hoje=formatoLocal.format(agora);
+   var previsto=new Date(hoje+'T20:43:00-03:00');
+   var limite=new Date(previsto.getTime()+2*3600000);
+   // Antes do prazo de hoje, a última coleta noturna (inclusive se terminou após a meia-noite) ainda atende ao ciclo anterior.
+   var cicloExigido=agora>=limite?previsto:new Date(previsto.getTime()-24*3600000);
+   if(d<cicloExigido)return {texto:'Sem atualização registrada para o último ciclo noturno após a tolerância de 2h (previsto 20h43; limite 22h43 em Marabá).',alerta:true};
    if(idade>30)return {texto:'Mais de 30 horas sem atualização registrada.',alerta:true};
-   return {texto:dia===hoje?'Há coleta registrada hoje.':'Aguardando a atualização prevista para hoje.',alerta:false};
+   return {texto:d>=previsto?'Há atualização registrada no ciclo noturno de hoje.':'Último ciclo noturno atualizado. Próxima coleta prevista para hoje às 20h43 (Marabá).',alerta:false};
  }
 function montarPeriodos(){
   var hoje=hojeLocal(), anos={}, yAtual=+hoje.slice(0,4), mAtual=+hoje.slice(5,7);
