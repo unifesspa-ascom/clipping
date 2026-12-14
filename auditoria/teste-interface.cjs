@@ -194,7 +194,13 @@ const server=http.createServer((req,res)=>{
  assert.match(await rgi.innerText(),/100%/);
  assert.equal(await page.locator('.rgi-resultado b').innerText(),'100%');
  assert.match(await page.locator('.rgi-formula').innerText(),/\(1 \+ 1\) ÷ 2 × 100/);
- assert.equal(await page.locator('#rgiRelatorio .metodo-item').count(),3);
+ assert.equal(await page.locator('#rgiRelatorio .metodo-item').count(),0);
+ await page.locator('#btnMetodologiaRgi').click();
+ assert.equal(await page.locator('#tabRelatorio').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#relatorioMetodologia .metodo-item').count(),3);
+ assert.equal(await page.locator('#relatorioMetodologia .section-number').textContent(),'Seção 07');
+ assert.equal(await page.locator('#relatorioMetodologia').evaluate(el=>document.activeElement===el),true);
+ await page.locator('#tabRgi').click();
  await page.evaluate(()=>{Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async text=>{window.__copiedRgi=text;}}});});
  await page.getByRole('button',{name:'Copiar campo G6',exact:true}).click();
  assert.equal(await page.evaluate(()=>window.__copiedRgi),'100');
@@ -323,7 +329,11 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().filter(x=>x.tom==='Positivo'||x.tom==='Neutro').length),2);
  assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
  await page.locator('[data-tab="painel"]').click();
- assert.equal(await page.locator('#repercussaoPanel').isVisible(),true);
+ assert.equal(await page.locator('#repercussaoPanel,#tomPanel,#alcancePanel,#rankingPanel').count(),0);
+ await page.locator('#btnRankingCompleto').click();
+ assert.equal(await page.locator('#relatorioRanking').isVisible(),true);
+ assert.equal(await page.locator('#relatorioRanking').evaluate(el=>document.activeElement===el),true);
+ await page.locator('#tabPainel').click();
  assert.equal(await page.locator('#viewNoticias').isVisible(),false);
  const grupos=await page.evaluate(()=>{
    const fixture=[
@@ -398,11 +408,11 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#viewRgi .report-identity').isVisible(),true);
  await page.emulateMedia({media:'screen'});
  await page.locator('#tabPainel').click();
- assert.equal(await page.locator('#viewPainel .donut-figure').count(),2);
+ assert.equal(await page.locator('#viewPainel .donut-figure').count(),1);
  assert.equal(await page.locator('#evoPanel .trend-chart').count(),1);
  assert.match(await page.locator('#editorialPanel').innerText(),/Pendentes/);
  assert.doesNotMatch(await page.locator('#editorialPanel').innerText(),/Institucionais/);
- assert.match(await page.locator('#tomPanel').innerText(),/A classificar/);
+ assert.equal(await page.locator('#tomPanel').count(),0);
  assert.equal(await page.evaluate(()=>{const ev=window.__clip.evolucao([],{ini:'2026-11-01',fim:'2026-11-01'});return /NaN|Infinity/.test(window.__clip.tendenciaHtml(ev));}),false);
  for(const width of [320,390,768,1280]){
    await page.setViewportSize({width,height:900});
