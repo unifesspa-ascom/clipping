@@ -253,7 +253,18 @@ a{color:var(--accent-ink)}
 .veic-link strong{flex:none;font-variant-numeric:tabular-nums;color:var(--accent-ink)}
 .dash-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:14px;margin-bottom:14px}
 .dash-grid>.panel{margin:0;padding:18px;min-width:0}
-.dash-grid h3,#evoPanel h3{font-size:15px;margin-bottom:4px}
+#editorialPanel h3,#evoPanel h3,.dashboard-report-link h3{font-size:15px;margin-bottom:4px}
+#editorialPanel{padding:18px;min-width:0}
+#editorialPanel .donut-layout{max-width:640px}
+.dashboard-report-link{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.dashboard-report-link p{margin:0}
+.dashboard-report-link .btn{white-space:normal;text-align:left}
+.rep .report-anchor{scroll-margin-top:20px}
+.rep .report-anchor:focus{outline:2px solid var(--accent);outline-offset:4px}
+.rep .rgi-metodo-print{display:none}
+@media print{.rep .rgi-metodo-print{display:inline}}
+.rep .rgi-metodo-link{font:inherit;color:var(--accent-ink);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;text-align:left}
+
 .donut-layout{display:grid;grid-template-columns:minmax(105px,140px) minmax(0,1fr);align-items:center;gap:14px;margin-top:12px}
 .donut-figure{position:relative;aspect-ratio:1;border-radius:50%;width:100%;background:var(--line)}
 .donut-center{position:absolute;inset:12%;background:var(--surface);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
@@ -477,11 +488,9 @@ a{color:var(--accent-ink)}
   <div id="viewPainel" role="tabpanel" aria-labelledby="tabPainel">
     <h2 class="page-heading">Visão geral</h2><p class="dashboard-intro">Acompanhe as publicações da imprensa e de instituições externas. <span id="recortePainel"></span></p>
     <div class="kpis" id="kpis"></div>
-    <div class="dash-grid"><section class="panel" id="editorialPanel"></section><section class="panel" id="tomPanel"></section></div>
+    <section class="panel" id="editorialPanel"></section>
     <div class="panel" id="evoPanel"></div>
-    <div class="dash-grid"><section class="panel" id="rankingPanel"></section><section class="panel" id="alcancePanel"></section></div>
-    <section class="panel" id="veiculosDetalhe" aria-labelledby="veiculosTitulo" hidden><div style="display:flex;align-items:center;justify-content:space-between;gap:8px"><h3 id="veiculosTitulo" tabindex="-1">Veículos de imprensa do período</h3><button type="button" class="btn small" id="fecharVeiculos">Fechar</button></div><p class="meta">Selecione um veículo para consultar suas matérias validadas no período.</p><div id="veiculosLista" class="veic-grid"></div></section>
-    <div class="panel" id="repercussaoPanel"></div>
+    <div class="panel dashboard-report-link noprint"><div><h3>Relatório de imprensa</h3><p class="meta">Consulte a análise completa do tom, abrangência e repercussão das notícias.</p></div><button type="button" class="btn" id="btnRankingCompleto">Ver ranking completo no Relatório de imprensa →</button></div>
   <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
     <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
     <p id="ultimaColeta" class="meta" style="margin:10px 0 0"></p>
@@ -867,14 +876,11 @@ function donutHtml(items,total,label){
   var fundo=stops.length?'conic-gradient('+stops.join(',')+')':'var(--line)';
   return '<div class="donut-layout"><div class="donut-figure" aria-hidden="true" style="background:'+fundo+'"><div class="donut-center"><strong>'+total+'</strong><span>'+esc(label)+'</span></div></div><div class="donut-legend" role="list" aria-label="'+esc(label)+'">'+items.map(function(x){return '<div class="donut-row" role="listitem"><span class="donut-dot" style="--c:'+x[2]+'" aria-hidden="true"></span><span>'+esc(x[0])+'</span><span class="donut-value">'+x[1]+' · '+pct1(x[1],total)+'</span></div>';}).join('')+'</div></div>';
 }
-function rankingHtml(pares,total){
-  return pares.length?pares.map(function(x){return '<div class="rank-row"><span>'+esc(x[0])+'</span><b>'+x[1]+' · '+pct1(x[1],total)+'</b><div class="rank-track" aria-hidden="true"><i style="width:'+(total?x[1]/total*100:0)+'%"></i></div></div>';}).join(''):'<p class="meta">Sem matérias no período.</p>';
-}
 function faixaAnual(){return faixa("y:"+(anoPeriodo||hojeLocal().slice(0,4)));}
 function kpis(){
   var f=faixaAnual(), all=todas(), triagem=noPeriodo(all,f), cur=ativas(triagem), t=cur.length, tons=porTom(cur);
   $('recortePainel').textContent='Exercício '+f.ini.slice(0,4)+(f.parcial?' · dados até '+fmt(f.fim):'')+'.';
-  var rgi=rgiDados(all,f,rgiDisponivel()), vc=ordenar(contar(cur,'veiculo')), al=ordenar(contar(cur,'alcance'));
+  var rgi=rgiDados(all,f,rgiDisponivel());
   var card=function(label,value,sub,cor,acao,desc,link){
     if(!acao)return '<div class="kpi" style="--kpi-color:'+cor+'"><h3>'+esc(label)+'</h3><div class="big">'+value+'</div><div class="sub">'+sub+'</div></div>';
     return '<button type="button" class="kpi" data-kpi="'+acao+'" aria-controls="viewNoticias" style="--kpi-color:'+cor+'"><span class="kpi-label">'+esc(label)+'</span><span class="big">'+value+'</span><span class="sub">'+sub+'</span><span class="kpi-desc">'+esc(desc)+'</span><span class="kpi-action">'+esc(link)+'<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>';
@@ -882,11 +888,7 @@ function kpis(){
   $('kpis').innerHTML=card('Matérias validadas',t,esc(f.nome),'var(--accent-ink)','valida','Notícias cuja relação com a Unifesspa foi confirmada na triagem editorial.','Consultar matérias')+
     card('Aguardando validação',rgi.pend,'Pertinência editorial a revisar','var(--pen)','pendente','Notícias coletadas que ainda precisam ter sua pertinência institucional confirmada.','Consultar pendências')+
     card('IN.PDI.81 · índice positivo',rgiPct(rgi.resultado),(rgi.disponivel?rgi.num+' / '+rgi.total+' validadas · '+rgi.tons.Pendente+' sem tom':'Base indisponível')+'<br>'+esc(rgi.situacao),'var(--pos)');
-  $('veiculosLista').innerHTML=vc.length?vc.map(function(p){return '<button type="button" class="btn small veic-link" data-veic="'+esc(p[0]==='(não informado)'?'__sem_veiculo__':p[0])+'"><span>'+esc(p[0]==='(não informado)'?'Veículo não informado':p[0])+'</span><strong>'+p[1]+'<span class="meta"> mat.</span></strong></button>';}).join(''):'<p class="meta">Nenhum veículo no período.</p>';
   $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--acervo-validado)'],['Pendentes',rgi.pend,'var(--acervo-pendente)'],['Descartadas',rgi.desc,'var(--acervo-descartado)']],triagem.length,'registros');
-  $('tomPanel').innerHTML='<h3>Tom da cobertura</h3><p class="meta">Somente matérias validadas; a classificar não equivale a neutras.</p>'+donutHtml([['Positivas',tons.Positivo,COR.Positivo],['Neutras',tons.Neutro,COR.Neutro],['Negativas',tons.Negativo,COR.Negativo],['A classificar',tons.Pendente,COR.Pendente]],t,'validadas');
-  $('rankingPanel').innerHTML='<h3>Veículos que mais citam</h3><p class="meta">Até cinco veículos por número de matérias validadas.</p>'+rankingHtml(vc.slice(0,5),t)+'<button type="button" class="btn small" id="abrirVeiculos" aria-controls="veiculosDetalhe" aria-expanded="'+(!$('veiculosDetalhe').hidden)+'" style="margin-top:12px">Consultar todos os veículos</button>';
-  $('alcancePanel').innerHTML='<h3>Abrangência do veículo</h3><p class="meta">Distribuição das matérias validadas pelo âmbito de atuação da fonte, não por audiência ou localização do assunto.</p>'+rankingHtml(al,t);
 }
 function selOpts(lista,atual,vazio){ return '<option value="">'+vazio+'</option>'+lista.map(function(a){return '<option'+(a===atual?' selected':'')+'>'+a+'</option>';}).join(''); }
 function lista(){
@@ -1214,9 +1216,7 @@ function htmlRepercussao(its){
   }
   return '<p class="meta">'+grupos.length+' pautas identificadas no acervo validado. Ordenação por veículos/domínios distintos, depois por URLs únicas. Não mede audiência, visualizações ou engajamento. Agrupamentos são estimativas, sujeitos à conferência editorial.</p>'+lista(direta,'Unifesspa identificada no título ou pauta consolidada')+lista(outras,'Outras pautas com vínculo institucional');
 }
-function painelRepercussao(){
-  $('repercussaoPanel').innerHTML='<h3>Notícias de maior repercussão</h3>'+htmlRepercussao(ativas(noPeriodo(todas(),faixaAnual())));
-}
+
 
 /* ---------- RGI / IN.PDI.81 ---------- */
 function rgiDados(all,f,disponivel){
@@ -1268,10 +1268,10 @@ function rgiFormula(d){
   var calc=d.disponivel&&d.total? '('+d.tons.Positivo+' + '+d.tons.Neutro+') ÷ '+d.total+' × 100':'Dados insuficientes para o cálculo.';
   return '<h3 class="rgi-subheading">Fórmula de apuração</h3><div class="rgi-formula"><div><div class="rgi-equacao" aria-label="Índice igual a positivas mais neutras, dividido por todas as matérias validadas, vezes cem"><span>Índice =</span><span class="rgi-fracao"><span>Positivas + Neutras</span><span>Todas as matérias validadas</span></span><span>× 100</span></div><p class="meta">'+esc(calc)+'</p></div><div class="rgi-resultado"><span>Resultado apurado</span><b>'+rgiPct(d.resultado)+'</b><span>'+esc(d.situacao)+'</span></div></div><p class="meta">Matérias validadas sem tom integram o denominador. O resultado permanece em branco enquanto houver tom a classificar, base zero ou dados indisponíveis. A meta formal e o tema de materialidade não são presumidos.</p>';
 }
-function rgiMetodologia(d,f){
-  return '<h3 class="rgi-subheading">Nota metodológica e limitações</h3>'+
+function metodologiaRelatorio(d,f,naoConf){
+  return 
     '<div class="metodo-item"><h3>1. Processo de coleta</h3><p>Monitoramento diário da ASCOM em buscadores, alertas, bases abertas, portais de imprensa e canais institucionais externos, pelos termos Unifesspa e Universidade Federal do Sul e Sudeste do Pará. Recorte por data de publicação: '+fmt(f.ini)+' a '+fmt(f.fim)+'.</p></div>'+
-    '<div class="metodo-item"><h3>2. Validação e classificação</h3><p>A equipe confirma a pertinência e classifica manualmente o tom. Pendências de pertinência e descartes ficam fora do universo. '+(d.disponivel?d.pend+' aguardando validação; '+d.desc+' descartadas; '+d.tons.Pendente+' validadas sem tom. ':'Os números não estão disponíveis para apuração. ')+'Revisões confirmadas são gravadas no banco compartilhado. O escopo ampliado, a meta e os números devem ser validados pela área responsável.</p></div>'+
+    '<div class="metodo-item"><h3>2. Validação e classificação</h3><p>A equipe confirma a pertinência e classifica manualmente o tom. Pendências de pertinência e descartes ficam fora do universo. '+(d.disponivel?d.pend+' aguardando validação; '+d.desc+' descartadas; '+d.tons.Pendente+' validadas sem tom. ':'Os números não estão disponíveis para apuração. ')+'Revisões confirmadas são gravadas no banco compartilhado. '+(naoConf?naoConf+' matéria(s) validadas marcadas como texto não conferido automaticamente; a validação pode ter sido manual. ':'Não há matérias validadas marcadas como texto não conferido. ')+'O escopo ampliado, a meta e os números do RGI devem ser validados pela área responsável.</p></div>'+
     '<div class="metodo-item"><h3>3. Limitações da cobertura</h3><p>A base não comprova a totalidade das publicações externas. Conteúdo sem indexação, protegido ou inacessível, rádio e TV sem registro textual disponível e jornais impressos sem versão digital podem ficar de fora. Não se coletam postagens de redes sociais nem se medem audiência ou engajamento.</p></div>';
 }
 function reportIntro(titulo,subtitulo){
@@ -1289,7 +1289,7 @@ function rgiSecao(all){
   if(d.disponivel)h+='<p class="meta">As filas abrangem o exercício selecionado. Os botões principais abrem a avaliação em lotes; os secundários abrem a avaliação individual. As decisões confirmadas são gravadas no banco compartilhado.</p>';
   h+=rgiFormula(d);
   h+='<h3 class="rgi-subheading">Campos para a planilha RGI</h3><p class="meta noprint">Copie o valor exato de cada campo para a célula correspondente. Campos ainda não apurados permanecem em branco.</p><p id="rgiCopyFeedback" class="rgi-copy-feedback noprint" role="status" aria-live="polite"></p><div class="table-scroll" tabindex="0" role="region" aria-label="Campos do indicador RGI"><table style="table-layout:fixed;overflow-wrap:anywhere"><thead><tr><th scope="col" style="width:30%">Campo (linha ASCOM-I01)</th><th scope="col">Valor / texto</th></tr></thead><tbody>'+campos.map(function(c,i){var vazio=c[2]==='';return '<tr><th scope="row">'+esc(c[0]+' · '+c[1])+'</th><td><div class="rgi-celula"><span class="rgi-celula-valor">'+esc(vazio?'— (preencher após validação/apuração)':c[2])+'</span><button class="btn small rgi-copy noprint" type="button" data-rgi-copy="'+i+'" data-vazio="'+(vazio?'1':'0')+'" aria-label="Copiar campo '+esc(c[0])+'"'+(vazio||!d.disponivel?' disabled':'')+'>Copiar</button></div></td></tr>';}).join('')+'</tbody></table></div>';
-  h+='<p class="meta">Referência das células: modelo RGI 2026, aba Indicadores. Para outros exercícios, conferir a versão vigente da planilha.</p>'+rgiMetodologia(d,f)+'</section>';
+  h+='<p class="meta">Referência das células: modelo RGI 2026, aba Indicadores. Para outros exercícios, conferir a versão vigente da planilha.</p><p class="meta">Metodologia e limitações detalhadas no <button type="button" id="btnMetodologiaRgi" class="rgi-metodo-link noprint">Relatório de imprensa, seção 07</button><span class="rgi-metodo-print">Relatório de imprensa, seção 07</span>. A descrição do método para a planilha oficial permanece no campo O6.</p></section>';
   return {html:h,campos:campos};
 }
 /* ---------- relatório ---------- */
@@ -1405,8 +1405,7 @@ function blocoAlcance(its,t){
   return h;
 }
 function relatorio(){
-  var f=faixaAnual(), all=todas(), ativasTodas=ativas(all);
-  var pend=noPeriodo(all,f).filter(function(r){return situacaoEditorial(r)==='descartada';}).length;
+  var f=faixaAnual(), all=todas();
   var its=ativas(noPeriodo(all,f)), t=its.length, tons=porTom(its), cl=tons.Positivo+tons.Neutro+tons.Negativo;
   var naoConf=its.filter(function(r){return r.verificada===false&&!r.manual;}).length;
   var triagem=noPeriodo(all,f), emValidacao=triagem.filter(function(r){return situacaoEditorial(r)==='pendente';}).length;
@@ -1431,7 +1430,9 @@ function relatorio(){
   var ev=evolucao(its,f,'mes'); h+='<section id="relatorioEvolucao"><h2>Distribuição do tom por mês</h2><p>Matérias validadas classificadas como positivas, neutras e negativas em cada mês do exercício. A escala começa em zero.</p>'+tomMensalHtml(ev)+'<p class="report-table-note">Matérias sem classificação aparecem apenas na tabela. Barras zeradas indicam ausência de matérias com aquele tom registrado, não necessariamente ausência de cobertura. '+(f.parcial?'O último mês pode estar incompleto.':'')+'</p></section>';
 
   h+='<section><h2>Abrangência dos veículos</h2><p>Classificação geográfica dos veículos, não audiência medida.</p>'+blocoAlcance(its,t)+'</section>';
-  h+='<section><h2>Ranking de veículos</h2><p>Quem mais citou a universidade no período. Pos: positivas; Neu: neutras; Neg: negativas; Sem tom: a classificar.</p>'+ '<div class="table-scroll" tabindex="0" role="region" aria-label="Ranking de veículos">'+tabelaVeiculos(its,t)+'</div></section>';
+  var vc=ordenar(contar(its,'veiculo'));
+  h+='<section id="relatorioRanking" class="report-anchor" tabindex="-1"><h2>Ranking de veículos</h2><p>Quem mais citou a universidade no período. Pos: positivas; Neu: neutras; Neg: negativas; Sem tom: a classificar.</p>'+ '<div class="table-scroll" tabindex="0" role="region" aria-label="Ranking de veículos">'+tabelaVeiculos(its,t)+'</div>'+
+    '<details class="noprint" id="veiculosDetalhe" style="margin-top:14px"><summary id="abrirVeiculos" style="cursor:pointer;font-weight:600">Consultar todos os veículos</summary><p class="meta">Selecione um veículo para consultar suas matérias validadas no período.</p><div id="veiculosLista" class="veic-grid">'+(vc.length?vc.map(function(p){return '<button type="button" class="btn small veic-link" data-veic="'+esc(p[0]==='(não informado)'?'__sem_veiculo__':p[0])+'"><span>'+esc(p[0]==='(não informado)'?'Veículo não informado':p[0])+'</span><strong>'+p[1]+'<span class="meta"> mat.</span></strong></button>';}).join(''):'<p class="meta">Nenhum veículo no período.</p>')+'</div></details></section>';
   h+='<section><h2>Notícias de maior repercussão</h2>'+htmlRepercussao(its)+'</section>';
 
 
@@ -1439,10 +1440,7 @@ function relatorio(){
   var neg=its.filter(function(r){return r.tom==='Negativo';}).sort(function(a,b){return a.data<b.data?1:-1;});
   h+='<section><h2>Matérias negativas ('+neg.length+')</h2><p>Para análise e registro do contexto.</p>'+(neg.length?neg.map(function(r){var l=safeUrl(r.link);return '<div class="negitem"><b>'+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</div>';}).join(''):'<div class="meta">Nenhuma matéria negativa classificada neste período.</div>')+'</section>';
 
-  h+='<section><h2>Como estes números foram apurados</h2><p>Para quem lê o relatório sem acompanhar a coleta.</p>'+
-    '<p style="font-size:12.5px;margin:0 0 6px">As matérias são coletadas todos os dias em buscadores, nos sites dos veículos da região e de instituições externas, em alertas e em bases abertas de notícias. A coleta tenta verificar a menção à universidade e excluir conteúdos fora do escopo. Os números refletem a base disponível, não a totalidade comprovada das publicações externas.</p>'+
-    '<p style="font-size:12.5px;margin:0">'+(pend?pend+' matéria(s) descartada(s) neste período não entram nos números. ':'')+emValidacao+' registro(s) aguardando validação também estão fora dos indicadores. '+
-    (naoConf?naoConf+' matéria(s) não puderam ser lidas automaticamente, e estão marcadas no painel como texto não conferido; a validação editorial pode ter sido feita manualmente.':'Não há matérias validadas marcadas como texto não conferido.')+'</p></section>';
+  h+='<section id="relatorioMetodologia" class="report-anchor" tabindex="-1"><h2>Como estes números foram apurados</h2><p>Metodologia e limitações da cobertura institucional.</p>'+metodologiaRelatorio(d,f,naoConf)+'</section>';
 
   $('viewRelatorio').innerHTML=h;
   Array.from($('viewRelatorio').querySelectorAll(':scope > section:not(.report-head)')).forEach(function(sec,i){
@@ -1459,6 +1457,7 @@ function renderRgi(){
   $('viewRgi').innerHTML=rgi.html;
   var marca=document.querySelector('.brand img'),ident=$('viewRgi').querySelector('.report-identity');
   if(marca&&ident){var img=marca.cloneNode(true);img.alt='Unifesspa';ident.prepend(img);}
+  $('btnMetodologiaRgi').onclick=function(){abrirSecaoRelatorio('relatorioMetodologia');};
   $('btnRgiCsv').onclick=function(){
     var linhas=[['Célula','Campo','Valor']].concat(rgi.campos);
     baixar('RGI-ASCOM-I01-'+anoPeriodo+'.csv','\uFEFF'+linhas.map(function(row){return row.map(celulaCsv).join(';');}).join('\r\n'),'text/csv;charset=utf-8');
@@ -1531,23 +1530,18 @@ function abrirMateriasPainel(editorial,veiculo){
   $('tabNoticias').click();
   $('tabNoticias').focus();
 }
-function fecharVeiculos(){
-  $('veiculosDetalhe').hidden=true;
-  var btn=$('abrirVeiculos');
-  if(btn){btn.setAttribute('aria-expanded','false');btn.focus();}
+function abrirSecaoRelatorio(id){
+  $('tabRelatorio').click();
+  var alvo=$(id);
+  if(alvo){alvo.focus();alvo.scrollIntoView({block:'start'});}
 }
+$('btnRankingCompleto').addEventListener('click',function(){abrirSecaoRelatorio('relatorioRanking');});
 $('kpis').addEventListener('click',function(e){
   var btn=e.target.closest('[data-kpi]');if(!btn)return;
   var acao=btn.getAttribute('data-kpi');
   if(acao==='valida'||acao==='pendente')abrirMateriasPainel(acao);
 });
-$('rankingPanel').addEventListener('click',function(e){
-  var btn=e.target.closest('#abrirVeiculos');if(!btn)return;
-  if(!$('veiculosDetalhe').hidden){fecharVeiculos();return;}
-  $('veiculosDetalhe').hidden=false;btn.setAttribute('aria-expanded','true');$('veiculosTitulo').focus();
-});
-$('fecharVeiculos').addEventListener('click',fecharVeiculos);
-$('veiculosLista').addEventListener('click',function(e){
+$('viewRelatorio').addEventListener('click',function(e){
   var btn=e.target.closest('[data-veic]');if(btn)abrirMateriasPainel('valida',btn.getAttribute('data-veic'));
 });
 
@@ -1598,7 +1592,7 @@ function painelEficiencia(){
   var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
   alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
 }
-function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo(); painelRepercussao();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); if($('viewRgi').style.display!=='none')renderRgi(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
+function atualizar(){ montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); if($('viewRgi').style.display!=='none')renderRgi(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); }
 
 document.querySelector('.tabs').addEventListener('keydown',function(e){
   if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
