@@ -54,7 +54,7 @@ Portal Amazônia usa API WordPress sem RSS; AN10 usa buscas direcionadas. Portal
 
 ## 4. Coleta, operação e monitoramento
 
-O workflow **Clipping** está programado diariamente para 09:17 UTC (06:17 em Marabá), com o parâmetro `--dias 7`. Também pode ser executado manualmente com datas e fontes selecionadas. O intervalo de datas do coletor é inclusivo. Não repita coletas indiscriminadamente.
+O workflow **Clipping** está programado diariamente para 23:43 UTC (20:43 em Marabá), com o parâmetro `--dias 7`. Também pode ser executado manualmente com datas e fontes selecionadas. O intervalo de datas do coletor é inclusivo. Não repita coletas indiscriminadamente.
 
 ```bash
 python -m unittest -v teste_coletar
@@ -181,7 +181,7 @@ Acrescentadas 56 entradas ao catálogo de exibição. Classificações por foco 
 
 ### Saúde da coleta — horário e atualização diária
 
-O cron permanece às 06h17 de Marabá (09h17 UTC). O GitHub Actions pode atrasar ou descartar eventos agendados em períodos de carga elevada ([documentação oficial](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows)). A interface converte a última coleta para America/Belem, interpretando horários antigos sem fuso como UTC (runner histórico), e alerta se não houver atualização registrada no dia após 08h17, ou se houver mais de 30 horas sem atualização. Esse alerta é de atualização publicada, não prova de execução pontual do cron. O coletor passa a gravar UTC com offset explícito, tipo de execução e recorte. A tolerância de duas horas é um parâmetro operacional, não uma garantia de serviço. Não há disparo adicional automático, preservando as cotas das fontes.
+O cron foi alterado para 20h43 de Marabá (23h43 UTC). O GitHub Actions pode atrasar ou descartar eventos agendados em períodos de carga elevada ([documentação oficial](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows)). A interface converte a última coleta para America/Belem, interpretando horários antigos sem fuso como UTC (runner histórico), e alerta se não houver atualização registrada desde o início do último ciclo noturno cujo prazo de tolerância (22h43) já venceu, ou se houver mais de 30 horas sem atualização. Antes das 22h43, uma coleta da noite anterior (inclusive quando termina após a meia-noite) continua válida para o ciclo anterior. Esse alerta é de atualização publicada, não prova de execução pontual do cron. O coletor passa a gravar UTC com offset explícito, tipo de execução e recorte. A tolerância de duas horas é um parâmetro operacional, não uma garantia de serviço. Não há disparo adicional automático, preservando as cotas das fontes.
 
 ### Fila de revisão de pertinência
 

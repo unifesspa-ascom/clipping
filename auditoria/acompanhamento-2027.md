@@ -13,7 +13,7 @@ Atualizado em 13/12/2026, após PR #73. Os dados desta seção são da base brut
 
 CSV estático: 950 registros não descartados. No recorte de 2026 até 13/12, a base bruta possui 777 válidos, 171 pendentes e 74 descartados, antes da consolidação de cópias na interface e das revisões compartilhadas. A categoria institucional externa deixou de ser separada. O RGI deve usar a exportação autenticada anual, não a simples contagem do CSV estático. O escopo ampliado requer validação formal.
 
-Coleta prevista diariamente às 06h17 em Marabá: Google, Bing, Alertas, Media Cloud, Tavily, WordPress, RSS, sitemaps e buscas direcionadas. GDELT, Currents e GNews fora da rotina. O agendamento pode atrasar; a interface alerta a ausência de atualização após 08h17 e/ou 30h. Não executar novas buscas históricas ou duplicar o cron indiscriminadamente.
+Coleta prevista diariamente às 20h43 em Marabá (23h43 UTC): Google, Bing, Alertas, Media Cloud, Tavily, WordPress, RSS, sitemaps e buscas direcionadas. GDELT, Currents e GNews fora da rotina. O agendamento pode atrasar; a interface alerta a ausência de atualização do último ciclo noturno após o prazo de 22h43 e/ou 30h; antes do prazo, a coleta da noite anterior continua válida. O horário anterior permanece registrado apenas nas evidências históricas. Não executar novas buscas históricas ou duplicar o cron indiscriminadamente.
 
 ### Procedimento de virada e recuperação
 

@@ -167,14 +167,19 @@ const server=http.createServer((req,res)=>{
  const saude=await page.evaluate(()=>{
    const c=window.__clip, coleta={quando:'2026-12-13T01:31:48'};
    return {legado:c.coletaLocal(coleta.quando),utc:c.coletaLocal('2026-12-13T01:31:48+00:00'),
-     antes:c.estadoAtualizacao(coleta,new Date('2026-12-13T10:00:00Z')).alerta,
-     depois:c.estadoAtualizacao(coleta,new Date('2026-12-13T11:18:00Z')).alerta,
-     atual:c.estadoAtualizacao({quando:'2026-12-13T09:45:00Z'},new Date('2026-12-13T11:18:00Z')).alerta,
-     invalida:c.estadoAtualizacao({quando:'inválido'},new Date('2026-12-13T11:18:00Z')).alerta};
+     manha:c.estadoAtualizacao(coleta,new Date('2026-12-13T11:00:00Z')).alerta,
+     antes:c.estadoAtualizacao(coleta,new Date('2026-12-14T01:42:59Z')).alerta,
+     depois:c.estadoAtualizacao(coleta,new Date('2026-12-14T01:43:00Z')).alerta,
+     atual:c.estadoAtualizacao({quando:'2026-12-14T00:15:00Z'},new Date('2026-12-14T01:43:00Z')).alerta,
+     madrugada:c.estadoAtualizacao({quando:'2026-12-14T04:15:00Z'},new Date('2026-12-14T11:00:00Z')).alerta,
+     falhaManha:c.estadoAtualizacao(coleta,new Date('2026-12-14T11:00:00Z')).alerta,
+     virada:c.estadoAtualizacao({quando:'2027-01-01T00:15:00Z'},new Date('2027-01-01T11:00:00Z')).alerta,
+     viradaAtrasada:c.estadoAtualizacao({quando:'2026-12-31T01:00:00Z'},new Date('2027-01-01T11:00:00Z')).alerta,
+     invalida:c.estadoAtualizacao({quando:'inválido'},new Date('2026-12-14T01:43:00Z')).alerta};
  });
  assert.match(saude.legado,/12\/12\/2026.*22:31/);
  assert.equal(saude.legado,saude.utc);
- assert.deepEqual([saude.antes,saude.depois,saude.atual,saude.invalida],[false,true,false,true]);
+ assert.deepEqual([saude.manha,saude.antes,saude.depois,saude.atual,saude.madrugada,saude.falhaManha,saude.virada,saude.viradaAtrasada,saude.invalida],[false,false,true,false,false,true,false,true,true]);
  assert.match(await rgi.innerText(),/Em apuração/);
  assert.match(await rgi.innerText(),/2 em validação · 1 descartadas/);
  const rgiDownload=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();
