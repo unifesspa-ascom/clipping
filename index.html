@@ -335,6 +335,30 @@ a{color:var(--accent-ink)}
 .rep .report-table-note{margin:9px 0 0;color:var(--muted);font-size:12px}
 .rep .report-identity{display:none}
 .rep .report-jump{scroll-margin-top:20px}
+.rep .rgi-subheading{font-size:15px;margin:22px 0 10px;line-height:1.45}
+.rep .rgi-progresso-item{background:var(--bg);padding:16px;border-radius:12px;display:flex;flex-direction:column;gap:7px}
+.rep .rgi-fila-num{font-size:27px;font-weight:700;line-height:1.15;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+.rep .rgi-fila-label{font-size:12px;color:var(--muted)}
+.rep .rgi-fila-acoes{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:6px}
+.rep .rgi-fila-acoes .btn{white-space:normal;text-align:left}
+.rep .rgi-formula{background:var(--accent-bg);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,auto);align-items:center;gap:16px;margin:12px 0}
+.rep .rgi-equacao{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:600;color:var(--fg)}
+.rep .rgi-fracao{display:inline-flex;flex-direction:column;align-items:stretch;text-align:center;max-width:100%;line-height:1.5}
+.rep .rgi-fracao span{padding:5px 8px}
+.rep .rgi-fracao span:first-child{border-bottom:1px solid currentColor}
+.rep .rgi-resultado{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px;min-width:0}
+.rep .rgi-resultado b{display:block;font-size:25px;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+.rep .rgi-resultado span{font-size:12px;color:var(--muted)}
+.rep .rgi-celula{display:flex;align-items:flex-start;gap:12px;justify-content:space-between}
+.rep .rgi-celula-valor{min-width:0;overflow-wrap:anywhere}
+.rep .rgi-copy{flex:none;min-height:34px;white-space:nowrap}
+.rep .rgi-copy-feedback{min-height:1.5em;font-size:12px;color:var(--muted);margin:5px 0}
+.rep .metodo-item{padding:13px 0;border-top:1px solid var(--line)}
+.rep .metodo-item h3{font-size:13px;margin:0 0 5px}
+.rep .metodo-item p{margin:0;font-size:12.5px;line-height:1.65}
+@media(max-width:650px){.rep .rgi-formula{grid-template-columns:1fr;padding:12px}.rep .rgi-celula{flex-wrap:wrap;gap:6px}.rep .rgi-copy{min-height:34px}}
+@media print{.rep .rgi-formula,.rep .metodo-item{break-inside:avoid}.rep .rgi-formula{grid-template-columns:minmax(0,1fr) 130px;padding:10px}.rep .rgi-fila-num{font-size:19pt}.rep .rgi-resultado b{font-size:18pt}.rep .rgi-subheading{break-after:avoid}.rep .rgi-celula{display:block}}
+
 .rep section:not(.report-head){padding:24px 26px;margin-bottom:18px;border-radius:14px}
 .rep section:not(.report-head)>h2{font-size:18px;margin:0 0 6px;font-weight:750}
 .rep .section-number{display:block;color:var(--accent-ink);font-size:10px;letter-spacing:.08em;font-weight:700;margin:0 0 5px;text-transform:uppercase}
@@ -579,9 +603,10 @@ var selBol=[], editing={};
    $('syncSubmit').disabled=sharedBusy||!sync;
    $('syncSair').disabled=sharedBusy;
    $('btnNew').disabled=!sharedCanEdit();
-   if(shared){$('btnMultiLote').disabled=!sharedCanEdit()||!avaliaveisNaTela().length;$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;$('btnValidarLote').disabled=!sharedCanEdit()||!pertinenciaNaTela().length;['btnRgiTom','btnRgiValidar'].forEach(function(id){if($(id))$(id).disabled=!sharedReady||!sync.canEdit()||Number(($(id).textContent.match(/\((\d+)\)/)||[])[1]||0)===0;});}
+   if(shared){$('btnMultiLote').disabled=!sharedCanEdit()||!avaliaveisNaTela().length;$('btnLote').disabled=!sharedCanEdit()||!pendentesNaTela().length;$('btnValidarLote').disabled=!sharedCanEdit()||!pertinenciaNaTela().length;['btnRgiTom','btnRgiValidar','btnRgiTomLote','btnRgiValidarLote'].forEach(function(id){if($(id))$(id).disabled=!sharedCanEdit()||Number($(id).dataset.restantes||0)===0;});}
    document.querySelectorAll('#lista [data-act="tom"],#lista [data-act="desc"],#lista [data-f]').forEach(function(b){b.disabled=!sharedCanEdit()||(b.hasAttribute('data-f')&&b.closest('.item').classList.contains('off'));});
    ['btnRgiCsv','btnRgiPrint','btnCsv','btnCsv2','btnPrint','btnBol'].forEach(function(id){if($(id))$(id).disabled=!acesso||!sharedReady;});
+   document.querySelectorAll('[data-rgi-copy]').forEach(function(b){b.disabled=!acesso||!rgiDisponivel()||b.dataset.vazio==='1';});
  }
  async function syncLoad(){
    if(!shared||sharedBusy||!sync.token||$('dlgLote').open)return;
@@ -1208,7 +1233,7 @@ function rgiCampos(d,f){
   var explicacao=!d.disponivel?'Acervo ou revisões indisponíveis; recuperar os dados antes da apuração.':(!d.total?'Base válida igual a zero; resultado não calculado. ':'')+d.tons.Pendente+' sem tom; '+d.pend+' aguardando validação e '+d.desc+' descartadas. '+(f.parcial?'Exercício em andamento. ':'')+'Validar os números, o escopo ampliado e a meta formal com a área responsável antes do fechamento.';
   return [['G6','Resultado '+f.ini.slice(0,4),d.resultado===null?'':String(d.resultado).replace('.',',')],['H6','Meta '+f.ini.slice(0,4),''],['I6','Numerador',d.disponivel?d.num:''],['J6','Denominador',d.disponivel?d.total:''],['K6','Situação '+f.ini.slice(0,4),d.situacao],['L6','Fonte, data-base e ato da meta',fonte],['M6','Recorte aplicado',periodo+'; imprensa e instituições externas; todas as publicações validadas, sem filtros adicionais. Escopo ampliado sujeito à validação formal do indicador.'],['N6','Explicação / evidência do desvio',explicacao],['O6','Descrição do dado e método de coleta',metodo],['Q6','Tema de materialidade','']];
 }
-function rgiAbrirFila(tipo){
+function rgiAbrirFila(tipo,multiplo){
   if(!sharedCanEdit())return;
   tipoPeriodo='y'; periodoKey='y:'+anoPeriodo; montarPeriodos();
   ['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});
@@ -1216,20 +1241,34 @@ function rgiAbrirFila(tipo){
   $('fEditorial').value=tipo==='tom'?'valida':'pendente';
   if(tipo==='tom')$('fTom').value='Pendente';
   $('tabNoticias').click(); $('tabNoticias').focus();
+  if(multiplo){if(avaliaveisNaTela().length)abrirMultiLote();return;}
   if(tipo==='tom'&&pendentesNaTela().length)abrirLote('tom');
   if(tipo!=='tom'&&pertinenciaNaTela().length)abrirLote('pertinencia');
 }
 function rgiProgresso(d){
   if(!d.disponivel)return '<p class="meta">Progresso indisponível enquanto a base e as revisões não estiverem carregadas.</p>';
   var total=d.total+d.pend+d.desc;
-  function item(id,titulo,feitos,base,restantes,rotulo){
+  function item(id,titulo,feitos,base,restantes,rotulo,btnId,acao){
+    var dis=restantes&&sharedCanEdit()?'':' disabled';
     return '<div class="rgi-progresso-item"><div class="rgi-progresso-top"><strong id="'+id+'">'+titulo+'</strong><b>'+pctTom(feitos,base)+'</b></div>'+
+      '<div class="rgi-fila-num">'+restantes+'</div><div class="rgi-fila-label">'+rotulo+'</div>'+
       (base?'<progress aria-labelledby="'+id+'" value="'+feitos+'" max="'+base+'"></progress>':'')+
-      '<div class="meta">'+feitos+' de '+base+' · '+restantes+' '+rotulo+'</div></div>';
+      '<div class="meta">'+feitos+' de '+base+' concluídas</div>'+
+      '<div class="rgi-fila-acoes noprint"><button class="btn primary small" id="'+btnId+'Lote" type="button" data-restantes="'+restantes+'"'+dis+'>'+acao+' em lotes</button><button class="btn small" id="'+btnId+'" type="button" data-restantes="'+restantes+'"'+dis+'>'+acao+' ('+restantes+')</button></div></div>';
   }
   return '<div class="rgi-progresso" id="rgiProgresso">'+
-    item('rgiProgressoTriagem','Triagem editorial',d.total+d.desc,total,d.pend,'aguardando validação')+
-    item('rgiProgressoTom','Classificação de sentimento',d.cl,d.total,d.tons.Pendente,'sem tom')+'</div>';
+    item('rgiProgressoTriagem','Triagem editorial',d.total+d.desc,total,d.pend,'aguardando validação','btnRgiValidar','Revisar pertinência')+
+    item('rgiProgressoTom','Classificação de sentimento',d.cl,d.total,d.tons.Pendente,'sem tom','btnRgiTom','Classificar tom')+'</div>';
+}
+function rgiFormula(d){
+  var calc=d.disponivel&&d.total? '('+d.tons.Positivo+' + '+d.tons.Neutro+') ÷ '+d.total+' × 100':'Dados insuficientes para o cálculo.';
+  return '<h3 class="rgi-subheading">Fórmula de apuração</h3><div class="rgi-formula"><div><div class="rgi-equacao" aria-label="Índice igual a positivas mais neutras, dividido por todas as matérias validadas, vezes cem"><span>Índice =</span><span class="rgi-fracao"><span>Positivas + Neutras</span><span>Todas as matérias validadas</span></span><span>× 100</span></div><p class="meta">'+esc(calc)+'</p></div><div class="rgi-resultado"><span>Resultado apurado</span><b>'+rgiPct(d.resultado)+'</b><span>'+esc(d.situacao)+'</span></div></div><p class="meta">Matérias validadas sem tom integram o denominador. O resultado permanece em branco enquanto houver tom a classificar, base zero ou dados indisponíveis. A meta formal e o tema de materialidade não são presumidos.</p>';
+}
+function rgiMetodologia(d,f){
+  return '<h3 class="rgi-subheading">Nota metodológica e limitações</h3>'+
+    '<div class="metodo-item"><h3>1. Processo de coleta</h3><p>Monitoramento diário da ASCOM em buscadores, alertas, bases abertas, portais de imprensa e canais institucionais externos, pelos termos Unifesspa e Universidade Federal do Sul e Sudeste do Pará. Recorte por data de publicação: '+fmt(f.ini)+' a '+fmt(f.fim)+'.</p></div>'+
+    '<div class="metodo-item"><h3>2. Validação e classificação</h3><p>A equipe confirma a pertinência e classifica manualmente o tom. Pendências de pertinência e descartes ficam fora do universo. '+(d.disponivel?d.pend+' aguardando validação; '+d.desc+' descartadas; '+d.tons.Pendente+' validadas sem tom. ':'Os números não estão disponíveis para apuração. ')+'Revisões confirmadas são gravadas no banco compartilhado. O escopo ampliado, a meta e os números devem ser validados pela área responsável.</p></div>'+
+    '<div class="metodo-item"><h3>3. Limitações da cobertura</h3><p>A base não comprova a totalidade das publicações externas. Conteúdo sem indexação, protegido ou inacessível, rádio e TV sem registro textual disponível e jornais impressos sem versão digital podem ficar de fora. Não se coletam postagens de redes sociais nem se medem audiência ou engajamento.</p></div>';
 }
 function rgiSecao(all){
   var f=faixa('y:'+anoPeriodo), d=rgiDados(all,f,rgiDisponivel()), campos=rgiCampos(d,f);
@@ -1238,14 +1277,11 @@ function rgiSecao(all){
   h+='<div class="repbig"><div><b>'+rgiPct(d.resultado)+'</b><span>Índice de publicação positiva na mídia</span></div><div><b>'+(d.disponivel?d.num:'—')+'</b><span>Numerador · positivas + neutras</span></div><div><b>'+(d.disponivel?d.total:'—')+'</b><span>Denominador · matérias validadas</span></div></div>';
   h+='<p class="meta" style="margin-top:12px"><strong>Situação sugerida: '+esc(d.situacao)+'</strong>. '+(d.tons.Pendente?'O resultado fica em branco até classificar todos os tons do universo válido. ':'')+(d.pend?'A validação pendente pode alterar o universo e o índice. ':'')+'A validação definitiva do escopo ampliado (imprensa e instituições externas) é responsabilidade da ASCOM e da área responsável pelo indicador.</p>';
   if(d.disponivel)h+='<p>Positivas: '+d.tons.Positivo+' · Neutras: '+d.tons.Neutro+' · Negativas: '+d.tons.Negativo+' · A classificar: '+d.tons.Pendente+' · Cobertura de classificação: '+pctTom(d.cl,d.total)+'.</p><p>Fora do universo: '+d.pend+' em validação · '+d.desc+' descartadas.</p>';
-  h+=rgiProgresso(d);
-  if(d.disponivel){
-    h+='<div class="noprint" style="margin:12px 0;display:flex;flex-wrap:wrap;gap:8px"><button class="btn" id="btnRgiTom" type="button"'+(d.tons.Pendente?'':' disabled')+'>Classificar tom ('+d.tons.Pendente+')</button><button class="btn" id="btnRgiValidar" type="button"'+(d.pend?'':' disabled')+'>Revisar pertinência ('+d.pend+')</button></div>';
-    h+='<p class="meta">As filas abrangem todo o exercício selecionado. A classificação e a validação são manuais; as decisões confirmadas são gravadas no banco compartilhado.</p>';
-  }
-  h+='<p class="meta">Fórmula: (positivas + neutras) ÷ total de matérias validadas × 100. Meta formal e tema de materialidade requerem validação. A classificação de tom permanece manual.</p>';
-  h+='<h2>Campos para a planilha RGI</h2><div class="table-scroll" tabindex="0" role="region" aria-label="Campos do indicador RGI"><table style="table-layout:fixed;overflow-wrap:anywhere"><thead><tr><th scope="col" style="width:36%">Campo (linha ASCOM-I01)</th><th scope="col">Valor / texto</th></tr></thead><tbody>'+campos.map(function(c){return '<tr><th scope="row">'+esc(c[0]+' · '+c[1])+'</th><td>'+esc(c[2]===''?'— (preencher após validação/apuração)':c[2])+'</td></tr>';}).join('')+'</tbody></table></div>';
-  h+='<p class="meta">Referência das células: modelo RGI 2026, aba Indicadores. Para outros exercícios, conferir a versão vigente da planilha.</p></section>';
+  h+='<h3 class="rgi-subheading">Progresso editorial</h3>'+rgiProgresso(d);
+  if(d.disponivel)h+='<p class="meta">As filas abrangem o exercício selecionado. Os botões principais abrem a avaliação em lotes; os secundários abrem a avaliação individual. As decisões confirmadas são gravadas no banco compartilhado.</p>';
+  h+=rgiFormula(d);
+  h+='<h3 class="rgi-subheading">Campos para a planilha RGI</h3><p class="meta noprint">Copie o valor exato de cada campo para a célula correspondente. Campos ainda não apurados permanecem em branco.</p><p id="rgiCopyFeedback" class="rgi-copy-feedback noprint" role="status" aria-live="polite"></p><div class="table-scroll" tabindex="0" role="region" aria-label="Campos do indicador RGI"><table style="table-layout:fixed;overflow-wrap:anywhere"><thead><tr><th scope="col" style="width:30%">Campo (linha ASCOM-I01)</th><th scope="col">Valor / texto</th></tr></thead><tbody>'+campos.map(function(c,i){var vazio=c[2]==='';return '<tr><th scope="row">'+esc(c[0]+' · '+c[1])+'</th><td><div class="rgi-celula"><span class="rgi-celula-valor">'+esc(vazio?'— (preencher após validação/apuração)':c[2])+'</span><button class="btn small rgi-copy noprint" type="button" data-rgi-copy="'+i+'" data-vazio="'+(vazio?'1':'0')+'" aria-label="Copiar campo '+esc(c[0])+'"'+(vazio||!d.disponivel?' disabled':'')+'>Copiar</button></div></td></tr>';}).join('')+'</tbody></table></div>';
+  h+='<p class="meta">Referência das células: modelo RGI 2026, aba Indicadores. Para outros exercícios, conferir a versão vigente da planilha.</p>'+rgiMetodologia(d,f)+'</section>';
   return {html:h,campos:campos};
 }
 /* ---------- relatório ---------- */
@@ -1413,6 +1449,15 @@ function relatorio(){
   };
   if($('btnRgiTom'))$('btnRgiTom').onclick=function(){rgiAbrirFila('tom');};
   if($('btnRgiValidar'))$('btnRgiValidar').onclick=function(){rgiAbrirFila('editorial');};
+  if($('btnRgiTomLote'))$('btnRgiTomLote').onclick=function(){rgiAbrirFila('tom',true);};
+  if($('btnRgiValidarLote'))$('btnRgiValidarLote').onclick=function(){rgiAbrirFila('editorial',true);};
+  $('rgiRelatorio').querySelectorAll('[data-rgi-copy]').forEach(function(btn){btn.onclick=async function(){
+    if(!rgiDisponivel()||btn.disabled)return;
+    var campo=rgi.campos[Number(btn.dataset.rgiCopy)];if(!campo||campo[2]==='')return;
+    var status=$('rgiCopyFeedback');
+    try{await navigator.clipboard.writeText(String(campo[2]));status.textContent='Campo '+campo[0]+' copiado.';}
+    catch(e){status.textContent='Não foi possível copiar o campo '+campo[0]+'. Selecione o texto da célula ou baixe o CSV.';}
+  };});
   $('btnRgiPrint').onclick=function(){document.body.classList.add('rgi-print');try{window.print();}finally{document.body.classList.remove('rgi-print');}};
 }
 
