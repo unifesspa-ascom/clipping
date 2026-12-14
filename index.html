@@ -149,11 +149,6 @@ dialog::backdrop{background:rgba(10,20,15,.55)}
 .rep td.n,.rep th.n{text-align:right;font-variant-numeric:tabular-nums}
 .rep tfoot td{font-weight:700;border-top:1px solid var(--line);border-bottom:0}
 .rep .pos{color:var(--pos);font-weight:700}.rep .neg{color:var(--neg);font-weight:700}
-.rep .destaque{padding:10px 0;border-top:1px solid var(--line)}
-.rep .destaque:first-of-type{border-top:0}
-.rep .destaque h4{margin:3px 0 4px;font-size:14px;font-weight:700;line-height:1.35}
-.rep .destaque h4 a{color:inherit;text-decoration:none}
-.rep .destaque h4 a:hover{text-decoration:underline}
 .rep .capa{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .lote{display:grid;gap:10px}
 #dlgLote.multiplo{max-width:980px}
@@ -381,8 +376,7 @@ a{color:var(--accent-ink)}
 .rep .bar{grid-template-columns:minmax(95px,155px) minmax(0,1fr) 88px;gap:12px;margin:12px 0;font-size:12px}
 .rep .bar .tr{height:6px}
 .rep .bar .lab{white-space:normal;overflow:visible}
-.rep .destaque,.rep .negitem{padding:14px 0}
-.rep .destaque h4{font-size:14px;line-height:1.6;margin:6px 0}
+.rep .negitem{padding:14px 0}
 .rep #rgiRelatorio .table-scroll{margin-top:14px}
 .rep #rgiRelatorio table{max-width:100%;table-layout:fixed}
 .rep #rgiRelatorio tbody th{font-size:12px}
@@ -419,7 +413,7 @@ a{color:var(--accent-ink)}
   .rep .report-page-intro .dashboard-intro{font-size:9pt}
   .rep .report-identity{display:flex;gap:10px;align-items:center;border-bottom:2px solid var(--accent);padding-bottom:4mm;font-size:9pt;color:var(--muted);margin-bottom:4mm}
   .rep .report-identity img{width:42mm;height:auto;max-width:42mm;object-fit:contain}
-  .rep .repbig,.rep .report-recap,.rep .donut-layout,.rep .chart-scroll,.rep .rgi-progresso,.rep .negitem,.rep .destaque{break-inside:avoid}
+  .rep .repbig,.rep .report-recap,.rep .donut-layout,.rep .chart-scroll,.rep .rgi-progresso,.rep .negitem{break-inside:avoid}
   .rep .table-scroll,.rep .chart-scroll{overflow:visible}
   .rep table{width:100%;max-width:100%;font-size:10px}
   .rep thead{display:table-header-group}.rep tr{break-inside:avoid}
@@ -1410,22 +1404,6 @@ function blocoAlcance(its,t){
   if(semA) h+='<p class="meta" style="margin:10px 0 0">'+semA+' matéria(s) ainda sem alcance definido. A abrangência não definida é mantida explicitamente nos totais.</p>';
   return h;
 }
-function blocoDestaques(its){
-  var peso={Nacional:3,Estadual:2,Regional:1,Local:0};
-  var cand=its.filter(function(r){return r.tom!=='Negativo';}).map(function(r){
-    return {r:r,s:(r.tom==='Positivo'?3:0)+(peso[r.alcance]||0)};
-  }).sort(function(a,b){ return b.s-a.s||(a.r.data<b.r.data?1:-1); });
-  var sel=cand.filter(function(x){return x.s>0;}).slice(0,8);
-  if(!sel.length) sel=cand.slice(0,5);
-  if(!sel.length) return '<div class="meta">Sem matérias no período.</div>';
-  return sel.map(function(x){
-    var r=x.r, l=safeUrl(r.link);
-    return '<div class="destaque"><div class="meta"><b>'+esc(r.veiculo||'Veículo não informado')+'</b> · '+fmt(r.data)+
-      (r.alcance?' · '+esc(r.alcance):'')+(r.tom==='Positivo'?' · <span class="pos">positiva</span>':'')+'</div>'+
-      '<h4>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</h4>'+
-      (r.resumo?'<div class="meta">'+esc(r.resumo)+'</div>':'')+'</div>';
-  }).join('');
-}
 function relatorio(){
   var f=faixaAnual(), all=todas(), ativasTodas=ativas(all);
   var pend=noPeriodo(all,f).filter(function(r){return situacaoEditorial(r)==='descartada';}).length;
@@ -1457,7 +1435,6 @@ function relatorio(){
   h+='<section><h2>Notícias de maior repercussão</h2>'+htmlRepercussao(its)+'</section>';
 
 
-  h+='<section><h2>Destaques do período</h2><p>Seleção automática por tom registrado e abrangência do veículo; matérias ainda sem classificação não são presumidas positivas.</p>'+blocoDestaques(its)+'</section>';
 
   var neg=its.filter(function(r){return r.tom==='Negativo';}).sort(function(a,b){return a.data<b.data?1:-1;});
   h+='<section><h2>Matérias negativas ('+neg.length+')</h2><p>Para análise e registro do contexto.</p>'+(neg.length?neg.map(function(r){var l=safeUrl(r.link);return '<div class="negitem"><b>'+esc(r.veiculo)+'</b> · '+fmt(r.data)+'<br>'+(l?'<a href="'+esc(l)+'" target="_blank" rel="noopener">'+esc(r.titulo)+'</a>':esc(r.titulo))+'</div>';}).join(''):'<div class="meta">Nenhuma matéria negativa classificada neste período.</div>')+'</section>';

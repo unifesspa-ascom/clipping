@@ -167,7 +167,9 @@ const server=http.createServer((req,res)=>{
  assert.doesNotMatch(mensal.html,/data-tom="Pendente"/);
  assert.doesNotMatch(mensal.html,/NaN|Infinity/);
  assert.equal(await page.locator('#relatorioEvolucao details').getAttribute('open'),null);
- assert.equal(await page.locator('#viewRelatorio .section-number').count(),8);
+ assert.equal(await page.locator('#viewRelatorio .section-number').count(),7);
+ assert.equal(await page.locator('#viewRelatorio').getByRole('heading',{name:'Destaques do período',exact:true}).count(),0);
+ assert.deepEqual(await page.locator('#viewRelatorio section').filter({has:page.locator('.section-number')}).locator('h2').allTextContents(),['Tom da cobertura','Distribuição do tom por mês','Abrangência dos veículos','Ranking de veículos','Notícias de maior repercussão','Matérias negativas (0)','Como estes números foram apurados']);
  await page.locator('#relatorioEvolucao details summary').click();
  const materiasDownload=page.waitForEvent('download');await page.locator('#btnCsv2').click();
  const materiasCsv=fs.readFileSync(await (await materiasDownload).path(),'utf8');
