@@ -1,13 +1,5 @@
 [
  {
-  "dominio": "volitivo.com.br",
-  "materias": 10,
-  "nomes": [
-   "volitivo.com.br"
-  ],
-  "exemplo": "Referência bibliográfica · CEPS-UFPA 2014 UNIFESSPA (Q185964) - Volitivo"
- },
- {
   "dominio": "portalgurupi.com.br",
   "materias": 8,
   "nomes": [
@@ -81,6 +73,14 @@
   "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
  },
  {
+  "dominio": "giromixnews.com.br",
+  "materias": 4,
+  "nomes": [
+   "giromixnews.com.br"
+  ],
+  "exemplo": "Quatro universidades federais do Pará somam 146 vagas para professores com salár"
+ },
+ {
   "dominio": "terra.com.br",
   "materias": 4,
   "nomes": [
@@ -106,6 +106,14 @@
   "exemplo": "Unifesspa tem duas práticas reconhecidas em concurso de gestão universitária"
  },
  {
+  "dominio": "pciconcursos.com.br",
+  "materias": 3,
+  "nomes": [
+   "PCI Concursos"
+  ],
+  "exemplo": "Unifesspa - PA adia abertura das inscrições para seleção de professores substitu"
+ },
+ {
   "dominio": "correiobraziliense.com.br",
   "materias": 3,
   "nomes": [
@@ -129,14 +137,6 @@
    "Blog do Vestibular"
   ],
   "exemplo": "Vestibular Unifesspa 2027: veja como se inscrever e concorrer a 1.360 vagas"
- },
- {
-  "dominio": "giromixnews.com.br",
-  "materias": 3,
-  "nomes": [
-   "giromixnews.com.br"
-  ],
-  "exemplo": "Unifesspa entrega título de Doutora Honoris Causa a Dilma Rousseff na China"
  },
  {
   "dominio": "metronews.com.br",
@@ -174,6 +174,14 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
+  "dominio": "acheconcursos.com.br",
+  "materias": 2,
+  "nomes": [
+   "Ache Concursos"
+  ],
+  "exemplo": "46 concursos abrem inscrições na semana de 14 a 18 de dezembro para 4 mil vagas"
+ },
+ {
   "dominio": "inovaconcurso.com.br",
   "materias": 2,
   "nomes": [
@@ -196,14 +204,6 @@
    "brasilemfolhas.com.br"
   ],
   "exemplo": "Unifesspa abre seleção para 20 professores substitutos"
- },
- {
-  "dominio": "pciconcursos.com.br",
-  "materias": 2,
-  "nomes": [
-   "PCI Concursos"
-  ],
-  "exemplo": "Unifesspa - PA abre seleção com 20 vagas para professor substituto e salários de"
  },
  {
   "dominio": "leiaja.com",
@@ -321,6 +321,54 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "santanadoaraguaia.mylinq.com.br",
+  "materias": 1,
+  "nomes": [
+   "santanadoaraguaia.mylinq.com.br"
+  ],
+  "exemplo": "Sandalias Havaianas em SANTANA DO ARAGUAIA PA - Av. Albino Malzoni, n.º 234"
+ },
+ {
+  "dominio": "nuriteca.com.br",
+  "materias": 1,
+  "nomes": [
+   "nuriteca.com.br"
+  ],
+  "exemplo": "Sisu 2027: vagas gratuitas em universidades públicas com a nota do Enem - Nurite"
+ },
+ {
+  "dominio": "integra.ifpa.edu.br",
+  "materias": 1,
+  "nomes": [
+   "integra.ifpa.edu.br"
+  ],
+  "exemplo": "Ronaldo Alves Paiva - Integra IFPA - Portal da Inovação"
+ },
+ {
+  "dominio": "portalrdn.com.br",
+  "materias": 1,
+  "nomes": [
+   "Portal RDN"
+  ],
+  "exemplo": "Universidades do Pará oferecem vagas para professores com salários de até R$ 13,"
+ },
+ {
+  "dominio": "operobal.uel.br",
+  "materias": 1,
+  "nomes": [
+   "O Perobal - UEL"
+  ],
+  "exemplo": "Pesquisadores apresentam projetos no Encontro Amazônia + 10, em Belém"
+ },
+ {
+  "dominio": "unipampa.edu.br",
+  "materias": 1,
+  "nomes": [
+   "unipampa.edu.br"
+  ],
+  "exemplo": "UNIPAMPA participa do lançamento oficial da Rede Integrada de Universidades para"
+ },
+ {
   "dominio": "prof.mazziotti.com.br",
   "materias": 1,
   "nomes": [
@@ -423,14 +471,6 @@
    "Imprensa 24h"
   ],
   "exemplo": "Unifesspa abre 20 vagas para Professor Substituto com ganhos de até R$ 8 mil"
- },
- {
-  "dominio": "acheconcursos.com.br",
-  "materias": 1,
-  "nomes": [
-   "Ache Concursos"
-  ],
-  "exemplo": "UNIFESSPA abre 20 vagas para Professor Substituto; veja edital"
  },
  {
   "dominio": "24h.com.br",

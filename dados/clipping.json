@@ -1,5 +1,534 @@
 [
  {
+  "data": "2026-12-15",
+  "veiculo": "santanadoaraguaia.mylinq.com.br",
+  "titulo": "Sandalias Havaianas em SANTANA DO ARAGUAIA PA - Av. Albino Malzoni, n.º 234",
+  "link": "https://santanadoaraguaia.mylinq.com.br/unifesspa---campus-de-santana-do-araguaia-santana-do-araguaia-telelista-2141263.htm",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Na Unifesspa - Campus de Santana do Araguaia você encontra: Sandalias Havaianas em SANTANA DO ARAGUAIA PA - Av. Albino Malzoni, n.",
+  "dominio": "santanadoaraguaia.mylinq.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "nuriteca.com.br",
+  "titulo": "Sisu 2027: vagas gratuitas em universidades públicas com a nota do Enem - Nuriteca",
+  "link": "https://nuriteca.com.br/graduacao/sisu-2027",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa) · Marabá e outros campi · PA · Inscrições até 11/01/2027 · Udesc 2027/1: graduação ...",
+  "dominio": "nuriteca.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "integra.ifpa.edu.br",
+  "titulo": "Ronaldo Alves Paiva - Integra IFPA - Portal da Inovação",
+  "link": "https://integra.ifpa.edu.br/ecossistema/pessoas/ronaldo-alves-paiva/Transfer%C3%AAncia%20de%20Tecnologia%20-%20TT",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA), Brasil. Sua ... Universidade Federal do Sul e Sudeste do Pará : (2024 - 2026) .",
+  "dominio": "integra.ifpa.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "giromixnews.com.br",
+  "titulo": "Quatro universidades federais do Pará somam 146 vagas para professores com salários de ...",
+  "link": "https://giromixnews.com.br/noticia/2c57d91e-1d9e-4a93-9032-5bef73c7d677",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e a Universidade Federal do Pará (UFPA) reúnem 146 oportunidades, entre vagas para ...",
+  "dominio": "giromixnews.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 6,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "PARÁ – UFPA tem 20 vagas abertas para professores em seis cidades; confira",
+  "link": "https://ver-o-fato.com.br/para-ufpa-tem-20-vagas-abertas-para-professores-em-seis-cidades-confira",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "ver-o-fato.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Portal RDN",
+  "titulo": "Universidades do Pará oferecem vagas para professores com salários de até R$ 13,7 mil",
+  "link": "https://portalrdn.com.br/2026/12/15/universidades-do-para-oferecem-vagas-para-professores-com-salarios-de-ate-r-137-mil",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Oportunidades estão distribuídas entre UFRA, Ufopa, Unifesspa e UFPA, com vagas para docentes efetivos, substitutos e bolsistas. Descubra 146 vagas de docência nas universidades do Pará | Reprodução/ M (…)",
+  "dominio": "portalrdn.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 11,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Portal Canaã",
+  "titulo": "Último dia: concursos que encerram inscrições nesta terça (15) somam 3.363 vagas e salários de até R$ 18,5 mil",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/ultimo-dia-concursos-que-encerram-inscricoes-nesta-terca-15-somam-3-363-vagas-e-salarios-de-ate-r-185-mil",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Quem quer entrar no serviço público precisa correr nesta terça-feira (15): pelo menos cinco concursos públicos encerram as inscrições hoje, somando 3.363 vagas imediatas, além de cadastro de reserva, com salários que chegam a R$ 18.540,71....",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Portal Canaã",
+  "titulo": "Unifesspa abre inscrições para 20 professores substitutos em Marabá e região, com salário de até R$ 8,3 mil",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/unifesspa-abre-inscricoes-para-20-professores-substitutos-em-maraba-e-regiao-com-salario-de-ate-r-83-mil",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu inscrições para 20 vagas de professor substituto, com salário de até R$ 8,3 mil. O processo seletivo é regido pelo Edital (…)",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã",
+   "Portal Canaã (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Portal Amazônia",
+  "titulo": "Estudantes do Acre contribuem com e-book sobre o ensino da matemática na Amazônia",
+  "link": "https://portalamazonia.com/educacao/estudantes-acre-e-book-matematica",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) onais da educação. O e-book foi organizado por Paulo José dos Santos Pereira, do Ifac; Renata Lourinho da Silva, da Universidade Federal do Sul e Sudeste do Pará (Unifesspa); e Virgílio Bandeira do Nascimento Filho, da Universidade do...",
+  "dominio": "portalamazonia.com",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Portal Amazônia",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "O Perobal - UEL",
+  "titulo": "Pesquisadores apresentam projetos no Encontro Amazônia + 10, em Belém",
+  "link": "https://operobal.uel.br/ciencia/2026/12/15/pesquisadores-uel-resultados-projetos-encontro-amazonia-10-realizado-em-belem-no-para",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) senvolvimento de produtos com propriedades antimicrobianas. O trabalho é realizado em parceria com pesquisadores da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e da Universidade Federal do Rio de Janeiro (UFRJ). Nakazato...",
+  "dominio": "operobal.uel.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "DOL Carajás",
+  "titulo": "Universidades do Pará oferecem vagas para professores com salários de até R$ 13,7 mil",
+  "link": "https://dol.com.br/concursos/estaduais/971065/universidades-do-para-oferecem-vagas-para-professores-com-salarios-de-ate-r-137-mil",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) cência. Juntas, a Universidade Federal Rural da Amazônia (UFRA), a Universidade Federal do Oeste do Pará (Ufopa), a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e a Universidade Federal do Pará (UFPA) reúnem 146...",
+  "dominio": "dol.com.br",
+  "fontes": [
+   "Media Cloud",
+   "DOL Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "DOL Carajás",
+  "titulo": "Secretaria no Pará abre 370 vagas na educação; veja salário e inscrições",
+  "link": "https://dol.com.br/concursos/estaduais/971061/secretaria-no-para-abre-370-vagas-na-educacao-veja-salario-e-inscricoes?_=amp",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "dol.com.br",
+  "fontes": [
+   "DOL Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "DOL Carajás",
+  "titulo": "Prefeitura no Pará abre 277 vagas com salários de até R$ 5,4 mil",
+  "link": "https://dol.com.br/concursos/estaduais/971052/prefeitura-no-para-abre-277-vagas-com-salarios-de-ate-r-54-mil?_=amp",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "dol.com.br",
+  "fontes": [
+   "DOL Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Balanço literário: 2026 em livros, páginas e escritores",
+  "link": "https://correiodecarajas.com.br/balanco-literario-2026-em-livros-paginas-e-escritores",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "Que ano literário! Engana-se quem foi levado a pensar, a partir do título da coluna de hoje, que traria aqui a quantidade de livros que li em 2026, quantas páginas li, quantos países visitei por meio da literatura e de quais livros mais...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás",
+   "Correio de Carajás (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "descartada": true,
+  "motivo": "A Unifesspa só aparece na credencial de quem assina o texto (formação ou vínculo), não no assunto da matéria."
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
+  "link": "https://correiodecarajas.com.br/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Dos 58 massacres de trabalhadores rurais e indígenas que a Comissão Pastoral da Terra (CPT) registrou de 1985 a 2022, 49 (84,5% do total) ocorreram na Amazônia Legal, região que abrange oito estados brasileiros (Acre, Amapá, Amazonas, Mato...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "unipampa.edu.br",
+  "titulo": "UNIPAMPA participa do lançamento oficial da Rede Integrada de Universidades para o ...",
+  "link": "https://unipampa.edu.br/portal/unipampa-participa-do-lancamento-oficial-da-rede-integrada-de-universidades-para-o-desenvolvimento",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Ao longo dos dois dias de seminário, a programação contemplou mesas de debate, reuniões ...",
+  "dominio": "unipampa.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Portal Canaã",
+  "titulo": "Últimas horas: concursos com inscrições encerrando hoje têm mais de 950 vagas e salários de até R$ 14 mil",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/ultimas-horas-concursos-com-inscricoes-encerrando-hoje-tem-mais-de-950-vagas-e-salarios-de-ate-r-14-mil",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Anchieta, IMA-SC, Cetesb, Banestes e outras seleções fecham inscrições nesta segunda (14). Veja vagas, salários, taxas e links oficiais.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Portal Canaã",
+  "titulo": "Emprego em Carajás na semana: Vale fecha vagas hoje e amanhã, Sotreq contrata no S11D e Sine de Marabá tem 178 vagas",
+  "link": "https://portalcanaa.com.br/oportunidades/emprego/emprego-em-carajas-na-semana-vale-fecha-vagas-hoje-e-amanha-sotreq-contrata-no-s11d-e-sine-de-maraba-tem-178-vagas",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) l do concurso . O concurso da Guarda Municipal de Marabá recebe inscrições até 28 de dezembro pelo site da Fadesp, banca organizadora . E a Unifesspa abre, nesta terça-feira (15), a seleção para professores substitutos, com edital e...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "PEBSP Portal de Educação",
+  "titulo": "Sem prova e sem taxas, Universidade Federal abre 1330 vagas de graduação",
+  "link": "https://www.pebsp.com/sem-prova-e-sem-taxas-universidade-federal-abre-1330-vagas-de-graduacao-dcs",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "📅 Inscrições abertas Encerram em 11/01/2027 · faltam 27 dias A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu, em 11 de dezembro de 2026 , as inscrições do Processo Seletivo Regular (PSR) 2027 , com 1.330 vagas em cursos...",
+  "dominio": "pebsp.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
+  "link": "https://falaseriocarajas.com.br/noticia/31287/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-a-25-de-marco",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Fala Sério Carajás",
+  "titulo": "Comissão aprova projeto de incentivo a empreendedores científicos",
+  "link": "https://falaseriocarajas.com.br/noticia/31285/comissao-aprova-projeto-de-incentivo-a-empreendedores-cientificos",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "falaseriocarajas.com.br",
+  "fontes": [
+   "Fala Sério Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Diário do Pará",
+  "titulo": "Semana tem 3.995 vagas em concursos e seleções, com salários de até R$ 32.379,22",
+  "link": "https://diariodopara.com.br/concursos-e-empregos/concursos-abrem-3-995-vagas-na-semana-de-14-a-18-de-dezembro-com-salarios-de-ate-r-32-mil",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) s de concursos e seleções no país. Levantamento do Ache Concursos aponta 3.995 vagas para os níveis fundamental, médio, técnico e superior. Unifesspa abre 20 vagas no Pará, com salários de até R$ 8.340,33 e inscrições até 10 de janeiro...",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Google",
+   "Diário do Pará",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 9,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Surto de casos de potó preocupa moradores de Canaã dos Carajás e acende alerta para a saúde pública.",
+  "link": "https://carajasojornal.com.br/surto-de-casos-de-poto-preocupa-moradores-de-canaa-dos-carajas-e-acende-alerta-para-a-saude-publica",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal (Google direcionado)"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Leão XIV fortalece o Colégio Cardinalício e amplia a representatividade da Igreja Católica com a criação de sete novos cardeais.",
+  "link": "https://carajasojornal.com.br/leao-xiv-fortalece-o-colegio-cardinalicio-e-amplia-a-representatividade-da-igreja-catolica-com-a-criacao-de-sete-novos-cardeais",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal (Google direcionado)"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Belém.com.br",
+  "titulo": "Santarém prorroga suspensão das aulas presenciais até 18 de dezembro",
+  "link": "https://belem.com.br/noticia/21151/santarem-prorroga-suspensao-aulas-presenciais-dezembro-2026/amp",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "belem.com.br",
+  "fontes": [
+   "Belém.com.br"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "Ache Concursos",
+  "titulo": "46 concursos abrem inscrições na semana de 14 a 18 de dezembro para 4 mil vagas",
+  "link": "https://www.acheconcursos.com.br/noticias/concursos-abertos-editais-que-abrem-de-14-a-18-de-dezembro-95305",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) Prefeitura de Saudades (SC) 6 R$ 7.414,38 15/12/2026 12/01/2027 Prefeitura de Vitória das Missões (RS) 24 R$ 7.214,04 15/12/2026 30/12/2026 UNIFESSPA 20 R$ 8.340,33 15/12/2026 10/01/2027 Prefeitura de Cláudio (MG) 124 R$ 20.743,06...",
+  "dominio": "acheconcursos.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-13",
   "veiculo": "volitivo.com.br",
   "titulo": "Referência bibliográfica · CEPS-UFPA 2014 UNIFESSPA (Q185964) - Volitivo",
@@ -231,6 +760,22 @@
  },
  {
   "data": "2026-12-13",
+  "veiculo": "atlaspublico",
+  "titulo": "Concursos públicos abertos no Pará",
+  "link": "https://atlaspublico.com.br/concursos/pa",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "3 concursos e processos seletivos com inscrições abertas no Pará (PA). Órgãos, cargos, vagas, prazos e links de inscrição atualizados.",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
+ },
+ {
+  "data": "2026-12-13",
   "veiculo": "Portal Canaã",
   "titulo": "Emprego em Carajás: Vale, Sotreq e concursos têm vagas abertas em Canaã, Parauapebas e Marabá",
   "link": "https://portalcanaa.com.br/oportunidades/emprego/emprego-em-carajas-vale-sotreq-e-concursos-tem-vagas-abertas-em-canaa-parauapebas-e-maraba",
@@ -366,6 +911,66 @@
    "Fala Sério Carajás"
   ],
   "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Vagas de emprego no Sine de Marabá: painel atualizado e como se candidatar",
+  "link": "https://carajasemfoco.com.br/noticia/10651/vagas-de-emprego-no-sine-de-maraba-painel-atualizado-e-como-se-candidatar",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Telefones úteis de Marabá: emergência, Samu, Bombeiros, polícia e prefeitura",
+  "link": "https://carajasemfoco.com.br/noticia/10652/telefones-uteis-de-maraba-emergencia-samu-bombeiros-policia-e-prefeitura",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Coleta de lixo segue normal em Marabá; aviso de suspensão é de cidade de Sergipe",
+  "link": "https://carajasemfoco.com.br/noticia/10649/coleta-de-lixo-segue-normal-em-maraba-aviso-de-suspensao-e-de-cidade-de-sergipe",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco"
+  ],
+  "diagnostico_leitura": "http_403",
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
@@ -887,6 +1492,46 @@
   "evidencia_corpo": true,
   "mencoes": 4,
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Flávio Tanajura mira acesso à Série C e quer Águia competitivo desde a estreia no Parazão",
+  "link": "https://correiodecarajas.com.br/flavio-tanajura-mira-acesso-a-serie-c-e-quer-aguia-competitivo-desde-a-estreia-no-parazao",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "O novo técnico do Águia de Marabá, Flávio Tanajura, chega ao clube com a proposta de montar uma equipe competitiva, capaz de brigar pelas primeiras posições do Campeonato Paraense e de representar Mar ...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Censo: 54% dos alunos na pós-graduação são mulheres",
+  "link": "https://correiodecarajas.com.br/censo-54-dos-alunos-na-pos-graduacao-sao-mulheres",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Na paisagem seca e típica da Caatinga, a geógrafa potiguar Larissa Queiroz, de 28 anos, enxerga luzes e rochas por onde passa. As pedras aparecem em formatos de rostos, casas, plantas e memórias. Dos ...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-11",
@@ -1769,6 +2414,26 @@
  {
   "data": "2026-12-09",
   "veiculo": "PCI Concursos",
+  "titulo": "Unifesspa - PA adia abertura das inscrições para seleção de professores substitutos",
+  "link": "https://www.pciconcursos.com.br/noticias/unifesspa-pa-adia-abertura-das-inscricoes-para-selecao-de-professores-substitutos",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "No Pará, a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu processo seletivo simplificado para contratar professores substitutos e formar cadastro de reserva. O edital original pre (…)",
+  "dominio": "pciconcursos.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-09",
+  "veiculo": "PCI Concursos",
   "titulo": "Unifesspa - PA abre seleção com 20 vagas para professor substituto e salários de até R$ 8.340,33",
   "link": "https://www.pciconcursos.com.br/noticias/unifesspa-pa-abre-selecao-com-20-vagas-para-professor-substituto-e-salarios-de-ate-8340",
   "termos": [
@@ -1885,7 +2550,8 @@
    "Google",
    "Bing",
    "Alerta do Google",
-   "Media Cloud"
+   "Media Cloud",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -1971,7 +2637,8 @@
   "fontes": [
    "Google",
    "Bing",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
