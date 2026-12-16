@@ -1,5 +1,44 @@
 [
  {
+  "data": "2026-12-16",
+  "veiculo": "somosconectapr.com",
+  "titulo": "Grupo ABA reúne nove universidades federais de diversos estados em Barreiras e fortalece ...",
+  "link": "https://somosconectapr.com/2026/12/15/grupo-aba-reune-nove-universidades-federais-de-diversos-estados-em-barreiras-e-fortalece-integracao-entre-academia-e-setor-produtivo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Edson dos Anjos, pró-reitor de Gestão de Pessoas da Universidade Federal do Sul e Sudeste do Pará , ressaltou que iniciativas como a da ABA ...",
+  "dominio": "somosconectapr.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "sindspa.com.br",
+  "titulo": "universidade pública: Empresas · Tipos de empresa - Sindspa",
+  "link": "https://sindspa.com.br/tipos-de-empresa/universidade-publica",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . Empresa. Universidade Federal do Sul e Sudeste do Pará . Fundação: 5 de junho de 2013Tipo: universidade ...",
+  "dominio": "sindspa.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
   "data": "2026-12-15",
   "veiculo": "santanadoaraguaia.mylinq.com.br",
   "titulo": "Sandalias Havaianas em SANTANA DO ARAGUAIA PA - Av. Albino Malzoni, n.º 234",
@@ -21,6 +60,48 @@
  },
  {
   "data": "2026-12-15",
+  "veiculo": "revistas.udesc.br",
+  "titulo": "EXPEDIENTE A Revista Palíndromo é uma publicação do Programa de Pós-Gra",
+  "link": "https://www.revistas.udesc.br/index.php/palindromo/pt_BR/article/download/27636/18840/120018",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Gil Vieira Costa ( Universidade Federal do Sul e Sudeste do Pará ). Guilherme Susin Sirtoli (Universidade Federal do Rio Grande do. Sul). Niura ...",
+  "dominio": "revistas.udesc.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "radiocarajasfm.com.br",
+  "titulo": "Unifesspa abre inscrições para 20 vagas de professor substituto; Marabá tem 13 e Xinguara, 2",
+  "link": "https://radiocarajasfm.com.br/regiao/unifesspa-professor-substituto-20-vagas-maraba-xinguara-edital-52-2026",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "PROCESSO SELETIVO Unifesspa abre inscrições para 20 vagas de professor substituto; Marabá tem 13 e Xinguara, 2 Inscrições vão de 15 de dezembro a 10 de janeiro de 2027 (…)",
+  "dominio": "radiocarajasfm.com.br",
+  "fontes": [
+   "radiocarajasfm.com.br",
+   "radiocarajasfm.com.br (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 8,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
   "veiculo": "nuriteca.com.br",
   "titulo": "Sisu 2027: vagas gratuitas em universidades públicas com a nota do Enem - Nuriteca",
   "link": "https://nuriteca.com.br/graduacao/sisu-2027",
@@ -36,6 +117,26 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "nortehoje.com.br",
+  "titulo": "Universidades do Pará reúnem 146 vagas para professores - Norte Hoje",
+  "link": "https://nortehoje.com.br/universidades-do-para-reunem-146-vagas-para-professores",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e a Universidade Federal do Pará (UFPA). As vagas contemplam diferentes modalidades de ...",
+  "dominio": "nortehoje.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -80,6 +181,65 @@
  },
  {
   "data": "2026-12-15",
+  "veiculo": "e-revista.unioeste.br",
+  "titulo": "A geopolítica climática na COP 30 (Belém, Pará): Entre o multilateralismo institucional e a ...",
+  "link": "https://e-revista.unioeste.br/index.php/ambientes/pt_BR/article/view/37150",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Dorival Bonfá Neto Universidade Federal do Sul e Sudeste do Pará image/svg+xml. DOI: https://doi.org/10.48075/cdn9c982. Resumo. Este artigo apresenta ...",
+  "dominio": "e-revista.unioeste.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "e-publicacoes.uerj.br",
+  "titulo": "MENTORIA ENTRE PARES E EDUCAÇÃO NÃO FORMAL PARA A INCLUSÃO FEMININA ...",
+  "link": "https://e-publicacoes.uerj.br/rno/pt_BR/user/setLocale/de?source=e-publicacoes.uerj.br%2Frno%2Fpt_BR%2Farticle%2Fview%2F102444",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Mariana Luiza Martins Alves Curso de Licenciatura em Química da Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA); Ludmila Ramos Chagas ...",
+  "dominio": "e-publicacoes.uerj.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "cbhri.com.br",
+  "titulo": "Parceiros | CBHRI",
+  "link": "https://cbhri.com.br/parceiros",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e sudeste do Pará (UNIFESSPA). Instituição parceira do CBHI. Universidade do Estado do Pará. Universidade do Estado do ...",
+  "dominio": "cbhri.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
   "veiculo": "Ver-o-Fato",
   "titulo": "PARÁ – UFPA tem 20 vagas abertas para professores em seis cidades; confira",
   "link": "https://ver-o-fato.com.br/para-ufpa-tem-20-vagas-abertas-para-professores-em-seis-cidades-confira",
@@ -92,6 +252,28 @@
    "Google"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Prefeitura de Marabá",
+  "titulo": "Gestão: Câmara Municipal inaugura Anexo I e amplia serviços de atendimento à população",
+  "link": "https://maraba.pa.gov.br/gestao-camara-inaugura-anexo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "... ( Unifesspa ) e no apoio à organização não governamental Focinhos Carentes, que atua no acolhimento de animais abandonados. Marcelo Alves ressaltou ...",
+  "dominio": "maraba.pa.gov.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
@@ -120,16 +302,40 @@
  },
  {
   "data": "2026-12-15",
+  "veiculo": "Portal PNE",
+  "titulo": "Sisu 2027 ofertará mais de mil vagas em universidades públicas do Pará",
+  "link": "https://portalpne.com/sisu-enem/sisu-2027-ofertara-mais-de-mil-vagas-em-universidades-publicas-do-para",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) ão assinado pela universidade , no ato da formalização da adesão. No entanto, o Instituto Federal do Pará (IFPA), a Universidade Federal do Sul e Sudeste do Pará (Unifesspa), a Universidade Federal do Oeste do Pará (UFOPA), a...",
+  "dominio": "portalpne.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
   "veiculo": "Portal Canaã",
   "titulo": "Último dia: concursos que encerram inscrições nesta terça (15) somam 3.363 vagas e salários de até R$ 18,5 mil",
   "link": "https://portalcanaa.com.br/oportunidades/concursos/ultimo-dia-concursos-que-encerram-inscricoes-nesta-terca-15-somam-3-363-vagas-e-salarios-de-ate-r-185-mil",
   "termos": [
-   "Unifesspa"
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
   ],
   "resumo": "Quem quer entrar no serviço público precisa correr nesta terça-feira (15): pelo menos cinco concursos públicos encerram as inscrições hoje, somando 3.363 vagas imediatas, além de cadastro de reserva, com salários que chegam a R$ 18.540,71....",
   "dominio": "portalcanaa.com.br",
   "fontes": [
-   "Portal Canaã"
+   "Portal Canaã",
+   "Google",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": false,
@@ -153,13 +359,80 @@
   "fontes": [
    "Google",
    "Portal Canaã",
-   "Portal Canaã (feed)"
+   "Portal Canaã (feed)",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 3,
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Portal Canaã",
+  "titulo": "UFPA abre PSS para professor EaD de Ciências Biológicas com 20 vagas e bolsa de R$ 1.850",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/ufpa-abre-pss-para-professor-ead-de-ciencias-biologicas-com-20-vagas-e-bolsa-de-r-1-850",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa abre inscrições para 20 professores substitutos em Marabá e região, com salário de até R$ 8,3 mil. 15/12/2026 8:27.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Portal Canaã",
+  "titulo": "Novo Repartimento abre PSS da Educação com 277 vagas; inscrições presenciais gratuitas até quarta (16)",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/novo-repartimento-abre-pss-da-educacao-com-277-vagas-inscricoes-presenciais-gratuitas-ate-quarta-16",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "PSS da Educação de Novo Repartimento tem 277 vagas imediatas e cadastro reserva, com salários de até R$ 5.417,81. Inscrições presenciais e gratuitas até quarta-feira (16), sem prova objetiva.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Portal Canaã",
+  "titulo": "Anapu abre PSS da Educação com 720 vagas; inscrições online gratuitas de 18 a 27 de dezembro",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/anapu-abre-pss-da-educacao-com-720-vagas-inscricoes-online-gratuitas-de-18-a-27-de-dezembro",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "PSS da Educação de Anapu tem 720 vagas, 370 imediatas, com salário de professor de R$ 2.565,31 por 20 horas. Inscrições online e gratuitas de 18 a 27 de dezembro, por análise de documentos.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-15",
@@ -176,7 +449,8 @@
    "Google",
    "Bing",
    "Portal Amazônia",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Media Cloud"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -196,12 +470,34 @@
   "resumo": "(…) senvolvimento de produtos com propriedades antimicrobianas. O trabalho é realizado em parceria com pesquisadores da Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e da Universidade Federal do Rio de Janeiro (UFRJ). Nakazato...",
   "dominio": "operobal.uel.br",
   "fontes": [
-   "Google"
+   "Google",
+   "Tavily",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "Let's Go Bahia",
+  "titulo": "Grupo ABA reúne nove universidades federais em Barreiras e firma acordo com a UFOB",
+  "link": "https://letsgobahia.com.br/noticia/bahia/grupo-aba-reune-nove-universidades-federais-em-barreiras-e-firma-acordo-com-ufob",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) nico de engenheiros com experiência no setor aeronáutico ao longo dos últimos dois anos. Além da UFOB, participaram representantes da UFSB, Unifesspa, UFAPE, UFCAT, UFDPar, UFJ, UFNT e UFR. O encontro também contou com a presença da...",
+  "dominio": "letsgobahia.com.br",
+  "fontes": [
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
   "situacao_editorial": "valida"
  },
  {
@@ -217,7 +513,8 @@
   "dominio": "dol.com.br",
   "fontes": [
    "Media Cloud",
-   "DOL Carajás"
+   "DOL Carajás",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -233,10 +530,11 @@
   "termos": [
    "Unifesspa"
   ],
-  "resumo": "",
+  "resumo": "Salários de até R$ 8.340 em seleções na Unifesspa Unifesspa abre 20 vagas para professores com salários de R$ 8,3 mil · Os profissionais aprovados ...",
   "dominio": "dol.com.br",
   "fontes": [
-   "DOL Carajás"
+   "DOL Carajás",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": false,
@@ -253,10 +551,11 @@
   "termos": [
    "Unifesspa"
   ],
-  "resumo": "",
+  "resumo": "Salários de até R$ 8.340 em seleções na Unifesspa Unifesspa abre 20 vagas para professores com salários de R$ 8,3 mil. Os profissionais aprovados ...",
   "dominio": "dol.com.br",
   "fontes": [
-   "DOL Carajás"
+   "DOL Carajás",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": false,
@@ -278,7 +577,8 @@
   "dominio": "correiodecarajas.com.br",
   "fontes": [
    "Correio de Carajás",
-   "Correio de Carajás (feed)"
+   "Correio de Carajás (feed)",
+   "Media Cloud"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -308,6 +608,27 @@
   "motivo": "O texto da matéria não cita a Unifesspa."
  },
  {
+  "data": "2026-12-15",
+  "veiculo": "Anota Bahia",
+  "titulo": "Grupo ABA apresenta projetos para fortalece integração entre academia e setor produtivo em Barreiras",
+  "link": "https://anotabahia.com/grupo-aba-apresenta-projetos-para-fortalece-integracao-entre-academia-e-setor-produtivo-em-barreiras",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) idades federais de diferentes estados brasileiros, no Hangar Executivo do Aeroporto ABA , em Barreiras . Estiveram presentes: UFOB , UFSB , UNIFESSPA , UFAPE , UFCAT , UFDPAR , UFJ , UFNT e UFR , além da Prefeitura de Barreiras , Aiba...",
+  "dominio": "anotabahia.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-14",
   "veiculo": "unipampa.edu.br",
   "titulo": "UNIPAMPA participa do lançamento oficial da Rede Integrada de Universidades para o ...",
@@ -326,6 +647,25 @@
   "mencoes": 2,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-14",
+  "veiculo": "ufpa",
+  "titulo": "Prêmio João Canuto reconhece atuação da Clínica de Combate ao Trabalho Escravo da UFPA",
+  "link": "https://ufpa.br/premio-joao-canuto-reconhece-atuacao-da-clinica-de-combate-ao-trabalho-escravo-da-ufpa",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) Rede de Clínicas de Combate ao Trabalho Escravo e ao Tráfico de Pessoas na Amazônia, que reúne seis universidades públicas: Ufopa, Unifap, Unifesspa, UEA e UFMT. Uma das primeiras iniciativas conjuntas da rede foi a organização do...",
+  "dominio": "ufpa.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-14",
@@ -1813,6 +2153,26 @@
   "situacao_editorial": "descartada",
   "descartada": true,
   "descarte_auditado": true
+ },
+ {
+  "data": "2026-12-10",
+  "veiculo": "e-publicacoes.uerj.br",
+  "titulo": "A construção institucional do Programa Grande Carajás:: Estado, planejamento e desenvolvimento na Amazônia Oriental no ocaso da ditadura civil-militar brasileira\n\t\t\t\t\t\t\t| Revista Maracanan",
+  "link": "https://e-publicacoes.uerj.br/maracanan/fr/article/view/102643",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "# A construção institucional do Programa Grande Carajás: ## Références BRASIL. Presidência da República. Decreto-Lei nº 1.767, de 1º de fevereiro de 1980 (c). Cria o Grupo Executivo das Terras do Araguaia-Tocantins (GETAT), responsável...",
+  "dominio": "e-publicacoes.uerj.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-10",

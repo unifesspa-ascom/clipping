@@ -9,6 +9,15 @@
   "exemplo": "Unifesspa abre inscrições gratuitas para 30 vagas na primeira turma de Medicina "
  },
  {
+  "dominio": "maraba.pa.gov.br",
+  "materias": 7,
+  "nomes": [
+   "Prefeitura de Marabá",
+   "maraba.pa.gov.br"
+  ],
+  "exemplo": "Gestão: Câmara Municipal inaugura Anexo I e amplia serviços de atendimento à pop"
+ },
+ {
   "dominio": "news.folhadoprogresso.com.br",
   "materias": 7,
   "nomes": [
@@ -27,15 +36,6 @@
    "Senado"
   ],
   "exemplo": "Aplicativo para ajudar vítimas de violência doméstica é apresentado pelo Program"
- },
- {
-  "dominio": "maraba.pa.gov.br",
-  "materias": 6,
-  "nomes": [
-   "Prefeitura de Marabá",
-   "maraba.pa.gov.br"
-  ],
-  "exemplo": "Educação: Seminário Unificado de Práticas Exitosas valoriza experiências e integ"
  },
  {
   "dominio": "opovo.com.br",
@@ -172,6 +172,22 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "e-publicacoes.uerj.br",
+  "materias": 2,
+  "nomes": [
+   "e-publicacoes.uerj.br"
+  ],
+  "exemplo": "MENTORIA ENTRE PARES E EDUCAÇÃO NÃO FORMAL PARA A INCLUSÃO FEMININA ..."
+ },
+ {
+  "dominio": "portalpne.com",
+  "materias": 2,
+  "nomes": [
+   "Portal PNE"
+  ],
+  "exemplo": "Sisu 2027 ofertará mais de mil vagas em universidades públicas do Pará"
  },
  {
   "dominio": "acheconcursos.com.br",
@@ -321,12 +337,36 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "somosconectapr.com",
+  "materias": 1,
+  "nomes": [
+   "somosconectapr.com"
+  ],
+  "exemplo": "Grupo ABA reúne nove universidades federais de diversos estados em Barreiras e f"
+ },
+ {
+  "dominio": "sindspa.com.br",
+  "materias": 1,
+  "nomes": [
+   "sindspa.com.br"
+  ],
+  "exemplo": "universidade pública: Empresas · Tipos de empresa - Sindspa"
+ },
+ {
   "dominio": "santanadoaraguaia.mylinq.com.br",
   "materias": 1,
   "nomes": [
    "santanadoaraguaia.mylinq.com.br"
   ],
   "exemplo": "Sandalias Havaianas em SANTANA DO ARAGUAIA PA - Av. Albino Malzoni, n.º 234"
+ },
+ {
+  "dominio": "revistas.udesc.br",
+  "materias": 1,
+  "nomes": [
+   "revistas.udesc.br"
+  ],
+  "exemplo": "EXPEDIENTE A Revista Palíndromo é uma publicação do Programa de Pós-Gra"
  },
  {
   "dominio": "nuriteca.com.br",
@@ -337,12 +377,36 @@
   "exemplo": "Sisu 2027: vagas gratuitas em universidades públicas com a nota do Enem - Nurite"
  },
  {
+  "dominio": "nortehoje.com.br",
+  "materias": 1,
+  "nomes": [
+   "nortehoje.com.br"
+  ],
+  "exemplo": "Universidades do Pará reúnem 146 vagas para professores - Norte Hoje"
+ },
+ {
   "dominio": "integra.ifpa.edu.br",
   "materias": 1,
   "nomes": [
    "integra.ifpa.edu.br"
   ],
   "exemplo": "Ronaldo Alves Paiva - Integra IFPA - Portal da Inovação"
+ },
+ {
+  "dominio": "e-revista.unioeste.br",
+  "materias": 1,
+  "nomes": [
+   "e-revista.unioeste.br"
+  ],
+  "exemplo": "A geopolítica climática na COP 30 (Belém, Pará): Entre o multilateralismo instit"
+ },
+ {
+  "dominio": "cbhri.com.br",
+  "materias": 1,
+  "nomes": [
+   "cbhri.com.br"
+  ],
+  "exemplo": "Parceiros | CBHRI"
  },
  {
   "dominio": "portalrdn.com.br",
@@ -361,12 +425,36 @@
   "exemplo": "Pesquisadores apresentam projetos no Encontro Amazônia + 10, em Belém"
  },
  {
+  "dominio": "letsgobahia.com.br",
+  "materias": 1,
+  "nomes": [
+   "Let's Go Bahia"
+  ],
+  "exemplo": "Grupo ABA reúne nove universidades federais em Barreiras e firma acordo com a UF"
+ },
+ {
+  "dominio": "anotabahia.com",
+  "materias": 1,
+  "nomes": [
+   "Anota Bahia"
+  ],
+  "exemplo": "Grupo ABA apresenta projetos para fortalece integração entre academia e setor pr"
+ },
+ {
   "dominio": "unipampa.edu.br",
   "materias": 1,
   "nomes": [
    "unipampa.edu.br"
   ],
   "exemplo": "UNIPAMPA participa do lançamento oficial da Rede Integrada de Universidades para"
+ },
+ {
+  "dominio": "ufpa.br",
+  "materias": 1,
+  "nomes": [
+   "ufpa"
+  ],
+  "exemplo": "Prêmio João Canuto reconhece atuação da Clínica de Combate ao Trabalho Escravo d"
  },
  {
   "dominio": "prof.mazziotti.com.br",
@@ -887,14 +975,6 @@
    "IT Forum"
   ],
   "exemplo": "IT Forum Mulheres: de Eldorado do Carajás ao doutorado, Léia Sousa “hackeou” o s"
- },
- {
-  "dominio": "portalpne.com",
-  "materias": 1,
-  "nomes": [
-   "Portal PNE"
-  ],
-  "exemplo": "Mapa das vagas do Sisu 2027"
  },
  {
   "dominio": "jornalinfoco.com",
