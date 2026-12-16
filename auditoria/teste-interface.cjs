@@ -362,7 +362,11 @@ const server=http.createServer((req,res)=>{
  },realArchive);
  assert.deepEqual(repercussaoReal,{n:3,v:3,links:3});
  const medicina=await page.evaluate(rows=>{const g=window.__clip.gruposRepercussao(rows).find(x=>x.titulo==='Unifesspa · edital da primeira turma de Medicina (2027)');return g&&{n:g.registros.length,v:g.veiculos,direta:g.direta,links:new Set(g.registros.map(r=>r.link)).size};},realArchive);
- assert.deepEqual(medicina,{n:14,v:13,direta:true,links:14});
+ // O acervo real cresce com a validação de novas publicações. Preserve o piso auditado
+  // de 16/12/2026 e a unicidade dos links, sem congelar o total da cobertura.
+  assert(medicina && medicina.direta);
+  assert(medicina.n >= 17 && medicina.v >= 16);
+  assert.equal(medicina.n, medicina.links);
  const intermediarios=await page.evaluate(()=>window.__clip.gruposRepercussao([
  {titulo:'Unifesspa anuncia seleção própria com 1360 vagas',data:'2026-12-04',veiculo:'Jornal A',dominio:'news.google.com',link:'https://news.google.com/rss/articles/A'},
  {titulo:'Unifesspa anuncia seleção própria com 1360 vagas',data:'2026-12-05',veiculo:'Jornal B',dominio:'news.google.com',link:'https://news.google.com/rss/articles/B'}
