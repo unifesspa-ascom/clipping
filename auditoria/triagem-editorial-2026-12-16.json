@@ -1,0 +1,797 @@
+{
+  "data": "2026-12-16",
+  "criterio": "Triagem conservadora autorizada; descarte reversível, sem exclusão física de registros. Validação manual quando confirmada em publicação original. Não altera classificação de tom ou revisões Supabase. Datas corrigidas somente quando indicadas na publicação. Mantida pendente a URL canônica do vídeo 15313862, pois não foi possível acessar a página original.",
+  "total_registros": 1097,
+  "decisoes": [
+    {
+      "id": "a746qan",
+      "decisao": "descartada",
+      "veiculo": "sindspa.com.br",
+      "titulo": "universidade pública: Empresas · Tipos de empresa - Sindspa",
+      "url": "https://sindspa.com.br/tipos-de-empresa/universidade-publica",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Diretório de instituições.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "afe2z8b",
+      "decisao": "descartada",
+      "veiculo": "santanadoaraguaia.mylinq.com.br",
+      "titulo": "Sandalias Havaianas em SANTANA DO ARAGUAIA PA - Av. Albino Malzoni, n.º 234",
+      "url": "https://santanadoaraguaia.mylinq.com.br/unifesspa---campus-de-santana-do-araguaia-santana-do-araguaia-telelista-2141263.htm",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Telelista/anúncio comercial.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "a9glz8w",
+      "decisao": "descartada",
+      "veiculo": "revistas.udesc.br",
+      "titulo": "EXPEDIENTE A Revista Palíndromo é uma publicação do Programa de Pós-Gra",
+      "url": "https://www.revistas.udesc.br/index.php/palindromo/pt_BR/article/download/27636/18840/120018",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Expediente de periódico científico.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "a19dqgdv",
+      "decisao": "descartada",
+      "veiculo": "integra.ifpa.edu.br",
+      "titulo": "Ronaldo Alves Paiva - Integra IFPA - Portal da Inovação",
+      "url": "https://integra.ifpa.edu.br/ecossistema/pessoas/ronaldo-alves-paiva/Transfer%C3%AAncia%20de%20Tecnologia%20-%20TT",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Perfil profissional no portal de inovação.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "a10iktrg",
+      "decisao": "descartada",
+      "veiculo": "e-revista.unioeste.br",
+      "titulo": "A geopolítica climática na COP 30 (Belém, Pará): Entre o multilateralismo institucional e a ...",
+      "url": "https://e-revista.unioeste.br/index.php/ambientes/pt_BR/article/view/37150",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "a1ggeqtu",
+      "decisao": "descartada",
+      "veiculo": "e-publicacoes.uerj.br",
+      "titulo": "MENTORIA ENTRE PARES E EDUCAÇÃO NÃO FORMAL PARA A INCLUSÃO FEMININA ...",
+      "url": "https://e-publicacoes.uerj.br/rno/pt_BR/user/setLocale/de?source=e-publicacoes.uerj.br%2Frno%2Fpt_BR%2Farticle%2Fview%2F102444",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "a1pj9dlz",
+      "decisao": "descartada",
+      "veiculo": "Portal Canaã",
+      "titulo": "UFPA abre PSS para professor EaD de Ciências Biológicas com 20 vagas e bolsa de R$ 1.850",
+      "url": "https://portalcanaa.com.br/oportunidades/concursos/ufpa-abre-pss-para-professor-ead-de-ciencias-biologicas-com-20-vagas-e-bolsa-de-r-1-850",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "a1pkxyuu",
+      "decisao": "descartada",
+      "veiculo": "DOL Carajás",
+      "titulo": "Secretaria no Pará abre 370 vagas na educação; veja salário e inscrições",
+      "url": "https://dol.com.br/concursos/estaduais/971061/secretaria-no-para-abre-370-vagas-na-educacao-veja-salario-e-inscricoes?_=amp",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "audzwju",
+      "decisao": "descartada",
+      "veiculo": "DOL Carajás",
+      "titulo": "Prefeitura no Pará abre 277 vagas com salários de até R$ 5,4 mil",
+      "url": "https://dol.com.br/concursos/estaduais/971052/prefeitura-no-para-abre-277-vagas-com-salarios-de-ate-r-54-mil?_=amp",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-15",
+      "data_final": "2026-12-15"
+    },
+    {
+      "id": "a1tbto5e",
+      "decisao": "valida",
+      "veiculo": "unipampa.edu.br",
+      "titulo": "UNIPAMPA participa do lançamento oficial da Rede Integrada de Universidades para o ...",
+      "url": "https://unipampa.edu.br/portal/unipampa-participa-do-lancamento-oficial-da-rede-integrada-de-universidades-para-o-desenvolvimento",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: A Unifesspa integra a RIUDS, rede de seis universidades.",
+      "data_anterior": "2026-12-14",
+      "data_final": "2026-12-14"
+    },
+    {
+      "id": "asdsicu",
+      "decisao": "descartada",
+      "veiculo": "prof.mazziotti.com.br",
+      "titulo": "ARQUIVISTA (Nível E) — Universidade Federal do Sul e Sudeste do Pará — CEPS/UFPA 2016",
+      "url": "https://prof.mazziotti.com.br/provas/e53a76479fb53fce9ec751661957cf04-gabarito-definitivo-arquivista-nivel-e-universidade-federal-do-sul-e-sudeste-do-para-ceps-ufpa-2016",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Gabarito de concurso de 2016.",
+      "data_anterior": "2026-12-13",
+      "data_final": "2026-12-13"
+    },
+    {
+      "id": "ar7htf",
+      "decisao": "descartada",
+      "veiculo": "estudantespirita.com.br",
+      "titulo": "universidade pública: Universidades e institutos · Tipos de instituição - Estudantespirita",
+      "url": "https://estudantespirita.com.br/tipos/universidade-publica",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Diretório de instituições.",
+      "data_anterior": "2026-12-12",
+      "data_final": "2026-12-12"
+    },
+    {
+      "id": "au9nyhk",
+      "decisao": "descartada",
+      "veiculo": "inovaconcurso.com.br",
+      "titulo": "concursos e seleções lidos direto do edital - Inova Concurso",
+      "url": "https://inovaconcurso.com.br/?esfera=federal",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Listagem de concursos.",
+      "data_anterior": "2026-12-11",
+      "data_final": "2026-12-11"
+    },
+    {
+      "id": "a1cfv1z8",
+      "decisao": "descartada",
+      "veiculo": "inovaconcurso.com.br",
+      "titulo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) - Inova Concurso",
+      "url": "https://inovaconcurso.com.br/concurso/universidade-federal-do-sul-e-sudeste-do-para-unifesspa-52-2026",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Ficha estruturada do edital.",
+      "data_anterior": "2026-12-11",
+      "data_final": "2026-12-11"
+    },
+    {
+      "id": "aimnlxq",
+      "decisao": "descartada",
+      "veiculo": "educacaopublica.cecierj.edu.br",
+      "titulo": "A Divulgação Científica em Questão: Os Riscos do Cientificismo e do Reducionismo no ...",
+      "url": "https://educacaopublica.cecierj.edu.br/divulgacao-cientifica/index.php/educacaopublica/article/view/434",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+      "data_anterior": "2026-12-11",
+      "data_final": "2026-12-11"
+    },
+    {
+      "id": "aqsvl0x",
+      "decisao": "descartada",
+      "veiculo": "Ver-o-Fato",
+      "titulo": "BELÉM – Aula Magna da Faculdade de Medicina discute IA na formação médica - Ver-o-Fato",
+      "url": "https://ver-o-fato.com.br/belem-aula-magna-da-faculdade-de-medicina-de-belem-discute-o-papel-da-inteligencia-artificial-na-formacao-de-novos-medicos",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-11",
+      "data_final": "2026-12-11"
+    },
+    {
+      "id": "akyk4o",
+      "decisao": "descartada",
+      "veiculo": "e-publicacoes.uerj.br",
+      "titulo": "A construção institucional do Programa Grande Carajás:: Estado, planejamento e desenvolvimento na Amazônia Oriental no ocaso da ditadura civil-militar brasileira\n\t\t\t\t\t\t\t| Revista Maracanan",
+      "url": "https://e-publicacoes.uerj.br/maracanan/fr/article/view/102643",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+      "data_anterior": "2026-12-10",
+      "data_final": "2026-12-10"
+    },
+    {
+      "id": "ay2nyz7",
+      "decisao": "valida",
+      "veiculo": "www12.senado.leg.br",
+      "titulo": "Alunas da rede pública desenvolvem aplicativo de combate à violência contra a mulher",
+      "url": "https://www12.senado.leg.br/radio/1/noticia/2026/12/08/alunas-da-rede-publica-desenvolvem-aplicativo-de-combate-a-violencia-contra-a-mulher",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Estudantes da Unifesspa participaram da mentoria do projeto Divas Digitais.",
+      "data_anterior": "2026-12-09",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "ajcnqnu",
+      "decisao": "descartada",
+      "veiculo": "paineldeempregospara.com.br",
+      "titulo": "UNIFAP - AP abre Concurso Público para Professor do Magistério Superior com 11 Vagas ...",
+      "url": "https://paineldeempregospara.com.br/unifap-ap-abre-concurso-publico-para-professor-do-magisterio-superior-com-11-vagas-para-doutores-de-diversas-areas-como-direito-economia-e-arquitetura-com-ganhos-iniciais-que-superam-r13-000-ale",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-09",
+      "data_final": "2026-12-09"
+    },
+    {
+      "id": "ai638ya",
+      "decisao": "valida",
+      "veiculo": "LOCAL MT",
+      "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+      "url": "https://localmt.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Menção substantiva à mentoria da Unifesspa no programa Conexão Lilás.",
+      "data_anterior": "2026-12-09",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a1un7qyt",
+      "decisao": "valida",
+      "veiculo": "EXCLUSIVO NEWS",
+      "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+      "url": "https://exclusivonews.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Menção substantiva à mentoria da Unifesspa no programa Conexão Lilás.",
+      "data_anterior": "2026-12-09",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "ajfyxny",
+      "decisao": "descartada",
+      "veiculo": "scielo.br",
+      "titulo": "Brasil - Chico Mendes Lives: Amazon women in defense of life Chico Mendes Lives: Amazon women in defense of life",
+      "url": "https://www.scielo.br/j/asoc/a/ssVXWHHvTkzcBpDS9rbpYsn/abstract?lang=es&ilang=es",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a6fh8mo",
+      "decisao": "valida",
+      "veiculo": "irecereporter.com.br",
+      "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+      "url": "https://irecereporter.com.br/noticia/6608/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Menção substantiva à mentoria da Unifesspa no programa Conexão Lilás.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a1eups82",
+      "decisao": "descartada",
+      "veiculo": "cms.unemat.br",
+      "titulo": "EDITAL Nº 01/2026 – UNIFICADO TURMA 2027 EXAME NACIONAL DE ACESSO AO ...",
+      "url": "https://cms.unemat.br/download/documentos/bloco-documento-arquivo/9DvsxbjGksoRqCHHHOHbE48eq20klK1BBGIYUGYB/Universidade-Federal-do-Sul-e-Sudeste-do-Para-Unifesspa.pdf",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Documento de edital/lista de candidatos.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a11hzhah",
+      "decisao": "valida",
+      "veiculo": "atlaspublico.com.br",
+      "titulo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscrições de 16 de dezembro a 16 de janeiro",
+      "url": "https://atlaspublico.com.br/noticias/unifesspa-abre-selecao-para-30-vagas-no-curso-de-medicina-108510",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Notícia editorial assinada sobre as vagas de Medicina, não ficha do DOU.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "aae71uj",
+      "decisao": "valida",
+      "veiculo": "atlaspublico.com.br",
+      "titulo": "Unifesspa abre seleção para 1.330 vagas de graduação em 2027",
+      "url": "https://atlaspublico.com.br/noticias/unifesspa-abre-selecao-para-1-330-vagas-de-graduacao-em-2027-108509",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Notícia editorial assinada sobre o PSR, não ficha do DOU.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a1t9pyvn",
+      "decisao": "valida",
+      "veiculo": "Senado Federal",
+      "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+      "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Participação de mentoras da Unifesspa no programa Conexão Lilás.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a18042pm",
+      "decisao": "valida",
+      "veiculo": "Rede Brasil de Televisão",
+      "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+      "url": "https://rbtv.com.br/noticia/40533/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Participação de mentoras da Unifesspa no programa Conexão Lilás.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a1gkf1lb",
+      "decisao": "descartada",
+      "veiculo": "G1 Pará",
+      "titulo": "VÍDEOS: Veja todas as notícias do Pará",
+      "url": "https://g1.globo.com/pa/para/playlist/videos-veja-todas-as-noticias-do-para.ghtml",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página agregadora de vídeos, não uma reportagem individual.",
+      "data_anterior": "2026-12-08",
+      "data_final": "2026-12-08"
+    },
+    {
+      "id": "a4n0gl6",
+      "decisao": "valida",
+      "veiculo": "sisu.pro.br",
+      "titulo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sisu",
+      "url": "https://www.sisu.pro.br/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria específica sobre a seleção de graduação da universidade.",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "af9w7bf",
+      "decisao": "descartada",
+      "veiculo": "hplusvestibulares.com.br",
+      "titulo": "Nota de corte de Engenharia de Materiais 2025 | Sisu, FUVEST, UNICAMP e UNESP",
+      "url": "https://hplusvestibulares.com.br/notas-de-corte/engenharia-de-materiais",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Catálogo de notas de corte.",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "a1o58qbq",
+      "decisao": "duplicata",
+      "veiculo": "globoplay.globo.com",
+      "titulo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Globoplay",
+      "url": "https://globoplay.globo.com/v/15313862",
+      "motivo": "Triagem editorial de 16/12/2026: cópia do vídeo 15313862 do Bom Dia Pará; preservada a URL canônica do G1 Pará (a1guxy9l).",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "a1m2q6b1",
+      "decisao": "valida",
+      "veiculo": "Ver-o-Fato",
+      "titulo": "MARABÁ – Unifesspa abre inscrições para primeira turma de Medicina com 30 vagas gratuitas",
+      "url": "https://ver-o-fato.com.br/unifesspa-abre-inscricoes-para-primeira-turma-de-medicina-em-maraba-com-30-vagas-gratuitas",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre a primeira turma de Medicina.",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "a1087i5s",
+      "decisao": "valida",
+      "veiculo": "Roma News",
+      "titulo": "Unifesspa abre inscrições para primeira turma de Medicina em Marabá",
+      "url": "https://www.romanews.com.br/cidades/unifesspa-abre-inscricoes-para-primeira-turma-de-medicina-em-maraba-1226",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre a primeira turma de Medicina.",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "a8mlemu",
+      "decisao": "duplicata",
+      "veiculo": "G1",
+      "titulo": "Unifesspa abre primeira turma de medicina em Marabá, no PA",
+      "url": "https://g1.globo.com/google/amp/pa/para/videos-bom-dia-para/video/unifesspa-abre-primeira-turma-de-medicina-em-maraba-no-pa-15313862.ghtml",
+      "motivo": "Triagem editorial de 16/12/2026: cópia do vídeo 15313862 do Bom Dia Pará; preservada a URL canônica do G1 Pará (a1guxy9l).",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "af65idd",
+      "decisao": "descartada",
+      "veiculo": "G1",
+      "titulo": "Ufra abre vagas para vestibulinho | Vídeos Bom Dia Pará | G1 - Globo",
+      "url": "https://g1.globo.com/google/amp/pa/para/videos-bom-dia-para/video/ufra-abre-vagas-para-vestibulinho-15313863.ghtml",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "a17kxt5z",
+      "decisao": "valida",
+      "veiculo": "Blog do Vestibular",
+      "titulo": "Vestibular Unifesspa 2027: veja como se inscrever e concorrer a 1.360 vagas",
+      "url": "https://www.blogdovestibular.com/vestibular/vestibular-unifesspa-2027-inscricoes-vagas.html",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre o processo seletivo próprio da universidade.",
+      "data_anterior": "2026-12-07",
+      "data_final": "2026-12-07"
+    },
+    {
+      "id": "a14eemcu",
+      "decisao": "valida",
+      "veiculo": "DOL Carajás",
+      "titulo": "Unifesspa oferta 1.360 vagas, incluindo 30 em Medicina",
+      "url": "https://dol.com.br/carajas/noticias/para/970318/unifesspa-oferta-1360-vagas-incluindo-30-em-medicina",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre as vagas do PSR e de Medicina.",
+      "data_anterior": "2026-12-06",
+      "data_final": "2026-12-06"
+    },
+    {
+      "id": "a1ibigl0",
+      "decisao": "descartada",
+      "veiculo": "DOL Carajás",
+      "titulo": "Amazônia desenvolve IA para combater fake news",
+      "url": "https://dol.com.br/carajas/noticias/970325/amazonia-desenvolve-ia-para-combater-fake-news",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-06",
+      "data_final": "2026-12-06"
+    },
+    {
+      "id": "a1yiov89",
+      "decisao": "descartada",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Professora Tem Notebook E Mochila Furtados De Carro Na Av. Rômulo Maiorana, Em Belém",
+      "url": "https://portalgurupi.com.br/professora-tem-notebook-e-mochila-furtados-de-carro-na-av-romulo-maiorana-em-belem",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-05",
+      "data_final": "2026-12-05"
+    },
+    {
+      "id": "ayiedl0",
+      "decisao": "descartada",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Filmes Onde Quase Todos Os Personagens Morrem - Portal Gurupí",
+      "url": "https://portalgurupi.com.br/filmes-onde-quase-todos-os-personagens-morrem",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-05",
+      "data_final": "2026-12-05"
+    },
+    {
+      "id": "aecjf90",
+      "decisao": "descartada",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Estudo Diz Que Google Veiculou Propaganda Eleitoral E Descumpriu Regras Do TSE",
+      "url": "https://portalgurupi.com.br/estudo-diz-que-google-veiculou-propaganda-eleitoral-e-descumpriu-regras-do-tse",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-05",
+      "data_final": "2026-12-05"
+    },
+    {
+      "id": "a13ugxup",
+      "decisao": "descartada",
+      "veiculo": "portalgurupi.com.br",
+      "titulo": "Dança Das Cadeiras Na Série A Pode Abrir Até Nove Vagas De Treinadores - Portal Gurupí",
+      "url": "https://portalgurupi.com.br/danca-das-cadeiras-na-serie-a-pode-abrir-ate-nove-vagas-de-treinadores",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-05",
+      "data_final": "2026-12-05"
+    },
+    {
+      "id": "a1qmnv11",
+      "decisao": "descartada",
+      "veiculo": "acervomais.com.br",
+      "titulo": "Evidências de validade semântica da tradução para o português do software open hospital ...",
+      "url": "https://acervomais.com.br/saude/pt_BR/article/download/23611/12476/276495",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+      "data_anterior": "2026-12-05",
+      "data_final": "2026-12-05"
+    },
+    {
+      "id": "a7ij51f",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Homem é recolhido para cumprir 14 anos de pena por estupro de vulnerável",
+      "url": "https://correiodecarajas.com.br/homem-e-recolhido-para-cumprir-14-anos-de-pena-por-estupro-de-vulneravel",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "a1t2af5p",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Denúncia de abuso sexual contra vulnerável leva a prisão em Goianésia",
+      "url": "https://correiodecarajas.com.br/denuncia-de-abuso-sexual-contra-vulneravel-leva-a-prisao-em-goianesia",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "akn98tv",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Corrida do Aço chega à 14ª edição com 2 mil atletas",
+      "url": "https://correiodecarajas.com.br/corrida-do-aco-chega-a-14a-edicao-com-2-mil-atletas",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "a13s1vla",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Condenado a 16 anos por estupro de vulnerável é preso em Marabá",
+      "url": "https://correiodecarajas.com.br/condenado-a-16-anos-por-estupro-de-vulneravel-e-preso-em-maraba",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "ad0ougk",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Colisão entre motos deixa dois mortos e um ferido em Jacundá",
+      "url": "https://correiodecarajas.com.br/colisao-entre-motos-deixa-dois-mortos-e-um-ferido-em-jacunda",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "a1t7wy6t",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Colina Distribuidora entrega 2ª moto zero em campanha de fim de ano",
+      "url": "https://correiodecarajas.com.br/colina-distribuidora-entrega-2a-moto-zero-em-campanha-de-fim-de-ano",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "axvpz14",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Brasil terá campanha permanente para prevenir casos de engasgo",
+      "url": "https://correiodecarajas.com.br/brasil-tera-campanha-permanente-para-prevenir-casos-de-engasgo",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "a1wn3c2l",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Após ameaça, órgãos discutem segurança escolar em Parauapebas",
+      "url": "https://correiodecarajas.com.br/apos-ameaca-orgaos-discutem-seguranca-escolar-em-parauapebas",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "a1g991y5",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Aids: em 40 anos, Brasil registra queda em infecções, casos e mortes",
+      "url": "https://correiodecarajas.com.br/aids-em-40-anos-brasil-registra-queda-em-infeccoes-casos-e-mortes",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-12-01",
+      "data_final": "2026-12-01"
+    },
+    {
+      "id": "a170y2ms",
+      "decisao": "valida",
+      "veiculo": "Ufopa",
+      "titulo": "Estudantes da Ufopa compartilham saberes da língua Wai Wai e da Libras",
+      "url": "https://ufopa.edu.br/ufopa/comunica/noticias/estudantes-da-ufopa-compartilham-saberes-da-lingua-wai-wai-e-da-libras",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Projeto interinstitucional em rede com participação da Unifesspa, além da realização do seminário no campus.",
+      "data_anterior": "2026-11-27",
+      "data_final": "2026-11-27"
+    },
+    {
+      "id": "a1kuc5oh",
+      "decisao": "descartada",
+      "veiculo": "Diário do Pará",
+      "titulo": "Entretenimento",
+      "url": "https://diariodopara.com.br/entretenimento/page/1957",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação.",
+      "data_anterior": "2026-11-23",
+      "data_final": "2026-11-23"
+    },
+    {
+      "id": "a1yl9q6i",
+      "decisao": "descartada",
+      "veiculo": "Diário do Pará",
+      "titulo": "Cotidiano",
+      "url": "https://diariodopara.com.br/cotidiano/page/195",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação.",
+      "data_anterior": "2026-11-23",
+      "data_final": "2026-11-23"
+    },
+    {
+      "id": "a1u98uft",
+      "decisao": "descartada",
+      "veiculo": "Diário do Pará",
+      "titulo": "Belém",
+      "url": "https://diariodopara.com.br/belem/page/489",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação.",
+      "data_anterior": "2026-11-23",
+      "data_final": "2026-11-23"
+    },
+    {
+      "id": "a1lb5fpk",
+      "decisao": "descartada",
+      "veiculo": "Diário do Pará",
+      "titulo": "Influenciadora adulta é internada após sessão de biquini na neve - Diário do Pará",
+      "url": "https://diariodopara.com.br/entretenimento/quem-e-a-influenciadora-de-conteudo-adulto-que-ja-foi-gerente-de-banco-e-foi-hospitalizada-apos-posar-de-biquini-na-neve",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-11-22",
+      "data_final": "2026-11-22"
+    },
+    {
+      "id": "a16atca3",
+      "decisao": "valida",
+      "veiculo": "ac24horas",
+      "titulo": "Sem atendimento, pessoas trans recorrem a hormônios veterinários em Marabá",
+      "url": "https://ac24horas.com/2026/11/17/sem-atendimento-pessoas-trans-recorrem-a-hormonios-veterinarios-em-maraba",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Proposta de atendimento com participação da Faculdade de Medicina e menção às políticas de acesso da Unifesspa.",
+      "data_anterior": "2026-11-17",
+      "data_final": "2026-11-17"
+    },
+    {
+      "id": "a1uwrpmo",
+      "decisao": "valida",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Sicom: IV Coama inicia debatendo transição energética e minerais estratégicos",
+      "url": "https://maraba.pa.gov.br/iv-coama-inicia-debate",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Organização do congresso pelo pró-reitor e participação de discente na comissão.",
+      "data_anterior": "2026-11-12",
+      "data_final": "2026-11-12"
+    },
+    {
+      "id": "a1qmb7rk",
+      "decisao": "valida",
+      "veiculo": "Inteligência Brasil Imprensa",
+      "titulo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na Amazônia",
+      "url": "https://ibi.ong.br/noticia/266015/fapespa-se-destaca-como-agencia-fomentadora-de-ciencia-tecnologia-e-inovacao-na-amazonia",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: A Unifesspa está entre as instituições envolvidas nos instrumentos e bolsas da Fapespa.",
+      "data_anterior": "2026-11-05",
+      "data_final": "2026-11-05"
+    },
+    {
+      "id": "a1og0wdg",
+      "decisao": "valida",
+      "veiculo": "Agência Pará",
+      "titulo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém quatro trilhas de debate",
+      "url": "https://agenciapara.com.br/noticia/80459/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia-reune-em-santarem-quatro-trilhas-de-debate",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Unifesspa integra a Rede Pará de Contas Regionais e Bioeconomia que promoveu o seminário.",
+      "data_anterior": "2026-11-05",
+      "data_final": "2026-11-06"
+    },
+    {
+      "id": "a16fzx4k",
+      "decisao": "valida",
+      "veiculo": "Agência Pará",
+      "titulo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na Amazônia",
+      "url": "https://agenciapara.com.br/noticia/80410/fapespa-se-destaca-como-agencia-fomentadora-de-ciencia-tecnologia-e-inovacao-na-amazonia",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: A Unifesspa está entre as instituições envolvidas nos instrumentos e bolsas da Fapespa.",
+      "data_anterior": "2026-11-05",
+      "data_final": "2026-11-05"
+    },
+    {
+      "id": "agsrmbj",
+      "decisao": "valida",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Meio Ambiente: Semma capacita equipes para fiscalização no período de defeso da Piracema",
+      "url": "https://maraba.pa.gov.br/meio-ambiente-semma-defeso-piracema",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Participação efetiva do laboratório e professor da Unifesspa na capacitação ambiental.",
+      "data_anterior": "2026-10-30",
+      "data_final": "2026-10-30"
+    },
+    {
+      "id": "a5kjh36",
+      "decisao": "descartada",
+      "veiculo": "Plantão Canaã",
+      "titulo": "Canaã dos Carajás cria rede de proteção e garante atendimento em casa para idosos",
+      "url": "https://plantaocanaa.com.br/noticia/5788/canaa-dos-carajas-cria-rede-de-protecao-e-garante-atendimento-em-casa-para-idosos",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-10-28",
+      "data_final": "2026-10-28"
+    },
+    {
+      "id": "axrv04m",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Pará começa a vacinar idosos a partir de 85 anos contra pneumonia em todos os municípios",
+      "url": "https://correiodecarajas.com.br/para-comeca-a-vacinar-idosos-a-partir-de-85-anos-contra-pneumonia-em-todos-os-municipios",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-10-28",
+      "data_final": "2026-10-28"
+    },
+    {
+      "id": "a1hh7lbi",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Mega-Sena acumula novamente e prêmio vai a R$ 320 milhões",
+      "url": "https://correiodecarajas.com.br/mega-sena-acumula-novamente-e-premio-vai-a-r-320-milhoes",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-10-28",
+      "data_final": "2026-10-28"
+    },
+    {
+      "id": "abssxmc",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Gases de efeito estufa batem recorde e agravam aquecimento global, diz ONU",
+      "url": "https://correiodecarajas.com.br/gases-de-efeito-estufa-batem-recorde-e-agravam-aquecimento-global-diz-onu",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-10-27",
+      "data_final": "2026-10-27"
+    },
+    {
+      "id": "amgyiw9",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Esportivo usado por Tony Stark em ‘Os Vingadores’ vai a leilão",
+      "url": "https://correiodecarajas.com.br/esportivo-usado-por-tony-stark-em-os-vingadores-vai-a-leilao",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-10-27",
+      "data_final": "2026-10-27"
+    },
+    {
+      "id": "a3wwuaw",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Câncer de mama: mulheres negras morrem 3,8 vezes mais que brancas",
+      "url": "https://correiodecarajas.com.br/cancer-de-mama-mulheres-negras-morrem-38-vezes-mais-que-brancas",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-10-27",
+      "data_final": "2026-10-27"
+    },
+    {
+      "id": "a19zmuwf",
+      "decisao": "descartada",
+      "veiculo": "Correio de Carajás",
+      "titulo": "Cobertura vacinal contra o sarampo avança e Sespa reforça importância do esquema vacinal",
+      "url": "https://correiodecarajas.com.br/cobertura-vacinal-contra-o-sarampo-avanca-e-sespa-reforca-importancia-do-esquema-vacinal",
+      "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+      "data_anterior": "2026-10-27",
+      "data_final": "2026-10-27"
+    },
+    {
+      "id": "a1ga4yg5",
+      "decisao": "descartada",
+      "veiculo": "Prefeitura de Marabá",
+      "titulo": "Sevop: Pavimentação asfáltica avança no Cidade Jardim e alcança 3 km",
+      "url": "https://maraba.pa.gov.br/pavimentacao-asfaltica-cidade-jardim-3-km",
+      "motivo": "Triagem editorial de 16/12/2026: universidade mencionada unicamente como referência de localização, sem vínculo com o fato.",
+      "data_anterior": "2026-10-26",
+      "data_final": "2026-10-26"
+    },
+    {
+      "id": "aaj3scd",
+      "decisao": "descartada",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Notícias em Educação",
+      "url": "https://www.gazetacarajas.com/noticias/educacao/p/11",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação.",
+      "data_anterior": "2026-10-19",
+      "data_final": "2026-10-19"
+    },
+    {
+      "id": "a1dspigm",
+      "decisao": "descartada",
+      "veiculo": "Gazeta Carajás",
+      "titulo": "Busca por tag canaa-dos-carajas",
+      "url": "https://www.gazetacarajas.com/noticias/tag/canaa-dos-carajas/p/23",
+      "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de tag/paginação.",
+      "data_anterior": "2026-10-13",
+      "data_final": "2026-10-13"
+    },
+    {
+      "id": "atyb9k6",
+      "decisao": "valida",
+      "veiculo": "UOL Notícias",
+      "titulo": "iCS: 5 universidades recebem R$ 2,5 mi para estudos sobre relação economia/mudança climática",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/09/30/ics-5-universidades-recebem-r-25-mi-para-estudos-sobre-relacao-economiamudanca-climatica.htm",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Projeto de pesquisa da Unifesspa contemplado na seleção de estudos sobre adaptação climática.",
+      "data_anterior": "2026-09-30",
+      "data_final": "2026-09-30"
+    },
+    {
+      "id": "a5es4yi",
+      "decisao": "descartada",
+      "veiculo": "Portal Debate Carajás",
+      "titulo": "Duas motocicletas se envolvem em acidente em frente à Unifesspa, em Marabá",
+      "url": "https://debatecarajas.com.br/duas-motocicletas-se-envolvem-em-acidente-em-frente-a-unifesspa-em-maraba/",
+      "motivo": "Triagem editorial de 16/12/2026: universidade mencionada unicamente como referência de localização, sem vínculo com o fato.",
+      "data_anterior": "2026-09-11",
+      "data_final": "2026-09-11"
+    },
+    {
+      "id": "ap9ysll",
+      "decisao": "valida",
+      "veiculo": "Portal da Câmara dos Deputados",
+      "titulo": "Projeto libera recursos no Orçamento para direitos humanos, educação e segurança",
+      "url": "https://www.camara.leg.br/noticias/1271418-projeto-libera-recursos-no-orcamento-para-direitos-humanos-educacao-e-seguranca",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Projeto orçamentário inclui pagamento de contribuições externas da Unifesspa.",
+      "data_anterior": "2026-05-13",
+      "data_final": "2026-05-13"
+    },
+    {
+      "id": "a1gxxnjn",
+      "decisao": "valida",
+      "veiculo": "Esquerda Diário",
+      "titulo": "Técnicos entram em greve nas federais, em cenário recorde de contingenciamento de verbas",
+      "url": "https://www.esquerdadiario.com.br/Tecnicos-entram-em-greve-nas-federais-em-cenario-recorde-de-contingenciamento-de-verbas",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria confirma adesão de servidores da Unifesspa à greve.",
+      "data_anterior": "2026-02-25",
+      "data_final": "2026-02-25"
+    },
+    {
+      "id": "al2gzwf",
+      "decisao": "valida",
+      "veiculo": "TAPAJÓS DE FATO",
+      "titulo": "Estudo aponta risco elevado à saúde de ribeirinhos por consumo de peixes contaminados no oeste do Pará",
+      "url": "https://www.tapajosdefato.com.br/noticia/1622/estudo-aponta-risco-elevado-a-saude-de-ribeirinhos-por-consumo-de-peixes-contaminados-no-oeste-do-para",
+      "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Pesquisa realizada em parceria com a Unifesspa.",
+      "data_anterior": "2026-02-12",
+      "data_final": "2026-02-12"
+    }
+  ]
+}

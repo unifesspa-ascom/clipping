@@ -35,8 +35,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Diretório de instituições.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -55,8 +57,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Telelista/anúncio comercial.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -75,8 +79,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Expediente de periódico científico.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -157,8 +163,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 3,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Perfil profissional no portal de inovação.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -196,8 +204,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -216,8 +226,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -387,8 +399,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -540,8 +554,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -561,8 +577,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-15",
@@ -641,12 +659,12 @@
   "fontes": [
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "URLError",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: A Unifesspa integra a RIUDS, rede de seis universidades.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-14",
@@ -1095,8 +1113,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Gabarito de concurso de 2016.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-13",
@@ -1369,8 +1389,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Diretório de instituições.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-12",
@@ -1626,8 +1648,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Listagem de concursos.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-11",
@@ -1646,8 +1670,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 3,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Ficha estruturada do edital.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-11",
@@ -1685,8 +1711,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-11",
@@ -1725,8 +1753,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-11",
@@ -2171,8 +2201,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-10",
@@ -2482,25 +2514,6 @@
  },
  {
   "data": "2026-12-09",
-  "veiculo": "www12.senado.leg.br",
-  "titulo": "Alunas da rede pública desenvolvem aplicativo de combate à violência contra a mulher",
-  "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/08/alunas-da-rede-publica-desenvolvem-aplicativo-de-combate-a-violencia-contra-a-mulher",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "Elas receberam mentoria das alunas de tecnologia da informação do projeto Divas Digitais, da Universidade Federal do Sul e Sudeste do Pará . A ...",
-  "dominio": "www12.senado.leg.br",
-  "fontes": [
-   "Alerta do Google"
-  ],
-  "diagnostico_leitura": "corpo_identificado",
-  "verificada": true,
-  "evidencia_corpo": true,
-  "mencoes": 1,
-  "situacao_editorial": "pendente"
- },
- {
-  "data": "2026-12-09",
   "veiculo": "valorfinal.com.br",
   "titulo": "Processo seletivo UNIFESSPA 2026: edital 52/2026 - ValorFinal",
   "link": "https://valorfinal.com.br/concursos/edital/universidade-federal-do-sul-e-sudeste-do-para__52-2026",
@@ -2650,8 +2663,10 @@
   "evidencia_corpo": false,
   "mencoes": 0,
   "data_feed": "2026-12-10",
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-09",
@@ -2835,26 +2850,6 @@
  },
  {
   "data": "2026-12-09",
-  "veiculo": "LOCAL MT",
-  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
-  "link": "https://localmt.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "",
-  "dominio": "localmt.com.br",
-  "fontes": [
-   "Google"
-  ],
-  "diagnostico_leitura": "http_403",
-  "verificada": false,
-  "evidencia_corpo": false,
-  "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
- },
- {
-  "data": "2026-12-09",
   "veiculo": "Imprensa 24h",
   "titulo": "Unifesspa abre 20 vagas para Professor Substituto com ganhos de até R$ 8 mil",
   "link": "https://imprensa24h.com.br/concurso-unifesspa-abre-20-vagas-professor-substituto",
@@ -2874,26 +2869,6 @@
   "evidencia_corpo": true,
   "mencoes": 2,
   "situacao_editorial": "valida"
- },
- {
-  "data": "2026-12-09",
-  "veiculo": "EXCLUSIVO NEWS",
-  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
-  "link": "https://exclusivonews.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
-  "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "",
-  "dominio": "exclusivonews.com.br",
-  "fontes": [
-   "Google"
-  ],
-  "diagnostico_leitura": "http_403",
-  "verificada": false,
-  "evidencia_corpo": false,
-  "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-09",
@@ -3027,6 +3002,26 @@
  },
  {
   "data": "2026-12-08",
+  "veiculo": "www12.senado.leg.br",
+  "titulo": "Alunas da rede pública desenvolvem aplicativo de combate à violência contra a mulher",
+  "link": "https://www12.senado.leg.br/radio/1/noticia/2026/12/08/alunas-da-rede-publica-desenvolvem-aplicativo-de-combate-a-violencia-contra-a-mulher",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Elas receberam mentoria das alunas de tecnologia da informação do projeto Divas Digitais, da Universidade Federal do Sul e Sudeste do Pará . A ...",
+  "dominio": "www12.senado.leg.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Estudantes da Unifesspa participaram da mentoria do projeto Divas Digitais."
+ },
+ {
+  "data": "2026-12-08",
   "veiculo": "site092.com",
   "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
   "link": "https://site092.com/noticia/27358/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
@@ -3062,8 +3057,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-08",
@@ -3078,12 +3075,12 @@
   "fontes": [
    "Media Cloud"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Menção substantiva à mentoria da Unifesspa no programa Conexão Lilás.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-08",
@@ -3102,8 +3099,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Documento de edital/lista de candidatos.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-08",
@@ -3121,12 +3120,12 @@
    "Bing",
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "http_403",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Notícia editorial assinada sobre as vagas de Medicina, não ficha do DOU.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-08",
@@ -3144,12 +3143,12 @@
    "Bing",
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "http_403",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Notícia editorial assinada sobre o PSR, não ficha do DOU.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-08",
@@ -3227,12 +3226,12 @@
    "Alerta do Google",
    "Tavily"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Participação de mentoras da Unifesspa no programa Conexão Lilás.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-08",
@@ -3249,13 +3248,13 @@
    "Rede Brasil de Televisão",
    "Rede Brasil de Televisão (Bing)"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 2,
   "data_feed": "2026-12-09",
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Participação de mentoras da Unifesspa no programa Conexão Lilás.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-08",
@@ -3301,6 +3300,26 @@
  },
  {
   "data": "2026-12-08",
+  "veiculo": "LOCAL MT",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://localmt.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "localmt.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 0,
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Menção substantiva à mentoria da Unifesspa no programa Conexão Lilás.",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-08",
   "veiculo": "G1 Pará",
   "titulo": "VÍDEOS: Veja todas as notícias do Pará",
   "link": "https://g1.globo.com/pa/para/playlist/videos-veja-todas-as-noticias-do-para.ghtml",
@@ -3316,8 +3335,30 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página agregadora de vídeos, não uma reportagem individual.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "EXCLUSIVO NEWS",
+  "titulo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de aplicativo",
+  "link": "https://exclusivonews.com.br/politica-nacional/conexao-lilas-programa-de-capacitacao-de-alunas-resulta-em-desenvolvimento-de-aplicativo",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "exclusivonews.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 0,
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Menção substantiva à mentoria da Unifesspa no programa Conexão Lilás.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-08",
@@ -3378,12 +3419,12 @@
   "fontes": [
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria específica sobre a seleção de graduação da universidade.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-07",
@@ -3487,8 +3528,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Catálogo de notas de corte.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-07",
@@ -3508,8 +3551,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: cópia do vídeo 15313862 do Bom Dia Pará; preservada a URL canônica do G1 Pará (a1guxy9l).",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-07",
@@ -3607,12 +3652,12 @@
    "Bing",
    "Ver-o-Fato"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 2,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre a primeira turma de Medicina.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-07",
@@ -3632,12 +3677,12 @@
    "Roma News (Bing)",
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 4,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre a primeira turma de Medicina.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-07",
@@ -3826,8 +3871,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: cópia do vídeo 15313862 do Bom Dia Pará; preservada a URL canônica do G1 Pará (a1guxy9l).",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-07",
@@ -3872,8 +3919,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true
  },
  {
   "data": "2026-12-07",
@@ -3977,12 +4026,12 @@
    "Google",
    "Bing"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 1,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre o processo seletivo próprio da universidade.",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-07",
@@ -4083,11 +4132,12 @@
    "Media Cloud",
    "Alerta do Google"
   ],
-  "diagnostico_leitura": "sem_bloco_editorial",
-  "verificada": false,
-  "evidencia_corpo": false,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "verificada": true,
+  "evidencia_corpo": true,
   "mencoes": 9,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria sobre as vagas do PSR e de Medicina."
  },
  {
   "data": "2026-12-06",
@@ -4109,7 +4159,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-06",
@@ -4147,7 +4200,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-05",
@@ -4166,7 +4222,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-05",
@@ -4185,7 +4244,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-05",
@@ -4204,7 +4266,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-05",
@@ -4223,7 +4288,10 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Artigo científico em periódico."
  },
  {
   "data": "2026-12-05",
@@ -4896,7 +4964,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -4914,7 +4985,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -4932,7 +5006,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -4950,7 +5027,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -4968,7 +5048,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -4986,7 +5069,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -5004,7 +5090,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -5022,7 +5111,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -5040,7 +5132,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-12-01",
@@ -5296,9 +5391,11 @@
   "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "O corpo contém menções à Unifesspa, mas a evidência arquivada não esclarece se a universidade participa ou coorganiza a atividade ou se é apenas referência contextual.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Projeto interinstitucional em rede com participação da Unifesspa, além da realização do seminário no campus.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-11-27",
@@ -5916,10 +6013,11 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "descartada": true,
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descarte_auditado": true
  },
  {
   "data": "2026-11-23",
@@ -5936,10 +6034,11 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "descartada": true,
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descarte_auditado": true
  },
  {
   "data": "2026-11-23",
@@ -5956,10 +6055,11 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "descartada": true,
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descarte_auditado": true
  },
  {
   "data": "2026-11-23",
@@ -6067,7 +6167,10 @@
   "verificada": true,
   "mencoes": 0,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-11-22",
@@ -6816,12 +6919,14 @@
    "Google",
    "Alerta do Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Proposta de atendimento com participação da Faculdade de Medicina e menção às políticas de acesso da Unifesspa.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-11-17",
@@ -7406,12 +7511,14 @@
    "Google",
    "Alerta do Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Organização do congresso pelo pró-reitor e participação de discente na comissão.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-11-12",
@@ -8104,6 +8211,30 @@
  },
  {
   "data": "2026-11-06",
+  "veiculo": "Agência Pará",
+  "titulo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém quatro trilhas de debate",
+  "link": "https://agenciapara.com.br/noticia/80459/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia-reune-em-santarem-quatro-trilhas-de-debate",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) ora DETGI - Fapespa Foto: Divulgação Atyliana Dias (Fapespa), Luiz Gonzaga Feijão (Ufopa), Danilo Fernandes (UFPA), Daniel Nogueira Silva (Unifesspa), Lucas Rodrigues (Unifesspa), Giliard Silva (Unifesspa) Foto: Divulgação...",
+  "dominio": "agenciapara.com.br",
+  "fontes": [
+   "Bing",
+   "Agência Pará",
+   "Agência Pará (Bing)",
+   "Alerta do Google"
+  ],
+  "verificada": true,
+  "mencoes": 7,
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Unifesspa integra a Rede Pará de Contas Regionais e Bioeconomia que promoveu o seminário."
+ },
+ {
+  "data": "2026-11-06",
   "veiculo": "AF Notícias",
   "titulo": "Norte do Tocantins poderá ganhar novo polo de doutorado em Educação; UFNT inicia tratativas",
   "link": "https://afnoticias.com.br/estado/norte-do-tocantins-podera-ganhar-novo-polo-de-doutorado-em-educacao-ufnt-inicia-tratativas",
@@ -8247,12 +8378,14 @@
   "fontes": [
    "Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: A Unifesspa está entre as instituições envolvidas nos instrumentos e bolsas da Fapespa.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-11-05",
@@ -8302,27 +8435,6 @@
  {
   "data": "2026-11-05",
   "veiculo": "Agência Pará",
-  "titulo": "IV Seminário de Contas Regionais e Bioeconomia da Amazônia reúne em Santarém quatro trilhas de debate",
-  "link": "https://agenciapara.com.br/noticia/80459/iv-seminario-de-contas-regionais-e-bioeconomia-da-amazonia-reune-em-santarem-quatro-trilhas-de-debate",
-  "termos": [
-   "Unifesspa",
-   "Universidade Federal do Sul e Sudeste do Pará"
-  ],
-  "resumo": "(…) ora DETGI - Fapespa Foto: Divulgação Atyliana Dias (Fapespa), Luiz Gonzaga Feijão (Ufopa), Danilo Fernandes (UFPA), Daniel Nogueira Silva (Unifesspa), Lucas Rodrigues (Unifesspa), Giliard Silva (Unifesspa) Foto: Divulgação...",
-  "dominio": "agenciapara.com.br",
-  "fontes": [
-   "Bing",
-   "Agência Pará",
-   "Agência Pará (Bing)",
-   "Alerta do Google"
-  ],
-  "verificada": true,
-  "mencoes": 7,
-  "situacao_editorial": "pendente"
- },
- {
-  "data": "2026-11-05",
-  "veiculo": "Agência Pará",
   "titulo": "Fapespa se destaca como agência fomentadora de Ciência, Tecnologia e Inovação na Amazônia",
   "link": "https://agenciapara.com.br/noticia/80410/fapespa-se-destaca-como-agencia-fomentadora-de-ciencia-tecnologia-e-inovacao-na-amazonia",
   "termos": [
@@ -8336,7 +8448,10 @@
   ],
   "verificada": true,
   "mencoes": 2,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: A Unifesspa está entre as instituições envolvidas nos instrumentos e bolsas da Fapespa."
  },
  {
   "data": "2026-11-04",
@@ -8594,12 +8709,14 @@
    "Google",
    "Alerta do Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Participação efetiva do laboratório e professor da Unifesspa na capacitação ambiental.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-10-30",
@@ -8872,7 +8989,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-10-28",
@@ -8950,7 +9070,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-10-28",
@@ -8970,7 +9093,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-10-28",
@@ -9157,7 +9283,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-10-27",
@@ -9175,7 +9304,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-10-27",
@@ -9193,7 +9325,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-10-27",
@@ -9211,7 +9346,10 @@
   "verificada": true,
   "mencoes": 1,
   "situacao_editorial": "pendente",
-  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo."
+  "motivo_validacao": "Menção no trecho de recomendações de outras matérias; sem evidência independente no corpo.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias."
  },
  {
   "data": "2026-10-27",
@@ -9322,10 +9460,11 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "descartada": true,
+  "motivo": "Triagem editorial de 16/12/2026: universidade mencionada unicamente como referência de localização, sem vínculo com o fato.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descarte_auditado": true
  },
  {
   "data": "2026-10-26",
@@ -9737,7 +9876,10 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de categoria/paginação."
  },
  {
   "data": "2026-10-19",
@@ -10227,7 +10369,10 @@
   ],
   "verificada": false,
   "mencoes": 0,
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página de tag/paginação."
  },
  {
   "data": "2026-10-10",
@@ -10791,12 +10936,14 @@
    "Bing",
    "Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Projeto de pesquisa da Unifesspa contemplado na seleção de estudos sobre adaptação climática.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-09-30",
@@ -12025,7 +12172,10 @@
   "resumo": "MARABÁ (PA) — Duas motocicletas se envolveram em um acidente de trânsito na manhã desta sexta-feira (11/9), na Avenida VP-8, Folha 28, núcleo Nova Marabá, em frente ao Campus I da Universidade Federal do Sul e Sudeste do Pará (Unifesspa)....",
   "situacao_editorial": "pendente",
   "link_anterior": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZDYzb1Z3QnZ0VmRMSEZZVDQ2ZV9ZUEtjelRsOXlidXM0WTN0NW9RWXVveTBha18tNUVuX29XR19GbUczUk9va05sTG9OUzJhbEp2VmtZX1I0cElDVmRsdTc3M1BVQmNGc3JqN0Fid21SVGkycHpwbFRYOXh6U1NwX3B6Q1VUWUxreDBhOFQyalRVUkRvY2RjY2poZGpTR1dVTWRsZ0lR?oc=5",
-  "recuperacao_link": "Conferência de título e fonte em busca pública, 13/12/2026; estado editorial preservado."
+  "recuperacao_link": "Conferência de título e fonte em busca pública, 13/12/2026; estado editorial preservado.",
+  "descartada": true,
+  "descarte_auditado": true,
+  "motivo": "Triagem editorial de 16/12/2026: universidade mencionada unicamente como referência de localização, sem vínculo com o fato."
  },
  {
   "data": "2026-09-11",
@@ -15995,7 +16145,10 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "Política e Administração Pública Projeto libera recursos no Orçamento para direitos humanos, educação e segurança Texto será analisado pela Comissão Mista de Orçamento e pelo Plenário do Congresso Nacional Da Agência Câmara - 13/05/2026 -...",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Projeto orçamentário inclui pagamento de contribuições externas da Unifesspa."
  },
  {
   "data": "2026-05-12",
@@ -19193,12 +19346,14 @@
   "fontes": [
    "Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Matéria confirma adesão de servidores da Unifesspa à greve.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-02-25",
@@ -19547,12 +19702,14 @@
   "fontes": [
    "Google"
   ],
-  "verificada": false,
+  "verificada": true,
   "mencoes": 0,
   "descartada": false,
-  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Pesquisa realizada em parceria com a Unifesspa.",
   "motivo_automatizado_anterior": "Não foi possível ler a matéria, e nem o título nem o resumo (o que a busca já trouxe) citam a Unifesspa.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "valida",
+  "evidencia_corpo": true,
+  "diagnostico_leitura": "leitura_manual_corpo_confirmado"
  },
  {
   "data": "2026-02-12",

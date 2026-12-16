@@ -125,6 +125,17 @@ class TestPrecisaoColetaDezembro(unittest.TestCase):
         self.assertEqual([x["data"] for x in itens], ["2026-12-13", "2026-12-06"])
         self.assertTrue(any("2 resultados fora do intervalo" in x for x in avisos))
 
+    def test_indicio_em_link_relacionado_apenas_no_diagnostico(self):
+        r = {"titulo": "Prefeitura divulga vagas", "resumo": "Seleção municipal. Leia mais: Unifesspa publica edital", "verificada": False}
+        self.assertTrue(c.pista_apenas_em_recomendacao(r))
+        self.assertFalse(c.pista_apenas_em_recomendacao(dict(r, verificada=True)))
+        self.assertFalse(c.pista_apenas_em_recomendacao(dict(r, evidencia_corpo=True)))
+        self.assertFalse(c.pista_apenas_em_recomendacao(dict(r, descartada=True)))
+        self.assertFalse(c.pista_apenas_em_recomendacao(dict(r, titulo="Unifesspa publica edital")))
+        self.assertFalse(c.pista_apenas_em_recomendacao(dict(r, resumo="A Unifesspa participa. Leia mais: Unifesspa publica edital")))
+        self.assertFalse(c.pista_apenas_em_recomendacao(dict(r, resumo="Seleção municipal. Leia mais: notícia regional")))
+        self.assertFalse(c.pista_apenas_em_recomendacao(dict(r, resumo="Pesquisa da Unifesspa")))
+
     def test_pista_sem_corpo_apenas_no_diagnostico(self):
         reg = {"titulo": "Conta de luz muda", "resumo": "Tarifa de energia",
                "verificada": False, "mencoes": 2, "diagnostico_leitura": "sem_bloco_editorial"}

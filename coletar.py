@@ -1052,6 +1052,19 @@ def pista_apenas_em_pagina_nao_editorial(reg, fonte):
             and not cita(norm(reg["titulo"] + " " + reg.get("resumo", ""))))
 
 
+def pista_apenas_em_recomendacao(reg):
+    """Mantém no diagnóstico, não no acervo, indícios restritos a links relacionados.
+    Nunca descarta matéria com título pertinente ou vínculo confirmado no corpo."""
+    if reg.get("descartada") or reg.get("verificada") or reg.get("evidencia_corpo"):
+        return False
+    if cita(norm(reg.get("titulo", ""))):
+        return False
+    resumo = reg.get("resumo") or ""
+    marcador = re.search(r"(?:^|\s)(?:leia\s+mais|veja\s+tamb[eé]m|not[ií]cias\s+relacionadas|conte[uú]do\s+relacionado)\s*:", resumo, re.I)
+    return bool(marcador and not cita(norm(resumo[:marcador.start()]))
+                and cita(norm(resumo[marcador.end():])))
+
+
 def verificar(it, baixar_fn=baixar):
     """Confere se a matéria cita a Unifesspa. Devolve (situação, leitura):
     'sim', 'nao' (leu o texto e não achou, ou não há como ler e nem o título nem o resumo dão pista
@@ -2032,6 +2045,11 @@ def principal(argv=None, baixar_fn=baixar):
                 if reg.get("descartada"):
                     descartadas += 1
                     saude["falsos_positivos"] += 1
+            if pista_apenas_em_recomendacao(reg):
+                saude["candidatas_sem_evidencia"] = saude.get("candidatas_sem_evidencia", 0) + 1
+                resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "candidata_sem_evidencia",
+                    "Indício restrito a seção de recomendações do resumo, sem confirmação no corpo. Mantida no diagnóstico, não no acervo."))
+                continue
             if pista_apenas_em_pagina_nao_editorial(reg, fonte):
                 saude["candidatas_sem_evidencia"] = saude.get("candidatas_sem_evidencia", 0) + 1
                 resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "candidata_sem_evidencia",
