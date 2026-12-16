@@ -355,6 +355,7 @@ const server=http.createServer((req,res)=>{
    return window.__clip.gruposRepercussao(fixture).map(g=>({n:g.registros.length,v:g.veiculos}));
  });
  assert.deepEqual(grupos,[{n:2,v:2}]);
+ assert.deepEqual(await page.evaluate(()=>{const c=window.__clip; const base='https://g1.globo.com/';return [c.nomeG1({link:base+'pa/para/noticia/x'}),c.nomeG1({link:base+'google/amp/pa/santarem-regiao/noticia/x'}),c.nomeG1({link:base+'pe/pernambuco/noticia/x'}),c.nomeG1({link:base+'educacao/noticia/x'}),c.nomeG1({link:'https://news.google.com/rss/articles/abc',dominio:'g1.globo.com',veiculo:'G1'}),c.veicAlcance('G1 Santarém e Região'),c.veicAlcance('G1 Pernambuco'),c.urlPauta({link:base+'google/amp/pa/para/noticia/x'})===c.urlPauta({link:base+'pa/para/noticia/x'})];}),['G1 Pará','G1 Santarém e Região','G1 Pernambuco','G1','G1 — editoria não identificada','Regional','Estadual',true]);
  const repercussaoReal=await page.evaluate(rows=>{
    const g=window.__clip.gruposRepercussao(rows).find(x=>
      x.registros.some(r=>r.titulo.toLowerCase().includes('vestibular próprio')));

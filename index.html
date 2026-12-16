@@ -744,11 +744,32 @@ function lastDay(y,m){return new Date(y,m,0).getDate();}
 /* ---------- dados ---------- */
 // Apelidos de exibição auditados por domínio. O nome original e o ID histórico não são modificados.
 var VEIC_ALIASES={"portalcanaanoticias.com.br":{"portalcanaanoticias.com.br":"Portal Canaã Notícias"},"www12.senado.leg.br":{"www12.senado.leg.br":"Senado Federal","Senado":"Senado Federal"},"correiobraziliense.com.br":{"correiobraziliense.com.br":"Correio Braziliense"},"atlaspublico.com.br":{"atlaspublico.com.br":"atlaspublico"},"vestibulandoweb.com.br":{"vestibulandoweb.com.br":"VestibulandoWeb"},"portalgurupi.com.br":{"portalgurupi.com.br":"Portal & TV Gurupi"},"falaseriocarajas.com.br":{"falaseriocarajas.com.br":"Fala Sério Carajás"},"news.folhadoprogresso.com.br":{"news.folhadoprogresso":"Jornal Folha do Progresso","folhadoprogresso.com.br":"Jornal Folha do Progresso"},"maraba.pa.gov.br":{"maraba.pa.gov.br":"Prefeitura de Marabá"},"uruatapera.com":{"uruatapera.com":"Uruá-Tapera"},"metronews.com.br":{"metronews.com.br":"Metrô News Jornal"},"terra.com.br":{"terra.com.br":"Terra"},"opovo.com.br":{"opovo.com.br":"O POVO"},"revistaamazonia.com.br":{"revistaamazonia.com.br":"Revista Amazônia"},"oimpacto.com.br":{"Jornal O Impacto":"O Impacto"},"conexaoto.com.br":{"conexaoto.com.br":"Conexão Tocantins"}};
+var G1_UFS={"ac":"Acre","al":"Alagoas","ap":"Amapá","am":"Amazonas","ba":"Bahia","ce":"Ceará","df":"Distrito Federal","es":"Espírito Santo","go":"Goiás","ma":"Maranhão","mt":"Mato Grosso","ms":"Mato Grosso do Sul","mg":"Minas Gerais","pa":"Pará","pb":"Paraíba","pr":"Paraná","pe":"Pernambuco","pi":"Piauí","rj":"Rio de Janeiro","rn":"Rio Grande do Norte","rs":"Rio Grande do Sul","ro":"Rondônia","rr":"Roraima","sc":"Santa Catarina","sp":"São Paulo","se":"Sergipe","to":"Tocantins"};
+function nomeG1(r){
+  try{
+    var u=new URL(r.link||''), dom=u.hostname.replace(/^www\./,'');
+    if(dom==='g1.globo.com'){
+      var partes=u.pathname.replace(/^\/google\/amp(?=\/)/,'').split('/').filter(Boolean);
+      if(partes[0]==='pa'&&partes[1]==='santarem-regiao')return 'G1 Santarém e Região';
+      if(Object.prototype.hasOwnProperty.call(G1_UFS,partes[0]))return 'G1 '+G1_UFS[partes[0]];
+      return 'G1';
+    }
+    if(dom==='news.google.com'&&r.dominio==='g1.globo.com')return r.veiculo!=='G1'&&/^G1 /.test(r.veiculo||'')?r.veiculo:'G1 — editoria não identificada';
+  }catch(e){}
+  return '';
+}
+function alcanceG1(v){
+  if(v==='G1')return 'Nacional';
+  if(v==='G1 Santarém e Região')return 'Regional';
+  if(Object.values(G1_UFS).some(function(uf){return v==='G1 '+uf;}))return 'Estadual';
+  return '';
+}
 function nomeFonte(r){
+  var g1=nomeG1(r);if(g1)return g1;
   var mapa=VEIC_ALIASES[r.dominio];
   return mapa&&Object.prototype.hasOwnProperty.call(mapa,r.veiculo)?mapa[r.veiculo]:r.veiculo;
 }
-function veicAlcance(v){ return repoRev.veiculos[v]||repoVeic[v]||VEIC_PADRAO[v]||''; }
+function veicAlcance(v){ return repoRev.veiculos[v]||repoVeic[v]||alcanceG1(v)||VEIC_PADRAO[v]||''; }
 // Corrige somente sequências de bytes UTF-8 interpretados como Windows-1252.
 // O ID continua derivado do título original, antes da correção de exibição.
 function corrigirTexto(s){
@@ -807,7 +828,7 @@ function todas(){
     it.tom=TONS.indexOf(it.tom)>=0?it.tom:'Pendente';
     it.veiculo_original=it.veiculo;
     it.veiculo=nomeFonte(it);
-    it.alcance=it.alcance||veicAlcance(it.veiculo_original)||veicAlcance(it.veiculo);
+    it.alcance=it.alcance||(nomeG1(it)?veicAlcance(it.veiculo):veicAlcance(it.veiculo_original)||veicAlcance(it.veiculo));
     return it;
   });
 }
@@ -888,7 +909,7 @@ function faixa(key){
 }
 function noPeriodo(its,f){ return its.filter(function(r){return r.data>=f.ini&&r.data<=f.fim;}); }
 function situacaoEditorial(r){
-  if(r.descartada)return 'descartada';
+  if(r.descartada||r.duplicata_de)return 'descartada';
   // Categoria legada: aplica o mesmo critério de verificação das fontes externas.
   if(r.situacao_editorial==='institucional')return r.verificada===true&&!/\.pdf(?:[?#]|$)/i.test(r.link||'')?'valida':'pendente';
   if(['valida','pendente'].includes(r.situacao_editorial))return r.situacao_editorial;
@@ -1278,6 +1299,7 @@ function urlPauta(r){
   try{
     var u=new URL(r.link);u.hash='';
     Array.from(u.searchParams.keys()).forEach(function(k){if(/^(utm_|fbclid$|gclid$|amp$)/i.test(k))u.searchParams.delete(k);});
+    if(u.hostname.replace(/^www\./,'')==='g1.globo.com'){u.hostname='g1.globo.com';u.protocol='https:';u.pathname=u.pathname.replace(/^\/google\/amp(?=\/)/,'');}
     u.pathname=u.pathname.replace(/\/+$/,'')||'/';
     return u.href;
   }catch(_){return String(r.link||'').trim();}
@@ -1756,7 +1778,7 @@ async function restaurarSessao(){
 }
 window.addEventListener('storage',function(e){if(!sync||!shared||!sync.persistId||!(e.key===window.ClippingSync.storageKey||e.key===null))return;try{sync.checkStored();}catch(err){shared=false;sharedReady=false;clearInterval(sharedTimer);syncStatus('Sessão encerrada neste navegador.');atualizar();}});
 syncUi();
-window.__clip={tendenciaHtml:tendenciaHtml,tomMensalHtml:tomMensalHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase,veicAlcance:veicAlcance,coletaLocal:coletaLocal,estadoAtualizacao:estadoAtualizacao};
+window.__clip={tendenciaHtml:tendenciaHtml,tomMensalHtml:tomMensalHtml,donutHtml:donutHtml,todas:todas,faixa:faixa,gruposRepercussao:gruposRepercussao,nomeG1:nomeG1,urlPauta:urlPauta,corrigirTexto:corrigirTexto,evolucao:evolucao,rgiDados:rgiDados,eficienciaFontes:eficienciaFontes,nomeFonte:nomeFonte,rgiProgresso:rgiProgresso,consolidarCopiasBase:consolidarCopiasBase,reconciliarUrlsBase:reconciliarUrlsBase,veicAlcance:veicAlcance,coletaLocal:coletaLocal,estadoAtualizacao:estadoAtualizacao};
 })();
 </script>
 </body>

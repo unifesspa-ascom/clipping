@@ -1,0 +1,72 @@
+{
+  "data": "2026-12-16",
+  "criterio": "Editoria determinada por URL real. Campo veiculo original preservado porque integra ID das revisões. URLs Google sem resolução não são classificadas como nacionais.",
+  "alteracoes": [
+    {
+      "id": "a8mlemu",
+      "original": "G1",
+      "editorial": "G1 Pará",
+      "url": "https://g1.globo.com/google/amp/pa/para/videos-bom-dia-para/video/unifesspa-abre-primeira-turma-de-medicina-em-maraba-no-pa-15313862.ghtml"
+    },
+    {
+      "id": "awe9c1z",
+      "original": "G1",
+      "editorial": "G1 Pará",
+      "url": "https://g1.globo.com/pa/para/noticia/2026/12/07/unifesspa-abre-inscricoes-em-dezembro-para-a-primeira-turma-de-medicina-em-maraba.ghtml"
+    },
+    {
+      "id": "af65idd",
+      "original": "G1",
+      "editorial": "G1 Pará",
+      "url": "https://g1.globo.com/google/amp/pa/para/videos-bom-dia-para/video/ufra-abre-vagas-para-vestibulinho-15313863.ghtml"
+    },
+    {
+      "id": "ahrbx75",
+      "original": "G1",
+      "editorial": "G1 Pará",
+      "url": "https://g1.globo.com/google/amp/pa/para/noticia/2026/11/21/da-bauxita-aos-cabos-eletricos-como-o-pa-e-destaque-na-cadeia-do-aluminio-e-lida-com-a-transicao-energetica.ghtml"
+    },
+    {
+      "id": "a1l52v3b",
+      "original": "G1",
+      "editorial": "G1 Santarém e Região",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/05/22/secas-e-queimadas-podem-afetar-producao-de-castanha-mandioca-e-acai-em-santarem-e-oriximina.ghtml"
+    },
+    {
+      "id": "a1vg6o4",
+      "original": "G1 Pará",
+      "editorial": "G1 Santarém e Região",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/04/13/preco-da-castanha-do-para-cai-na-regiao-do-baixo-amazonas-em-abril.ghtml"
+    },
+    {
+      "id": "aavguvy",
+      "original": "G1",
+      "editorial": "G1 Pernambuco",
+      "url": "https://g1.globo.com/pe/pernambuco/noticia/2026/04/01/pernambucana-vence-premio-led-globo-com-filtro-de-pinha-para-residuo-toxico-da-mandioca-nunca-imaginei-diz.ghtml"
+    },
+    {
+      "id": "a1h3qeyt",
+      "original": "G1 Pará",
+      "editorial": "G1 Santarém e Região",
+      "url": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/03/30/inscricoes-abertas-para-workshop-internacional-que-vai-discutir-futuro-da-amazonia-em-santarem.ghtml"
+    },
+    {
+      "id": "a1abdk98",
+      "original": "G1",
+      "editorial": "G1 — editoria não identificada",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcHdVbUJPUWk2WUhkVWdvMDdSeHMtRWhJU0p1dGl3WjA5bzZBSk9MaU56SWtuZGkzSG1VVG13cGQ4WEx3TGdPUXVQYkdkRmwzTVI2MHV2OEpPSDdtTXYzLTFCTll2X0IzMmJTckhHeVV3QzladEpzZkF3bGQ0SjVKVTd1cmFkUnBJVVVXcW1iNlNqUGNFZ0RGcWprRWpHM0JYaXFiNXdCMkZkMTZvV1BYU1FqcFBacDRyRTJRV21jYzUzVm9aVURj0gHWAUFVX3lxTE9KWk9zZTY5Y1FCX0R5ak1iVzFpeThQUWNIVjZkUTUwTkluTlAxUlF5dUd5VVVpaDEtQ2hQOTd4c1E3SkgxV0J1TS03aUl0b09zX2s3Vm5hT3VWaWdkUDhVVzAyTmJ1RmJDWjc1MnNqUF80ZU9sMGQ2OWRJT1RIODYteXBTcDBCbnc2SzlKT0V5SmRPTjdvaUlIbS01WXM0Qzkzc0FXWFJLUWhXTXpxSmJUcURfRHJ5T2s0UE1lcFVhbldFWXQ4WWpiTFloTmNFS1FKdE1PWWc?oc=5"
+    },
+    {
+      "id": "a1eekdj8",
+      "original": "G1",
+      "editorial": "G1 — editoria não identificada",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWs0VS1WcFB4UkVNRGJPTkYyeGRhMF9fY2h3cXJjTGplaWg1dkwzNjNNYm55S3Z2MlVTNG9JZldHemlMOExsYTF5Tmp0dU9tcjdUTHppOTRMQjZtZ1pnYjlNN0JmV1gtNHVwLUYtMnlwMV9qX1BVdjVnQllWSVplazFVOXN4SFhhRGE1MWYwb3Z3VlNXQ2NWWU5fdUFYelRfeGFUTDFnNVFORUc2aWlRX3pGbUxRYjkybjlDOFVFTGhzRmlHM1HSAdQBQVVfeXFMUERJTFdTcHUwS0pTSWNDaGZSelZMdHJEdzdFcGh3Um9oWTJjcTI5QWJhVlNpV2M2ZDlvYlNjZTdTYkZELUFqWEZ3aDh1SDMtVHlDZzNVWmsta2otNmJLd1NWakp3N3F2eDEtZUJyQmdjSFFreHo2QW1yRm9KOUdLeWVSRlFhdlgwazhaWlM5NVRXdmZEYWtveDN0d2RlU2NqVmtrUGZyRXhhWUZhNWZyRlNhTllUY2Z3NF9CMzFxaVhOV2dlNm5GZ3h5M2dCM1NyM21RcHo?oc=5"
+    }
+  ],
+  "duplicata": {
+    "id": "ahrbx75",
+    "principal": "ap2ukp5",
+    "url": "https://g1.globo.com/google/amp/pa/para/noticia/2026/11/21/da-bauxita-aos-cabos-eletricos-como-o-pa-e-destaque-na-cadeia-do-aluminio-e-lida-com-a-transicao-energetica.ghtml"
+  },
+  "observacao": "Duas URLs do Google Notícias não resolvidas podem duplicar matérias de 05/01 e 24/02; sem confirmação de URL, mantidas para revisão."
+}

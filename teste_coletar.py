@@ -920,14 +920,27 @@ class TestTermos(Base):
 
 
 class TestNomes(Base):
+    def test_g1_amp_e_editorias(self):
+        original = "https://g1.globo.com/pa/para/noticia/x.ghtml"
+        amp = "https://g1.globo.com/google/amp/pa/para/noticia/x.ghtml?utm_source=teste"
+        self.assertEqual(c.nome_g1(amp), "G1 Pará")
+        self.assertEqual(c.chave_indice_url(amp), c.chave_indice_url(original))
+        self.assertNotEqual(c.chave_indice_url(original), c.chave_indice_url(original.replace("x.ghtml", "y.ghtml")))
+        antigo = {"titulo": "Título antigo", "veiculo": "G1", "dominio": "g1.globo.com", "link": original, "data": "2026-12-01"}
+        novo = dict(antigo, titulo="Título novo", link=amp, veiculo="G1 Pará")
+        self.assertIs(c.Indice([antigo]).achar(novo), antigo)
+        self.assertIsNone(c.Indice([antigo]).achar(dict(antigo, link=original.replace('x.ghtml','outro.ghtml'))))
+        self.assertEqual(c.padronizar(novo, "G1")["veiculo"], "G1 Pará")
+        self.assertEqual(c.nome_g1("https://news.google.com/rss/articles/ABC", "g1.globo.com", "G1 Pará"), "G1 Pará")
+
     def test_g1_do_para_e_separado_do_nacional(self):
         self.assertEqual(c.nome_por_endereco("https://g1.globo.com/pa/para/noticia/x"), "G1 Pará")
-        self.assertEqual(c.nome_por_endereco("https://g1.globo.com/pa/santarem-regiao/noticia/x"), "G1 Pará")
+        self.assertEqual(c.nome_por_endereco("https://g1.globo.com/pa/santarem-regiao/noticia/x"), "G1 Santarém e Região")
         self.assertEqual(c.nome_por_endereco("https://g1.globo.com/educacao/noticia/y"), "G1")
-        self.assertEqual(c.nome_por_endereco("https://g1.globo.com/pe/pernambuco/noticia/z"), "G1")
+        self.assertEqual(c.nome_por_endereco("https://g1.globo.com/pe/pernambuco/noticia/z"), "G1 Pernambuco")
 
     def test_link_do_google_ainda_nao_resolvido_fica_com_o_nome_do_dominio(self):
-        self.assertEqual(c.nome_por_endereco("https://news.google.com/rss/articles/ABC", "g1.globo.com"), "G1")
+        self.assertEqual(c.nome_por_endereco("https://news.google.com/rss/articles/ABC", "g1.globo.com"), "G1 — editoria não identificada")
 
     def test_dominio_desconhecido_nao_ganha_nome(self):
         self.assertEqual(c.nome_por_endereco("https://sitequalquer.com.br/x"), "")

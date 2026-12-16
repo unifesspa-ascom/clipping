@@ -3338,7 +3338,8 @@
   "motivo": "Triagem editorial de 16/12/2026: conteúdo não jornalístico — Página agregadora de vídeos, não uma reportagem individual.",
   "situacao_editorial": "pendente",
   "descartada": true,
-  "descarte_auditado": true
+  "descarte_auditado": true,
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-12-08",
@@ -3831,7 +3832,8 @@
   "evidencia_corpo": false,
   "mencoes": 1,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-12-07",
@@ -3851,7 +3853,8 @@
   "evidencia_corpo": false,
   "mencoes": 2,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
-  "situacao_editorial": "pendente"
+  "situacao_editorial": "pendente",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-12-07",
@@ -3874,7 +3877,8 @@
   "motivo": "Triagem editorial de 16/12/2026: cópia do vídeo 15313862 do Bom Dia Pará; preservada a URL canônica do G1 Pará (a1guxy9l).",
   "situacao_editorial": "pendente",
   "descartada": true,
-  "descarte_auditado": true
+  "descarte_auditado": true,
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-12-07",
@@ -3900,7 +3904,8 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 10,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-12-07",
@@ -3922,7 +3927,8 @@
   "motivo": "Triagem editorial de 16/12/2026: menção fora do assunto da matéria, em recomendação, link relacionado ou bloco de outras notícias.",
   "situacao_editorial": "pendente",
   "descartada": true,
-  "descarte_auditado": true
+  "descarte_auditado": true,
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-12-07",
@@ -6247,7 +6253,8 @@
   ],
   "verificada": true,
   "mencoes": 4,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-11-21",
@@ -6269,7 +6276,12 @@
   ],
   "verificada": true,
   "mencoes": 3,
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará",
+  "descartada": true,
+  "descarte_auditado": true,
+  "duplicata_de": "ap2ukp5",
+  "motivo": "Duplicata confirmada: versão AMP da mesma publicação do G1 Pará (21/11/2026). Registro e revisão original preservados; contabilizar apenas a URL convencional."
  },
  {
   "data": "2026-11-20",
@@ -12373,7 +12385,8 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "(…) nceiras propostas pelo DNIT, que desconsideraram o valor real da economia pesqueira local comprovado por estudos da Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Além disso, segundo as lideranças comunitárias, ouvidas pelo...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-09-04",
@@ -15888,7 +15901,8 @@
   "verificada": true,
   "mencoes": 2,
   "validacao_auditoria": "Evidência textual no artefato da coleta; resumo sintetizado na auditoria",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Santarém e Região"
  },
  {
   "data": "2026-05-22",
@@ -16497,7 +16511,8 @@
   "verificada": true,
   "mencoes": 1,
   "validacao_auditoria": "Evidência textual no artefato da coleta; resumo sintetizado na auditoria",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "titulo": "Quem foi Apolônio, o 'Jesus grego' que foi cancelado pelo cristianismo",
@@ -16518,7 +16533,8 @@
   "evidencia_corpo": true,
   "mencoes": 2,
   "situacao_editorial": "valida",
-  "origem_validacao": "Media Cloud: confirmação automatizada do corpo"
+  "origem_validacao": "Media Cloud: confirmação automatizada do corpo",
+  "veiculo_editorial": "G1"
  },
  {
   "titulo": "Quem foi ApolÃ´nio, o 'Jesus grego' que foi cancelado pelo cristianismo",
@@ -16860,7 +16876,8 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "(…) sidade Federal de Ouro Preto (UFOP) Universidade Federal de São Paulo (Unifesp) Universidade Federal do Pará (UFPA) Universidade Federal do Sul e Sudeste do Pará (Unifesspa) Universidade Federal do Oeste do Pará (Ufopa) Universidade...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1"
  },
  {
   "data": "2026-04-23",
@@ -17603,7 +17620,8 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "(…) SBDiversidade Contas Regionais, da Ufopa, em parceria com pesquisadores da Universidade Federal do Pará (UFPA) e da Universidade Federal do Sul e Sudeste do Pará (Unifesspa). A iniciativa conta com apoio da Fundação Amazônia de Amparo...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Santarém e Região"
  },
  {
   "data": "2026-04-12",
@@ -17863,7 +17881,8 @@
   "evidencia_corpo": true,
   "mencoes": 1,
   "situacao_editorial": "valida",
-  "origem_validacao": "Media Cloud: confirmação automatizada do corpo"
+  "origem_validacao": "Media Cloud: confirmação automatizada do corpo",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-04-02",
@@ -17898,7 +17917,8 @@
   "verificada": true,
   "mencoes": 4,
   "resumo": "Tecer Mulher: Projeto de Marabá é finalista do Prêmio LED 2026 | G1 Pular para o conteúdo Pará Tecer Mulher, de Marabá, vence Prêmio LED 2026 por inclusão digital de mulheres idosas Iniciativa da UNIFESSPA capacita mulheres acima de 60...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-04-02",
@@ -18027,7 +18047,8 @@
   "verificada": true,
   "mencoes": 1,
   "resumo": "(…) a (BA), em parceria com o Conjunto Penal; Tecer Mulher , de Leia Sousa, de Marabá (PA), e desenvolvido no âmbito da Universidade Federal do Sul e Sudeste do Pará. Categoria Estudantes: Além do FiltroPinha, também foi premiado o projeto...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pernambuco"
  },
  {
   "data": "2026-04-01",
@@ -18153,7 +18174,8 @@
   "verificada": true,
   "mencoes": 2,
   "resumo": "(…) uma parceria entre a University of Wolverhampton (Reino Unido), a Universidade Federal do Oeste do Pará (Ufopa), a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e a Universidade Federal do Pará (UFPA), com financiamento do...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Santarém e Região"
  },
  {
   "data": "2026-03-29",
@@ -19445,7 +19467,8 @@
   "evidencia_corpo": true,
   "mencoes": 4,
   "situacao_editorial": "valida",
-  "origem_validacao": "Media Cloud: confirmação automatizada do corpo"
+  "origem_validacao": "Media Cloud: confirmação automatizada do corpo",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-02-24",
@@ -19464,7 +19487,8 @@
   "verificada": true,
   "mencoes": 1,
   "resumo": "Técnicos da UFPA, Ufopa e Unifesspa entram em greve por tempo indeterminado no Pará Adicione o g1 como Fonte Preferida no Google Adicionar Técnicos administrativos de três uni (…)",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 — editoria não identificada"
  },
  {
   "data": "2026-02-24",
@@ -20015,7 +20039,8 @@
   "verificada": true,
   "mencoes": 11,
   "resumo": "Duas universidades federais no Pará divulgaram os aprovados no Sistema de Seleção Unificada ( Sisu ) 2026. A Universidade Federal Rural da Amazônia ( Ufra ) e a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) juntas ofertaram...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-01-29",
@@ -20600,7 +20625,8 @@
   "verificada": true,
   "mencoes": 3,
   "resumo": "(…) portal Acesso Único . As vagas são para 40 cursos na Universidade Federal Rural da Amazônia ( Ufra ) e 43 cursos na Universidade Federal do Sul e Sudeste do Pará (Unifesspa) nas cidades de Belém , Capanema, Capitão Poço, Paragominas,...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-01-19",
@@ -21042,7 +21068,8 @@
   "evidencia_corpo": true,
   "mencoes": 6,
   "situacao_editorial": "valida",
-  "origem_validacao": "Media Cloud: confirmação automatizada do corpo"
+  "origem_validacao": "Media Cloud: confirmação automatizada do corpo",
+  "veiculo_editorial": "G1 Pará"
  },
  {
   "data": "2026-01-05",
@@ -21060,7 +21087,8 @@
   "verificada": true,
   "mencoes": 1,
   "resumo": "(…) Médio (Enem). As vagas no Pará são para 40 cursos na Universidade Federal Rural da Amazônia ( Ufra ) e 43 cursos na Universidade Federal do Sul e Sudeste do Pará (Unifesspa) nas cidades de Belém , Capanema, Capitão Poço, Paragominas,...",
-  "situacao_editorial": "valida"
+  "situacao_editorial": "valida",
+  "veiculo_editorial": "G1 — editoria não identificada"
  },
  {
   "data": "2026-01-05",

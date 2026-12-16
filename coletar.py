@@ -1344,7 +1344,7 @@ def consolidar_urls_iguais(regs):
 
 
 def situacao_editorial(reg):
-    if reg.get("descartada"):
+    if reg.get("descartada") or reg.get("duplicata_de"):
         return "descartada"
     if reg.get("situacao_editorial") in ("valida", "pendente"):
         return reg["situacao_editorial"]
@@ -1374,6 +1374,9 @@ def salvar(regs):
     higienizar_registros(regs)
     regs[:] = consolidar_urls_iguais(regs)
     for reg in regs:
+        g1 = nome_g1(reg.get("link", ""), reg.get("dominio", ""), reg.get("veiculo", ""))
+        if g1:
+            reg["veiculo_editorial"] = g1  # mantém veiculo original, usado no ID das revisões
         if not reg.get("descartada"):
             reg["situacao_editorial"] = situacao_editorial(reg)
     PASTA.mkdir(exist_ok=True)
@@ -1385,7 +1388,7 @@ def salvar(regs):
         for r in regs:
             if r.get("descartada"):
                 continue
-            w.writerow([br(r["data"]), r["veiculo"], r["titulo"], ", ".join(r["termos"]),
+            w.writerow([br(r["data"]), nome_g1(r.get("link", ""), r.get("dominio", ""), r["veiculo"]) or r["veiculo"], r["titulo"], ", ".join(r["termos"]),
                         r.get("resumo", ""), r["link"], situacao_editorial(r)])
 
 
@@ -1401,7 +1404,7 @@ class Indice:
 
     def add(self, r):
         t = norm(r["titulo"])
-        url = limpar_url(r.get("link"))
+        url = chave_indice_url(r.get("link"))
         if url:
             anterior = self.por_url.get(url)
             if not anterior or not (anterior.get("verificada") and not anterior.get("descartada") and situacao_editorial(anterior) == "valida"):
@@ -1414,16 +1417,86 @@ class Indice:
 
     def achar(self, it):
         t = norm(it["titulo"])
-        url = limpar_url(it.get("link"))
-        return (self.por_url.get(url) if url else None) \
-            or (self.por_veic.get(t + "|" + norm(it["veiculo"]))
-                or (self.por_dom.get(t + "|" + it["dominio"]) if it["dominio"] else None)
-                or self.por_data.get(t + "|" + it["data"]))
+        url = chave_indice_url(it.get("link"))
+        exato = self.por_url.get(url) if url else None
+        if exato:
+            return exato
+        candidato = (self.por_veic.get(t + "|" + norm(it["veiculo"]))
+                     or (self.por_dom.get(t + "|" + it["dominio"]) if it["dominio"] else None)
+                     or self.por_data.get(t + "|" + it["data"]))
+        # Duas URLs editoriais reais distintas do G1 podem ser inserções independentes.
+        if (candidato and dominio_de(url) == "g1.globo.com"
+                and dominio_de(candidato.get("link", "")) == "g1.globo.com"
+                and url != chave_indice_url(candidato.get("link"))):
+            return None
+        return candidato
+
+
+G1_UFS = {
+    "ac": "Acre",
+    "al": "Alagoas",
+    "ap": "Amapá",
+    "am": "Amazonas",
+    "ba": "Bahia",
+    "ce": "Ceará",
+    "df": "Distrito Federal",
+    "es": "Espírito Santo",
+    "go": "Goiás",
+    "ma": "Maranhão",
+    "mt": "Mato Grosso",
+    "ms": "Mato Grosso do Sul",
+    "mg": "Minas Gerais",
+    "pa": "Pará",
+    "pb": "Paraíba",
+    "pr": "Paraná",
+    "pe": "Pernambuco",
+    "pi": "Piauí",
+    "rj": "Rio de Janeiro",
+    "rn": "Rio Grande do Norte",
+    "rs": "Rio Grande do Sul",
+    "ro": "Rondônia",
+    "rr": "Roraima",
+    "sc": "Santa Catarina",
+    "sp": "São Paulo",
+    "se": "Sergipe",
+    "to": "Tocantins"
+}
+def nome_g1(link, dominio="", veiculo=""):
+    """Distingue editorias por URL real, não pelo nome fornecido pelo agregador."""
+    try:
+        u = urllib.parse.urlsplit(link or "")
+        host = (u.hostname or "").removeprefix("www.")
+    except ValueError:
+        return ""
+    if host == "g1.globo.com":
+        caminho = re.sub(r"^/google/amp(?=/)", "", u.path)
+        partes = caminho.strip("/").split("/")
+        if partes[:2] == ["pa", "santarem-regiao"]:
+            return "G1 Santarém e Região"
+        return "G1 " + G1_UFS[partes[0]] if partes[0] in G1_UFS else "G1"
+    if host == "news.google.com" and dominio == "g1.globo.com":
+        return veiculo if veiculo.startswith("G1 ") else "G1 — editoria não identificada"
+    return ""
+
+
+def chave_indice_url(link):
+    """Identidade da publicação: a versão AMP do G1 é a mesma URL editorial."""
+    url = limpar_url(link)
+    if not url:
+        return ""
+    u = urllib.parse.urlsplit(url)
+    if (u.hostname or "").removeprefix("www.") == "g1.globo.com":
+        return urllib.parse.urlunsplit(("https", "g1.globo.com",
+            re.sub(r"^/google/amp(?=/)", "", u.path), u.query, ""))
+    return url
 
 
 def nome_por_endereco(link, dominio=""):
     """Nome do veículo pelo domínio e, quando faz diferença, pelo começo do caminho (G1 Pará contra o
     G1 nacional). Devolve '' quando o domínio não está mapeado."""
+    g1 = nome_g1(link, dominio)
+    if g1:
+        return g1
     dom = (dominio or dominio_de(link) or "").lower()
     if not dom:
         return ""
@@ -1446,7 +1519,10 @@ def nome_por_endereco(link, dominio=""):
 
 def padronizar(it, nome_forcado=None):
     """Dá ao veículo o mesmo nome em todas as fontes."""
-    if nome_forcado:
+    g1 = nome_g1(it.get("link", ""), it.get("dominio", ""), nome_forcado or it.get("veiculo", ""))
+    if g1:
+        it["veiculo"] = g1
+    elif nome_forcado:
         it["veiculo"] = nome_forcado
     else:
         achado = nome_por_endereco(it.get("link", ""), it["dominio"])
@@ -2061,12 +2137,16 @@ def principal(argv=None, baixar_fn=baixar):
                 continue
             # A verificação pode resolver um redirecionamento para uma URL já indexada.
             # Não substituir uma decisão anterior nem criar outra cópia de uma notícia validada.
-            url_final = limpar_url(reg.get("link"))
+            g1 = nome_g1(reg.get("link", ""), reg.get("dominio", ""), reg.get("veiculo", ""))
+            if g1:
+                reg["veiculo"] = g1  # registro novo; ainda não possui revisão
+            url_final = chave_indice_url(reg.get("link"))
             anterior = indice.por_url.get(url_final) if url_final else None
             if (anterior and not anterior.get("descartada") and anterior.get("verificada")
                     and situacao_editorial(anterior) == "valida"
                     and anterior.get("data") == reg.get("data")
-                    and anterior.get("veiculo") == reg.get("veiculo")
+                    and (anterior.get("veiculo") == reg.get("veiculo")
+                         or (g1 and nome_g1(anterior.get("link", ""), anterior.get("dominio", ""), anterior.get("veiculo", "")) == g1))
                     and not reg.get("descartada")):
                 for campo in ("fontes", "termos"):
                     anterior[campo] = list(dict.fromkeys(anterior.get(campo, []) + reg.get(campo, [])))
