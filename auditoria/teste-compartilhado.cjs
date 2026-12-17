@@ -54,7 +54,12 @@ const server=http.createServer((req,res)=>{
  await a.setViewportSize({width:1600,height:900});
  assert.equal(await a.locator('#camposFiltros').isVisible(),true);
  assert.equal(await a.locator('#viewNoticias aside.filters').count(),0);
- assert.equal(await a.locator('#camposFiltros').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),5);
+ assert.equal(await a.locator('#camposFiltros').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length),3);
+ assert.equal(await a.locator('#fTom').isVisible(),false);
+ assert.equal(await a.locator('#fEditorial').isVisible(),false);
+ assert.equal(await a.locator('#quickMaterias').isVisible(),true);
+ assert.equal(await a.locator('#btnLote').isVisible(),false);
+ assert.equal(await a.locator('#btnMultiLote').isVisible(),false);
  assert.ok(await a.locator('#viewNoticias .layout').evaluate(el=>{
    const f=el.querySelector('.filters').getBoundingClientRect(),l=el.querySelector('#lista').getBoundingClientRect();
    return Math.abs(f.width-l.width)<2&&l.top>f.bottom;
@@ -125,6 +130,7 @@ const server=http.createServer((req,res)=>{
  await item(a).locator('[data-act="historico"]').click();await a.waitForFunction(()=>document.querySelector('#historicoBody').textContent.includes('admin@example.invalid'));assert.match(await a.locator('#historicoBody').innerText(),/Pendente.*Positivo/s);await a.locator('#dlgHistorico [data-close]').click();
  await tone(b,'Negativo').click();await b.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Conflito'));assert.equal(writes,1);
  await b.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
+ await b.locator('#tabClassificar').click();
  await b.locator('#btnLote').click();
  const tituloFila=await b.locator('#loteBody h4').innerText();
  await b.locator('[data-lote="pular"]').click();assert.match(await b.locator('#loteBody').innerText(),/Fim da fila/);assert.equal(writes,1);
@@ -163,11 +169,13 @@ const server=http.createServer((req,res)=>{
  await remembered.locator('#syncSair').click();await remembered.locator('#acessoClipping').waitFor({state:'visible'});assert.equal(await remembered.evaluate(()=>localStorage.getItem(ClippingSync.storageKey)),null);
  await remembered.reload();await remembered.locator('#syncForm').waitFor();assert.equal(await remembered.locator('#appClipping').isVisible(),false);
  await login(remembered,'admin@example.invalid',true);revoked=true;await remembered.evaluate(()=>{const k=ClippingSync.storageKey,v=JSON.parse(localStorage.getItem(k));v.expires=1;localStorage.setItem(k,JSON.stringify(v));});await remembered.reload();await remembered.waitForFunction(()=>document.querySelector('#syncLoginStatus').textContent.includes('Sessão expirada'));assert.equal(await remembered.evaluate(()=>localStorage.getItem(ClippingSync.storageKey)),null);
- // Avaliação simultânea: respeita os filtros, não salva decisões vazias e usa versões individuais.
+ // As filas separadas limitam cada lote à validação ou à classificação correspondente.
+ // Decisões vazias não são salvas e cada atualização usa sua versão individual.
  rows.clear();fixture.push({titulo:'Pendência de teste',veiculo:'Jornal C',data:'2026-11-03',link:'https://example.invalid/pendencia',verificada:false,situacao_editorial:'pendente'});
- const multi=await open();await login(multi);await multi.locator('#fEditorial').selectOption('todas');
+ const multi=await open();await login(multi);await multi.locator('#tabValidacao').click();
+ assert.equal(await multi.locator('#btnMultiLote').isVisible(),true);
  await multi.locator('#btnMultiLote').click();
- assert.equal(await multi.locator('[data-multi-pos]').count(),3);
+ assert.equal(await multi.locator('[data-multi-pos]').count(),1);
  assert.equal(await multi.locator('#multiSalvar').isDisabled(),true);
  const nAntes=writes;
  const escolha=(nome)=>multi.locator('.avaliacao-linha').filter({hasText:nome}).locator('select');
@@ -186,26 +194,37 @@ const server=http.createServer((req,res)=>{
  await multi.keyboard.press('4');assert.equal(await escolha('Pendência de teste').inputValue(),'validar');
  await multi.keyboard.press('ArrowUp');await multi.keyboard.press('2');
  assert.equal(await escolha('Pendência de teste').inputValue(),'validar:Neutro');
- assert.match(await multi.evaluate(()=>document.activeElement.textContent),/Extensão de teste/);
- await multi.keyboard.press('1');assert.equal(await escolha('Extensão de teste').inputValue(),'Positivo');
- assert.match(await multi.evaluate(()=>document.activeElement.textContent),/Pesquisa de teste/);
- assert.match(await multi.locator('#avaliacaoStatus').innerText(),/2 decisões/);
+ assert.match(await multi.locator('#avaliacaoStatus').innerText(),/1 decisão/);
  assert.equal(writes,nAntes);
  await multi.keyboard.press('Control+Enter');
  await multi.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
- assert.equal(writes,nAntes+2);
+ assert.equal(writes,nAntes+1);
  assert.equal([...rows.values()].some(r=>r.campos.tom==='Neutro'&&r.campos.situacao_editorial==='valida'),true);
- assert.equal([...rows.values()].some(r=>r.campos.tom==='Positivo'),true);
+ assert.equal(await multi.evaluate(()=>window.__clip.todas().find(x=>x.titulo==='Pendência de teste').tom),'Neutro');
+ await multi.locator('[data-multi="fechar"]').click();
+ await multi.locator('#tabClassificar').click();
+ await multi.locator('#btnMultiLote').click();
+ assert.equal(await multi.locator('[data-multi-pos]').count(),2);
+ const antesClassificacao=writes;
+ await multi.locator('.avaliacao-linha').first().focus();
+ await multi.keyboard.press('1');assert.equal(await escolha('Extensão de teste').inputValue(),'Positivo');
+ assert.match(await multi.evaluate(()=>document.activeElement.textContent),/Pesquisa de teste/);
+ assert.match(await multi.locator('#avaliacaoStatus').innerText(),/1 decisão/);
+ assert.equal(writes,antesClassificacao);
+ await multi.keyboard.press('Control+Enter');
+ await multi.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
+ assert.equal(writes,antesClassificacao+1);
+ assert([...rows.values()].some(r=>r.campos.tom==='Positivo'));
  assert.equal(await multi.evaluate(()=>window.__clip.todas().find(x=>x.titulo==='Pesquisa de teste').tom),'Pendente');
  await multi.locator('[data-multi="fechar"]').click();
  await multi.locator('#btnMultiLote').click();
  assert.equal(await multi.locator('[data-multi-pos]').count(),1);
  await escolha('Pesquisa de teste').selectOption('Negativo');
  await multi.locator('#dlgLote [data-close]').click();
- assert.equal(writes,nAntes+2);
+ assert.equal(writes,antesClassificacao+1);
  // Conflito em uma decisão posterior: as anteriores permanecem confirmadas.
  fixture.push({titulo:'Outra pesquisa de teste',veiculo:'Jornal D',data:'2026-11-04',verificada:true});
- const concorrente=await open();await login(concorrente);await concorrente.locator('#fEditorial').selectOption('todas');
+ const concorrente=await open();await login(concorrente);await concorrente.locator('#tabClassificar').click();
  await concorrente.locator('#btnMultiLote').click();
  assert.equal(await concorrente.locator('[data-multi-pos]').count(),2);
  const alvo=concorrente.locator('.avaliacao-linha').filter({hasText:'Pesquisa de teste'}).filter({hasNotText:'Outra pesquisa de teste'});

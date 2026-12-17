@@ -57,6 +57,8 @@ const server=http.createServer((req,res)=>{
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
  await page.locator('[data-tab="noticias"]').click();await page.locator('.item').first().waitFor();
+ assert.equal(await page.locator('#tituloMaterias').innerText(),'Acervo de notícias');
+ assert.equal(await page.locator('#viewNoticias').getAttribute('aria-labelledby'),'tabNoticias');
  assert.equal(await page.locator('#anoPeriodo option[value="2025"]').count(),0);
  assert.equal(await page.locator('#periodo option[value^="q:"]').count(),0);
  await page.locator('#tipoPeriodo').selectOption('t');
@@ -66,8 +68,13 @@ const server=http.createServer((req,res)=>{
  await page.locator('#periodo').selectOption('m:2026-11');
  assert.equal(await page.locator('.item').count(),5);
  assert.equal(await page.locator('#classProgress').isVisible(),false);
+ await page.locator('#tabValidacao').click();
+ assert.equal(await page.locator('#tituloMaterias').innerText(),'Aguardando validação');
+ assert.deepEqual(await page.locator('.item').evaluateAll(es=>es.map(e=>e.dataset.editorial)),['pendente','pendente']);
+ assert.equal(await page.locator('#classProgress').isVisible(),false);
  await page.locator('#tabClassificar').click();
  assert.equal(await page.locator('.item').count(),2);
+ assert.deepEqual(await page.locator('.item').evaluateAll(es=>es.map(e=>e.dataset.editorial)),['valida','valida']);
  assert.equal(await page.locator('#classProgress').isVisible(),true);
  assert.equal(await page.locator('#navClassificar').innerText(),'2');
  await page.locator('[data-tab="relatorio"]').click();
@@ -409,9 +416,13 @@ const server=http.createServer((req,res)=>{
  await page.keyboard.press('ArrowDown');
  assert.equal(await page.locator('[data-tab="validacao"]').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
+ assert.equal(await page.locator('#tituloMaterias').innerText(),'Aguardando validação');
+ assert.equal(await page.locator('#viewNoticias').getAttribute('aria-labelledby'),'tabValidacao');
  await page.keyboard.press('ArrowDown');
  assert.equal(await page.locator('#tabClassificar').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('#fTom').inputValue(),'Pendente');
+ assert.equal(await page.locator('#tituloMaterias').innerText(),'A classificar');
+ assert.equal(await page.locator('#viewNoticias').getAttribute('aria-labelledby'),'tabClassificar');
  assert.equal(await page.locator('#viewNoticias').isVisible(),true);
  await page.keyboard.press('End');
  const ultimaVisivel=await page.locator('.app-nav .tab:not([hidden])').last().getAttribute('data-tab');
@@ -430,7 +441,7 @@ const server=http.createServer((req,res)=>{
    });
    cabecalhos.push(topo);
  }
- assert.deepEqual(cabecalhos.map(x=>x.titulo),['Visão geral','Matérias','Relatório de cobertura na imprensa','Indicador RGI']);
+ assert.deepEqual(cabecalhos.map(x=>x.titulo),['Visão geral','Acervo de notícias','Relatório de cobertura na imprensa','Indicador RGI']);
  const estilos=cabecalhos.map(({titulo,...resto})=>resto);
  assert(estilos.every(x=>JSON.stringify(x)===JSON.stringify(estilos[0])),JSON.stringify(cabecalhos));
  assert.equal(await page.locator('#viewRgi .report-identity').isVisible(),false);
