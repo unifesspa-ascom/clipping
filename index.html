@@ -14,7 +14,7 @@
   --pos:var(--tom-pos-ink); --pos-bg:#e3f4e8; --neu:var(--tom-neu); --neu-bg:#e9edf1; --neg:var(--tom-neg-ink); --neg-bg:#fbe6e6; --pen:#955b06; --pen-bg:#fdf3d6;
   /* Paletas de dados independentes das cores de texto (contraste). */
   --tom-pos:#0f9d58; --tom-neu:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308; --tom-pos-ink:#13763d; --tom-neg-ink:#b91c1c;
-  --validacao:#9a3412; --validacao-bg:#fff0e5; --acervo-validado:var(--tom-pos); --acervo-pendente:var(--validacao); --acervo-descartado:var(--tom-neu);
+  --validacao:#9a3412; --validacao-bg:#fff0e5; --acervo-validado:var(--pos); --acervo-pendente:var(--validacao); --acervo-descartado:var(--neu);
   --trend:#0878e8;
   --shadow:0 14px 36px -26px rgba(4,32,16,.45); --font:'Montserrat',Arial,Helvetica,sans-serif;
 }
@@ -89,7 +89,7 @@ select,input[type=text],input[type=search],input[type=date],input[type=url]{padd
 .item.off{opacity:.55}
 .row1{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
 .chip{display:inline-block;border-radius:99px;padding:2px 10px;font-size:11.5px;font-weight:700;background:var(--accent-bg);color:var(--accent-ink)}
-.chip.veic{background:var(--neu-bg);color:var(--fg)}
+.chip.veic{background:var(--neu-bg);color:var(--neu)}
 .badge{border-radius:99px;padding:2px 10px;font-size:11.5px;font-weight:800}
 .t-Positivo{background:var(--pos-bg);color:var(--pos)}.t-Neutro{background:var(--neu-bg);color:var(--neu)}.t-Negativo{background:var(--neg-bg);color:var(--neg)}.t-Pendente{background:var(--pen-bg);color:var(--pen)}
 .item h3{margin:8px 0 6px;font-size:15px;font-weight:700;line-height:1.35}
@@ -453,7 +453,7 @@ a{color:var(--accent-ink)}
 #viewNoticias .quick-filter-row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
 #viewNoticias .quick-filter{display:inline-flex;gap:6px;align-items:center;min-height:35px;border:1px solid var(--line);border-radius:9px;padding:6px 10px;background:var(--surface);font:600 12px var(--font);cursor:pointer;color:var(--fg)}
 #viewNoticias .quick-filter .qcount{font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums}
-#navValidacao,#viewNoticias .quick-filter[data-editorial="pendente"]{color:var(--validacao);background:var(--validacao-bg)}
+.app-nav #navValidacao,#viewNoticias .quick-filter[data-editorial="pendente"]{color:var(--validacao);background:var(--validacao-bg)}
 #viewNoticias .quick-filter[data-editorial="descartada"]{color:var(--neu);background:var(--neu-bg)}
 #viewNoticias .quick-filter[data-quick="Classificadas"]{color:var(--pos);background:var(--pos-bg)}
 #viewNoticias .quick-filter[data-quick="Pendente"]{background:var(--pen-bg);color:var(--pen)}
@@ -1000,8 +1000,8 @@ function kpis(){
   };
   $('kpis').innerHTML=card('Matérias validadas',t,esc(f.nome),'var(--pos)','valida','Notícias cuja relação com a Unifesspa foi confirmada na triagem editorial.','Consultar matérias')+
     card('Aguardando validação',rgi.pend,'Pertinência editorial a revisar','var(--validacao)','pendente','Notícias coletadas que ainda precisam ter sua pertinência institucional confirmada.','Consultar pendências')+
-    card('IN.PDI.81 · índice positivo',rgiPct(rgi.resultado),(rgi.disponivel?rgi.num+' / '+rgi.total+' validadas · '+rgi.tons.Pendente+' sem tom':'Base indisponível')+'<br>'+esc(rgi.situacao),'var(--pos)');
-  $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--acervo-validado)'],['Pendentes',rgi.pend,'var(--acervo-pendente)'],['Descartadas',rgi.desc,'var(--acervo-descartado)']],triagem.length,'registros');
+    card('Aguardando classificação',tons.Pendente,'Sentimento a definir','var(--pen)','classificar','Matérias validadas que ainda precisam de classificação de sentimento.','Classificar notícias');
+  $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--acervo-validado)'],['Pendentes de validação',rgi.pend,'var(--acervo-pendente)'],['Descartadas',rgi.desc,'var(--acervo-descartado)']],triagem.length,'registros');
 }
 function selOpts(lista,atual,vazio){ return '<option value="">'+vazio+'</option>'+lista.map(function(a){return '<option'+(a===atual?' selected':'')+'>'+a+'</option>';}).join(''); }
 function atualizarProgressoMaterias(){
@@ -1691,7 +1691,7 @@ function abrirMateriasPainel(editorial,veiculo){
   $('fDesc').checked=false;
   $('fEditorial').value=editorial;
   if(veiculo)$('fVeic').value=veiculo;
-  var destino=editorial==='pendente'?'tabValidacao':'tabNoticias'; $(destino).click(); $(destino).focus();
+  var destino=editorial==='pendente'?'tabValidacao':editorial==='classificar'?'tabClassificar':'tabNoticias'; $(destino).click(); if(editorial==='valida'){$('fEditorial').value='valida';lista();} $(destino).focus();
 }
 function abrirSecaoRelatorio(id){
   $('tabRelatorio').click();
@@ -1702,7 +1702,7 @@ function abrirSecaoRelatorio(id){
 $('kpis').addEventListener('click',function(e){
   var btn=e.target.closest('[data-kpi]');if(!btn)return;
   var acao=btn.getAttribute('data-kpi');
-  if(acao==='valida'||acao==='pendente')abrirMateriasPainel(acao);
+  if(acao==='valida'||acao==='pendente'||acao==='classificar')abrirMateriasPainel(acao);
 });
 $('viewRelatorio').addEventListener('click',function(e){
   var btn=e.target.closest('[data-veic]');if(btn)abrirMateriasPainel('valida',btn.getAttribute('data-veic'));
