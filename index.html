@@ -697,7 +697,7 @@ var selBol=[], editing={};
  function syncUi(){
    var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
    if(!acesso){$('historicoBody').textContent='';['dlgLote','dlgNew','dlgBol','dlgHistorico'].forEach(function(id){if($(id).open)$(id).close();});}
-   var admin=acesso&&sync.perfil==='administrador';$('quickMaterias').querySelector('[data-editorial="descartada"]').hidden=!admin;$('fEditorial').querySelector('option[value="descartada"]').hidden=!admin;$('tabColeta').hidden=!admin;if(!admin&&abaAtiva==='coleta')selecionarAba('painel');
+   var admin=acesso&&sync.perfil==='administrador';$('tabColeta').hidden=!admin;if(!admin&&abaAtiva==='coleta')selecionarAba('painel');
    $('syncIdentidade').textContent=acesso?(sync.email||'Usuário conectado'):'';
    $('syncModo').textContent=sync&&sync.perfil?sync.perfil.charAt(0).toUpperCase()+sync.perfil.slice(1):'';
    $('syncSair').hidden=!shared;
@@ -922,7 +922,7 @@ function faixa(key){
 }
 function noPeriodo(its,f){ return its.filter(function(r){return r.data>=f.ini&&r.data<=f.fim;}); }
 function situacaoEditorial(r){
-  if(r.descartada||r.duplicata_de)return 'descartada';
+  if(r.descartada||r.duplicata_de||r.situacao_editorial==='descartada')return 'descartada';
   // Categoria legada: aplica o mesmo critério de verificação das fontes externas.
   if(r.situacao_editorial==='institucional')return r.verificada===true&&!/\.pdf(?:[?#]|$)/i.test(r.link||'')?'valida':'pendente';
   if(['valida','pendente'].includes(r.situacao_editorial))return r.situacao_editorial;
@@ -967,7 +967,7 @@ function filtrar(){
   var f=faixa(periodoKey), q=$('q').value.trim().toLowerCase();
   var tom=$('fTom').value,as=$('fAssunto').value,al=$('fAlcance').value,ve=$('fVeic').value,or=$('fOrigem').value,desc=$('fDesc').checked;
   return noPeriodo(todas(),f).filter(function(r){
-    if(situacaoEditorial(r)==='descartada'&&(!sync||sync.perfil!=='administrador'))return false; var editorial=$('fEditorial').value||'valida'; if(editorial!=='todas'&&situacaoEditorial(r)!==editorial&&!(desc&&situacaoEditorial(r)==='descartada'))return false;
+    var editorial=$('fEditorial').value||'valida'; if(editorial!=='todas'&&situacaoEditorial(r)!==editorial&&!(desc&&situacaoEditorial(r)==='descartada'))return false;
     if(q&&((r.titulo||'')+' '+(r.veiculo||'')+' '+(r.veiculo_original||'')).toLowerCase().indexOf(q)<0) return false;
     if(tom==='Classificadas'?(situacaoEditorial(r)!=='valida'||r.tom==='Pendente'):(tom&&r.tom!==tom)) return false;
     if(as&&(as==='-'?r.assunto:r.assunto!==as)) return false;
@@ -1009,7 +1009,7 @@ function atualizarProgressoMaterias(){
  var contagens={'':t,Pendente:tons.Pendente,Classificadas:feitos,Positivo:tons.Positivo,Neutro:tons.Neutro,Negativo:tons.Negativo};
  $('classProgress').innerHTML='<div class="progress-top"><strong id="materiasProgressoTitulo">Progresso da classificação</strong><b>'+(!disponivel||!t?'—':pct1(feitos,t))+'</b></div>'+
  (disponivel&&t?'<progress aria-labelledby="materiasProgressoTitulo" value="'+feitos+'" max="'+t+'"></progress><div class="progress-counts"><span class="done">'+feitos+' classificadas</span><span class="todo">'+tons.Pendente+' a classificar</span><span>'+t+' validadas no período</span></div>':'<div class="meta">'+(disponivel?'Nenhuma matéria validada neste período.':'Progresso indisponível até sincronizar os dados.')+'</div>');
- $('quickMaterias').querySelectorAll('[data-quick]').forEach(function(b){var k=b.dataset.quick,e=b.dataset.editorial||'valida',base=noPeriodo(todas(),faixa(periodoKey));b.querySelector('.qcount').textContent=disponivel?(e==='todas'?base.filter(function(r){return sync&&sync.perfil==='administrador'||situacaoEditorial(r)!=='descartada';}).length:e==='valida'?contagens[k]:base.filter(function(r){return situacaoEditorial(r)===e;}).length):'—';b.setAttribute('aria-pressed',String($('fEditorial').value===e&&$('fTom').value===k&&!$('fDesc').checked));});
+ $('quickMaterias').querySelectorAll('[data-quick]').forEach(function(b){var k=b.dataset.quick,e=b.dataset.editorial||'valida',base=noPeriodo(todas(),faixa(periodoKey));b.querySelector('.qcount').textContent=disponivel?(e==='todas'?base.length:e==='valida'?contagens[k]:base.filter(function(r){return situacaoEditorial(r)===e;}).length):'—';b.setAttribute('aria-pressed',String($('fEditorial').value===e&&$('fTom').value===k&&!$('fDesc').checked));});
 }
 function estadoCard(r){var s=situacaoEditorial(r);return s==='descartada'?'descartada':s==='pendente'?'validacao':r.tom;}
 function statusCard(r){
@@ -1024,7 +1024,7 @@ function resumoCard(r){
  if(resumo.length>300){var limite=resumo.lastIndexOf(' ',300);resumo=resumo.slice(0,limite>200?limite:300)+'…';}
  return '<p class="article-summary">'+resumo.split(/(Universidade Federal do Sul e Sudeste do Pará|Unifesspa)/gi).map(function(t,i){return i%2?'<mark>'+esc(t)+'</mark>':esc(t);}).join('')+'</p>';
 }
-$('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;if(b.dataset.editorial==='descartada'&&(!sync||sync.perfil!=='administrador'))return; if(b.dataset.editorial==='descartada'){['q','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});tipoPeriodo='y';periodoKey='y:'+anoPeriodo;montarPeriodos();} $('fEditorial').value=b.dataset.editorial||'valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
+$('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;if(b.dataset.editorial==='descartada'){['q','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});tipoPeriodo='y';periodoKey='y:'+anoPeriodo;montarPeriodos();} $('fEditorial').value=b.dataset.editorial||'valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
 $('ordemMaterias').addEventListener('change',lista);
 var historicoPedido=0;
 async function abrirHistorico(r){
@@ -1072,7 +1072,7 @@ function lista(){
       '<span class="sp"></span>'+
       (editorial!=='descartada'?'<label class="editorial-control">Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial">'+[['valida','Notícia validada'],['pendente','Aguardando validação']].map(function(x){return '<option value="'+x[0]+'"'+(editorial===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label>':'')+
       '<button class="btn small" type="button" data-act="bol"'+(editorial!=='valida'?' disabled':'')+'>'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
-      '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+
+      '<button class="btn small" type="button" data-act="desc">'+(editorial==='descartada'?'Restaurar para revisão':'Descartar')+'</button></div>'+
     autoriaCard(r)+(sync&&sync.perfil==='administrador'?'<button class="btn small" type="button" data-act="historico">Histórico</button>':'')+'</article>';
   }).join('');
   if(shared)syncUi();
@@ -1085,7 +1085,7 @@ $('lista').addEventListener('click',async function(e){
   else if(act==='remover-tom'){if(situacaoEditorial(it)!=='valida'||it.tom==='Pendente')return;if(!confirm('Remover a classificação de tom desta matéria? Ela voltará à fila A classificar.'))return;await setOver(id,{tom:'',revisado:false},expected);}
   else if(act==='det'){ editing[id]=!editing[id]; }
   else if(act==='bol'){ if(situacaoEditorial(it)!=='valida'){alert('Inclua apenas notícias validadas no boletim.');return;} var i=selBol.indexOf(id); if(i>=0) selBol.splice(i,1); else selBol.push(id); $('bolN').textContent=selBol.length; }
-  else if(act==='desc'){ if(situacaoEditorial(it)==='descartada'&&sync.perfil!=='administrador')return; await setOver(id,it.descartada?{descartada:false,situacao_editorial:'pendente'}:{descartada:true},expected); }
+  else if(act==='desc'){ if(!sharedCanEdit())return; await setOver(id,situacaoEditorial(it)==='descartada'?{descartada:false,situacao_editorial:'pendente'}:{descartada:true},expected); }
   atualizar();
 });
 $('lista').addEventListener('change',async function(e){
