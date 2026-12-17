@@ -527,7 +527,7 @@ a{color:var(--accent-ink)}
         <div><h1>Clipping de imprensa</h1><p>Matérias da imprensa que citam a Unifesspa</p></div>
       </div>
       <div class="actions" style="align-items:center">
-        <span class="meta" id="syncModo"></span><button class="btn small" id="syncSair" type="button" hidden>Sair</button>
+        <span class="meta" style="display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere"><strong id="syncIdentidade"></strong><span id="syncModo"></span></span><button class="btn small" id="syncSair" type="button" hidden>Sair</button>
         <button class="btn" id="btnNew" type="button" hidden title="Cadastrar notícia no banco compartilhado">+ Cadastrar matéria</button>
         <button class="btn primary" id="btnBol" type="button" hidden><span>Boletim (<span id="bolN">0</span>)</span></button>
       </div>
@@ -688,6 +688,7 @@ var selBol=[], editing={};
  function syncUi(){
    var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
    if(!acesso){['dlgLote','dlgNew','dlgBol'].forEach(function(id){if($(id).open)$(id).close();});}
+   $('syncIdentidade').textContent=acesso?(sync.email||'Usuário conectado'):'';
    $('syncModo').textContent=sync&&sync.perfil?sync.perfil.charAt(0).toUpperCase()+sync.perfil.slice(1):'';
    $('syncSair').hidden=!shared;
    $('syncSubmit').disabled=sharedBusy||!sync;
