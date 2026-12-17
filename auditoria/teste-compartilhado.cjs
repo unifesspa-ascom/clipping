@@ -16,10 +16,12 @@ const server=http.createServer((req,res)=>{
  const headers={'access-control-allow-origin':'*','access-control-allow-methods':'GET,POST,PATCH,OPTIONS','access-control-allow-headers':'*'};
  const send=(status,data)=>route.fulfill({status,headers,contentType:'application/json',body:JSON.stringify(data)});
  if(method==='OPTIONS')return route.fulfill({status:204,headers});
- if(u.pathname.endsWith('/token')){if(u.searchParams.get('grant_type')==='refresh_token'){refreshes++;if(revoked)return send(400,{});return send(200,{access_token:'admin',refresh_token:'refresh-new',expires_in:3600});}passwords++;return send(200,{access_token:body.email?.startsWith('viewer')?'viewer':'admin',refresh_token:'refresh-mock',expires_in:3600});}
+ if(u.pathname.endsWith('/token')){if(u.searchParams.get('grant_type')==='refresh_token'){refreshes++;if(revoked)return send(400,{});return send(200,{access_token:'admin',refresh_token:'refresh-new',expires_in:3600});}passwords++;return send(200,{access_token:body.email?.startsWith('viewer')?'viewer':'admin',refresh_token:'refresh-mock',expires_in:3600,user:{email:body.email}});}
  if(u.pathname.endsWith('/logout'))return route.fulfill({status:204,headers});
  if(unavailable)return send(503,{});
  if(u.pathname.endsWith('/clipping_membros'))return send(200,[{perfil:role==='Bearer viewer'?'visualizador':'administrador'}]);
+ if(u.pathname.endsWith('/rpc/clipping_autoria'))return send(200,[...rows.values()].map(r=>({noticia_id:r.noticia_id,versao:r.versao,tom:r.campos.tom,classificador:'admin@example.invalid',classificado_em:r.atualizado_em,ultimo_editor:'admin@example.invalid',alterado_em:r.atualizado_em})));
+ if(u.pathname.endsWith('/rpc/clipping_historico_materia'))return send(200,role==='Bearer viewer'?[]:[{versao:1,responsavel:'admin@example.invalid',ocorrido_em:'2026-11-03T12:00:00Z',anterior:{tom:'Pendente'},novo:{tom:'Positivo'}}]);
  if(u.pathname.endsWith('/clipping_revisoes')){
  if(method==='GET'){const after=u.searchParams.get('noticia_id')?.slice(3)||'';return send(200,[...rows.values()].filter(r=>r.noticia_id>after).sort((a,b)=>a.noticia_id.localeCompare(b.noticia_id)));}
  if(role==='Bearer viewer')return send(403,{});
@@ -44,6 +46,9 @@ const server=http.createServer((req,res)=>{
  assert.equal(await a.evaluate(()=>localStorage.getItem('clipping-ascom-revisoes-v1')),local);
  assert.equal(writes,0);
  await login(a);await login(b);
+ assert.equal(await a.locator('#syncIdentidade').innerText(),'admin@example.invalid');
+ assert.equal(await a.locator('#tabColeta').isVisible(),true);
+ await a.locator('#tabColeta').click();assert.equal(await a.locator('#viewColeta').isVisible(),true);assert.equal(await a.locator('#viewPainel').isVisible(),false);await a.locator('#tabNoticias').click();
  // Filtros acima da listagem, com recolhimento acessível e preservação dos valores.
  const filtrosViewport=a.viewportSize();
  await a.setViewportSize({width:1600,height:900});
@@ -116,6 +121,8 @@ const server=http.createServer((req,res)=>{
  assert.equal(await tone(a,'Negativo').getAttribute('aria-pressed'),'false');
  assert.equal(await a.locator('#btnNew').isEnabled(),true);
  await tone(a,'Positivo').click();await a.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));assert.equal(writes,1);
+ await a.clock.fastForward(15000);await a.waitForFunction(()=>document.querySelector('#lista').textContent.includes('Classificada por admin@example.invalid'));
+ await item(a).locator('[data-act="historico"]').click();await a.waitForFunction(()=>document.querySelector('#historicoBody').textContent.includes('admin@example.invalid'));assert.match(await a.locator('#historicoBody').innerText(),/Pendente.*Positivo/s);await a.locator('#dlgHistorico [data-close]').click();
  await tone(b,'Negativo').click();await b.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Conflito'));assert.equal(writes,1);
  await b.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
  await b.locator('#btnLote').click();await b.locator('[data-lote="Neutro"]').click();await b.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
@@ -124,7 +131,7 @@ const server=http.createServer((req,res)=>{
  await a.locator('#tabRgi').click();assert.match(await a.locator('#rgiRelatorio').innerText(),/100%/);
  assert.equal(await a.locator('#btnNew').isVisible(),false);
  assert.equal(await a.locator('#btnBol').isVisible(),false);
- const viewer=await open();await login(viewer,'viewer@example.invalid');assert.equal(await tone(viewer,'Negativo').isDisabled(),true);assert.equal(await viewer.locator('#btnNew').isDisabled(),true);
+ const viewer=await open();await login(viewer,'viewer@example.invalid');assert.equal(await tone(viewer,'Negativo').isDisabled(),true);assert.equal(await viewer.locator('#btnNew').isDisabled(),true);assert.equal(await viewer.locator('#tabColeta').isVisible(),false);assert.equal(await viewer.locator('[data-act="historico"]').count(),0);
  unavailable=true;await a.clock.fastForward(15000);await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sem conexão'));assert.equal(await a.locator('#btnRgiCsv').isDisabled(),true);assert.equal(await a.locator('#notice').isVisible(),true);
  unavailable=false;await a.clock.fastForward(15000);await a.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Sincronizado'));assert.equal(await a.locator('#notice').isVisible(),false);
  await a.locator('#tabNoticias').click();
