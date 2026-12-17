@@ -623,6 +623,7 @@ a{color:var(--accent-ink)}
   <footer class="pg">Ferramenta desenvolvida pela ASCOM. Os links levam à matéria no site do veículo.</footer>
 </main>
 
+<dialog id="dlgHistorico" aria-label="Histórico da matéria"><div class="dh"><h3>Histórico da matéria</h3><button class="btn small" data-close type="button">Fechar</button></div><div class="db" id="historicoBody" aria-live="polite"></div></dialog>
 <dialog id="dlgNew" aria-label="Cadastrar matéria">
   <div class="dh"><h3>Cadastrar matéria</h3><button class="btn small" data-close type="button">Fechar</button></div>
   <form id="formNew" method="dialog">
@@ -687,7 +688,7 @@ var selBol=[], editing={};
  function syncStatus(t){$('syncStatus').textContent=t;$('acessoStatus').textContent=t;}
  function syncUi(){
    var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
-   if(!acesso){['dlgLote','dlgNew','dlgBol'].forEach(function(id){if($(id).open)$(id).close();});}
+   if(!acesso){['dlgLote','dlgNew','dlgBol','dlgHistorico'].forEach(function(id){if($(id).open)$(id).close();});}
    $('syncIdentidade').textContent=acesso?(sync.email||'Usuário conectado'):'';
    $('syncModo').textContent=sync&&sync.perfil?sync.perfil.charAt(0).toUpperCase()+sync.perfil.slice(1):'';
    $('syncSair').hidden=!shared;
@@ -1016,6 +1017,19 @@ function resumoCard(r){
 }
 $('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;$('fEditorial').value='valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
 $('ordemMaterias').addEventListener('change',lista);
+var historicoPedido=0;
+async function abrirHistorico(r){
+ if(!shared||!sync||sync.perfil!=='administrador')return;
+ var pedido=++historicoPedido, dlg=$('dlgHistorico'), body=$('historicoBody');
+ body.textContent='Carregando histórico…';dlg.showModal();
+ try{
+ var rows=await sync.request('/rest/v1/rpc/clipping_historico_materia',{method:'POST',body:{p_noticia:r.id}});
+ if(pedido!==historicoPedido||!dlg.open||!shared||sync.perfil!=='administrador')return;
+ var labels={tom:'Sentimento',situacao_editorial:'Situação editorial',descartada:'Descarte',revisado:'Revisão',alcance:'Alcance',veiculo:'Veículo',motivo:'Motivo',cadastro_manual:'Cadastro manual'};
+ function valor(v){return v===undefined||v===null||v===''?'Não informado':typeof v==='boolean'?(v?'Sim':'Não'):typeof v==='object'?JSON.stringify(v):String(v);}
+ body.innerHTML='<h4>'+esc(r.titulo)+'</h4>'+(!rows.length?'<p class="meta">Nenhuma alteração registrada.</p>':rows.map(function(h){var a=h.anterior||{},n=h.novo||{},keys=Array.from(new Set(Object.keys(a).concat(Object.keys(n)))).filter(function(k){return JSON.stringify(a[k])!==JSON.stringify(n[k]);});return '<div class="item"><strong>'+esc(h.responsavel||'Usuário não identificado')+'</strong><div class="meta">'+esc(coletaLocal(h.ocorrido_em))+' · Revisão '+esc(String(h.versao))+'</div>'+keys.map(function(k){return '<p style="overflow-wrap:anywhere"><b>'+esc(labels[k]||k)+'</b>: '+esc(valor(a[k]))+' → '+esc(valor(n[k]))+'</p>';}).join('')+'</div>';}).join(''));
+ }catch(e){if(pedido===historicoPedido&&dlg.open)body.textContent='Não foi possível consultar o histórico. Tente novamente.';}
+}
 function autoriaCard(r){
  var a=sync&&sync.autoria&&sync.autoria[r.id], partes=[];
  if(a&&Number(a.versao)!==Number(sharedVersion(r.id)))a=null;
@@ -1050,13 +1064,14 @@ function lista(){
       (editorial!=='descartada'?'<label class="editorial-control">Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial">'+[['valida','Notícia validada'],['pendente','Aguardando validação']].map(function(x){return '<option value="'+x[0]+'"'+(editorial===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label>':'')+
       '<button class="btn small" type="button" data-act="bol"'+(editorial!=='valida'?' disabled':'')+'>'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
       '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+
-    autoriaCard(r)+'</article>';
+    autoriaCard(r)+(sync&&sync.perfil==='administrador'?'<button class="btn small" type="button" data-act="historico">Histórico</button>':'')+'</article>';
   }).join('');
   if(shared)syncUi();
 }
 $('lista').addEventListener('click',async function(e){
   var b=e.target.closest('[data-act]'); if(!b) return; var card=b.closest('.item'), id=card.getAttribute('data-id'), act=b.getAttribute('data-act'), expected=Number(card.getAttribute('data-versao'));
   var it=todas().filter(function(r){return r.id===id;})[0]; if(!it) return;
+  if(act==='historico'){await abrirHistorico(it);return;}
   if(act==='tom'){ if(situacaoEditorial(it)!=='valida'){alert('Valide a notícia antes de classificar o tom.');return;} var v=b.getAttribute('data-v'); if(TONS.indexOf(v)<0||it.tom===v)return;await setOver(id,{tom:v,revisado:true},expected); }
   else if(act==='remover-tom'){if(situacaoEditorial(it)!=='valida'||it.tom==='Pendente')return;if(!confirm('Remover a classificação de tom desta matéria? Ela voltará à fila A classificar.'))return;await setOver(id,{tom:'',revisado:false},expected);}
   else if(act==='det'){ editing[id]=!editing[id]; }
