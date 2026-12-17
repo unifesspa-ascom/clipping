@@ -81,7 +81,8 @@ const server=http.createServer((req,res)=>{
  await a.locator('[data-kpi="pendente"]').click();
  assert.equal(await a.locator('#fEditorial').inputValue(),'pendente');
  assert.equal(await a.locator('#periodo').inputValue(),periodoOriginal);
- assert.equal(await a.locator('#btnNew').isVisible(),true);
+ assert.equal(await a.locator('#tabValidacao').getAttribute('aria-selected'),'true');
+ assert.equal(await a.locator('#btnNew').isVisible(),false);
  await a.locator('#tabPainel').click();
  // Os rótulos SVG devem manter aproximadamente 12 px visuais em telas distintas.
  const viewportOriginal=a.viewportSize();
