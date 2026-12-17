@@ -1611,7 +1611,7 @@ def diagnostico_erro(exc):
     if not isinstance(status, int):
         achado = re.search(r"\bHTTP[ _](\d{3})\b", str(exc))
         status = int(achado.group(1)) if achado else None
-    return type(exc).__name__ + (f" HTTP {status}" if isinstance(status, int) else "")
+    return type(exc).__name__ + (f" HTTP {status}" if isinstance(status, int) and 100 <= status <= 599 else f" (código do parser {status})" if isinstance(status, int) else "")
 
 
 def _reservar_requisicao_api(fonte, avisos):
@@ -2072,6 +2072,7 @@ def principal(argv=None, baixar_fn=baixar):
             continue
         if len(avisos) > inicio_avisos:
             saude["avisos"] = saude.get("avisos", 0) + len(avisos) - inicio_avisos
+            saude.setdefault("detalhes_avisos", []).extend(avisos[inicio_avisos:])
         saude["resultados_brutos"] += len(itens)
         achou = 0
         for it in itens:
