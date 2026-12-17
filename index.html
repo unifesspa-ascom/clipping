@@ -69,6 +69,10 @@ select,input[type=text],input[type=search],input[type=date],input[type=url]{padd
 .filters-head-actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-left:auto}
 .filters-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.85fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:9px 12px;align-items:end;margin-top:10px}
 .filters-grid .f{min-width:0}
+.filters-grid .f[hidden]{display:none!important}
+.filters-grid.fila-editorial{grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr))}
+@media(max-width:560px){.filters-grid.fila-editorial{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:350px){.filters-grid.fila-editorial{grid-template-columns:minmax(0,1fr)}}
 .filters-grid input,.filters-grid select{font-size:12.5px;padding:7px 9px;border-radius:8px;min-height:36px}
 .filters-grid .f label{font-size:12px;font-weight:600}
 #toggleFiltros svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.6;transition:transform .15s}
@@ -1724,6 +1728,8 @@ function selecionarAba(aba){
     $('introMaterias').textContent=aba==='validacao'?'Verifique a pertinência das notícias à Unifesspa.':aba==='classificar'?'Classifique o tom das matérias já validadas.':'Consulte todas as notícias coletadas, suas situações editoriais e classificações.';
     $('fEditorial').value=aba==='validacao'?'pendente':aba==='classificar'?'valida':'todas';$('fTom').value=aba==='classificar'?'Pendente':'';$('fDesc').checked=false;
     $('fEditorial').disabled=aba!=='noticias';$('fTom').disabled=aba!=='noticias';
+    ['fEditorial','fTom'].forEach(function(id){$(id).closest('.f').hidden=aba!=='noticias';});
+    $('fTom').closest('.filters-grid').classList.toggle('fila-editorial',aba!=='noticias');
     $('quickMaterias').parentElement.hidden=aba!=='noticias';$('classProgress').hidden=aba==='validacao';
   }
   try{sessionStorage.setItem('clipping-aba',aba);}catch(e){}
