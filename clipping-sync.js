@@ -34,7 +34,7 @@ class ClippingSync{
    for(const row of page)if(safe(row.noticia_id))rows[row.noticia_id]=row;
    const last=page[page.length-1].noticia_id;if(last===after||typeof last!=='string')throw Error('Paginação inválida');after=last;
   }
-  const autoria=Object.create(null);try{let offset=0;while(true){const page=await this.request('/rest/v1/rpc/clipping_autoria?order=noticia_id.asc&limit=500&offset='+offset);if(!Array.isArray(page)||!page.length)break;for(const a of page)if(safe(a.noticia_id))autoria[a.noticia_id]=a;offset+=page.length;}}catch(e){/* Metadados opcionais não bloqueiam a edição. */}
+  const autoria=Object.create(null);try{let offset=0;while(true){const page=await this.request('/rest/v1/rpc/clipping_autoria?order=noticia_id.asc&limit=500&offset='+offset);if(!Array.isArray(page)||!page.length)break;let added=0;for(const a of page)if(safe(a.noticia_id)){if(!Object.hasOwn(autoria,a.noticia_id))added++;autoria[a.noticia_id]=a;}if(!added||page.length<500)break;offset+=page.length;}}catch(e){/* Metadados opcionais não bloqueiam a edição. */}
   this.perfil=m[0].perfil;const changed=JSON.stringify(this.rows)!==JSON.stringify(rows)||JSON.stringify(this.autoria)!==JSON.stringify(autoria);this.rows=rows;this.autoria=autoria;return changed;
  }
  version(id){return this.rows[id]?.versao||0;}
