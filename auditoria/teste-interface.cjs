@@ -185,6 +185,9 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#relatorioGeral').isVisible(),true);
  assert.equal(await page.locator('#rgiRelatorio').isVisible(),false);
  assert.equal(await page.locator('#relatorioEvolucao table').isVisible(),true);
+ // A tabela deve caber na área útil e os números não podem quebrar.
+ assert.ok(await page.locator('#relatorioRanking table').evaluate(el=>el.getBoundingClientRect().width<=el.parentElement.getBoundingClientRect().width+2));
+ assert.ok(await page.locator('#relatorioRanking table td.n').evaluateAll(els=>els.length>0&&els.every(el=>getComputedStyle(el).whiteSpace==='nowrap')));
  const pdfGeral=await page.pdf({preferCSSPageSize:true,printBackground:true});
  assert.equal(pdfGeral.subarray(0,5).toString(),'%PDF-');
  assert(pdfGeral.length>10000);
