@@ -14,7 +14,7 @@
   --pos:var(--tom-pos-ink); --pos-bg:#e3f4e8; --neu:var(--tom-neu); --neu-bg:#e9edf1; --neg:var(--tom-neg-ink); --neg-bg:#fbe6e6; --pen:#955b06; --pen-bg:#fdf3d6;
   /* Paletas de dados independentes das cores de texto (contraste). */
   --tom-pos:#0f9d58; --tom-neu:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308; --tom-pos-ink:#13763d; --tom-neg-ink:#b91c1c;
-  --acervo-validado:#0878e8; --acervo-pendente:var(--tom-pendente); --acervo-descartado:#d946a6;
+  --validacao:#9a3412; --validacao-bg:#fff0e5; --acervo-validado:var(--tom-pos); --acervo-pendente:var(--validacao); --acervo-descartado:var(--tom-neu);
   --trend:#0878e8;
   --shadow:0 14px 36px -26px rgba(4,32,16,.45); --font:'Montserrat',Arial,Helvetica,sans-serif;
 }
@@ -22,7 +22,7 @@
   --bg:#10140f; --surface:#1a211a; --fg:#e9efea; --muted:#9db0a2; --line:#2c352c;
   --accent:#5b8bf0; --accent-ink:#8bb0f5; --accent-bg:#1b2436;
   --pos:#5fd486; --pos-bg:#16301f; --neu:#a3b1c2; --neu-bg:#242c35; --neg:#ff8a8a; --neg-bg:#3a1c1c; --pen:#f0c456; --pen-bg:#352d14;
-  --trend:#56aaff;
+  --validacao:#fdba74; --validacao-bg:#432619; --trend:#56aaff;
   --shadow:0 14px 36px -26px rgba(0,0,0,.8);
 }}
 *{box-sizing:border-box}
@@ -453,6 +453,9 @@ a{color:var(--accent-ink)}
 #viewNoticias .quick-filter-row{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
 #viewNoticias .quick-filter{display:inline-flex;gap:6px;align-items:center;min-height:35px;border:1px solid var(--line);border-radius:9px;padding:6px 10px;background:var(--surface);font:600 12px var(--font);cursor:pointer;color:var(--fg)}
 #viewNoticias .quick-filter .qcount{font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums}
+#navValidacao,#viewNoticias .quick-filter[data-editorial="pendente"]{color:var(--validacao);background:var(--validacao-bg)}
+#viewNoticias .quick-filter[data-editorial="descartada"]{color:var(--neu);background:var(--neu-bg)}
+#viewNoticias .quick-filter[data-quick="Classificadas"]{color:var(--pos);background:var(--pos-bg)}
 #viewNoticias .quick-filter[data-quick="Pendente"]{background:var(--pen-bg);color:var(--pen)}
 #viewNoticias .quick-filter[data-quick="Positivo"]{background:var(--pos-bg);color:var(--pos)}
 #viewNoticias .quick-filter[data-quick="Neutro"]{background:var(--neu-bg);color:var(--neu)}
@@ -477,8 +480,8 @@ a{color:var(--accent-ink)}
 #viewNoticias .item .art-status{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:700;padding:3px 9px;border:1px solid transparent;border-radius:8px}
 #viewNoticias .art-status.classificada{color:var(--pos);background:var(--pos-bg)}
 #viewNoticias .art-status.sem-tom{color:var(--pen);background:var(--pen-bg);border-color:currentColor}
-#viewNoticias .art-status.validacao{color:#9a3412;background:#fff0e5}
-@media(prefers-color-scheme:dark){#viewNoticias .art-status.validacao{color:#fdba74;background:#432619}}
+#viewNoticias .art-status.validacao{color:var(--validacao);background:var(--validacao-bg)}
+@media(prefers-color-scheme:dark){#viewNoticias .art-status.validacao{color:var(--validacao);background:var(--validacao-bg)}}
 #viewNoticias .art-status.descartada{background:var(--neu-bg);color:var(--fg)}
 #viewNoticias .tone-status{font-size:11.5px;font-weight:700;color:var(--muted)}
 #viewNoticias .item h3{margin:7px 0 5px}
@@ -538,9 +541,9 @@ a{color:var(--accent-ink)}
 <aside class="app-nav noprint" aria-label="Navegação principal"><div class="app-nav-inner"><p class="app-nav-label">Navegação</p>
     <div class="tabs" role="tablist" aria-label="Seções do clipping" aria-orientation="vertical">
       <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Visão geral</span></button>
-      <button type="button" class="tab" role="tab" id="tabValidacao" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="validacao"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m14 14 6 6M7 10l2 2 4-4"/></svg><span>Aguardando validação</span><span class="nav-count" id="navValidacao" hidden></span></button>
-      <button type="button" class="tab" role="tab" id="tabClassificar" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="classificar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h9l9 9-8 8-10-10z"/><circle cx="8" cy="9" r="1"/></svg><span>A classificar</span><span class="nav-count" id="navClassificar" hidden></span></button>
-      <button type="button" class="tab" role="tab" id="tabNoticias" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="noticias"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span>Matérias</span></button>
+      <button type="button" class="tab" role="tab" id="tabValidacao" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="validacao"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m14 14 6 6M7 10l2 2 4-4"/></svg><span>Validar notícias</span><span class="nav-count" id="navValidacao" hidden></span></button>
+      <button type="button" class="tab" role="tab" id="tabClassificar" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="classificar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h9l9 9-8 8-10-10z"/><circle cx="8" cy="9" r="1"/></svg><span>Classificar notícias</span><span class="nav-count" id="navClassificar" hidden></span></button>
+      <button type="button" class="tab" role="tab" id="tabNoticias" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="noticias"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span>Acervo de notícias</span></button>
       <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 16v-3m3 3v-5m3 5v-2"/></svg><span>Relatório de imprensa</span></button>
       <button class="tab" role="tab" id="tabRgi" aria-controls="viewRgi" aria-selected="false" tabindex="-1" data-tab="rgi"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6v3H9zM8 5H5v16h14V5h-3M8 11l2 2 5-5M8 17h8"/></svg><span>Indicador RGI</span></button>
       <button class="tab" role="tab" id="tabColeta" aria-controls="viewColeta" aria-selected="false" tabindex="-1" data-tab="coleta" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Status da coleta</span></button>
@@ -595,14 +598,16 @@ a{color:var(--accent-ink)}
       </section>
       <section class="class-progress noprint" id="classProgress" aria-label="Progresso da classificação no período"></section>
 <div class="quick-wrap noprint">
-<div class="quick-filter-row" id="quickMaterias" role="group" aria-label="Filtros rápidos das matérias validadas">
-<button type="button" class="quick-filter" data-quick="" aria-pressed="true">Todas validadas <span class="qcount">—</span></button>
+<div class="quick-filter-row" id="quickMaterias" role="group" aria-label="Filtros rápidos do acervo">
+<button type="button" class="quick-filter" data-quick="" data-editorial="todas" aria-pressed="true">Todas <span class="qcount">—</span></button>
+<button type="button" class="quick-filter" data-quick="" data-editorial="pendente" aria-pressed="false">A validar <span class="qcount">—</span></button>
 <button type="button" class="quick-filter" data-quick="Pendente" aria-pressed="false">A classificar <span class="qcount">—</span></button>
 <button type="button" class="quick-filter" data-quick="Classificadas" aria-pressed="false">Classificadas <span class="qcount">—</span></button>
 <button type="button" class="quick-filter" data-quick="Positivo" aria-pressed="false">Positivas <span class="qcount">—</span></button>
 <button type="button" class="quick-filter" data-quick="Neutro" aria-pressed="false">Neutras <span class="qcount">—</span></button>
 <button type="button" class="quick-filter" data-quick="Negativo" aria-pressed="false">Negativas <span class="qcount">—</span></button>
-</div><div class="quick-caption">Contagens das validadas no período, antes dos demais filtros.</div>
+<button type="button" class="quick-filter" data-quick="" data-editorial="descartada" aria-pressed="false">Descartadas <span class="qcount">—</span></button>
+</div><div class="quick-caption">Contagens do acervo no período, antes dos demais filtros.</div>
 </div>
 <div class="materias-toolbar noprint">
         <div class="count" id="contagem" role="status" aria-live="polite"></div>
@@ -993,8 +998,8 @@ function kpis(){
     if(!acao)return '<div class="kpi" style="--kpi-color:'+cor+'"><h3>'+esc(label)+'</h3><div class="big">'+value+'</div><div class="sub">'+sub+'</div></div>';
     return '<button type="button" class="kpi" data-kpi="'+acao+'" aria-controls="viewNoticias" style="--kpi-color:'+cor+'"><span class="kpi-label">'+esc(label)+'</span><span class="big">'+value+'</span><span class="sub">'+sub+'</span><span class="kpi-desc">'+esc(desc)+'</span><span class="kpi-action">'+esc(link)+'<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>';
   };
-  $('kpis').innerHTML=card('Matérias validadas',t,esc(f.nome),'var(--accent-ink)','valida','Notícias cuja relação com a Unifesspa foi confirmada na triagem editorial.','Consultar matérias')+
-    card('Aguardando validação',rgi.pend,'Pertinência editorial a revisar','var(--pen)','pendente','Notícias coletadas que ainda precisam ter sua pertinência institucional confirmada.','Consultar pendências')+
+  $('kpis').innerHTML=card('Matérias validadas',t,esc(f.nome),'var(--pos)','valida','Notícias cuja relação com a Unifesspa foi confirmada na triagem editorial.','Consultar matérias')+
+    card('Aguardando validação',rgi.pend,'Pertinência editorial a revisar','var(--validacao)','pendente','Notícias coletadas que ainda precisam ter sua pertinência institucional confirmada.','Consultar pendências')+
     card('IN.PDI.81 · índice positivo',rgiPct(rgi.resultado),(rgi.disponivel?rgi.num+' / '+rgi.total+' validadas · '+rgi.tons.Pendente+' sem tom':'Base indisponível')+'<br>'+esc(rgi.situacao),'var(--pos)');
   $('editorialPanel').innerHTML='<h3>Situação do acervo</h3><p class="meta">Todos os registros do período, inclusive os não validados.</p>'+donutHtml([['Validadas',t,'var(--acervo-validado)'],['Pendentes',rgi.pend,'var(--acervo-pendente)'],['Descartadas',rgi.desc,'var(--acervo-descartado)']],triagem.length,'registros');
 }
@@ -1004,7 +1009,7 @@ function atualizarProgressoMaterias(){
  var contagens={'':t,Pendente:tons.Pendente,Classificadas:feitos,Positivo:tons.Positivo,Neutro:tons.Neutro,Negativo:tons.Negativo};
  $('classProgress').innerHTML='<div class="progress-top"><strong id="materiasProgressoTitulo">Progresso da classificação</strong><b>'+(!disponivel||!t?'—':pct1(feitos,t))+'</b></div>'+
  (disponivel&&t?'<progress aria-labelledby="materiasProgressoTitulo" value="'+feitos+'" max="'+t+'"></progress><div class="progress-counts"><span class="done">'+feitos+' classificadas</span><span class="todo">'+tons.Pendente+' a classificar</span><span>'+t+' validadas no período</span></div>':'<div class="meta">'+(disponivel?'Nenhuma matéria validada neste período.':'Progresso indisponível até sincronizar os dados.')+'</div>');
- $('quickMaterias').querySelectorAll('[data-quick]').forEach(function(b){var k=b.dataset.quick;b.querySelector('.qcount').textContent=disponivel?contagens[k]:'—';b.setAttribute('aria-pressed',String($('fEditorial').value==='valida'&&$('fTom').value===k&&!$('fDesc').checked));});
+ $('quickMaterias').querySelectorAll('[data-quick]').forEach(function(b){var k=b.dataset.quick,e=b.dataset.editorial||'valida',base=noPeriodo(todas(),faixa(periodoKey));b.querySelector('.qcount').textContent=disponivel?(e==='todas'?base.length:e==='valida'?contagens[k]:base.filter(function(r){return situacaoEditorial(r)===e;}).length):'—';b.setAttribute('aria-pressed',String($('fEditorial').value===e&&$('fTom').value===k&&!$('fDesc').checked));});
 }
 function estadoCard(r){var s=situacaoEditorial(r);return s==='descartada'?'descartada':s==='pendente'?'validacao':r.tom;}
 function statusCard(r){
@@ -1019,7 +1024,7 @@ function resumoCard(r){
  if(resumo.length>300){var limite=resumo.lastIndexOf(' ',300);resumo=resumo.slice(0,limite>200?limite:300)+'…';}
  return '<p class="article-summary">'+resumo.split(/(Universidade Federal do Sul e Sudeste do Pará|Unifesspa)/gi).map(function(t,i){return i%2?'<mark>'+esc(t)+'</mark>':esc(t);}).join('')+'</p>';
 }
-$('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;$('fEditorial').value='valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
+$('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;$('fEditorial').value=b.dataset.editorial||'valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
 $('ordemMaterias').addEventListener('change',lista);
 var historicoPedido=0;
 async function abrirHistorico(r){
@@ -1715,9 +1720,9 @@ function selecionarAba(aba){
   $('btnNew').hidden=aba!=='noticias';$('btnBol').hidden=aba!=='noticias';
   if(materias){
     $('viewNoticias').setAttribute('aria-labelledby',t.id);
-    $('tituloMaterias').textContent=aba==='validacao'?'Aguardando validação':aba==='classificar'?'A classificar':'Matérias';
-    $('introMaterias').textContent=aba==='validacao'?'Verifique a pertinência das notícias à Unifesspa.':aba==='classificar'?'Classifique o tom das matérias já validadas.':'Consulte as notícias validadas e suas classificações.';
-    $('fEditorial').value=aba==='validacao'?'pendente':'valida';$('fTom').value=aba==='classificar'?'Pendente':'';$('fDesc').checked=false;
+    $('tituloMaterias').textContent=aba==='validacao'?'Aguardando validação':aba==='classificar'?'A classificar':'Acervo de notícias';
+    $('introMaterias').textContent=aba==='validacao'?'Verifique a pertinência das notícias à Unifesspa.':aba==='classificar'?'Classifique o tom das matérias já validadas.':'Consulte todas as notícias coletadas, suas situações editoriais e classificações.';
+    $('fEditorial').value=aba==='validacao'?'pendente':aba==='classificar'?'valida':'todas';$('fTom').value=aba==='classificar'?'Pendente':'';$('fDesc').checked=false;
     $('fEditorial').disabled=aba!=='noticias';$('fTom').disabled=aba!=='noticias';
     $('quickMaterias').parentElement.hidden=aba!=='noticias';$('classProgress').hidden=aba==='validacao';
   }
@@ -1748,7 +1753,7 @@ $('toggleFiltros').onclick=function(){
   $('toggleFiltrosTexto').textContent=aberto?'Expandir':'Recolher';
   atualizarResumoFiltros();
 };
-$('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;$('fEditorial').value=abaAtiva==='validacao'?'pendente':'valida';$('fTom').value=abaAtiva==='classificar'?'Pendente':'';$('ordemMaterias').value='recente';lista();};
+$('limpar').onclick=function(){['q','fTom','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});$('fDesc').checked=false;$('fEditorial').value=abaAtiva==='validacao'?'pendente':abaAtiva==='classificar'?'valida':'todas';$('fTom').value=abaAtiva==='classificar'?'Pendente':'';$('ordemMaterias').value='recente';lista();};
 
 function eficienciaFontes(its){
   var validas=ativas(its), cont=Object.create(null), semFonte=0;
