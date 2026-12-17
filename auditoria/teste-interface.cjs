@@ -340,9 +340,10 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.todas().length),5);
  await page.locator('[data-tab="painel"]').click();
  assert.equal(await page.locator('#repercussaoPanel,#tomPanel,#alcancePanel,#rankingPanel').count(),0);
- await page.locator('#btnRankingCompleto').click();
+ assert.equal(await page.locator('#btnRankingCompleto').count(),0);
+ await page.locator('#tabRelatorio').click();
  assert.equal(await page.locator('#relatorioRanking').isVisible(),true);
- assert.equal(await page.locator('#relatorioRanking').evaluate(el=>document.activeElement===el),true);
+ assert.equal(await page.locator('#tabRelatorio').getAttribute('aria-selected'),'true');
  await page.locator('#tabPainel').click();
  assert.equal(await page.locator('#viewNoticias').isVisible(),false);
  const grupos=await page.evaluate(()=>{
