@@ -11,10 +11,10 @@
 :root{
   --bg:#eef0ef; --surface:#fff; --fg:#17251d; --muted:#586a5e; --line:#d7dcd8;
   --accent:#1d4ed8; --accent-ink:#163fb0; --accent-bg:#eaf0fd;
-  --pos:var(--tom-pos-ink); --pos-bg:#e3f4e8; --neu:var(--tom-neu); --neu-bg:#e9edf1; --neg:var(--tom-neg-ink); --neg-bg:#fbe6e6; --pen:#955b06; --pen-bg:#fdf3d6;
+  --pos:var(--tom-pos-ink); --pos-bg:#e3f4e8; --neu:var(--tom-neu-ink); --neu-bg:#e9edf1; --neg:var(--tom-neg-ink); --neg-bg:#fbe6e6; --pen:#955b06; --pen-bg:#fdf3d6;
   /* Paletas de dados independentes das cores de texto (contraste). */
-  --tom-pos:#0f9d58; --tom-neu:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308; --tom-pos-ink:#13763d; --tom-neg-ink:#b91c1c;
-  --validacao:#9a3412; --validacao-bg:#fff0e5; --acervo-validado:var(--pos); --acervo-pendente:var(--validacao); --acervo-descartado:var(--neu);
+  --tom-pos:#0f9d58; --tom-neu:#64748b; --tom-neu-ink:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308; --tom-pos-ink:#13763d; --tom-neg-ink:#b91c1c;
+  --validacao:#9a3412; --validacao-bg:#fff0e5; --cor-validacao:#ea580c; --cor-descarte:#18181b; --descarte-ink:#18181b; --descarte-bg:#e9e9eb; --acervo-validado:var(--tom-pos); --acervo-pendente:var(--cor-validacao); --acervo-descartado:var(--cor-descarte);
   --trend:#0878e8;
   --shadow:0 14px 36px -26px rgba(4,32,16,.45); --font:'Montserrat',Arial,Helvetica,sans-serif;
 }
@@ -22,7 +22,7 @@
   --bg:#10140f; --surface:#1a211a; --fg:#e9efea; --muted:#9db0a2; --line:#2c352c;
   --accent:#5b8bf0; --accent-ink:#8bb0f5; --accent-bg:#1b2436;
   --pos:#5fd486; --pos-bg:#16301f; --neu:#a3b1c2; --neu-bg:#242c35; --neg:#ff8a8a; --neg-bg:#3a1c1c; --pen:#f0c456; --pen-bg:#352d14;
-  --validacao:#fdba74; --validacao-bg:#432619; --trend:#56aaff;
+  --cor-descarte:#d4d4d8; --descarte-ink:#e4e4e7; --descarte-bg:#27272a; --validacao:#fdba74; --validacao-bg:#432619; --trend:#56aaff;
   --shadow:0 14px 36px -26px rgba(0,0,0,.8);
 }}
 *{box-sizing:border-box}
@@ -241,7 +241,7 @@ a{color:var(--accent-ink)}
 .periodbar{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:22px}
 #viewPainel .kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 #viewPainel .kpi{border-top:4px solid var(--kpi-color,var(--accent));padding:14px 16px;min-width:0}
-#viewPainel .kpi .big{color:var(--kpi-color,var(--accent-ink));font-variant-numeric:tabular-nums}
+#viewPainel .kpi .big{color:var(--kpi-ink,var(--accent-ink));font-variant-numeric:tabular-nums}
 #viewPainel .kpi h3,#viewPainel .kpi-label{line-height:1.4}
 #viewPainel button.kpi{display:flex;flex-direction:column;align-items:flex-start;text-align:left;cursor:pointer;width:100%;font:inherit;gap:0}
 #viewPainel button.kpi:hover{border-color:var(--kpi-color);box-shadow:0 4px 16px -12px var(--kpi-color)}
@@ -402,7 +402,7 @@ a{color:var(--accent-ink)}
      O padding lateral continua presente mesmo se a margem da folha for zerada.
      As margens verticais de cada página e os rodapés dependem do @page. */
   @page{size:A4;margin:18mm 8mm 19mm;@bottom-left{content:"ASCOM · Unifesspa";font:9pt Montserrat,Arial,sans-serif;color:#586a5e;padding-left:10mm}@bottom-right{content:"Página " counter(page) " / " counter(pages);font:9pt Montserrat,Arial,sans-serif;color:#586a5e;padding-right:10mm}}
-  :root{--bg:#f4f5f4;--surface:#fff;--fg:#17251d;--muted:#46564a;--line:#d7dcd8;--accent:#1d4ed8;--accent-ink:#163fb0;--pos:var(--tom-pos-ink);--neu:var(--tom-neu);--neg:var(--tom-neg-ink);--pen:#955b06;--pen-bg:#fdf3d6;--pos-bg:#e3f4e8;--trend:#0878e8}
+  :root{--bg:#f4f5f4;--surface:#fff;--fg:#17251d;--muted:#46564a;--line:#d7dcd8;--accent:#1d4ed8;--accent-ink:#163fb0;--pos:var(--tom-pos-ink);--neu:var(--tom-neu-ink);--neg:var(--tom-neg-ink);--pen:#955b06;--pen-bg:#fdf3d6;--pos-bg:#e3f4e8;--trend:#0878e8}
   #appClipping{display:block;min-height:0}.app-nav{display:none!important}#appClipping>main.wrap{max-width:none;width:100%;box-sizing:border-box;padding:4mm 10mm}.periodbar{border:0}
   body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
   body.geral-print #viewRgi,body.rgi-print #viewRelatorio{display:none!important}
@@ -454,7 +454,7 @@ a{color:var(--accent-ink)}
 #viewNoticias .quick-filter{display:inline-flex;gap:6px;align-items:center;min-height:35px;border:1px solid var(--line);border-radius:9px;padding:6px 10px;background:var(--surface);font:600 12px var(--font);cursor:pointer;color:var(--fg)}
 #viewNoticias .quick-filter .qcount{font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums}
 .app-nav #navValidacao,#viewNoticias .quick-filter[data-editorial="pendente"]{color:var(--validacao);background:var(--validacao-bg)}
-#viewNoticias .quick-filter[data-editorial="descartada"]{color:var(--neu);background:var(--neu-bg)}
+#viewNoticias .quick-filter[data-editorial="descartada"]{color:var(--descarte-ink);background:var(--descarte-bg)}
 #viewNoticias .quick-filter[data-quick="Classificadas"]{color:var(--pos);background:var(--pos-bg)}
 #viewNoticias .quick-filter[data-quick="Pendente"]{background:var(--pen-bg);color:var(--pen)}
 #viewNoticias .quick-filter[data-quick="Positivo"]{background:var(--pos-bg);color:var(--pos)}
@@ -469,11 +469,11 @@ a{color:var(--accent-ink)}
 #viewNoticias .order-materias select{width:auto;max-width:100%;padding:6px 8px;font-size:12px;border-radius:8px}
 #viewNoticias .item{--card-status:var(--line);border-inline-start:5px solid var(--card-status);padding:12px 15px;min-width:0}
 #viewNoticias .item[data-estado="Positivo"]{--card-status:var(--tom-pos)}
-#viewNoticias .item[data-estado="Neutro"]{--card-status:#64748b}
+#viewNoticias .item[data-estado="Neutro"]{--card-status:var(--tom-neu)}
 #viewNoticias .item[data-estado="Negativo"]{--card-status:var(--tom-neg)}
-#viewNoticias .item[data-estado="Pendente"]{--card-status:#eab308;background:#fffbeb}
-#viewNoticias .item[data-estado="validacao"]{--card-status:#ea580c}
-#viewNoticias .item[data-estado="descartada"]{--card-status:#94a3b8}
+#viewNoticias .item[data-estado="Pendente"]{--card-status:var(--tom-pendente);background:#fffbeb}
+#viewNoticias .item[data-estado="validacao"]{--card-status:var(--cor-validacao)}
+#viewNoticias .item[data-estado="descartada"]{--card-status:var(--cor-descarte)}
 @media(prefers-color-scheme:dark){#viewNoticias .item[data-estado="Pendente"]{background:var(--pen-bg)}}
 #viewNoticias .item.sel{border-inline-start-color:var(--card-status)}
 #viewNoticias .item .row1{gap:6px 8px}
@@ -482,7 +482,7 @@ a{color:var(--accent-ink)}
 #viewNoticias .art-status.sem-tom{color:var(--pen);background:var(--pen-bg);border-color:currentColor}
 #viewNoticias .art-status.validacao{color:var(--validacao);background:var(--validacao-bg)}
 @media(prefers-color-scheme:dark){#viewNoticias .art-status.validacao{color:var(--validacao);background:var(--validacao-bg)}}
-#viewNoticias .art-status.descartada{background:var(--neu-bg);color:var(--fg)}
+#viewNoticias .art-status.descartada{background:var(--descarte-bg);color:var(--descarte-ink)}
 #viewNoticias .tone-status{font-size:11.5px;font-weight:700;color:var(--muted)}
 #viewNoticias .item h3{margin:7px 0 5px}
 #viewNoticias .article-summary{font-size:12.5px;color:var(--muted);margin:7px 0;line-height:1.55}
@@ -697,7 +697,7 @@ var selBol=[], editing={};
  function syncUi(){
    var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
    if(!acesso){$('historicoBody').textContent='';['dlgLote','dlgNew','dlgBol','dlgHistorico'].forEach(function(id){if($(id).open)$(id).close();});}
-   var admin=acesso&&sync.perfil==='administrador';$('tabColeta').hidden=!admin;if(!admin&&abaAtiva==='coleta')selecionarAba('painel');
+   var admin=acesso&&sync.perfil==='administrador';$('quickMaterias').querySelector('[data-editorial="descartada"]').hidden=!admin;$('fEditorial').querySelector('option[value="descartada"]').hidden=!admin;$('tabColeta').hidden=!admin;if(!admin&&abaAtiva==='coleta')selecionarAba('painel');
    $('syncIdentidade').textContent=acesso?(sync.email||'Usuário conectado'):'';
    $('syncModo').textContent=sync&&sync.perfil?sync.perfil.charAt(0).toUpperCase()+sync.perfil.slice(1):'';
    $('syncSair').hidden=!shared;
@@ -967,7 +967,7 @@ function filtrar(){
   var f=faixa(periodoKey), q=$('q').value.trim().toLowerCase();
   var tom=$('fTom').value,as=$('fAssunto').value,al=$('fAlcance').value,ve=$('fVeic').value,or=$('fOrigem').value,desc=$('fDesc').checked;
   return noPeriodo(todas(),f).filter(function(r){
-    var editorial=$('fEditorial').value||'valida'; if(editorial!=='todas'&&situacaoEditorial(r)!==editorial&&!(desc&&situacaoEditorial(r)==='descartada'))return false;
+    if(situacaoEditorial(r)==='descartada'&&(!sync||sync.perfil!=='administrador'))return false; var editorial=$('fEditorial').value||'valida'; if(editorial!=='todas'&&situacaoEditorial(r)!==editorial&&!(desc&&situacaoEditorial(r)==='descartada'))return false;
     if(q&&((r.titulo||'')+' '+(r.veiculo||'')+' '+(r.veiculo_original||'')).toLowerCase().indexOf(q)<0) return false;
     if(tom==='Classificadas'?(situacaoEditorial(r)!=='valida'||r.tom==='Pendente'):(tom&&r.tom!==tom)) return false;
     if(as&&(as==='-'?r.assunto:r.assunto!==as)) return false;
@@ -994,9 +994,9 @@ function kpis(){
   var f=faixaAnual(), all=todas(), triagem=noPeriodo(all,f), cur=ativas(triagem), t=cur.length, tons=porTom(cur);
   $('recortePainel').textContent='Exercício '+f.ini.slice(0,4)+(f.parcial?' · dados até '+fmt(f.fim):'')+'.';
   var rgi=rgiDados(all,f,rgiDisponivel());
-  var card=function(label,value,sub,cor,acao,desc,link){
-    if(!acao)return '<div class="kpi" style="--kpi-color:'+cor+'"><h3>'+esc(label)+'</h3><div class="big">'+value+'</div><div class="sub">'+sub+'</div></div>';
-    return '<button type="button" class="kpi" data-kpi="'+acao+'" aria-controls="viewNoticias" style="--kpi-color:'+cor+'"><span class="kpi-label">'+esc(label)+'</span><span class="big">'+value+'</span><span class="sub">'+sub+'</span><span class="kpi-desc">'+esc(desc)+'</span><span class="kpi-action">'+esc(link)+'<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>';
+  var card=function(label,value,sub,cor,acao,desc,link){var ink=cor;cor=acao==='valida'?'var(--tom-pos)':acao==='pendente'?'var(--cor-validacao)':acao==='classificar'?'var(--tom-pendente)':cor;
+    if(!acao)return '<div class="kpi" style="--kpi-color:'+cor+';--kpi-ink:'+ink+'"><h3>'+esc(label)+'</h3><div class="big">'+value+'</div><div class="sub">'+sub+'</div></div>';
+    return '<button type="button" class="kpi" data-kpi="'+acao+'" aria-controls="viewNoticias" style="--kpi-color:'+cor+';--kpi-ink:'+ink+'"><span class="kpi-label">'+esc(label)+'</span><span class="big">'+value+'</span><span class="sub">'+sub+'</span><span class="kpi-desc">'+esc(desc)+'</span><span class="kpi-action">'+esc(link)+'<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>';
   };
   $('kpis').innerHTML=card('Matérias validadas',t,esc(f.nome),'var(--pos)','valida','Notícias cuja relação com a Unifesspa foi confirmada na triagem editorial.','Consultar matérias')+
     card('Aguardando validação',rgi.pend,'Pertinência editorial a revisar','var(--validacao)','pendente','Notícias coletadas que ainda precisam ter sua pertinência institucional confirmada.','Consultar pendências')+
@@ -1009,7 +1009,7 @@ function atualizarProgressoMaterias(){
  var contagens={'':t,Pendente:tons.Pendente,Classificadas:feitos,Positivo:tons.Positivo,Neutro:tons.Neutro,Negativo:tons.Negativo};
  $('classProgress').innerHTML='<div class="progress-top"><strong id="materiasProgressoTitulo">Progresso da classificação</strong><b>'+(!disponivel||!t?'—':pct1(feitos,t))+'</b></div>'+
  (disponivel&&t?'<progress aria-labelledby="materiasProgressoTitulo" value="'+feitos+'" max="'+t+'"></progress><div class="progress-counts"><span class="done">'+feitos+' classificadas</span><span class="todo">'+tons.Pendente+' a classificar</span><span>'+t+' validadas no período</span></div>':'<div class="meta">'+(disponivel?'Nenhuma matéria validada neste período.':'Progresso indisponível até sincronizar os dados.')+'</div>');
- $('quickMaterias').querySelectorAll('[data-quick]').forEach(function(b){var k=b.dataset.quick,e=b.dataset.editorial||'valida',base=noPeriodo(todas(),faixa(periodoKey));b.querySelector('.qcount').textContent=disponivel?(e==='todas'?base.length:e==='valida'?contagens[k]:base.filter(function(r){return situacaoEditorial(r)===e;}).length):'—';b.setAttribute('aria-pressed',String($('fEditorial').value===e&&$('fTom').value===k&&!$('fDesc').checked));});
+ $('quickMaterias').querySelectorAll('[data-quick]').forEach(function(b){var k=b.dataset.quick,e=b.dataset.editorial||'valida',base=noPeriodo(todas(),faixa(periodoKey));b.querySelector('.qcount').textContent=disponivel?(e==='todas'?base.filter(function(r){return sync&&sync.perfil==='administrador'||situacaoEditorial(r)!=='descartada';}).length:e==='valida'?contagens[k]:base.filter(function(r){return situacaoEditorial(r)===e;}).length):'—';b.setAttribute('aria-pressed',String($('fEditorial').value===e&&$('fTom').value===k&&!$('fDesc').checked));});
 }
 function estadoCard(r){var s=situacaoEditorial(r);return s==='descartada'?'descartada':s==='pendente'?'validacao':r.tom;}
 function statusCard(r){
@@ -1024,7 +1024,7 @@ function resumoCard(r){
  if(resumo.length>300){var limite=resumo.lastIndexOf(' ',300);resumo=resumo.slice(0,limite>200?limite:300)+'…';}
  return '<p class="article-summary">'+resumo.split(/(Universidade Federal do Sul e Sudeste do Pará|Unifesspa)/gi).map(function(t,i){return i%2?'<mark>'+esc(t)+'</mark>':esc(t);}).join('')+'</p>';
 }
-$('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;$('fEditorial').value=b.dataset.editorial||'valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
+$('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;if(b.dataset.editorial==='descartada'&&(!sync||sync.perfil!=='administrador'))return; if(b.dataset.editorial==='descartada'){['q','fAssunto','fAlcance','fVeic','fOrigem'].forEach(function(id){$(id).value='';});tipoPeriodo='y';periodoKey='y:'+anoPeriodo;montarPeriodos();} $('fEditorial').value=b.dataset.editorial||'valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
 $('ordemMaterias').addEventListener('change',lista);
 var historicoPedido=0;
 async function abrirHistorico(r){
@@ -1085,7 +1085,7 @@ $('lista').addEventListener('click',async function(e){
   else if(act==='remover-tom'){if(situacaoEditorial(it)!=='valida'||it.tom==='Pendente')return;if(!confirm('Remover a classificação de tom desta matéria? Ela voltará à fila A classificar.'))return;await setOver(id,{tom:'',revisado:false},expected);}
   else if(act==='det'){ editing[id]=!editing[id]; }
   else if(act==='bol'){ if(situacaoEditorial(it)!=='valida'){alert('Inclua apenas notícias validadas no boletim.');return;} var i=selBol.indexOf(id); if(i>=0) selBol.splice(i,1); else selBol.push(id); $('bolN').textContent=selBol.length; }
-  else if(act==='desc'){ await setOver(id,it.descartada?{descartada:false,situacao_editorial:'pendente'}:{descartada:true},expected); }
+  else if(act==='desc'){ if(situacaoEditorial(it)==='descartada'&&sync.perfil!=='administrador')return; await setOver(id,it.descartada?{descartada:false,situacao_editorial:'pendente'}:{descartada:true},expected); }
   atualizar();
 });
 $('lista').addEventListener('change',async function(e){
