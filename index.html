@@ -1769,7 +1769,7 @@ function atualizar(){ var y=window.scrollY; var anual=noPeriodo(todas(),faixaAnu
 
 document.querySelector('.tabs').addEventListener('keydown',function(e){
   if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
-  var tabs=Array.from(this.querySelectorAll('[role="tab"]')), i=tabs.indexOf(document.activeElement);
+  var tabs=Array.from(this.querySelectorAll('[role="tab"]:not([hidden])')), i=tabs.indexOf(document.activeElement);
   if(i<0)return;
   e.preventDefault();
   var next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(['ArrowRight','ArrowDown'].includes(e.key)?1:-1)+tabs.length)%tabs.length;
@@ -1793,7 +1793,7 @@ Promise.all([
     resumo+='<p>Uma consulta bem-sucedida pode não retornar notícias novas. Falhas não significam ausência de cobertura jornalística.</p>';
     var fontes=coleta.saude_fontes||{}, nomes=Object.keys(fontes);
     if(nomes.length){
-      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Novas validadas</th><th scope="col">Pendentes</th><th scope="col">Situação</th><th scope="col">Erros registrados</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+esc(f.novas_validas==null?'—':f.novas_validas)+'</td><td>'+esc(f.pendentes==null?'—':f.pendentes)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?(f.avisos?'Com avisos':'Sem falhas'):f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td><td>'+esc([...(Array.isArray(f.erros)?f.erros:[]),...(Array.isArray(f.avisos)?f.avisos:typeof f.avisos==='string'?[f.avisos]:f.avisos?['Aviso sem detalhe registrado na coleta']:[])].join('; ')||'—')+'</td></tr>';}).join('')+'</tbody></table></div>';
+      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Novas validadas</th><th scope="col">Pendentes</th><th scope="col">Situação</th><th scope="col">Erros registrados</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+esc(f.novas_validas==null?'—':f.novas_validas)+'</td><td>'+esc(f.pendentes==null?'—':f.pendentes)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?(f.avisos?'Com avisos':'Sem falhas'):f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td><td>'+esc([...(Array.isArray(f.erros)?f.erros.map(function(e){return e==='ParseError HTTP 4'?'ParseError (código 4 do parser; HTTP não confirmado)':e;}):[]),...(Array.isArray(f.detalhes_avisos)?f.detalhes_avisos:f.avisos?(Array.isArray(coleta.avisos)?coleta.avisos.filter(function(av){return av.startsWith(n.replace(/ \(sitemap\)$/,'')+':');}):[]):[])].join('; ')||'—')+'</td></tr>';}).join('')+'</tbody></table></div>';
     } else resumo+='<p>Detalhamento por fonte disponível após uma coleta com a nova versão do coletor.</p>';
     $('saudeColetaBody').innerHTML=resumo;
   }
