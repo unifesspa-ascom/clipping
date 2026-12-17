@@ -11,7 +11,7 @@ class ClippingSync{
  reset(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.email='';this.persistId='';}
  clear(){try{if(this.persistId&&stored()?.id===this.persistId)localStorage.removeItem(STORAGE);}catch(e){}this.reset();}
  remember(){if(!this.persistId)return;try{localStorage.setItem(STORAGE,JSON.stringify({id:this.persistId,token:this.token,refresh:this.refresh,expires:this.expires}));}catch(e){this.persistId='';}}
- adopt(v){this.persistId=v.id;this.token=v.token;this.refresh=v.refresh;this.expires=v.expires;}
+ adopt(v){this.persistId=v.id;this.token=v.token;this.refresh=v.refresh;this.expires=v.expires;try{const p=this.token.split('.')[1];const claims=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(p.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));this.email=typeof claims.email==='string'?claims.email:'';}catch(e){/* Identificação apenas visual; autorização permanece no servidor. */}}
  checkStored(){if(!this.persistId)return;const v=stored();if(!v||v.id!==this.persistId){this.reset();throw Object.assign(Error('Sessão encerrada neste navegador'),{status:401});}this.adopt(v);}
  async restore(){const v=stored();if(!v||!navigator.locks?.request)return false;this.adopt(v);try{await this.load();return true;}catch(e){if([400,401,403].includes(e.status))this.clear();else this.reset();throw e;}}
  async request(path,options={}){
@@ -22,7 +22,7 @@ class ClippingSync{
   if(!r.ok){const e=new Error('Falha na comunicação com o banco');e.status=r.status;throw e;}
   return r.status===204?null:r.json();
  }
- session(res){if(!res?.access_token||!res.refresh_token)throw Error('Sessão inválida');this.token=res.access_token;this.refresh=res.refresh_token;this.expires=Date.now()+Number(res.expires_in||3600)*1000;}
+ session(res){if(!res?.access_token||!res.refresh_token)throw Error('Sessão inválida');this.token=res.access_token;this.refresh=res.refresh_token;this.expires=Date.now()+Number(res.expires_in||3600)*1000;this.email=res.user?.email||this.email;}
  async renew(){return locked(async()=>{this.checkStored();if(this.expires>=Date.now()+30000)return;if(!this.refresh)throw Object.assign(Error('Sessão expirada'),{status:401});try{this.session(await this.request('/auth/v1/token?grant_type=refresh_token',{auth:false,method:'POST',body:{refresh_token:this.refresh}}));this.remember();}catch(e){if([400,401,403].includes(e.status)){this.clear();e.status=401;}throw e;}});}
  async login(email,password,persist=false){this.clear();try{this.session(await this.request('/auth/v1/token?grant_type=password',{auth:false,method:'POST',body:{email,password}}));await this.load();this.email=email;await locked(async()=>{if(persist&&navigator.locks?.request){this.persistId=crypto.randomUUID();this.remember();}else{try{localStorage.removeItem(STORAGE);}catch(e){}}});}catch(e){this.clear();throw e;}}
  async logout(){try{if(this.token)await this.request('/auth/v1/logout?scope=local',{method:'POST'});}finally{await locked(async()=>this.clear());}}
