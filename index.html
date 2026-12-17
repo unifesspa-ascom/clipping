@@ -1016,6 +1016,13 @@ function resumoCard(r){
 }
 $('quickMaterias').addEventListener('click',function(e){var b=e.target.closest('[data-quick]');if(!b)return;$('fEditorial').value='valida';$('fDesc').checked=false;$('fTom').value=b.dataset.quick;lista();});
 $('ordemMaterias').addEventListener('change',lista);
+function autoriaCard(r){
+ var a=sync&&sync.autoria&&sync.autoria[r.id], partes=[];
+ if(a&&Number(a.versao)!==Number(sharedVersion(r.id)))a=null;
+ if(r.tom!=='Pendente'&&situacaoEditorial(r)==='valida')partes.push(a&&a.tom===r.tom&&a.classificador?'Classificada por '+a.classificador+' · '+coletaLocal(a.classificado_em):'Autoria da classificação não registrada ou aguardando sincronização');
+ if(a&&a.ultimo_editor)partes.push('Última alteração por '+a.ultimo_editor+' · '+coletaLocal(a.alterado_em));
+ return partes.length?'<div class="meta" style="margin-top:8px;overflow-wrap:anywhere">'+partes.map(esc).join(' <span aria-hidden="true">|</span> ')+'</div>':'';
+}
 function lista(){
  atualizarResumoFiltros();
  atualizarProgressoMaterias();
@@ -1043,7 +1050,7 @@ function lista(){
       (editorial!=='descartada'?'<label class="editorial-control">Situação editorial <select data-f="situacao_editorial" aria-label="Situação editorial">'+[['valida','Notícia validada'],['pendente','Aguardando validação']].map(function(x){return '<option value="'+x[0]+'"'+(editorial===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label>':'')+
       '<button class="btn small" type="button" data-act="bol"'+(editorial!=='valida'?' disabled':'')+'>'+(on?'✓ No boletim':'+ Boletim')+'</button>'+
       '<button class="btn small" type="button" data-act="desc">'+(r.descartada?'Restaurar para revisão':'Descartar')+'</button></div>'+
-    '</article>';
+    autoriaCard(r)+'</article>';
   }).join('');
   if(shared)syncUi();
 }
