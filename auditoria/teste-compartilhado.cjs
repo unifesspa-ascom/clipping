@@ -125,7 +125,11 @@ const server=http.createServer((req,res)=>{
  await item(a).locator('[data-act="historico"]').click();await a.waitForFunction(()=>document.querySelector('#historicoBody').textContent.includes('admin@example.invalid'));assert.match(await a.locator('#historicoBody').innerText(),/Pendente.*Positivo/s);await a.locator('#dlgHistorico [data-close]').click();
  await tone(b,'Negativo').click();await b.waitForFunction(()=>document.querySelector('#syncStatus').textContent.includes('Conflito'));assert.equal(writes,1);
  await b.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Positivo'));
- await b.locator('#btnLote').click();await b.locator('[data-lote="Neutro"]').click();await b.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
+ await b.locator('#btnLote').click();
+ const tituloFila=await b.locator('#loteBody h4').innerText();
+ await b.locator('[data-lote="pular"]').click();assert.match(await b.locator('#loteBody').innerText(),/Fim da fila/);assert.equal(writes,1);
+ await b.locator('[data-lote="voltar"]').click();assert.equal(await b.locator('#loteBody h4').innerText(),tituloFila);assert.equal(writes,1);
+ await b.locator('[data-lote="Neutro"]').click();await b.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
  assert.equal(writes,2);await b.locator('[data-lote="fim"]').click();
  await a.clock.fastForward(15000);await a.waitForFunction(()=>window.__clip.todas().some(x=>x.tom==='Neutro'));
  await a.locator('#tabRgi').click();assert.match(await a.locator('#rgiRelatorio').innerText(),/100%/);
