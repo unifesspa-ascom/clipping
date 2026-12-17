@@ -189,7 +189,7 @@ O cron foi alterado para 20h43 de Marabá (23h43 UTC). O GitHub Actions pode atr
 
 ### Fila de revisão de pertinência
 
-Na aba Matérias, o botão Revisar pertinência aparece quando há pendências no recorte e nos filtros atuais. O botão correspondente no RGI abre a fila anual. Cada item apresenta título, fonte, data, resumo, link e motivo da pendência. Teclas 1/2/3: validar, descartar, manter pendente e avançar; seta direita pula, Z desfaz a última decisão registrada na sessão, Esc fecha. A classificação de sentimento continua separada. A gravação utiliza a versão da revisão compartilhada para detectar conflitos; nenhum descarte ou validação ocorre sem ação do usuário. A fila mostra decisões registradas e itens não decididos, inclusive ao terminar.
+A fila de revisão de pertinência fica na aba Validar notícias. O botão Revisar pertinência aparece quando há pendências no período e nos filtros atuais; os botões de triagem do Indicador RGI abrem filas do exercício anual. Cada item apresenta título, fonte, data, resumo, link e motivo da pendência. Teclas 1/2/3: validar, descartar ou manter pendente e avançar; seta direita pula, Z desfaz a última decisão registrada na sessão, Esc fecha. A classificação de sentimento continua separada. A gravação utiliza a versão da revisão compartilhada para detectar conflitos; nenhum descarte ou validação ocorre sem ação do usuário. A fila mostra decisões registradas e itens não decididos, inclusive ao terminar.
 
 ### Operação editorial — atualização de 17/12/2026
 
