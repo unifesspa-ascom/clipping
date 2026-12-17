@@ -1135,7 +1135,7 @@ $('btnLote').onclick=function(){abrirLote('tom');};
 $('btnValidarLote').onclick=function(){abrirLote('pertinencia');};
 
 /* Avaliação em páginas: decisões explícitas, persistência individual com controle de versão. */
-var multiFila=[],multiInicio=0,multiSalvos=0,multiGravando=false;
+var multiFila=[],multiInicio=0,multiSalvos=0,multiGravando=false,multiInterrompido=false;
 var MULTI_TAMANHO=10;
 function avaliaveisNaTela(){
   var ids=new Set();
@@ -1181,6 +1181,7 @@ function multiStatus(){
   $('multiProximo').disabled=multiGravando||n>0;
 }
 function pintarMultiLote(){
+  multiInterrompido=false;
   var total=multiFila.length,fim=Math.min(total,multiInicio+MULTI_TAMANHO);
   if(multiInicio>=total){
     $('loteBody').innerHTML='<div class="empty" tabindex="-1">Fim da fila. '+multiSalvos+' decisões confirmadas. Matérias sem decisão permanecem disponíveis na lista.</div>';
@@ -1203,7 +1204,7 @@ function pintarMultiLote(){
   multiStatus();if($('dlgLote').open)focarMulti(0);
 }
 async function salvarMultiLote(){
-  if(multiGravando||!sharedCanEdit())return;
+  if(multiGravando||multiInterrompido||!sharedCanEdit())return;
   var decisoes=multiEscolhas().map(function(s){return {r:multiFila[Number(s.dataset.multiPos)],acao:s.value};});
   if(!decisoes.length)return;
   if(!confirm('Gravar '+decisoes.length+' decisões editoriais? As matérias sem decisão não serão alteradas.'))return;
@@ -1217,19 +1218,21 @@ async function salvarMultiLote(){
       var patch=multiPatch(d.r,d.acao);
       if(!patch||!await setOver(d.r.id,patch,d.r.syncVersao)){falhou=true;break;}
       confirmados++;multiSalvos++;
+      var salvo=$('loteBody').querySelector('[data-multi-pos="'+multiFila.indexOf(d.r)+'"]');if(salvo){salvo.value='';salvo.closest('.avaliacao-linha').insertAdjacentHTML('beforeend','<p class="meta" role="status">✓ Decisão confirmada</p>');}
       if($('avaliacaoStatus'))$('avaliacaoStatus').textContent=confirmados+' de '+decisoes.length+' decisões confirmadas neste lote';
     }
   }finally{
     multiGravando=false;$('dlgLote').querySelector('[data-close]').disabled=false;
     if(falhou||!sharedReady){
-      if($('dlgLote').open)$('dlgLote').close();
-      alert(confirmados+' de '+decisoes.length+' decisões confirmadas. As demais não foram confirmadas. Confira o estado atualizado antes de reabrir o lote.');
+      multiInterrompido=true;
+      if($('dlgLote').open){$('multiSalvar').disabled=true;$('multiProximo').disabled=true;$('avaliacaoStatus').textContent=confirmados+' de '+decisoes.length+' decisões confirmadas. As escolhas restantes estão visíveis, mas não confirmadas. Confira os dados atualizados antes de fechar e reabrir o lote.';}
+      else alert(confirmados+' de '+decisoes.length+' decisões confirmadas. Confira as demais após entrar novamente.');
     }else{multiInicio+=MULTI_TAMANHO;pintarMultiLote();}
   }
 }
 $('btnMultiLote').onclick=abrirMultiLote;
 $('dlgLote').addEventListener('keydown',function(e){
-  if(modoLote!=='multiplo'||multiGravando||e.repeat||e.altKey)return;
+  if(modoLote!=='multiplo'||multiGravando||multiInterrompido||e.repeat||e.altKey)return;
   if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){
     e.preventDefault();if($('multiSalvar')&&!$('multiSalvar').disabled)salvarMultiLote();return;
   }
