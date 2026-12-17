@@ -435,7 +435,7 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>{const ev=window.__clip.evolucao([],{ini:'2026-11-01',fim:'2026-11-01'});return /NaN|Infinity/.test(window.__clip.tendenciaHtml(ev));}),false);
  for(const width of [320,390,768,1280]){
    await page.setViewportSize({width,height:900});
-   for(const tab of ['painel','noticias','relatorio','rgi']){
+   for(const tab of ['painel','validacao','classificar','noticias','relatorio','rgi']){
      await page.locator('[data-tab="'+tab+'"]').click();
      const size=await page.evaluate(()=>({w:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth}));
      assert(size.scroll<=size.w+1,'Overflow '+width+'px '+tab+': '+JSON.stringify(size));
@@ -466,6 +466,8 @@ const server=http.createServer((req,res)=>{
  if(!await page.locator('#appClipping').isVisible())await entrar();
  assert.equal(await page.locator('#anoPeriodo').inputValue(),'2027');
  assert.equal(await page.locator('#anoPeriodo option[value="2026"]').count(),1);
+ assert.equal(await page.locator('#tabNoticias').getAttribute('aria-selected'),'true');
+ await page.locator('#tabPainel').click();
  assert.match(await page.locator('#recortePainel').innerText(),/Exercício 2027/);
  await page.locator('#tabNoticias').click();
  await page.locator('#tipoPeriodo').selectOption('m');
