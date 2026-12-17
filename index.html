@@ -13,8 +13,8 @@
   --accent:#1d4ed8; --accent-ink:#163fb0; --accent-bg:#eaf0fd;
   --pos:#15803d; --pos-bg:#e3f4e8; --neu:#64748b; --neu-bg:#e9edf1; --neg:#c62828; --neg-bg:#fbe6e6; --pen:#a16207; --pen-bg:#fdf3d6;
   /* Paletas de dados independentes das cores de texto (contraste). */
-  --tom-pos:#0f9d58; --tom-neu:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308;
-  --acervo-validado:#0878e8; --acervo-pendente:#f59e0b; --acervo-descartado:#d946a6;
+  --tom-pos:#0f9d58; --tom-neu:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308; --tom-pos-ink:#13763d; --tom-neg-ink:#b91c1c;
+  --acervo-validado:#0878e8; --acervo-pendente:var(--tom-pendente); --acervo-descartado:#d946a6;
   --trend:#0878e8;
   --shadow:0 14px 36px -26px rgba(4,32,16,.45); --font:'Montserrat',Arial,Helvetica,sans-serif;
 }
@@ -146,7 +146,7 @@ dialog::backdrop{background:rgba(10,20,15,.55)}
 .rep table.larga{max-width:none}
 .rep th,.rep td{padding:4px 7px;border-bottom:1px solid var(--line);text-align:left}
 .rep th{font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);font-weight:700}
-.rep td.n,.rep th.n{text-align:right;font-variant-numeric:tabular-nums}
+.rep td.n,.rep th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;overflow-wrap:normal;word-break:normal}.rep table.larga th:first-child.n,.rep table.larga td:first-child.n{min-width:2.5em}
 .rep tfoot td{font-weight:700;border-top:1px solid var(--line);border-bottom:0}
 .rep .pos{color:var(--pos);font-weight:700}.rep .neg{color:var(--neg);font-weight:700}
 .rep .capa{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
@@ -233,7 +233,7 @@ a{color:var(--accent-ink)}
 .app-nav .tabs{display:flex;flex-direction:column;gap:8px;margin:0}
 .app-nav .tab{display:flex;align-items:center;gap:10px;text-align:left;padding:13px 12px;border:1px solid transparent;border-radius:10px;min-height:48px;color:var(--fg);font-size:13px}
 .app-nav .tab svg{width:21px;height:21px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.app-nav .tab:hover{background:var(--accent-bg)}
+@media(hover:hover) and (pointer:fine){.app-nav .tab:not([aria-selected=true]):hover{border-color:var(--line);text-decoration:underline;text-underline-offset:3px}}
 .app-nav .tab[aria-selected=true]{background:var(--accent-bg);border-color:var(--accent);color:var(--accent-ink);font-weight:800}
 .page-heading{margin:0 0 4px;font-size:24px;line-height:1.25;font-weight:800}
 .dashboard-intro{margin:0 0 16px;color:var(--muted);font-size:12.5px}
@@ -487,9 +487,9 @@ a{color:var(--accent-ink)}
 #viewNoticias .item .tomctl{border:0;background:transparent;gap:5px;overflow:visible;flex-wrap:wrap;max-width:100%}
 #viewNoticias .item .tomctl button{border:1px solid var(--line);border-radius:7px;padding:7px 10px;background:var(--surface);color:var(--fg);font-size:12px;min-height:34px}
 #viewNoticias .item .tomctl button:hover:not(:disabled){border-color:var(--accent-ink)}
-#viewNoticias .item .tomctl button.on.Positivo{color:#fff;background:#13763d;border-color:#13763d}
+#viewNoticias .item .tomctl button.on.Positivo{color:#fff;background:var(--tom-pos-ink);border-color:var(--tom-pos-ink)}
 #viewNoticias .item .tomctl button.on.Neutro{color:#fff;background:#475569;border-color:#475569}
-#viewNoticias .item .tomctl button.on.Negativo{color:#fff;background:#b91c1c;border-color:#b91c1c}
+#viewNoticias .item .tomctl button.on.Negativo{color:#fff;background:var(--tom-neg-ink);border-color:var(--tom-neg-ink)}
 #viewNoticias .item .tomctl button.on::before{content:"✓ ";font-weight:800}
 #viewNoticias .item .editorial-control{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap;max-width:100%;font-size:11.5px;color:var(--muted)}
 #viewNoticias .item .editorial-control select{width:auto;max-width:100%;font-size:11.5px;padding:6px 8px;border-radius:7px;min-height:34px}
@@ -1092,7 +1092,7 @@ function pendentesNaTela(){ return ativas(filtrar()).filter(function(r){return r
 function pertinenciaNaTela(){return filtrar().filter(function(r){return situacaoEditorial(r)==='pendente';});}
 function abrirLote(modo){
   if(!sharedCanEdit())return; $('dlgLote').classList.remove('multiplo'); modoLote=modo==='pertinencia'?'pertinencia':'tom';
-  var titulo=modoLote==='pertinencia'?'Revisar pertinência':'Classificar em lote';
+  var titulo=modoLote==='pertinencia'?'Revisar pertinência':'Classificar uma a uma';
   $('loteTitulo').textContent=titulo;$('dlgLote').setAttribute('aria-label',titulo);
   fila=(modoLote==='pertinencia'?pertinenciaNaTela():pendentesNaTela()).map(function(r){return Object.assign({},r,{syncVersao:sharedVersion(r.id)});}); filaPos=0; feitos=0; desfazer=[];
   pintarLote(); if(!$('dlgLote').open) $('dlgLote').showModal(); focarLote();
@@ -1102,7 +1102,7 @@ function pintarLote(){
   var total=fila.length;
   if(filaPos>=total){
     $('loteBody').innerHTML='<div class="empty" tabindex="-1">Fim da fila. '+feitos+' de '+total+' '+(modoLote==='pertinencia'?'decisões de pertinência':'classificações de tom')+' registradas. '+(total-feitos)+' sem decisão nesta sessão.</div>';
-    $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer (Z)</button><button class="btn primary" type="button" data-lote="fim">Concluir</button>';
+    $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="voltar"'+(filaPos>0&&!desfazer.some(function(u){return u.pos===filaPos-1;})?'':' disabled')+'>Voltar</button><button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer decisão (Z)</button><button class="btn primary" type="button" data-lote="fim">Concluir</button>';
     focarLote();return;
   }
   var r=fila[filaPos], link=safeUrl(r.link);
@@ -1118,7 +1118,7 @@ function pintarLote(){
     '</div>'))+
     '<div class="meta">Atalhos: 1, 2 e 3 decidem, seta direita pula, Z desfaz, Esc sai.</div>'+
   '</div>';
-  $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer (Z)</button>'+
+  $('loteFoot').innerHTML='<button class="btn" type="button" data-lote="voltar"'+(filaPos>0&&!desfazer.some(function(u){return u.pos===filaPos-1;})?'':' disabled')+'>Voltar</button><button class="btn" type="button" data-lote="desfazer"'+(desfazer.length?'':' disabled')+'>Desfazer decisão (Z)</button>'+
     (modoLote==='pertinencia'?'':'<button class="btn" type="button" data-lote="pular">Pular</button>')+
     '<button class="btn primary" type="button" data-lote="fim">Concluir</button>';
   focarLote();
@@ -1127,6 +1127,7 @@ async function loteAcao(a){
   if(sharedBusy)return;
   if(!sharedCanEdit()&&a!=='fim'&&a!=='pular')return;
   if(a==='fim'){ $('dlgLote').close(); return; }
+  if(a==='voltar'){if(filaPos>0&&!desfazer.some(function(u){return u.pos===filaPos-1;})){filaPos--;pintarLote();}return;}
   if(a==='pular'){ if(filaPos<fila.length){filaPos++;pintarLote();} return; }
   if(a==='desfazer'){ var u=desfazer[desfazer.length-1]; if(u){ if(!await setOver(u.id,u.anterior,u.versao)){if(shared)$('dlgLote').close();return;} desfazer.pop(); filaPos=u.pos; fila[filaPos].syncVersao=sharedVersion(u.id); feitos=Math.max(0,feitos-1); } pintarLote(); return; }
   var r=fila[filaPos]; if(!r)return;
@@ -1140,7 +1141,7 @@ async function loteAcao(a){
     patch={tom:a,revisado:true};anterior={tom:r.tom==='Pendente'?'':r.tom,revisado:!!r.revisado};
   }
   if(!await setOver(r.id,patch,r.syncVersao)){if(shared)$('dlgLote').close();return;}
-  desfazer.push({id:r.id,pos:filaPos,anterior:anterior,versao:sharedVersion(r.id)}); feitos++; filaPos++; pintarLote();
+  desfazer.push({id:r.id,pos:filaPos,anterior:anterior,versao:sharedVersion(r.id)}); feitos++; filaPos++; while(desfazer.some(function(u){return u.pos===filaPos;}))filaPos++; pintarLote();
 }
 $('dlgLote').addEventListener('click',function(e){ var b=e.target.closest('[data-lote]'); if(b&&!b.disabled) loteAcao(b.getAttribute('data-lote')); });
 $('dlgLote').addEventListener('keydown',function(e){
@@ -1541,7 +1542,7 @@ function tabelaVeiculos(its,t){
       '<td class="n"><span class="pos">'+tons.Positivo+'</span> · '+tons.Neutro+' · <span class="neg">'+tons.Negativo+'</span> · '+tons.Pendente+'</td></tr>';
   }).join('');
   var somaResto=resto.reduce(function(a,p){return a+p[1];},0);
-  return '<table class="larga"><thead><tr><th class="n">#</th><th>Veículo</th><th>Alcance</th><th class="n">Inserções</th><th class="n">Participação</th><th class="n">Pos · Neu · Neg · Sem tom</th></tr></thead><tbody>'+linhas+
+  return '<table class="larga"><thead><tr><th class="n">#</th><th>Veículo</th><th>Alcance</th><th class="n">Inserções</th><th class="n" title="Participação">Part. (%)</th><th class="n">Pos · Neu · Neg · S/tom</th></tr></thead><tbody>'+linhas+
     (resto.length?'<tr><td></td><td>Demais '+resto.length+' veículos</td><td></td><td class="n">'+somaResto+'</td><td class="n">'+pct1(somaResto,t)+'</td><td></td></tr>':'')+
     '</tbody></table>';
 }
@@ -1787,7 +1788,7 @@ Promise.all([
     resumo+='<p>Uma consulta bem-sucedida pode não retornar notícias novas. Falhas não significam ausência de cobertura jornalística.</p>';
     var fontes=coleta.saude_fontes||{}, nomes=Object.keys(fontes);
     if(nomes.length){
-      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Novas validadas</th><th scope="col">Pendentes</th><th scope="col">Situação</th><th scope="col">Erros registrados</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+esc(f.novas_validas==null?'—':f.novas_validas)+'</td><td>'+esc(f.pendentes==null?'—':f.pendentes)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?(f.avisos?'Com avisos':'Sem falhas'):f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td><td>'+esc(Array.isArray(f.erros)?f.erros.join('; '):'—')+'</td></tr>';}).join('')+'</tbody></table></div>';
+      resumo+='<div style="overflow-x:auto"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Novas validadas</th><th scope="col">Pendentes</th><th scope="col">Situação</th><th scope="col">Erros registrados</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+esc(f.novas_validas==null?'—':f.novas_validas)+'</td><td>'+esc(f.pendentes==null?'—':f.pendentes)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?(f.avisos?'Com avisos':'Sem falhas'):f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td><td>'+esc([...(Array.isArray(f.erros)?f.erros:[]),...(Array.isArray(f.avisos)?f.avisos:typeof f.avisos==='string'?[f.avisos]:f.avisos?['Aviso sem detalhe registrado na coleta']:[])].join('; ')||'—')+'</td></tr>';}).join('')+'</tbody></table></div>';
     } else resumo+='<p>Detalhamento por fonte disponível após uma coleta com a nova versão do coletor.</p>';
     $('saudeColetaBody').innerHTML=resumo;
   }
