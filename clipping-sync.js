@@ -7,8 +7,8 @@ const STORAGE='clipping-ascom-auth-lmsnjvyegdfoexzqlyhk-v1';
 function stored(){try{const v=JSON.parse(localStorage.getItem(STORAGE)||'null');return v&&typeof v.id==='string'&&typeof v.token==='string'&&v.token&&typeof v.refresh==='string'&&v.refresh&&Number.isFinite(v.expires)?v:null;}catch(e){return null;}}
 const locked=fn=>navigator.locks?.request?navigator.locks.request(STORAGE,fn):fn();
 class ClippingSync{
- constructor(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.email='';this.persistId='';}
- reset(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.email='';this.persistId='';}
+ constructor(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.autoria=Object.create(null);this.email='';this.persistId='';}
+ reset(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.autoria=Object.create(null);this.email='';this.persistId='';}
  clear(){try{if(this.persistId&&stored()?.id===this.persistId)localStorage.removeItem(STORAGE);}catch(e){}this.reset();}
  remember(){if(!this.persistId)return;try{localStorage.setItem(STORAGE,JSON.stringify({id:this.persistId,token:this.token,refresh:this.refresh,expires:this.expires}));}catch(e){this.persistId='';}}
  adopt(v){this.persistId=v.id;this.token=v.token;this.refresh=v.refresh;this.expires=v.expires;try{const p=this.token.split('.')[1];const claims=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(p.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));this.email=typeof claims.email==='string'?claims.email:'';}catch(e){/* Identificação apenas visual; autorização permanece no servidor. */}}
@@ -34,7 +34,8 @@ class ClippingSync{
    for(const row of page)if(safe(row.noticia_id))rows[row.noticia_id]=row;
    const last=page[page.length-1].noticia_id;if(last===after||typeof last!=='string')throw Error('Paginação inválida');after=last;
   }
-  this.perfil=m[0].perfil;const changed=JSON.stringify(this.rows)!==JSON.stringify(rows);this.rows=rows;return changed;
+  const autoria=Object.create(null);try{let offset=0;while(true){const page=await this.request('/rest/v1/rpc/clipping_autoria?order=noticia_id.asc&limit=500&offset='+offset);if(!Array.isArray(page)||!page.length)break;for(const a of page)if(safe(a.noticia_id))autoria[a.noticia_id]=a;offset+=page.length;}}catch(e){/* Metadados opcionais não bloqueiam a edição. */}
+  this.perfil=m[0].perfil;const changed=JSON.stringify(this.rows)!==JSON.stringify(rows)||JSON.stringify(this.autoria)!==JSON.stringify(autoria);this.rows=rows;this.autoria=autoria;return changed;
  }
  version(id){return this.rows[id]?.versao||0;}
  canEdit(){return ['administrador','editor'].includes(this.perfil);}
