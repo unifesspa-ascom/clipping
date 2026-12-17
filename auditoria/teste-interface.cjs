@@ -406,11 +406,13 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.locator('#fTom').inputValue(),'Pendente');
  assert.equal(await page.locator('#viewNoticias').isVisible(),true);
  await page.keyboard.press('End');
- assert.equal(await page.locator('[data-tab="rgi"]').getAttribute('aria-selected'),'true');
- assert.equal(await page.locator('#viewRgi').isVisible(),true);
+ const ultimaVisivel=await page.locator('.app-nav .tab:not([hidden])').last().getAttribute('data-tab');
+ assert.equal(await page.locator('[data-tab="'+ultimaVisivel+'"]').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator(ultimaVisivel==='coleta'?'#viewColeta':'#viewRgi').isVisible(),true);
  await page.keyboard.press('Home');
  assert.equal(await page.locator('[data-tab="painel"]').getAttribute('aria-selected'),'true');
- assert.equal(await page.locator('.app-nav .tab').count(),6);
+ assert.equal(await page.locator('.app-nav .tab').count(),7);
+ assert.equal(await page.locator('#tabValidacao svg,#tabClassificar svg').count(),2);
  const cabecalhos=[];
  for(const [tab,id] of [['painel','viewPainel'],['noticias','viewNoticias'],['relatorio','viewRelatorio'],['rgi','viewRgi']]){
    await page.locator('[data-tab="'+tab+'"]').click();
