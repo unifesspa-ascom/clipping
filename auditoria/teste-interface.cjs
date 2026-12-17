@@ -398,14 +398,18 @@ const server=http.createServer((req,res)=>{
  await page.locator('#periodo').selectOption('m:2026-11');
  await page.locator('[data-tab="painel"]').focus();
  await page.keyboard.press('ArrowDown');
- assert.equal(await page.locator('[data-tab="noticias"]').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('[data-tab="validacao"]').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#fEditorial').inputValue(),'pendente');
+ await page.keyboard.press('ArrowDown');
+ assert.equal(await page.locator('#tabClassificar').getAttribute('aria-selected'),'true');
+ assert.equal(await page.locator('#fTom').inputValue(),'Pendente');
  assert.equal(await page.locator('#viewNoticias').isVisible(),true);
  await page.keyboard.press('End');
  assert.equal(await page.locator('[data-tab="rgi"]').getAttribute('aria-selected'),'true');
  assert.equal(await page.locator('#viewRgi').isVisible(),true);
  await page.keyboard.press('Home');
  assert.equal(await page.locator('[data-tab="painel"]').getAttribute('aria-selected'),'true');
- assert.equal(await page.locator('.app-nav .tab').count(),4);
+ assert.equal(await page.locator('.app-nav .tab').count(),6);
  const cabecalhos=[];
  for(const [tab,id] of [['painel','viewPainel'],['noticias','viewNoticias'],['relatorio','viewRelatorio'],['rgi','viewRgi']]){
    await page.locator('[data-tab="'+tab+'"]').click();
