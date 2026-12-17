@@ -1,23 +1,5 @@
 [
  {
-  "dominio": "portalgurupi.com.br",
-  "materias": 8,
-  "nomes": [
-   "Portal & TV Gurupi",
-   "portalgurupi.com.br"
-  ],
-  "exemplo": "Unifesspa abre inscrições gratuitas para 30 vagas na primeira turma de Medicina "
- },
- {
-  "dominio": "maraba.pa.gov.br",
-  "materias": 7,
-  "nomes": [
-   "Prefeitura de Marabá",
-   "maraba.pa.gov.br"
-  ],
-  "exemplo": "Gestão: Câmara Municipal inaugura Anexo I e amplia serviços de atendimento à pop"
- },
- {
   "dominio": "news.folhadoprogresso.com.br",
   "materias": 7,
   "nomes": [
@@ -26,6 +8,15 @@
    "folhadoprogresso.com.br"
   ],
   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
+ },
+ {
+  "dominio": "maraba.pa.gov.br",
+  "materias": 6,
+  "nomes": [
+   "Prefeitura de Marabá",
+   "maraba.pa.gov.br"
+  ],
+  "exemplo": "Gestão: Câmara Municipal inaugura Anexo I e amplia serviços de atendimento à pop"
  },
  {
   "dominio": "www12.senado.leg.br",
@@ -81,6 +72,14 @@
   "exemplo": "Quatro universidades federais do Pará somam 146 vagas para professores com salár"
  },
  {
+  "dominio": "portalgurupi.com.br",
+  "materias": 4,
+  "nomes": [
+   "Portal & TV Gurupi"
+  ],
+  "exemplo": "Unifesspa abre inscrições gratuitas para 30 vagas na primeira turma de Medicina "
+ },
+ {
   "dominio": "terra.com.br",
   "materias": 4,
   "nomes": [
@@ -96,6 +95,31 @@
    "pontaporainforma.com.br"
   ],
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
+ },
+ {
+  "dominio": "nuriteca.com.br",
+  "materias": 3,
+  "nomes": [
+   "nuriteca.com.br"
+  ],
+  "exemplo": "Seleção da Secretaria de Educação de Anapu (PA) 2026 - Nuriteca"
+ },
+ {
+  "dominio": "fies.pro.br",
+  "materias": 3,
+  "nomes": [
+   "fies.pro.br"
+  ],
+  "exemplo": "Sisu 2027 no Pará: Unifesspa e Ufopa têm inscrições abertas até janeiro"
+ },
+ {
+  "dominio": "vestibulandoweb.com.br",
+  "materias": 3,
+  "nomes": [
+   "VestibulandoWeb",
+   "vestibulandoweb.com.br"
+  ],
+  "exemplo": "Sisu 2027 no Pará: confira os prazos e as notas do Enem aceitas em 5 instituiçõe"
  },
  {
   "dominio": "agenciasertao.com",
@@ -174,12 +198,12 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
-  "dominio": "e-publicacoes.uerj.br",
+  "dominio": "portalbrasil.com.br",
   "materias": 2,
   "nomes": [
-   "e-publicacoes.uerj.br"
+   "Portal Brasil"
   ],
-  "exemplo": "MENTORIA ENTRE PARES E EDUCAÇÃO NÃO FORMAL PARA A INCLUSÃO FEMININA ..."
+  "exemplo": "Sisu 2027 no Pará: quais instituições aceitam notas de edições anteriores do Ene"
  },
  {
   "dominio": "portalpne.com",
@@ -198,22 +222,6 @@
   "exemplo": "46 concursos abrem inscrições na semana de 14 a 18 de dezembro para 4 mil vagas"
  },
  {
-  "dominio": "inovaconcurso.com.br",
-  "materias": 2,
-  "nomes": [
-   "inovaconcurso.com.br"
-  ],
-  "exemplo": "concursos e seleções lidos direto do edital - Inova Concurso"
- },
- {
-  "dominio": "fies.pro.br",
-  "materias": 2,
-  "nomes": [
-   "fies.pro.br"
-  ],
-  "exemplo": "Unifesspa (Imagem IA) - FIES 2027"
- },
- {
   "dominio": "brasilemfolhas.com.br",
   "materias": 2,
   "nomes": [
@@ -230,14 +238,6 @@
   "exemplo": "Bônus regional nas universidades federais: o que diz a lei?"
  },
  {
-  "dominio": "exclusivonews.com.br",
-  "materias": 2,
-  "nomes": [
-   "EXCLUSIVO NEWS"
-  ],
-  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
- },
- {
   "dominio": "ocafezinho.com",
   "materias": 2,
   "nomes": [
@@ -246,21 +246,20 @@
   "exemplo": "Unifesspa abre inscrições em dezembro para Medicina em Marabá"
  },
  {
+  "dominio": "exclusivonews.com.br",
+  "materias": 2,
+  "nomes": [
+   "EXCLUSIVO NEWS"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
+ },
+ {
   "dominio": "sisu.pro.br",
   "materias": 2,
   "nomes": [
    "sisu.pro.br"
   ],
   "exemplo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sis"
- },
- {
-  "dominio": "vestibulandoweb.com.br",
-  "materias": 2,
-  "nomes": [
-   "VestibulandoWeb",
-   "vestibulandoweb.com.br"
-  ],
-  "exemplo": "Inscrições do Vestibular Unifesspa 2027: saiba como escolher até dois cursos"
  },
  {
   "dominio": "ufrn.br",
@@ -345,36 +344,36 @@
   "exemplo": "Grupo ABA reúne nove universidades federais de diversos estados em Barreiras e f"
  },
  {
-  "dominio": "sindspa.com.br",
+  "dominio": "mundoba.com.br",
   "materias": 1,
   "nomes": [
-   "sindspa.com.br"
+   "mundoba"
   ],
-  "exemplo": "universidade pública: Empresas · Tipos de empresa - Sindspa"
+  "exemplo": "Grupo ABA reúne nove universidades federais de diversos estados em Barreiras"
  },
  {
-  "dominio": "santanadoaraguaia.mylinq.com.br",
+  "dominio": "creapa.org.br",
   "materias": 1,
   "nomes": [
-   "santanadoaraguaia.mylinq.com.br"
+   "Crea-PA"
   ],
-  "exemplo": "Sandalias Havaianas em SANTANA DO ARAGUAIA PA - Av. Albino Malzoni, n.º 234"
+  "exemplo": "IX Semana de Engenharia Civil da UNIFESSPA recebe palestra do CREA-PA sobre o fu"
  },
  {
-  "dominio": "revistas.udesc.br",
+  "dominio": "bahiaeconomica.com.br",
   "materias": 1,
   "nomes": [
-   "revistas.udesc.br"
+   "Bahia Econômica"
   ],
-  "exemplo": "EXPEDIENTE A Revista Palíndromo é uma publicação do Programa de Pós-Gra"
+  "exemplo": "ABA REÚNE REPRESENTANTES DE NOVE UNIVERSIDADES FEDERAIS EM BARREIRAS"
  },
  {
-  "dominio": "nuriteca.com.br",
+  "dominio": "seligabarreiras.com.br",
   "materias": 1,
   "nomes": [
-   "nuriteca.com.br"
+   "seligabarreiras.com.br"
   ],
-  "exemplo": "Sisu 2027: vagas gratuitas em universidades públicas com a nota do Enem - Nurite"
+  "exemplo": "ABA E UFOB FORTALECEM PARCERIA E REÚNEM NOVE UNIVERSIDADES ... - Se Liga Barreir"
  },
  {
   "dominio": "nortehoje.com.br",
@@ -383,22 +382,6 @@
    "nortehoje.com.br"
   ],
   "exemplo": "Universidades do Pará reúnem 146 vagas para professores - Norte Hoje"
- },
- {
-  "dominio": "integra.ifpa.edu.br",
-  "materias": 1,
-  "nomes": [
-   "integra.ifpa.edu.br"
-  ],
-  "exemplo": "Ronaldo Alves Paiva - Integra IFPA - Portal da Inovação"
- },
- {
-  "dominio": "e-revista.unioeste.br",
-  "materias": 1,
-  "nomes": [
-   "e-revista.unioeste.br"
-  ],
-  "exemplo": "A geopolítica climática na COP 30 (Belém, Pará): Entre o multilateralismo instit"
  },
  {
   "dominio": "cbhri.com.br",
@@ -457,20 +440,12 @@
   "exemplo": "Prêmio João Canuto reconhece atuação da Clínica de Combate ao Trabalho Escravo d"
  },
  {
-  "dominio": "prof.mazziotti.com.br",
+  "dominio": "sinova.sites.ufsc.br",
   "materias": 1,
   "nomes": [
-   "prof.mazziotti.com.br"
+   "sinova.sites.ufsc.br"
   ],
-  "exemplo": "ARQUIVISTA (Nível E) — Universidade Federal do Sul e Sudeste do Pará — CEPS/UFPA"
- },
- {
-  "dominio": "estudantespirita.com.br",
-  "materias": 1,
-  "nomes": [
-   "estudantespirita.com.br"
-  ],
-  "exemplo": "universidade pública: Universidades e institutos · Tipos de instituição - Estuda"
+  "exemplo": "SINOVA |"
  },
  {
   "dominio": "mapaeducacional.com.br",
@@ -489,20 +464,20 @@
   "exemplo": "ABA e UFOB reúnem em Barreiras nove universidades federais de diferentesestados "
  },
  {
-  "dominio": "educacaopublica.cecierj.edu.br",
-  "materias": 1,
-  "nomes": [
-   "educacaopublica.cecierj.edu.br"
-  ],
-  "exemplo": "A Divulgação Científica em Questão: Os Riscos do Cientificismo e do Reducionismo"
- },
- {
   "dominio": "deolhonacfem.org",
   "materias": 1,
   "nomes": [
    "deolhonacfem.org"
   ],
   "exemplo": "Cartilha reúne experiências de seis municípios para pensar a economia para além "
+ },
+ {
+  "dominio": "sigaa.uepa.br",
+  "materias": 1,
+  "nomes": [
+   "sigaa.uepa.br"
+  ],
+  "exemplo": "Perfil Pessoal"
  },
  {
   "dominio": "mppa.mp.br",
@@ -545,14 +520,6 @@
   "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
  {
-  "dominio": "localmt.com.br",
-  "materias": 1,
-  "nomes": [
-   "LOCAL MT"
-  ],
-  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
- },
- {
   "dominio": "imprensa24h.com.br",
   "materias": 1,
   "nomes": [
@@ -577,14 +544,6 @@
   "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
  {
-  "dominio": "scielo.br",
-  "materias": 1,
-  "nomes": [
-   "scielo.br"
-  ],
-  "exemplo": "Brasil - Chico Mendes Lives: Amazon women in defense of life Chico Mendes Lives:"
- },
- {
   "dominio": "irecereporter.com.br",
   "materias": 1,
   "nomes": [
@@ -593,18 +552,18 @@
   "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
  {
-  "dominio": "cms.unemat.br",
-  "materias": 1,
-  "nomes": [
-   "cms.unemat.br"
-  ],
-  "exemplo": "EDITAL Nº 01/2026 – UNIFICADO TURMA 2027 EXAME NACIONAL DE ACESSO AO ..."
- },
- {
   "dominio": "agenciatocantins.com.br",
   "materias": 1,
   "nomes": [
    "agenciatocantins.com.br"
+  ],
+  "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
+ },
+ {
+  "dominio": "localmt.com.br",
+  "materias": 1,
+  "nomes": [
+   "LOCAL MT"
   ],
   "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
  },
@@ -641,44 +600,12 @@
   "exemplo": "Unifesspa abre inscrições em dezembro para a primeira turma de Medicina em Marab"
  },
  {
-  "dominio": "hplusvestibulares.com.br",
-  "materias": 1,
-  "nomes": [
-   "hplusvestibulares.com.br"
-  ],
-  "exemplo": "Nota de corte de Engenharia de Materiais 2025 | Sisu, FUVEST, UNICAMP e UNESP"
- },
- {
-  "dominio": "globoplay.globo.com",
-  "materias": 1,
-  "nomes": [
-   "globoplay.globo.com"
-  ],
-  "exemplo": "Bom Dia Pará | Unifesspa abre primeira turma de medicina em Marabá, no PA | Glob"
- },
- {
   "dominio": "diariocontabil.com",
   "materias": 1,
   "nomes": [
    "diariocontabil.com"
   ],
   "exemplo": "Inscrições do Vestibular Unifesspa 2027: confira os prazos previstos"
- },
- {
-  "dominio": "portalbrasil.com.br",
-  "materias": 1,
-  "nomes": [
-   "Portal Brasil"
-  ],
-  "exemplo": "Vestibular Unifesspa 2027: saiba quando se inscrever e quais notas do Enem usar"
- },
- {
-  "dominio": "acervomais.com.br",
-  "materias": 1,
-  "nomes": [
-   "acervomais.com.br"
-  ],
-  "exemplo": "Evidências de validade semântica da tradução para o português do software open h"
  },
  {
   "dominio": "jornaldosertao.com.br",

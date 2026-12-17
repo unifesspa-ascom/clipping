@@ -19,6 +19,333 @@
   "situacao_editorial": "valida"
  },
  {
+  "data": "2026-12-16",
+  "veiculo": "nuriteca.com.br",
+  "titulo": "Seleção da Secretaria de Educação de Anapu (PA) 2026 - Nuriteca",
+  "link": "https://nuriteca.com.br/concursos/anapu-pa-selecao-semed-2026",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa) · Consulte o edital · PA · Inscrições até 10/01/2027 · Concurso da Prefeitura de Marabá ...",
+  "dominio": "nuriteca.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "nuriteca.com.br",
+  "titulo": "IFG Vestibular Enem 2027/1: 1.095 vagas em graduação gratuita - Nuriteca",
+  "link": "https://nuriteca.com.br/graduacao/ifg-vestibular-enem-2027-1",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa) · Marabá e outros campi · PA · Inscrições até 11/01/2027 · Sisu 2027: vagas gratuitas em ...",
+  "dominio": "nuriteca.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "mundoba",
+  "titulo": "Grupo ABA reúne nove universidades federais de diversos estados em Barreiras",
+  "link": "https://mundoba.com.br/bahia/grupo-aba-reune-nove-universidades-federais-de-diversos-estados-em-barreiras",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) transformar territórios e ampliar as perspectivas da juventude. Edson dos Anjos, pró-reitor de Gestão de Pessoas da Universidade Federal do Sul e Sudeste do Pará, ressaltou que iniciativas como a da ABA permitem desenvolver tecnologias...",
+  "dominio": "mundoba.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "fies.pro.br",
+  "titulo": "Sisu 2027 no Pará: Unifesspa e Ufopa têm inscrições abertas até janeiro",
+  "link": "https://www.fies.pro.br/sisu/sisu-2027-para-instituicoes-fora-do-sisu.html",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Sisu 2027 no Pará: Unifesspa e Ufopa seguem com inscrições abertas em seleções com nota do Enem; UFPA, UEPA e IFPA já encerraram prazos.",
+  "dominio": "fies.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 6,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Zé Dudu",
+  "titulo": "Unifesspa abre inscrições para primeira turma de Medicina em Marabá",
+  "link": "https://www.zedudu.com.br/unifesspa-abre-inscricoes-para-primeira-turma-de-medicina-em-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) publicou o edital do Processo Seletivo Regular para o ingresso na primeira turma do curso de Medicina, em Marabá. São oferecida (…)",
+  "dominio": "zedudu.com.br",
+  "fontes": [
+   "Google",
+   "Zé Dudu",
+   "Zé Dudu (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Zé Dudu",
+  "titulo": "Filho de leiteiro, Daniel Santos é diplomado governador do Pará após 14 anos de trajetória política",
+  "link": "https://www.zedudu.com.br/filho-de-leiteiro-daniel-santos-e-diplomado-governador-do-para-apos-14-anos-de-trajetoria-politica",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Em solenidade realizada no Hangar, em Belém, governador eleito relembrou emocionado suas origens familiares e defendeu o diálogo e a união de esforços pelo desenvolvimento do Estado. Entre os deputados estaduais diplomados estava Eugênio...",
+  "dominio": "zedudu.com.br",
+  "fontes": [
+   "Zé Dudu"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "VestibulandoWeb",
+  "titulo": "Sisu 2027 no Pará: confira os prazos e as notas do Enem aceitas em 5 instituições",
+  "link": "https://www.vestibulandoweb.com.br/enem/sisu-2027-para-instituicoes-fora-do-sisu",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "vestibulandoweb.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 8,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "PARÁ – CIEE abre 111 vagas de estágio e aprendizagem; confira - Ver-o-Fato",
+  "link": "https://ver-o-fato.com.br/para-ciee-abre-111-vagas-de-estagio-e-aprendizagem-confira",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) publicou o Edital nº 52 e abriu um novo Processo... BELÉM – Ministério da Saúde abre ...",
+  "dominio": "ver-o-fato.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Portal Canaã Notícias",
+  "titulo": "Justiça revoga prisão de ex-nora suspeita de encomendar atentado contra empresária",
+  "link": "https://portalcanaanoticias.com.br/justica-revoga-prisao-de-ex-nora-suspeita-de-encomendar-atentado-contra-empresaria",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) mira, acompanhada do irmão, quando dois homens em uma motocicleta atiraram contra o veículo, perto da Unidade II da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), em Marabá. A empresária foi atingida por três tiros na...",
+  "dominio": "portalcanaanoticias.com.br",
+  "fontes": [
+   "Portal Canaã Notícias"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Portal Canaã",
+  "titulo": "Último dia: concursos que encerram inscrições nesta quarta (16) somam 2.207 vagas e salários de até R$ 14.980",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/ultimo-dia-concursos-que-encerram-inscricoes-nesta-quarta-16-somam-2-207-vagas-e-salarios-de-ate-r-14-980",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Portal Brasil",
+  "titulo": "Sisu 2027 no Pará: quais instituições aceitam notas de edições anteriores do Enem?",
+  "link": "https://portalbrasil.com.br/sisu-2027-para-instituicoes-fora-do-sisu",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) , calendários e sistemas independentes: Universidade Federal do Pará (UFPA), Universidade do Estado do Pará (UEPA), Universidade Federal do Sul e Sudeste do Pará (Unifesspa), Universidade Federal do Oeste do Pará (Ufopa) e Instituto...",
+  "dominio": "portalbrasil.com.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 9,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Crea-PA",
+  "titulo": "IX Semana de Engenharia Civil da UNIFESSPA recebe palestra do CREA-PA sobre o futuro da profissão",
+  "link": "https://creapa.org.br/ix-semana-de-engenharia-civil-da-unifesspa-recebe-palestra-do-crea-pa-sobre-o-futuro-da-profissao",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "IX Semana de Engenharia Civil da UNIFESSPA recebe palestra do CREA-PA sobre o futuro da profissão Organizado pelo Centro Acadêmico de Engenharia Civil da universidade, o evento teve (…)",
+  "dominio": "creapa.org.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Medicina: Afya avança e Uepa cai de conceito 5 para 3 em Marabá no Enamed",
+  "link": "https://correiodecarajas.com.br/medicina-afya-avanca-e-uepa-cai-de-conceito-5-para-3-em-maraba-no-enamed",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Os dois cursos de Medicina de Marabá receberam conceito 3 no Exame Nacional de Avaliação da Formação Médica (Enamed) de 2026, cujos resultados foram divulgados nesta quarta-feira (16) pelo Ministério da Educação (MEC). Embora tenham...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Justiça revoga prisão de ex-nora suspeita de encomendar atentado contra empresária",
+  "link": "https://correiodecarajas.com.br/justica-revoga-prisao-de-ex-nora-suspeita-de-encomendar-atentado-contra-empresaria",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) mira, acompanhada do irmão, quando dois homens em uma motocicleta atiraram contra o veículo, perto da Unidade II da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), em Marabá. A empresária foi atingida por três tiros na...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Google",
+   "Correio de Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Filho de leiteiro, Daniel Santos é diplomado governador do Pará após 14 anos de trajetória política.",
+  "link": "https://carajasojornal.com.br/filho-de-leiteiro-daniel-santos-e-diplomado-governador-do-para-apos-14-anos-de-trajetoria-politica",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Da medicina ao comando do Executivo estadual, Daniel Santos relembrou emocionado suas origens familiares durante a solenidade realizada no Hangar, em Belém, e defendeu o diálogo e a união de esforços em favor do desenvolvimento do Pará....",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-16",
+  "veiculo": "Bahia Econômica",
+  "titulo": "ABA REÚNE REPRESENTANTES DE NOVE UNIVERSIDADES FEDERAIS EM BARREIRAS",
+  "link": "https://bahiaeconomica.com.br/municipios/aba-reune-representantes-de-nove-universidades-federais-em-barreiras-214373",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) tre o conhecimento acadêmico e o setor empresarial. Representantes da Universidade Federal do Delta do Parnaíba, da Universidade Federal do Sul e Sudeste do Pará e da Universidade Federal do Norte do Tocantins também ressaltaram a...",
+  "dominio": "bahiaeconomica.com.br",
+  "fontes": [
+   "Google",
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-15",
   "veiculo": "sindspa.com.br",
   "titulo": "universidade pública: Empresas · Tipos de empresa - Sindspa",
@@ -39,6 +366,26 @@
   "situacao_editorial": "pendente",
   "descartada": true,
   "descarte_auditado": true
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "seligabarreiras.com.br",
+  "titulo": "ABA E UFOB FORTALECEM PARCERIA E REÚNEM NOVE UNIVERSIDADES ... - Se Liga Barreiras",
+  "link": "https://www.seligabarreiras.com.br/aba-e-ufob-fortalecem-parceria-e-reunem-nove-universidades-federais-em-barreiras",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Edson dos Anjos, pró-reitor de Gestão de Pessoas da Universidade Federal do Sul e Sudeste do Pará , destacou os benefícios da produção de ...",
+  "dominio": "seligabarreiras.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "data_feed": "2026-12-16",
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-15",
@@ -1593,6 +1940,26 @@
  },
  {
   "data": "2026-12-11",
+  "veiculo": "sinova.sites.ufsc.br",
+  "titulo": "SINOVA |",
+  "link": "https://sinova.sites.ufsc.br/",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "# RETIFICAÇÃO Nº1 AO EDITAL Nº 13/2026/SINOVA/UFSC O Secretário de Inovação e Relacionamento Externo da Universidade Federal de Santa Catarina (UFSC), no uso de suas atribuições legais e estatutárias, e considerando o disposto no item 9.2...",
+  "dominio": "sinova.sites.ufsc.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-11",
   "veiculo": "mapaeducacional.com.br",
   "titulo": "Unifesspa abre 1.330 vagas em 5 campi para quem fez o ENEM - Mapa Educacional",
   "link": "https://www.mapaeducacional.com.br/noticia/unifesspa-psr-2027-graduacao-enem-vagas",
@@ -2118,6 +2485,26 @@
   "situacao_editorial": "descartada",
   "descartada": true,
   "descarte_auditado": true
+ },
+ {
+  "data": "2026-12-10",
+  "veiculo": "sigaa.uepa.br",
+  "titulo": "Perfil Pessoal",
+  "link": "https://sigaa.uepa.br/sigaa/public/docente/portal.jsf?siape=5980731",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Mestrado em Química pela Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA/2019), na área de concentração Físico-Química e Inorgânica. Doutorado em",
+  "dominio": "sigaa.uepa.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 4,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-10",
