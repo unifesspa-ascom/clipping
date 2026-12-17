@@ -64,7 +64,12 @@ const server=http.createServer((req,res)=>{
  assert.equal(await page.evaluate(()=>window.__clip.faixa('t:2026:4').ini),'2026-10-01');
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
+ assert.equal(await page.locator('.item').count(),5);
+ assert.equal(await page.locator('#classProgress').isVisible(),false);
+ await page.locator('#tabClassificar').click();
  assert.equal(await page.locator('.item').count(),2);
+ assert.equal(await page.locator('#classProgress').isVisible(),true);
+ assert.equal(await page.locator('#navClassificar').innerText(),'2');
  await page.locator('[data-tab="relatorio"]').click();
  assert.match(await page.locator('#viewRelatorio').innerText(),/2 matérias ainda sem classificação/);
  assert.equal(await page.locator('#viewRelatorio #rgiRelatorio').count(),0);
@@ -134,7 +139,7 @@ const server=http.createServer((req,res)=>{
  await page.emulateMedia({media:'screen'});
  await page.locator('[data-tab="noticias"]').click();
  await page.locator('.item').filter({hasText:'Pesquisa da Unifesspa'}).locator('[data-v="Positivo"]').click();
- await page.locator('#btnLote').click();
+ await page.locator('#tabClassificar').click();await page.locator('#btnLote').click();
  assert.equal(await page.getByRole('link',{name:'Ler matéria original ↗'}).count(),1);
  await page.locator('[data-lote="Neutro"]').click();
  await page.waitForFunction(()=>document.querySelector('#loteBody').textContent.includes('Fim da fila'));
@@ -307,7 +312,7 @@ const server=http.createServer((req,res)=>{
  await page.emulateMedia({media:'screen'});
 
  await page.locator('[data-tab="noticias"]').click();
- await page.locator('#fEditorial').selectOption('pendente');
+ await page.locator('[data-editorial="pendente"].quick-filter').click();
  assert.equal(await page.locator('.item').count(),2);
  assert.match(await page.locator('.item').filter({hasText:'Notícia pendente'}).innerText(),/Pendência: Página indisponível; vínculo institucional não confirmado\./);
  assert.match(await page.locator('.item').filter({hasText:'Comunicado institucional'}).innerText(),/O conteúdo da página não foi confirmado/);
@@ -320,12 +325,12 @@ const server=http.createServer((req,res)=>{
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
  await page.locator('[data-tab="noticias"]').click();
- await page.locator('#fEditorial').selectOption('pendente');
+ await page.locator('[data-editorial="pendente"].quick-filter').click();
  assert.match(await page.locator('.item').filter({hasText:'Notícia pendente'}).innerText(),/O conteúdo da página não foi confirmado/);
  assert.equal(await page.locator('.item').count(),2);
- await page.locator('#fEditorial').selectOption('descartada');
+ await page.locator('[data-editorial="descartada"].quick-filter').click();
  assert.equal(await page.locator('.item').count(),1);
- await page.locator('#fEditorial').selectOption('todas');
+ await page.locator('[data-editorial="todas"].quick-filter').click();
  assert.equal(await page.locator('.item').count(),5);
  const csvPromise=page.waitForEvent('download'); await page.locator('#btnCsv').click();
  const csv=fs.readFileSync(await (await csvPromise).path(),'utf8');
