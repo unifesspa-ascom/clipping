@@ -11,7 +11,7 @@
 :root{
   --bg:#eef0ef; --surface:#fff; --fg:#17251d; --muted:#586a5e; --line:#d7dcd8;
   --accent:#1d4ed8; --accent-ink:#163fb0; --accent-bg:#eaf0fd;
-  --pos:#15803d; --pos-bg:#e3f4e8; --neu:#64748b; --neu-bg:#e9edf1; --neg:#c62828; --neg-bg:#fbe6e6; --pen:#a16207; --pen-bg:#fdf3d6;
+  --pos:var(--tom-pos-ink); --pos-bg:#e3f4e8; --neu:var(--tom-neu); --neu-bg:#e9edf1; --neg:var(--tom-neg-ink); --neg-bg:#fbe6e6; --pen:#a16207; --pen-bg:#fdf3d6;
   /* Paletas de dados independentes das cores de texto (contraste). */
   --tom-pos:#0f9d58; --tom-neu:#475569; --tom-neg:#dc2626; --tom-pendente:#eab308; --tom-pos-ink:#13763d; --tom-neg-ink:#b91c1c;
   --acervo-validado:#0878e8; --acervo-pendente:var(--tom-pendente); --acervo-descartado:#d946a6;
@@ -198,7 +198,7 @@ footer.pg{margin-top:28px;text-align:center;color:var(--muted);font-size:12.5px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:0.01ms!important;transition-duration:0.01ms!important;scroll-behavior:auto!important}}
 /* Ajustes de acessibilidade: preservam as cores e a tipografia institucionais. */
 a{color:var(--accent-ink)}
-.t-Positivo,.t-Neutro,.t-Pendente,.tomctl button.on.Positivo,.tomctl button.on.Neutro,.lotebtn button.p,.lotebtn button.n,.notice{color:var(--fg)}
+.notice{color:var(--fg)}
 .item.off{opacity:1}
 .item.off h3{text-decoration:line-through}
 @media(prefers-color-scheme:dark){.btn.primary{color:var(--bg)}.btn.primary:hover{color:var(--bg)}}
@@ -402,7 +402,7 @@ a{color:var(--accent-ink)}
      O padding lateral continua presente mesmo se a margem da folha for zerada.
      As margens verticais de cada página e os rodapés dependem do @page. */
   @page{size:A4;margin:18mm 8mm 19mm;@bottom-left{content:"ASCOM · Unifesspa";font:9pt Montserrat,Arial,sans-serif;color:#586a5e;padding-left:10mm}@bottom-right{content:"Página " counter(page) " / " counter(pages);font:9pt Montserrat,Arial,sans-serif;color:#586a5e;padding-right:10mm}}
-  :root{--bg:#f4f5f4;--surface:#fff;--fg:#17251d;--muted:#46564a;--line:#d7dcd8;--accent:#1d4ed8;--accent-ink:#163fb0;--pos:#15803d;--neu:#475569;--neg:#c62828;--pen:#a16207;--pen-bg:#fdf3d6;--pos-bg:#e3f4e8;--trend:#0878e8}
+  :root{--bg:#f4f5f4;--surface:#fff;--fg:#17251d;--muted:#46564a;--line:#d7dcd8;--accent:#1d4ed8;--accent-ink:#163fb0;--pos:var(--tom-pos-ink);--neu:var(--tom-neu);--neg:var(--tom-neg-ink);--pen:#a16207;--pen-bg:#fdf3d6;--pos-bg:#e3f4e8;--trend:#0878e8}
   #appClipping{display:block;min-height:0}.app-nav{display:none!important}#appClipping>main.wrap{max-width:none;width:100%;box-sizing:border-box;padding:4mm 10mm}.periodbar{border:0}
   body{print-color-adjust:exact;-webkit-print-color-adjust:exact}
   body.geral-print #viewRgi,body.rgi-print #viewRelatorio{display:none!important}
@@ -455,7 +455,7 @@ a{color:var(--accent-ink)}
 #viewNoticias .quick-filter .qcount{font-size:11.5px;font-weight:800;font-variant-numeric:tabular-nums}
 #viewNoticias .quick-filter[data-quick="Pendente"]{background:var(--pen-bg);color:var(--pen)}
 #viewNoticias .quick-filter[data-quick="Positivo"]{background:var(--pos-bg);color:var(--pos)}
-#viewNoticias .quick-filter[data-quick="Neutro"]{background:var(--neu-bg);color:var(--fg)}
+#viewNoticias .quick-filter[data-quick="Neutro"]{background:var(--neu-bg);color:var(--neu)}
 #viewNoticias .quick-filter[data-quick="Negativo"]{background:var(--neg-bg);color:var(--neg)}
 #viewNoticias .quick-filter[aria-pressed="true"]{outline:2px solid var(--accent-ink);outline-offset:1px;font-weight:800}
 #viewNoticias .quick-filter[aria-pressed="true"]::before{content:"✓";font-weight:800}
@@ -691,7 +691,7 @@ var selBol=[], editing={};
  function syncStatus(t){$('syncStatus').textContent=t;$('acessoStatus').textContent=t;}
  function syncUi(){
    var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
-   if(!acesso){['dlgLote','dlgNew','dlgBol','dlgHistorico'].forEach(function(id){if($(id).open)$(id).close();});}
+   if(!acesso){$('historicoBody').textContent='';['dlgLote','dlgNew','dlgBol','dlgHistorico'].forEach(function(id){if($(id).open)$(id).close();});}
    var admin=acesso&&sync.perfil==='administrador';$('tabColeta').hidden=!admin;if(!admin&&abaAtiva==='coleta')selecionarAba('painel');
    $('syncIdentidade').textContent=acesso?(sync.email||'Usuário conectado'):'';
    $('syncModo').textContent=sync&&sync.perfil?sync.perfil.charAt(0).toUpperCase()+sync.perfil.slice(1):'';
