@@ -232,6 +232,7 @@ a{color:var(--accent-ink)}
 .app-nav-label{margin:0 12px 12px;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
 .app-nav .tabs{display:flex;flex-direction:column;gap:8px;margin:0}
 .app-nav .tab{display:flex;align-items:center;gap:10px;text-align:left;padding:13px 12px;border:1px solid transparent;border-radius:10px;min-height:48px;color:var(--fg);font-size:13px}
+.app-nav .nav-count{margin-left:auto;font-size:11px;font-variant-numeric:tabular-nums;font-weight:700;color:var(--pen);background:var(--pen-bg);padding:2px 6px;border-radius:8px}.app-nav .tab[hidden],.app-nav .nav-count[hidden]{display:none!important}@media(min-width:851px){#tabValidacao,#tabRelatorio,#tabColeta{margin-top:8px;border-top-color:var(--line)}}
 .app-nav .tab svg{width:21px;height:21px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 @media(hover:hover) and (pointer:fine){.app-nav .tab:not([aria-selected=true]):hover{border-color:var(--line);text-decoration:underline;text-underline-offset:3px}}
 .app-nav .tab[aria-selected=true]{background:var(--accent-bg);border-color:var(--accent);color:var(--accent-ink);font-weight:800}
@@ -537,11 +538,12 @@ a{color:var(--accent-ink)}
 <aside class="app-nav noprint" aria-label="Navegação principal"><div class="app-nav-inner"><p class="app-nav-label">Navegação</p>
     <div class="tabs" role="tablist" aria-label="Seções do clipping" aria-orientation="vertical">
       <button class="tab" role="tab" id="tabPainel" aria-controls="viewPainel" aria-selected="true" tabindex="0" data-tab="painel"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Visão geral</span></button>
-      <button type="button" class="tab" role="tab" id="tabValidacao" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="validacao"><span>Aguardando validação</span></button>
-      <button type="button" class="tab" role="tab" id="tabClassificar" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="classificar"><span>A classificar</span></button>
+      <button type="button" class="tab" role="tab" id="tabValidacao" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="validacao"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m14 14 6 6M7 10l2 2 4-4"/></svg><span>Aguardando validação</span><span class="nav-count" id="navValidacao" hidden></span></button>
+      <button type="button" class="tab" role="tab" id="tabClassificar" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="classificar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h9l9 9-8 8-10-10z"/><circle cx="8" cy="9" r="1"/></svg><span>A classificar</span><span class="nav-count" id="navClassificar" hidden></span></button>
       <button type="button" class="tab" role="tab" id="tabNoticias" aria-controls="viewNoticias" aria-selected="false" tabindex="-1" data-tab="noticias"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg><span>Matérias</span></button>
       <button class="tab" role="tab" id="tabRelatorio" aria-controls="viewRelatorio" aria-selected="false" tabindex="-1" data-tab="relatorio"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 16v-3m3 3v-5m3 5v-2"/></svg><span>Relatório de imprensa</span></button>
       <button class="tab" role="tab" id="tabRgi" aria-controls="viewRgi" aria-selected="false" tabindex="-1" data-tab="rgi"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 3h6v3H9zM8 5H5v16h14V5h-3M8 11l2 2 5-5M8 17h8"/></svg><span>Indicador RGI</span></button>
+      <button class="tab" role="tab" id="tabColeta" aria-controls="viewColeta" aria-selected="false" tabindex="-1" data-tab="coleta" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg><span>Status da coleta</span></button>
     </div>
 </div></aside>
 
@@ -555,8 +557,9 @@ a{color:var(--accent-ink)}
     <div class="kpis" id="kpis"></div>
     <section class="panel" id="editorialPanel"></section>
     <div class="panel" id="evoPanel"></div>
-    <div class="panel dashboard-report-link noprint"><div><h3>Relatório de imprensa</h3><p class="meta">Consulte a análise completa do tom, abrangência e repercussão das notícias.</p></div><button type="button" class="btn" id="btnRankingCompleto">Ver ranking completo no Relatório de imprensa →</button></div>
-  <details id="saudeColeta" class="panel noprint" style="margin:12px 0">
+
+  </div>
+  <div id="viewColeta" role="tabpanel" aria-labelledby="tabColeta" style="display:none"><h2 class="page-heading">Status da coleta</h2><details open id="saudeColeta" class="panel noprint" style="margin:12px 0">
     <summary style="cursor:pointer;font-weight:700">Saúde e eficiência das fontes</summary>
     <p id="ultimaColeta" class="meta" style="margin:10px 0 0"></p>
     <p id="estadoColeta" class="meta" role="status"></p>
@@ -689,6 +692,7 @@ var selBol=[], editing={};
  function syncUi(){
    var acesso=!!(shared&&sync&&sync.token); $('appClipping').hidden=!acesso; $('appClipping').inert=!acesso; $('acessoClipping').hidden=acesso;
    if(!acesso){['dlgLote','dlgNew','dlgBol','dlgHistorico'].forEach(function(id){if($(id).open)$(id).close();});}
+   var admin=acesso&&sync.perfil==='administrador';$('tabColeta').hidden=!admin;if(!admin&&abaAtiva==='coleta')selecionarAba('painel');
    $('syncIdentidade').textContent=acesso?(sync.email||'Usuário conectado'):'';
    $('syncModo').textContent=sync&&sync.perfil?sync.perfil.charAt(0).toUpperCase()+sync.perfil.slice(1):'';
    $('syncSair').hidden=!shared;
@@ -1687,7 +1691,7 @@ function abrirSecaoRelatorio(id){
   var alvo=$(id);
   if(alvo){alvo.focus();alvo.scrollIntoView({block:'start'});}
 }
-$('btnRankingCompleto').addEventListener('click',function(){abrirSecaoRelatorio('relatorioRanking');});
+
 $('kpis').addEventListener('click',function(e){
   var btn=e.target.closest('[data-kpi]');if(!btn)return;
   var acao=btn.getAttribute('data-kpi');
@@ -1700,11 +1704,12 @@ $('viewRelatorio').addEventListener('click',function(e){
 /* ---------- navegação ---------- */
 var abaAtiva='painel';
 function selecionarAba(aba){
+  if(aba==='coleta'&&(!sync||sync.perfil!=='administrador'))aba='painel';
   var t=document.querySelector('.tab[data-tab="'+aba+'"]');if(!t)return;
   abaAtiva=aba;
   document.querySelectorAll('.tab').forEach(function(x){x.setAttribute('aria-selected',String(x===t));x.tabIndex=x===t?0:-1;});
   var materias=['noticias','validacao','classificar'].includes(aba);
-  $('viewPainel').style.display=aba==='painel'?'':'none';$('viewNoticias').style.display=materias?'':'none';$('viewRelatorio').style.display=aba==='relatorio'?'':'none';$('viewRgi').style.display=aba==='rgi'?'':'none';
+  $('viewColeta').style.display=aba==='coleta'?'':'none';$('viewPainel').style.display=aba==='painel'?'':'none';$('viewNoticias').style.display=materias?'':'none';$('viewRelatorio').style.display=aba==='relatorio'?'':'none';$('viewRgi').style.display=aba==='rgi'?'':'none';
   $('btnNew').hidden=aba!=='noticias';$('btnBol').hidden=aba!=='noticias';
   if(materias){
     $('viewNoticias').setAttribute('aria-labelledby',t.id);
@@ -1760,7 +1765,7 @@ function painelEficiencia(){
   var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
   alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
 }
-function atualizar(){ var y=window.scrollY; montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); if($('viewRgi').style.display!=='none')renderRgi(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); if(window.scrollY!==y)window.scrollTo(0,y); }
+function atualizar(){ var y=window.scrollY; var anual=noPeriodo(todas(),faixaAnual());[['navValidacao',anual.filter(function(r){return situacaoEditorial(r)==='pendente';}).length],['navClassificar',porTom(ativas(anual)).Pendente]].forEach(function(x){var el=$(x[0]);el.textContent=x[1];el.hidden=!x[1];el.title='Pendências do exercício selecionado';}); montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); if($('viewRgi').style.display!=='none')renderRgi(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); if(window.scrollY!==y)window.scrollTo(0,y); }
 
 document.querySelector('.tabs').addEventListener('keydown',function(e){
   if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
