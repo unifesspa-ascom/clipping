@@ -203,7 +203,11 @@ const server=http.createServer((req,res)=>{
  await multi.waitForFunction(()=>window.__clip.todas().find(x=>x.titulo==='Pesquisa de teste').tom==='Neutro');
  const antesConflito=writes;
  await concorrente.locator('#multiSalvar').click();
- await concorrente.locator('#dlgLote').waitFor({state:'hidden'});
+ await concorrente.waitForFunction(()=>document.querySelector('#avaliacaoStatus').textContent.includes('As escolhas restantes'));
+ assert.equal(await concorrente.locator('#dlgLote').isVisible(),true);
+ assert.equal(await alvo.locator('select').inputValue(),'Negativo');
+ assert.equal(await concorrente.locator('#multiSalvar').isDisabled(),true);
+ await concorrente.locator('#dlgLote [data-close]').click();
  assert.equal(writes,antesConflito+1);
  assert.equal(await concorrente.evaluate(()=>window.__clip.todas().find(x=>x.titulo==='Pesquisa de teste').tom),'Neutro');
  assert.equal(await concorrente.evaluate(()=>window.__clip.todas().find(x=>x.titulo==='Outra pesquisa de teste').tom),'Positivo');
