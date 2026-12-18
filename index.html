@@ -528,6 +528,23 @@ a{color:var(--accent-ink)}
 #viewColeta .coleta-table caption{text-align:left;padding:10px;font-weight:700}
 @media(max-width:1050px){#viewColeta .coleta-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){#viewColeta .coleta-kpis{grid-template-columns:1fr}#viewColeta .coleta-toolbar input{margin-left:0;width:100%}}
+
+#viewColeta .coleta-table tbody tr[data-state=error]{background:#fff6f4}
+#viewColeta .coleta-table tbody tr[data-state=error][data-severity=total]{background:#ffedeb}
+#viewColeta .coleta-table tbody tr[data-state=warn]{background:#fffbeb}
+#viewColeta .coleta-table tbody tr[data-state=idle]{background:var(--bg)}
+#viewColeta .coleta-table tbody tr[data-state=error] th{border-left:0}
+#viewColeta .coleta-status{display:inline-block;padding:4px 10px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap;background:var(--bg);color:var(--muted)}
+#viewColeta tr[data-state=ok] .coleta-status{background:#dcfce7;color:#166534}
+#viewColeta tr[data-state=error] .coleta-status{background:#fbe2dc;color:#a12626}
+#viewColeta tr[data-state=error][data-severity=total] .coleta-status{background:#fbd9d5;color:#991b1b}
+#viewColeta tr[data-state=warn] .coleta-status{background:#fef0c3;color:#854d0e}
+#viewColeta .coleta-table tr[data-state=error] td:last-child{color:var(--neg);overflow-wrap:anywhere}
+@media(prefers-color-scheme:dark){
+#viewColeta .coleta-table tbody tr[data-state=error]{background:#382523}
+#viewColeta .coleta-table tbody tr[data-state=error][data-severity=total]{background:#482727}
+#viewColeta .coleta-table tbody tr[data-state=warn]{background:#352e1d}
+}
 </style>
 </head>
 <body>
@@ -1799,7 +1816,7 @@ function painelEficiencia(){
   if(!baseCarregada||!revisoesCarregadas||!shared||!sharedReady){alvo.textContent='Eficiência do acervo indisponível até carregar a base e as revisões compartilhadas.';return;}
   var f=faixaAnual(),d=eficienciaFontes(noPeriodo(todas(),f));
   var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
-  alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr data-state="'+(!f.consultas?'idle':f.falhas>0?'error':f.avisos?'warn':'ok')+'"><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
+  alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
 }
 function atualizar(){ var y=window.scrollY; var anual=noPeriodo(todas(),faixa(periodoKey));[['navValidacao',anual.filter(function(r){return situacaoEditorial(r)==='pendente';}).length],['navClassificar',porTom(ativas(anual)).Pendente]].forEach(function(x){var el=$(x[0]);el.textContent=x[1];el.hidden=!x[1];el.title='Pendências do período selecionado';}); montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); if($('viewRgi').style.display!=='none')renderRgi(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); if(window.scrollY!==y)window.scrollTo(0,y); }
 
@@ -1838,7 +1855,7 @@ Promise.all([
     resumo+='<p class="coleta-note">Uma consulta bem-sucedida pode não retornar notícias novas. Falhas não significam ausência de cobertura jornalística.</p>';
     var fontes=coleta.saude_fontes||{}, nomes=Object.keys(fontes);
     if(nomes.length){
-      resumo+='<h3>Desempenho por fonte</h3><div class="coleta-toolbar" id="coletaToolbar" role="group" aria-label="Filtrar fontes"></div><div class="coleta-table"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Novas validadas</th><th scope="col">Pendentes</th><th scope="col">Situação</th><th scope="col">Erros registrados</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+esc(f.novas_validas==null?'—':f.novas_validas)+'</td><td>'+esc(f.pendentes==null?'—':f.pendentes)+'</td><td>'+(!f.consultas?'Sem consultas':f.falhas===0?(f.avisos?'Com avisos':'Sem falhas'):f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</td><td>'+esc([...(Array.isArray(f.erros)?f.erros.map(function(e){return e==='ParseError HTTP 4'?'ParseError (código 4 do parser; HTTP não confirmado)':e;}):[]),...(Array.isArray(f.detalhes_avisos)?f.detalhes_avisos:f.avisos?(Array.isArray(coleta.avisos)?coleta.avisos.filter(function(av){return av.startsWith(n.replace(/ \(sitemap\)$/,'')+':');}):[]):[])].join('; ')||'—')+'</td></tr>';}).join('')+'</tbody></table></div><p id="coletaCount" class="meta" role="status"></p>';
+      resumo+='<h3>Desempenho por fonte</h3><div class="coleta-toolbar" id="coletaToolbar" role="group" aria-label="Filtrar fontes"></div><div class="coleta-table"><table><caption>Resultado por fonte da última coleta</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Consultas</th><th scope="col">Falhas</th><th scope="col">Novas</th><th scope="col">Novas validadas</th><th scope="col">Pendentes</th><th scope="col">Situação</th><th scope="col">Erros registrados</th></tr></thead><tbody>'+nomes.sort(function(a,b){return fontes[b].falhas-fontes[a].falhas||a.localeCompare(b,'pt');}).map(function(n){var f=fontes[n];return '<tr data-state="'+(!f.consultas?'idle':f.falhas>0?'error':f.avisos?'warn':'ok')+'" data-severity="'+(f.consultas>0&&f.falhas===f.consultas?'total':'partial')+'"><th scope="row">'+esc(n)+'</th><td>'+esc(f.consultas)+'</td><td>'+esc(f.falhas)+'</td><td>'+esc(f.novas)+'</td><td>'+esc(f.novas_validas==null?'—':f.novas_validas)+'</td><td>'+esc(f.pendentes==null?'—':f.pendentes)+'</td><td><span class="coleta-status">'+(!f.consultas?'Sem consultas':f.falhas===0?(f.avisos?'Com avisos':'Sem falhas'):f.falhas===f.consultas?'Todas falharam':'Falhas parciais')+'</span></td><td>'+esc([...(Array.isArray(f.erros)?f.erros.map(function(e){return e==='ParseError HTTP 4'?'ParseError (código 4 do parser; HTTP não confirmado)':e;}):[]),...(Array.isArray(f.detalhes_avisos)?f.detalhes_avisos:f.avisos?(Array.isArray(coleta.avisos)?coleta.avisos.filter(function(av){return av.startsWith(n.replace(/ \(sitemap\)$/,'')+':');}):[]):[])].join('; ')||'—')+'</td></tr>';}).join('')+'</tbody></table></div><p id="coletaCount" class="meta" role="status"></p>';
     } else resumo+='<p>Detalhamento por fonte disponível após uma coleta com a nova versão do coletor.</p>';
     $('saudeColetaBody').innerHTML=resumo;
     if(nomes.length) montarFiltrosColeta();
