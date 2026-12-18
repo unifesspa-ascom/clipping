@@ -38,6 +38,14 @@
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },
  {
+  "dominio": "researchprofessionalnews.com",
+  "materias": 5,
+  "nomes": [
+   "researchprofessionalnews.com"
+  ],
+  "exemplo": "Sector shocked as government announces research budget cuts - Research Professio"
+ },
+ {
   "dominio": "destakjornal.com.br",
   "materias": 5,
   "nomes": [
@@ -198,6 +206,14 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
+  "dominio": "tradersunion.com",
+  "materias": 2,
+  "nomes": [
+   "tradersunion.com"
+  ],
+  "exemplo": "U.S. Education Department approves Workforce Pell programs in 10 states - Trader"
+ },
+ {
   "dominio": "portalbrasil.com.br",
   "materias": 2,
   "nomes": [
@@ -336,6 +352,30 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "radardeconcurso.com.br",
+  "materias": 1,
+  "nomes": [
+   "radardeconcurso.com.br"
+  ],
+  "exemplo": "Concurso Universidade Federal do Sul e Sudeste do Pará 2026: inscrições abertas"
+ },
+ {
+  "dominio": "portal.unifesp.br",
+  "materias": 1,
+  "nomes": [
+   "portal.unifesp.br"
+  ],
+  "exemplo": "Unifesp sedia lançamento oficial da RIUDS e seminário de planejamento e avaliaçã"
+ },
+ {
+  "dominio": "orcid.org",
+  "materias": 1,
+  "nomes": [
+   "orcid.org"
+  ],
+  "exemplo": "kenedy mine - ORCID"
+ },
+ {
   "dominio": "somosconectapr.com",
   "materias": 1,
   "nomes": [
@@ -350,6 +390,22 @@
    "mundoba"
   ],
   "exemplo": "Grupo ABA reúne nove universidades federais de diversos estados em Barreiras"
+ },
+ {
+  "dominio": "kalkine.co.in",
+  "materias": 1,
+  "nomes": [
+   "kalkine.co.in"
+  ],
+  "exemplo": "Indegene NSE:INDGN Acquires UK Firm Sisua Ltd for GBP 2.65M - Kalkine India"
+ },
+ {
+  "dominio": "chronicle.com",
+  "materias": 1,
+  "nomes": [
+   "chronicle.com"
+  ],
+  "exemplo": "A University System Wanted to Close a Rural Campus. Then the Governor Stepped In"
  },
  {
   "dominio": "creapa.org.br",
@@ -438,6 +494,14 @@
    "ufpa"
   ],
   "exemplo": "Prêmio João Canuto reconhece atuação da Clínica de Combate ao Trabalho Escravo d"
+ },
+ {
+  "dominio": "mining.com.au",
+  "materias": 1,
+  "nomes": [
+   "mining.com.au"
+  ],
+  "exemplo": "Peru ends decade-long informal mining program amid protests - Mining.com.au"
  },
  {
   "dominio": "sinova.sites.ufsc.br",
