@@ -1851,7 +1851,7 @@ Promise.all([
   if(!coleta){ $('saudeColetaBody').textContent='Informações de coleta indisponíveis.'; }
   else {
     var consultas=Number(coleta.consultas)||0, falhas=Number(coleta.falhas)||0;
-    var resumo='<div class="kpis coleta-kpis">'+[['Consultas realizadas',consultas,''],['Matérias novas',typeof coleta.novas===\'number\'?coleta.novas:\'—\','coleta-good'],['Taxa de falha',consultas?pct1(falhas,consultas):\'—\',falhas?\'coleta-bad\':\'\'],['Próxima coleta prevista','20h43','']].map(function(k,i){return '<div class="kpi '+k[2]+'"><h3>'+k[0]+'</h3><div class="big">'+esc(k[1])+'</div>'+(i===2?'<div class="sub">'+falhas+' consultas com falha</div>':i===3?'<div class="sub">Horário de Marabá · ciclo diário</div>':'')+'</div>';}).join('')+'</div>';
+    var resumo='<div class="kpis coleta-kpis">'+[['Consultas realizadas',consultas,''],['Matérias novas',typeof coleta.novas==='number'?coleta.novas:'—','coleta-good'],['Taxa de falha',consultas?pct1(falhas,consultas):'—',falhas?'coleta-bad':''],['Próxima coleta prevista','20h43','']].map(function(k,i){return '<div class="kpi '+k[2]+'"><h3>'+k[0]+'</h3><div class="big">'+esc(k[1])+'</div>'+(i===2?'<div class="sub">'+falhas+' consultas com falha</div>':i===3?'<div class="sub">Horário de Marabá · ciclo diário</div>':'')+'</div>';}).join('')+'</div>';
     resumo+='<p class="coleta-note">Uma consulta bem-sucedida pode não retornar notícias novas. Falhas não significam ausência de cobertura jornalística.</p>';
     var fontes=coleta.saude_fontes||{}, nomes=Object.keys(fontes);
     if(nomes.length){
