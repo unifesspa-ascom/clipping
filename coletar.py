@@ -1146,6 +1146,10 @@ def motivo_nao_jornalistico(reg):
     dom = (reg.get("dominio") or dominio_de(reg.get("link", ""))).lower()
     titulo = norm(reg.get("titulo", ""))
     caminho = urllib.parse.unquote(urllib.parse.urlsplit(reg.get("link", "")).path).lower()
+    if dom == "orcid.org" or dom.endswith(".orcid.org"):
+        return "Conteúdo não jornalístico: perfil ou serviço ORCID."
+    if dom.startswith("sigaa.") and caminho.startswith("/sigaa/public/docente/"):
+        return "Conteúdo não jornalístico: perfil docente no SIGAA."
     if dom == "volitivo.com.br" or dom.endswith(".volitivo.com.br"):
         return "Conteúdo não jornalístico: banco de questões de concursos (Volitivo)."
     if caminho.endswith(".pdf") and (
@@ -1755,7 +1759,7 @@ def consulta_gnews(termo, ini, fim, baixar_fn=baixar, avisos=None):
     return itens
 
 
-TAVILY_EXCLUIR = ["unifesspa.edu.br", "tavily.com", "wanderboat.ai",
+TAVILY_EXCLUIR = ["orcid.org", "unifesspa.edu.br", "tavily.com", "wanderboat.ai",
                   "instagram.com", "facebook.com", "youtube.com", "linkedin.com",
                   "tiktok.com", "x.com", "twitter.com", "portaldatransparencia.gov.br"]
 
@@ -2086,6 +2090,11 @@ def principal(argv=None, baixar_fn=baixar):
                     it, fonte, desc, "fora_intervalo", "Data fora do intervalo solicitado."))
                 continue
             it = padronizar(it, nome)
+            dom_item = dominio_de(it["link"])
+            if dom_item == "orcid.org" or dom_item.endswith(".orcid.org"):
+                saude["fora_escopo"] += 1
+                resultados_auditoria.append(resultado_coleta(it, fonte, desc, "fora_escopo", "Perfil ou serviço ORCID."))
+                continue
             if dominio_de(it["link"]) == "volitivo.com.br" or dominio_de(it["link"]).endswith(".volitivo.com.br"):
                 saude["fora_escopo"] += 1
                 resultados_auditoria.append(resultado_coleta(it, fonte, desc, "fora_escopo", "Banco de questões de concursos (Volitivo)."))
