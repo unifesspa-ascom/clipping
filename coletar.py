@@ -1052,6 +1052,13 @@ def pista_apenas_em_pagina_nao_editorial(reg, fonte):
             and not cita(norm(reg["titulo"] + " " + reg.get("resumo", ""))))
 
 
+def candidata_sem_vinculo(reg):
+    """Sem evidência institucional: diagnóstico técnico, não descarte editorial."""
+    return (not reg.get("descartada") and not reg.get("verificada")
+            and not reg.get("evidencia_corpo") and not reg.get("mencoes")
+            and not cita(norm(reg.get("titulo", "") + " " + (reg.get("resumo") or ""))))
+
+
 def pista_apenas_em_recomendacao(reg):
     """Mantém no diagnóstico, não no acervo, indícios restritos a links relacionados.
     Nunca descarta matéria com título pertinente ou vínculo confirmado no corpo."""
@@ -2131,6 +2138,11 @@ def principal(argv=None, baixar_fn=baixar):
                 if reg.get("descartada"):
                     descartadas += 1
                     saude["falsos_positivos"] += 1
+            if candidata_sem_vinculo(reg):
+                saude["candidatas_sem_evidencia"] = saude.get("candidatas_sem_evidencia", 0) + 1
+                resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "candidata_sem_evidencia",
+                    "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."))
+                continue
             if pista_apenas_em_recomendacao(reg):
                 saude["candidatas_sem_evidencia"] = saude.get("candidatas_sem_evidencia", 0) + 1
                 resultados_auditoria.append(resultado_coleta(reg, fonte, desc, "candidata_sem_evidencia",
