@@ -545,6 +545,34 @@ a{color:var(--accent-ink)}
 #viewColeta .coleta-table tbody tr[data-state=error][data-severity=total]{background:#482727}
 #viewColeta .coleta-table tbody tr[data-state=warn]{background:#352e1d}
 }
+#viewColeta #eficienciaFontesPanel{padding:18px}
+#eficienciaFontesPanel summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;font-size:14px;font-weight:800;list-style:none}
+#eficienciaFontesPanel summary::-webkit-details-marker{display:none}
+#eficienciaFontesPanel .ef-toggle{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:12px;font-weight:600}
+#eficienciaFontesPanel .ef-toggle svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5}
+#eficienciaFontesPanel:not([open]) .ef-toggle svg{transform:rotate(180deg)}
+#eficienciaFontesPanel[open] .ef-closed,#eficienciaFontesPanel:not([open]) .ef-open{display:none}
+#eficienciaFontesBody{padding-top:12px}
+#eficienciaFontesBody .ef-period{margin:0 0 12px}
+#eficienciaFontesBody .ef-kpis{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+#eficienciaFontesBody .kpi{box-shadow:none}
+#eficienciaFontesBody .big{font-size:24px;color:var(--accent-ink)}
+#eficienciaFontesBody .ef-legend{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0}
+#eficienciaFontesBody .ef-legend span{display:flex;align-items:center;gap:6px}
+#eficienciaFontesBody .ef-legend i{width:12px;height:8px;border-radius:2px}
+#eficienciaFontesBody .ef-table{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+#eficienciaFontesBody table{width:100%;border-collapse:collapse;font-size:12px;min-width:560px}
+#eficienciaFontesBody caption{text-align:left;padding:10px;font-weight:700}
+#eficienciaFontesBody th,#eficienciaFontesBody td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left}
+#eficienciaFontesBody thead th{background:var(--bg);color:var(--muted)}
+#eficienciaFontesBody tbody th{font-weight:600;width:36%}
+#eficienciaFontesBody td:nth-child(2){width:34%}
+#eficienciaFontesBody td:nth-child(n+3),#eficienciaFontesBody thead th:nth-child(n+3){text-align:right;font-variant-numeric:tabular-nums}
+#eficienciaFontesBody .ef-track{height:8px;position:relative;background:var(--bg);border-radius:4px;overflow:hidden}
+#eficienciaFontesBody .ef-track span{position:absolute;left:0;top:0;height:100%;border-radius:4px}
+#eficienciaFontesBody .ef-total{background:#8ab5f5}
+#eficienciaFontesBody .ef-exclusive{background:var(--accent)}
+@media(max-width:560px){#eficienciaFontesBody .ef-kpis{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -611,8 +639,11 @@ a{color:var(--accent-ink)}
     <p id="ultimaColeta" class="meta" style="margin:10px 0 0"></p>
     <p id="estadoColeta" class="meta" role="status"></p>
     <div id="saudeColetaBody" class="meta" style="padding-top:12px">Carregando informações da última coleta.</div>
-    <div id="eficienciaFontesBody" class="meta" style="padding-top:12px"></div>
   </section>
+  <details id="eficienciaFontesPanel" class="panel noprint" open>
+    <summary><span>Contribuição das fontes para o clipping</span><span class="ef-toggle"><span class="ef-open">Recolher</span><span class="ef-closed">Expandir</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 10l5-5 5 5"/></svg></span></summary>
+    <div id="eficienciaFontesBody" class="meta"></div>
+  </details>
   </div>
   <div id="viewNoticias" role="tabpanel" aria-labelledby="tabNoticias" style="display:none">
     <h2 class="page-heading" id="tituloMaterias">Matérias</h2><p class="dashboard-intro" id="introMaterias">Consulte as notícias validadas do período.</p>
@@ -1816,7 +1847,8 @@ function painelEficiencia(){
   if(!baseCarregada||!revisoesCarregadas||!shared||!sharedReady){alvo.textContent='Eficiência do acervo indisponível até carregar a base e as revisões compartilhadas.';return;}
   var f=faixaAnual(),d=eficienciaFontes(noPeriodo(todas(),f));
   var nomes=Object.keys(d.cont).sort(function(a,b){return d.cont[b].total-d.cont[a].total||a.localeCompare(b,'pt');});
-  alvo.innerHTML='<p><strong>Contribuição no exercício selecionado</strong> · '+fmt(f.ini)+' a '+fmt(f.fim)+' · '+d.total+' registros validados; '+d.semFonte+' sem fonte identificada.</p><p>Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p><div style="overflow-x:auto"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){return '<tr><th scope="row">'+esc(n)+'</th><td>'+d.cont[n].total+'</td><td>'+d.cont[n].exclusivas+'</td></tr>';}).join('')+'</tbody></table></div>';
+  var max=nomes.length?Math.max(1,d.cont[nomes[0]].total):1;
+  alvo.innerHTML='<p class="ef-period">Exercício selecionado · '+fmt(f.ini)+' a '+fmt(f.fim)+'</p><div class="kpis ef-kpis">'+[['Registros validados',d.total],['Fontes identificadas',nomes.length],['Registros sem fonte',d.semFonte]].map(function(k){return '<div class="kpi"><h3>'+k[0]+'</h3><div class="big">'+esc(k[1])+'</div></div>';}).join('')+'</div><div class="ef-legend"><span><i class="ef-total"></i> Registros validados</span><span><i class="ef-exclusive"></i> Exclusivos (parte do total)</span></div><div class="ef-table"><table><caption>Eficiência das fontes no acervo validado</caption><thead><tr><th scope="col">Fonte</th><th scope="col">Contribuição</th><th scope="col">Registros validados</th><th scope="col">Exclusivos</th></tr></thead><tbody>'+nomes.map(function(n){var v=d.cont[n],total=100*v.total/max,ex=100*v.exclusivas/max;return '<tr><th scope="row">'+esc(n)+'</th><td><div class="ef-track" aria-hidden="true"><span class="ef-total" style="width:'+total+'%"></span><span class="ef-exclusive" style="width:'+ex+'%"></span></div></td><td>'+v.total+'</td><td>'+v.exclusivas+'</td></tr>';}).join('')+'</tbody></table></div><p class="coleta-note">Uma matéria pode ter mais de uma fonte registrada. Exclusivas têm exatamente uma fonte conhecida; registros antigos podem ter proveniência incompleta. Possíveis duplicidades ainda não conciliadas podem influenciar as contagens.</p>';
 }
 function atualizar(){ var y=window.scrollY; var anual=noPeriodo(todas(),faixa(periodoKey));[['navValidacao',anual.filter(function(r){return situacaoEditorial(r)==='pendente';}).length],['navClassificar',porTom(ativas(anual)).Pendente]].forEach(function(x){var el=$(x[0]);el.textContent=x[1];el.hidden=!x[1];el.title='Pendências do período selecionado';}); montarFiltros(); painelEficiencia(); if($('viewPainel').style.display!=='none'){kpis(); painelEvo();} if($('viewNoticias').style.display!=='none')lista(); if($('viewRelatorio').style.display!=='none') relatorio(); if($('viewRgi').style.display!=='none')renderRgi(); var f=faixa(periodoKey); $('periodoStatus').textContent=f.ini>f.fim?'Data inicial posterior à final':f.parcial?'Dados parciais até '+fmt(f.fim):''; avisar();syncUi(); if(window.scrollY!==y)window.scrollTo(0,y); }
 
