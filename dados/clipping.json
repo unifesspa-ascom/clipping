@@ -1,5 +1,339 @@
 [
  {
+  "data": "2026-12-18",
+  "veiculo": "resiclima.com.br",
+  "titulo": "Contato",
+  "link": "https://resiclima.com.br/contato",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Originária de diversas instituições acadêmicas, como UFPE, UFRPE, UFPB, UPE, UFMA, Unifesspa, USP, UnB, UFRN, PUC-Rio, UFU, University of Michigan e",
+  "dominio": "resiclima.com.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "periodicos.uea.edu.br",
+  "titulo": "Vista do Apresentação",
+  "link": "https://periodicos.uea.edu.br/index.php/contracorrente/article/view/6256/3234",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará se debruçaram acerca da garantia do direito humano fundamental à educação superior para os povos ...",
+  "dominio": "periodicos.uea.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "periodicorease.pro.br",
+  "titulo": "uma análise da vulnerabilidade cognitiva na educação de jovens e adultos (eja) 8 7",
+  "link": "https://periodicorease.pro.br/rease/article/view/34227",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA). Victor Emanuel Pereira de Sousa, Universidade Federal do Sul e Sudeste do Pará .",
+  "dominio": "periodicorease.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "heranking.com",
+  "titulo": "Marcilene Feitosa Araújo · Universidade Federal do Sul e Sudeste do Pará - HE Ranking",
+  "link": "https://heranking.com/open-data/2027/unifesspa.edu.br/marcilene-feitosa-araujo-45da0ee7ce",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará ... Marcilene Feitosa Araújo works in Environmental Sustainability and Education, Business Strategy and ...",
+  "dominio": "heranking.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "arxiv.org",
+  "titulo": "Probing nonlinear electrodynamics-sourced black holes ...",
+  "link": "https://arxiv.org/html/2608.10071v2",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Programa de Pós-Graduação em Física, Universidade Federal do Sul e Sudeste do Pará, 68500-000, Marabá, Pará, Brazil. December 17, 2026. Abstract. Well-founded",
+  "dominio": "arxiv.org",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "agenciasertao.com",
+  "titulo": "Rede de pesquisa com participação da UFNT vence concurso nacional de gestão",
+  "link": "https://agenciasertao.com/educacao/noticias/rede-de-pesquisa-com-participacao-da-ufnt-vence-concurso-nacional-de-gestao",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Iniciativa do Grupo de Pesquisa LAERTE, sediado na Unifesspa e com participação da UFNT e de outras instituições, venceu concurso nacional de boas ...",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "agenciasertao.com",
+  "titulo": "Direito em Marabá (PA): onde estudar - Agência Sertão",
+  "link": "https://agenciasertao.com/educacao/estudar/direito/maraba-pa",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Instituições com o curso presencial ; Universidade Federal do Sul e Sudeste do Pará Pública federal · Bacharelado · gratuito · 5 anos, 47, 257, 225,7 ...",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Portal Canaã",
+  "titulo": "UFPA abre 45 vagas de mestrado em Psicologia com inscrições até 10 de janeiro",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/ufpa-abre-45-vagas-de-mestrado-em-psicologia-com-inscricoes-ate-10-de-janeiro",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) ter a participação. Outras oportunidades Quem busca uma vaga na educação também pode conferir as inscrições para professores substitutos da Unifesspa . A seleção contempla campi da região de Carajás. Também vale acompanhar os concursos...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Opinião em Pauta",
+  "titulo": "Unifesspa conquista 1º lugar nacional com o Laboratório LAERTE",
+  "link": "https://opiniaoempauta.com.br/unifesspa-conquista-1o-lugar-nacional-em-concurso-de-gestao-com-o-laboratorio-laerte",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) Supernovas Universidades Federais com modelo cooperativo baseado no “trabalho de formigas” (Marabá, 18.12.2026) – A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) conquistou o 1º lugar na categoria “Gestão da Pesquisa e da...",
+  "dominio": "opiniaoempauta.com.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 10,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Unifesspa conquista 1º lugar nacional em concurso de gestão com o Laboratório LAERTE",
+  "link": "https://carajasemfoco.com.br/noticia/10709/unifesspa-conquista-1o-lugar-nacional-emnnconcurso-de-gestao-com-o-laboratorio-laerte",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(Marabá, 18.12.2026) – A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) conquistou o 1º lugar na categoria \"Gestão da Pesquisa e da ...",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Carajás em Foco",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Carajás em Foco",
+  "titulo": "PM detém três homens e apreende drogas na Folha 35, em Marabá - Carajás em Foco",
+  "link": "https://carajasemfoco.com.br/noticia/10712/pm-detem-tres-homens-e-apreende-drogas-na-folha-35-em-maraba",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A vítima sobreviveu a um ataque a tiros em março de 2024, nas proximidades da Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Polícia ...",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Carajás em Foco",
+  "titulo": "Justiça revoga prisão de mulher investigada por mandar matar a ex-sogra em Marabá",
+  "link": "https://carajasemfoco.com.br/noticia/10708/justica-revoga-prisao-de-mulher-investigada-por-mandar-matar-a-ex-sogra-em-maraba",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... . A vítima sobreviveu a um ataque a tiros em março de 2024, nas proximidades da Universidade Federal do Sul e Sudeste do Pará (Unifesspa).",
+  "dominio": "carajasemfoco.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Unifesspa vence categoria de pesquisa em concurso nacional de gestão com prática do LAERTE.",
+  "link": "https://carajasojornal.com.br/unifesspa-vence-categoria-de-pesquisa-em-concurso-nacional-de-gestao-com-pratica-do-laerte",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "Prática do laboratório LAERTE tirou nota 8,77 e liderou a categoria pesquisa; o programa Unifesspa de Portas Abertas ficou em terceiro, com 8,63. A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) ficou com o primeiro lugar na...",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal",
+   "Carajás O Jornal (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Primeiro mestrado da Unifesspa, em Marabá, faz 15 anos e já titulou 152 mestres.",
+  "link": "https://carajasojornal.com.br/primeiro-mestrado-da-unifesspa-em-maraba-faz-15-anos-e-ja-titulou-152-mestres",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "O PDTSA nasceu em 2011, ainda ligado à UFPA, plantou uma árvore em ato com a primeira mestra titulada e reuniu ex-coordenadoras e egressos em evento no dia 4. Na sexta-feira (4), o primeiro mestrado da Unifesspa, em Marabá, reuniu no...",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal",
+   "Carajás O Jornal (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 6,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Câmara de Marabá abre anexo com dinheiro da CPI do Salobo e prevê segundo prédio para 2027.",
+  "link": "https://carajasojornal.com.br/camara-de-maraba-abre-anexo-com-dinheiro-da-cpi-do-salobo-e-preve-segundo-predio-para-2027",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) investimentos em pavimentação urbana, o Bosque Municipal, a reforma da unidade da Polícia Rodoviária Federal, o Laboratório de Mineração da Unifesspa e a ONG Focinhos Carentes, que acolhe animais abandonados. Ata de novembro de 2025...",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Agência Sertão",
+  "titulo": "UFAPE recebe prêmio e menção honrosa em concurso de boas práticas de gestão",
+  "link": "https://agenciasertao.com/educacao/noticias/ufape-recebe-premio-e-mencao-honrosa-em-concurso-de-boas-praticas-de-gestao",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) lidade”. Participaram gestores e gestoras das universidades federais do Cariri (UFCA), do Oeste da Bahia (UFOB), do Sul da Bahia (UFSB), do Sul e Sudeste do Pará (Unifesspa), do Agreste de Pernambuco (UFAPE), de Catalão (UFCAT), do...",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google",
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Agência Pará",
+  "titulo": "Notícias",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iY2M5VDZDWXFDekN3ZlNWdnFzM0lnc1U0Wlg5cWJSXzRHM2ZKclBJSUdqYWpxd2dTRk9pZ2Y0ZjZBUW1zdHBtek9qeVFVc0ZubXBvemZ5cmswRW5FdUptdmREVkU2MjZFaVIw?oc=5",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "agenciapara.com.br",
+  "fontes": [
+   "Agência Pará"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: página de índice ou categoria."
+ },
+ {
   "data": "2026-12-17",
   "veiculo": "radardeconcurso.com.br",
   "titulo": "Concurso Universidade Federal do Sul e Sudeste do Pará 2026: inscrições abertas",
@@ -277,6 +611,25 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-17",
+  "veiculo": "Agência Sertão",
+  "titulo": "Unifesp lança rede de cooperação entre seis instituições federais",
+  "link": "https://agenciasertao.com/educacao/noticias/unifesp-lanca-rede-de-cooperacao-entre-seis-instituicoes-federais",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) la Unifesp, a RIUDS reúne também a Universidade Federal da Paraíba (UFPB), a Universidade Federal de Goiás (UFG), a Universidade Federal do Sul e Sudeste do Pará (Unifesspa), a Universidade Federal do Pampa (Unipampa) e o Instituto...",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
   "situacao_editorial": "valida"
  },
  {
@@ -935,6 +1288,26 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-15",
+  "veiculo": "mbset.com",
+  "titulo": "Universidade Federal de Alfenas (UNIFAL) Chemistry",
+  "link": "https://mbset.com/en/br/universidade-federal-de-alfenas-unifal/chemistry",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Federal University of Southern and Southeastern Pará (UNIFESSPA). Chemistry ... contact@mbset.com +39 (344) 762-5348. © 2026 MBset (SPAS MBSET). All",
+  "dominio": "mbset.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -2503,6 +2876,26 @@
   "situacao_editorial": "descartada",
   "descartada": true,
   "descarte_auditado": true
+ },
+ {
+  "data": "2026-12-11",
+  "veiculo": "threads.com",
+  "titulo": "https://correiodecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-sobre-hiv-para-combater-o-preconceito/",
+  "link": "https://www.threads.com/@correiodecarajas/post/DgztZhGGpuU",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Home New thread Search Messages Activity Profile Insights Log in More Thread 3 views correiodecarajas 6d correiodecarajas.com.br/mppa… correiodecarajas.com.br MPPA e Unifesspa lançam cartilha sobre HIV para combater o preconceito - Correio...",
+  "dominio": "threads.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-11",

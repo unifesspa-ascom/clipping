@@ -1,5 +1,14 @@
 [
  {
+  "dominio": "agenciasertao.com",
+  "materias": 7,
+  "nomes": [
+   "agenciasertao.com",
+   "Agência Sertão"
+  ],
+  "exemplo": "Rede de pesquisa com participação da UFNT vence concurso nacional de gestão"
+ },
+ {
   "dominio": "news.folhadoprogresso.com.br",
   "materias": 7,
   "nomes": [
@@ -130,14 +139,6 @@
   "exemplo": "Sisu 2027 no Pará: confira os prazos e as notas do Enem aceitas em 5 instituiçõe"
  },
  {
-  "dominio": "agenciasertao.com",
-  "materias": 3,
-  "nomes": [
-   "Agência Sertão"
-  ],
-  "exemplo": "Unifesspa tem duas práticas reconhecidas em concurso de gestão universitária"
- },
- {
   "dominio": "pciconcursos.com.br",
   "materias": 3,
   "nomes": [
@@ -204,6 +205,14 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "opiniaoempauta.com.br",
+  "materias": 2,
+  "nomes": [
+   "Opinião em Pauta"
+  ],
+  "exemplo": "Unifesspa conquista 1º lugar nacional com o Laboratório LAERTE"
  },
  {
   "dominio": "tradersunion.com",
@@ -352,6 +361,30 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "resiclima.com.br",
+  "materias": 1,
+  "nomes": [
+   "resiclima.com.br"
+  ],
+  "exemplo": "Contato"
+ },
+ {
+  "dominio": "heranking.com",
+  "materias": 1,
+  "nomes": [
+   "heranking.com"
+  ],
+  "exemplo": "Marcilene Feitosa Araújo · Universidade Federal do Sul e Sudeste do Pará - HE Ra"
+ },
+ {
+  "dominio": "arxiv.org",
+  "materias": 1,
+  "nomes": [
+   "arxiv.org"
+  ],
+  "exemplo": "Probing nonlinear electrodynamics-sourced black holes ..."
+ },
+ {
   "dominio": "radardeconcurso.com.br",
   "materias": 1,
   "nomes": [
@@ -366,14 +399,6 @@
    "portal.unifesp.br"
   ],
   "exemplo": "Unifesp sedia lançamento oficial da RIUDS e seminário de planejamento e avaliaçã"
- },
- {
-  "dominio": "orcid.org",
-  "materias": 1,
-  "nomes": [
-   "orcid.org"
-  ],
-  "exemplo": "kenedy mine - ORCID"
  },
  {
   "dominio": "somosconectapr.com",
@@ -440,6 +465,14 @@
   "exemplo": "Universidades do Pará reúnem 146 vagas para professores - Norte Hoje"
  },
  {
+  "dominio": "mbset.com",
+  "materias": 1,
+  "nomes": [
+   "mbset.com"
+  ],
+  "exemplo": "Universidade Federal de Alfenas (UNIFAL) Chemistry"
+ },
+ {
   "dominio": "cbhri.com.br",
   "materias": 1,
   "nomes": [
@@ -504,6 +537,14 @@
   "exemplo": "Peru ends decade-long informal mining program amid protests - Mining.com.au"
  },
  {
+  "dominio": "threads.com",
+  "materias": 1,
+  "nomes": [
+   "threads.com"
+  ],
+  "exemplo": "https://correiodecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-sobre-hiv-para-"
+ },
+ {
   "dominio": "sinova.sites.ufsc.br",
   "materias": 1,
   "nomes": [
@@ -534,14 +575,6 @@
    "deolhonacfem.org"
   ],
   "exemplo": "Cartilha reúne experiências de seis municípios para pensar a economia para além "
- },
- {
-  "dominio": "sigaa.uepa.br",
-  "materias": 1,
-  "nomes": [
-   "sigaa.uepa.br"
-  ],
-  "exemplo": "Perfil Pessoal"
  },
  {
   "dominio": "mppa.mp.br",
@@ -1390,14 +1423,6 @@
    "Sul 21"
   ],
   "exemplo": "MEC credencia Campus Serra da UFRGS em Caxias do Sul"
- },
- {
-  "dominio": "opiniaoempauta.com.br",
-  "materias": 1,
-  "nomes": [
-   "Opinião em Pauta"
-  ],
-  "exemplo": "Brasília ganha exposição sobre Transamazônica e Cuiabá-Santarém"
  },
  {
   "dominio": "amazonasatual.com.br",
