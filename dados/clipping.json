@@ -1,5 +1,305 @@
 [
  {
+  "data": "2026-12-20",
+  "veiculo": "Portal Canaã",
+  "titulo": "Alunos de Parauapebas conquistam 6 medalhas nacionais na OBMEP 2026",
+  "link": "https://portalcanaa.com.br/para/parauapebas/alunos-de-parauapebas-conquistam-6-medalhas-nacionais-na-obmep-2026",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) ecretarias escolares de Canaã, que atendem até 23 de dezembro antes do recesso . E quem busca seguir nos estudos pode conferir a seleção da Unifesspa, com inscrições a partir do dia 21 . Quer acompanhar mais notícias de Parauapebas e...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "data_feed": "2026-12-19",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "periodicos.unemat.br",
+  "titulo": "O TERMO “DAÍ” NA FALA DE BOZENA EM TOMA LÁ, DÁ CÁ: UMA ANÁLISE À LUZ DA ...",
+  "link": "https://periodicos.unemat.br/norteamentos/pt_BR/article/view/16260",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Biografia do Autor. Carlos Fernandes Alves, Universidade Federal do Sul e Sudeste do Pará . Mestre em Língua, Literatura e Interculturalidade pela ...",
+  "dominio": "periodicos.unemat.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "periodicorease.pro.br",
+  "titulo": "eca digital e mediação adulta na proteção de crianças e adolescentes hiperconectados: um ...",
+  "link": "https://periodicorease.pro.br/rease/pt_BR/article/view/34225",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "... ( UNIFESSPA ). Universidade Federal do Sul e Sudeste do Pará ( UNIFESSPA ), Marabá, Pará, Brasil. Evaldo Corrêa de Sousa Filho, Universidade Federal do ...",
+  "dominio": "periodicorease.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "govinfo.com.br",
+  "titulo": "Plano de contratações anual - UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ",
+  "link": "https://govinfo.com.br/licitacoes/pca/universidade-federal-do-sul-e-sudeste-do-para-unifesspa-18657063000180-0-000001-2027",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Plano de contratações anual - UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ . Fonte: Portal Nacional de Contratações Públicas · Identificador ...",
+  "dominio": "govinfo.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "concursos.atlaspublico.com.br",
+  "titulo": "6 seleções com inscrições abertas - Concursos - Atlas Público",
+  "link": "https://concursos.atlaspublico.com.br/buscar?ver=todas&estado=PA",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Centro de Processos Seletivos - CEPS, da Universidade Federal do Sul e Sudeste do Pará ( Unifesspa )1. Universidades e institutos federais costumam ...",
+  "dominio": "concursos.atlaspublico.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "atlaspublico.com.br",
+  "titulo": "Universidade Federal do Sul e Sudeste do Pará - Atlas Público",
+  "link": "https://atlaspublico.com.br/orgao/universidade-federal-do-sul-e-sudeste-do-para",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará : um órgão público. Nos últimos 30 dias, 26 atos de pessoal no Diário Oficial da União.",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "atlaspublico.com.br",
+  "titulo": "Portaria GM/MPO nº 582, de 18 de dezembro de 2026",
+  "link": "https://atlaspublico.com.br/regulacao/dou/portaria-gm-mpo-n-582-de-18-de-dezembro-de-2026-1055815",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIDADE: 26448 - Universidade Federal do Sul e Sudeste do Pará . Anexo I Crédito Suplementar. PROGRAMA DE TRABALHO ( SUPLEMENTAÇÃO ) Recurso de Todas ...",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: reprodução de ato do Diário Oficial da União."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "CASTANHAL – Prefeitura abre 725 vagas para professores; veja salários, prazos e como se ...",
+  "link": "https://ver-o-fato.com.br/castanhal-prefeitura-abre-725-vagas-para-professores-veja-salarios-prazos-e-como-se-inscrever",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Unifesspa abre vagas para professores com salários de R$ 8.340,33 mais benefícios. 12/12/2026. A Universidade Federal do Sul e Sudeste do Pará ( ...",
+  "dominio": "ver-o-fato.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Portal Canaã",
+  "titulo": "Retificação amplia para 23 vagas seleção da Unifesspa e inscrições começam dia 21",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/retificacao-amplia-para-23-vagas-selecao-da-unifesspa-e-inscricoes-comecam-dia-21",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) retificou o edital da seleção de professores substitutos . Com a mudança, o total de vagas subiu de 20 para 23. As três vagas a (…)",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Portal Canaã",
+  "titulo": "Mestrado em Educação Profissional abre 20 vagas no IFPA e inscrições vão até 29 de janeiro",
+  "link": "https://portalcanaa.com.br/educacao/mestrado-em-educacao-profissional-abre-20-vagas-no-ifpa-e-inscricoes-vao-ate-29-de-janeiro",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) secretarias escolares de Canaã , que atendem até 23 de dezembro antes do recesso. E quem busca vaga de trabalho pode conferir a seleção da Unifesspa , com inscrições a partir do dia 21. Quer acompanhar mais oportunidades de estudo e...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã",
+   "Portal Canaã (feed)",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Portal Canaã",
+  "titulo": "Anapu abre seleção com 370 vagas imediatas na educação e inscrição gratuita até 27 de dezembro",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/anapu-abre-selecao-com-370-vagas-imediatas-na-educacao-e-inscricao-gratuita-ate-27-de-dezembro",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) vo Panorama, das 10h às 12h, nos dias úteis do período de inscrição. Quem acompanha as seleções na região também pode conferir a seleção da Unifesspa, com inscrições a partir do dia 21 . Na rede municipal de Canaã dos Carajás, as...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Google",
+   "Portal Canaã",
+   "Portal Canaã (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Portal Amazônia",
+  "titulo": "Pesquisadores indígenas criam acervos digitais com ética e regulação própria",
+  "link": "https://portalamazonia.com/amazonia/pesquisas-indigenas-acervos-digitais",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Mais do que conservar imagens antigas, a iniciativa evidencia uma mudança na maneira como povos indígenas buscam organizar, interpretar e compartilhar suas próprias memórias.",
+  "dominio": "portalamazonia.com",
+  "fontes": [
+   "Portal Amazônia"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Juiz fala sobre a superlotação e das ‘saidinhas’ em Marabá",
+  "link": "https://correiodecarajas.com.br/juiz-fala-sobre-a-superlotacao-e-das-saidinhas-em-maraba",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A execução penal no Pará, em especial no polo regional de Marabá, vive um cabo de guerra entre o endurecimento recente da legislação, a pressão do crime organizado e os limites estruturais do Estado. Em entrevista exclusiva ao CORREIO, o...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Itupiranga recebe creche com capacidade para atender 200 crianças",
+  "link": "https://correiodecarajas.com.br/itupiranga-recebe-creche-com-capacidade-para-atender-200-criancas",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Crianças de até cinco anos terão mais 200 vagas disponíveis na educação infantil em Itupiranga. A Creche Professora Maria das Graças Chaves foi inaugurada neste sábado (19), ampliando a estrutura de a ...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Café natalino celebra a solidariedade na Unifesspa",
+  "link": "https://correiodecarajas.com.br/cafe-natalino-celebra-a-solidariedade-na-unifesspa",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) preparada com carinho, relatos de superação, música e muita emoção marcaram o Café da Tarde Natalino realizado pela Universidade Federal do Sul e Sudeste do Pará (Unifesspa), na segunda-feira (14). Promovido pela Pró-Reitoria de...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Media Cloud",
+   "Google",
+   "Bing",
+   "Correio de Carajás",
+   "Correio de Carajás (feed)",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-18",
   "veiculo": "resiclima.com.br",
   "titulo": "Contato",
@@ -16,6 +316,27 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "querobolsa.com.br",
+  "titulo": "Melhores faculdades de Economia: conheça as principais do Brasil - Quero Bolsa",
+  "link": "https://querobolsa.com.br/revista/melhores-faculdades-de-economia",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Natal (RN), 4,17, 5. 7º, Universidade Federal do Sul e Sudeste do Pará (Unifesspa), Marabá (PA), 3,96, 5. 8º, Universidade Estadual de Montes Claros ...",
+  "dominio": "querobolsa.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-19",
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -53,6 +374,22 @@
  },
  {
   "data": "2026-12-18",
+  "veiculo": "periodicorease.pro.br",
+  "titulo": "eca digital and adult mediation in the protection of hyperconnected children and ...",
+  "link": "https://periodicorease.pro.br/rease/en/article/view/34225",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "... ( UNIFESSPA ). Universidade Federal do Sul e Sudeste do Pará ( UNIFESSPA ), Marabá, Pará, Brasil. Evaldo Corrêa de Sousa Filho, Federal University of ...",
+  "dominio": "periodicorease.pro.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
+ },
+ {
+  "data": "2026-12-18",
   "veiculo": "heranking.com",
   "titulo": "Marcilene Feitosa Araújo · Universidade Federal do Sul e Sudeste do Pará - HE Ranking",
   "link": "https://heranking.com/open-data/2027/unifesspa.edu.br/marcilene-feitosa-araujo-45da0ee7ce",
@@ -68,6 +405,27 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "badevalor.com.br",
+  "titulo": "ABA OnTech e UFOB ampliam cooperação científica e tecnológica no Oeste da Bahia",
+  "link": "https://badevalor.com.br/aba-ontech-e-ufob-ampliam-cooperacao-cientifica-e-tecnologica-no-oeste-da-bahia",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "O encontro reuniu representantes da UFOB, UFSB, UNIFESSPA , UFAPE, UFCAT, UFDPAR, UFJ, UFNT e UFR, além de entidades empresariais, instituições ...",
+  "dominio": "badevalor.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-19",
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -127,6 +485,27 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "Como professores podem usar IA para notas, pareceres e diário - Ver-o-Fato",
+  "link": "https://ver-o-fato.com.br/educacao-professor-veja-como-usar-a-inteligencia-artificial-para-agilizar-notas-pareceres-e-diario-de-classe",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu o processo seletivo para a primeira turma do curso... Next Post ...",
+  "dominio": "ver-o-fato.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-19",
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -220,12 +599,14 @@
   "titulo": "Justiça revoga prisão de mulher investigada por mandar matar a ex-sogra em Marabá",
   "link": "https://carajasemfoco.com.br/noticia/10708/justica-revoga-prisao-de-mulher-investigada-por-mandar-matar-a-ex-sogra-em-maraba",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "... . A vítima sobreviveu a um ataque a tiros em março de 2024, nas proximidades da Universidade Federal do Sul e Sudeste do Pará (Unifesspa).",
   "dominio": "carajasemfoco.com.br",
   "fontes": [
-   "Alerta do Google"
+   "Alerta do Google",
+   "Carajás em Foco"
   ],
   "diagnostico_leitura": "http_403",
   "verificada": false,
@@ -277,6 +658,26 @@
   "evidencia_corpo": true,
   "mencoes": 6,
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-18",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Justiça itinerante chega a 18 aldeias Parakanã e soma 870 atendimentos em Novo Repartimento.",
+  "link": "https://carajasojornal.com.br/justica-itinerante-chega-a-18-aldeias-parakana-e-soma-870-atendimentos-em-novo-repartimento",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal (Google direcionado)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
  },
  {
   "data": "2026-12-18",
@@ -1862,7 +2263,8 @@
   "resumo": "(…) Rede de Clínicas de Combate ao Trabalho Escravo e ao Tráfico de Pessoas na Amazônia, que reúne seis universidades públicas: Ufopa, Unifap, Unifesspa, UEA e UFMT. Uma das primeiras iniciativas conjuntas da rede foi a organização do...",
   "dominio": "ufpa.br",
   "fontes": [
-   "Bing"
+   "Bing",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -22640,5 +23042,26 @@
   "mencoes": 2,
   "data_feed": "2026-10-19",
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2019-08-08",
+  "veiculo": "resiclima.com.br",
+  "titulo": "Home - RESICLIMA",
+  "link": "https://resiclima.com.br/",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Originária de diversas instituições acadêmicas, como UFPE, UFRPE, UFPB, UPE, UFMA, Unifesspa, USP, UnB, UFRN, PUC-Rio, UFU, University of Michigan e",
+  "dominio": "resiclima.com.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-19",
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  }
 ]

@@ -19,6 +19,15 @@
   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
  },
  {
+  "dominio": "atlaspublico.com.br",
+  "materias": 6,
+  "nomes": [
+   "atlaspublico.com.br",
+   "atlaspublico"
+  ],
+  "exemplo": "Universidade Federal do Sul e Sudeste do Pará - Atlas Público"
+ },
+ {
   "dominio": "maraba.pa.gov.br",
   "materias": 6,
   "nomes": [
@@ -61,15 +70,6 @@
    "destakjornal.com.br"
   ],
   "exemplo": "Senado encerra programa Conexão Lilás com desenvolvimento de aplicativo para com"
- },
- {
-  "dominio": "atlaspublico.com.br",
-  "materias": 5,
-  "nomes": [
-   "atlaspublico.com.br",
-   "atlaspublico"
-  ],
-  "exemplo": "Unifesspa abre seleção para 30 vagas no curso de Medicina em Marabá, com inscriç"
  },
  {
   "dominio": "gov.br",
@@ -205,6 +205,22 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "resiclima.com.br",
+  "materias": 2,
+  "nomes": [
+   "resiclima.com.br"
+  ],
+  "exemplo": "Contato"
+ },
+ {
+  "dominio": "querobolsa.com.br",
+  "materias": 2,
+  "nomes": [
+   "querobolsa.com.br"
+  ],
+  "exemplo": "Melhores faculdades de Economia: conheça as principais do Brasil - Quero Bolsa"
  },
  {
   "dominio": "opiniaoempauta.com.br",
@@ -361,12 +377,12 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
-  "dominio": "resiclima.com.br",
+  "dominio": "concursos.atlaspublico.com.br",
   "materias": 1,
   "nomes": [
-   "resiclima.com.br"
+   "concursos.atlaspublico.com.br"
   ],
-  "exemplo": "Contato"
+  "exemplo": "6 seleções com inscrições abertas - Concursos - Atlas Público"
  },
  {
   "dominio": "heranking.com",
@@ -375,6 +391,14 @@
    "heranking.com"
   ],
   "exemplo": "Marcilene Feitosa Araújo · Universidade Federal do Sul e Sudeste do Pará - HE Ra"
+ },
+ {
+  "dominio": "badevalor.com.br",
+  "materias": 1,
+  "nomes": [
+   "badevalor.com.br"
+  ],
+  "exemplo": "ABA OnTech e UFOB ampliam cooperação científica e tecnológica no Oeste da Bahia"
  },
  {
   "dominio": "arxiv.org",
@@ -1679,14 +1703,6 @@
    "Jornal Opção"
   ],
   "exemplo": "A luta dos estudantes trans para concluir a graduação na UFG"
- },
- {
-  "dominio": "querobolsa.com.br",
-  "materias": 1,
-  "nomes": [
-   "querobolsa.com.br"
-  ],
-  "exemplo": "Sisu 2026: veja as instituições com mais vagas"
  },
  {
   "dominio": "unifap.br",
