@@ -7,8 +7,8 @@ const STORAGE='clipping-ascom-auth-lmsnjvyegdfoexzqlyhk-v1';
 function stored(){try{const v=JSON.parse(localStorage.getItem(STORAGE)||'null');return v&&typeof v.id==='string'&&typeof v.token==='string'&&v.token&&typeof v.refresh==='string'&&v.refresh&&Number.isFinite(v.expires)?v:null;}catch(e){return null;}}
 const locked=fn=>navigator.locks?.request?navigator.locks.request(STORAGE,fn):fn();
 class ClippingSync{
- constructor(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.autoria=Object.create(null);this.email='';this.persistId='';}
- reset(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.autoria=Object.create(null);this.email='';this.persistId='';}
+ constructor(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.autoria=Object.create(null);this.email='';this.persistId='';this.fechamentos=[];this.fechamentosOk=false;}
+ reset(){this.token='';this.refresh='';this.expires=0;this.perfil='';this.rows=Object.create(null);this.autoria=Object.create(null);this.email='';this.persistId='';this.fechamentos=[];this.fechamentosOk=false;}
  clear(){try{if(this.persistId&&stored()?.id===this.persistId)localStorage.removeItem(STORAGE);}catch(e){}this.reset();}
  remember(){if(!this.persistId)return;try{localStorage.setItem(STORAGE,JSON.stringify({id:this.persistId,token:this.token,refresh:this.refresh,expires:this.expires}));}catch(e){this.persistId='';}}
  adopt(v){this.persistId=v.id;this.token=v.token;this.refresh=v.refresh;this.expires=v.expires;try{const p=this.token.split('.')[1];const claims=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(p.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));this.email=typeof claims.email==='string'?claims.email:'';}catch(e){/* Identificação apenas visual; autorização permanece no servidor. */}}
@@ -35,7 +35,21 @@ class ClippingSync{
    const last=page[page.length-1].noticia_id;if(last===after||typeof last!=='string')throw Error('Paginação inválida');after=last;
   }
   const autoria=Object.create(null);try{let offset=0;while(true){const page=await this.request('/rest/v1/rpc/clipping_autoria?order=noticia_id.asc&limit=500&offset='+offset);if(!Array.isArray(page)||!page.length)break;let added=0;for(const a of page)if(safe(a.noticia_id)){if(!Object.hasOwn(autoria,a.noticia_id))added++;autoria[a.noticia_id]=a;}if(!added||page.length<500)break;offset+=page.length;}}catch(e){/* Metadados opcionais não bloqueiam a edição. */}
-  this.perfil=m[0].perfil;const changed=JSON.stringify(this.rows)!==JSON.stringify(rows)||JSON.stringify(this.autoria)!==JSON.stringify(autoria);this.rows=rows;this.autoria=autoria;return changed;
+  let fechamentos=[],fechamentosOk=false;
+  try{const lista=await this.request('/rest/v1/clipping_rgi_fechamentos?select=ano,versao,encerrado_em,registrado_em,motivo,dados,campos&order=ano.asc,versao.desc');
+   if(!Array.isArray(lista)||lista.some(r=>!Number.isInteger(r.ano)||!Number.isInteger(r.versao)||!r.dados||!Array.isArray(r.campos)||r.campos.length!==10))throw Error('Fechamentos inválidos');
+   fechamentos=lista;fechamentosOk=true;
+  }catch(e){/* Falha isolada: não impede operação editorial; RGI nunca recai no cálculo vivo. */}
+  const mudouRgi=this.fechamentosOk!==fechamentosOk||JSON.stringify(this.fechamentos)!==JSON.stringify(fechamentos);
+  this.fechamentos=fechamentos;this.fechamentosOk=fechamentosOk;
+  this.perfil=m[0].perfil;const changed=mudouRgi||JSON.stringify(this.rows)!==JSON.stringify(rows)||JSON.stringify(this.autoria)!==JSON.stringify(autoria);this.rows=rows;this.autoria=autoria;return changed;
+ }
+ async fecharRgi(payload){
+  if(this.perfil!=='administrador'||!this.fechamentosOk||!this.token)throw Object.assign(Error('Sem autorização'),{status:403});
+  const rows=await this.request('/rest/v1/clipping_rgi_fechamentos',{method:'POST',headers:{Prefer:'return=representation'},body:payload});
+  if(!Array.isArray(rows)||rows.length!==1||rows[0].ano!==payload.ano||rows[0].versao!==payload.versao)throw Error('Fechamento não confirmado');
+  await this.load();
+  if(!this.fechamentosOk||!this.fechamentos.some(r=>r.ano===payload.ano&&r.versao===payload.versao))throw Error('Fechamento não confirmado na leitura');
  }
  version(id){return this.rows[id]?.versao||0;}
  canEdit(){return ['administrador','editor'].includes(this.perfil);}
