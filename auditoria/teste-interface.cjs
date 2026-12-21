@@ -22,7 +22,7 @@ const server=http.createServer((req,res)=>{
  if(req.url==='/dados/clipping.json')res.end(JSON.stringify(fixture));
  else if(req.url==='/dados/revisoes.json')res.end(JSON.stringify(shared));
  else if(req.url.startsWith('/dados/'))res.end('{}');
- else if(req.url==='/clipping-sync.js'){res.setHeader('Content-Type','application/javascript');res.end(fs.readFileSync('clipping-sync.js'));}
+ else if(req.url.split('?')[0]==='/clipping-sync.js'){res.setHeader('Content-Type','application/javascript');res.end(fs.readFileSync('clipping-sync.js'));}
  else if(req.url==='/'){res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('index.html'));}
  else {res.statusCode=404;res.end();}
 });
@@ -34,7 +34,7 @@ const server=http.createServer((req,res)=>{
  const page=await browser.newPage({acceptDownloads:true});
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  page.on('dialog',d=>d.accept());
- const rows=new Map();
+ const rows=new Map();let fechamentos=[],falhaFechamentos=false;
  await page.route('https://lmsnjvyegdfoexzqlyhk.supabase.co/**',async route=>{
  const req=route.request(),u=new URL(req.url()),method=req.method(),body=req.postDataJSON();
  const headers={'access-control-allow-origin':'*','access-control-allow-methods':'GET,POST,PATCH,OPTIONS','access-control-allow-headers':'*'};
@@ -42,6 +42,7 @@ const server=http.createServer((req,res)=>{
  if(method==='OPTIONS')return route.fulfill({status:204,headers});
  if(u.pathname.endsWith('/token'))return send(200,{access_token:'admin',refresh_token:'mock-refresh',expires_in:3600});
  if(u.pathname.endsWith('/clipping_membros'))return send(200,[{perfil:'administrador'}]);
+ if(u.pathname.endsWith('/clipping_rgi_fechamentos'))return falhaFechamentos?send(503,{}):send(200,fechamentos);
  if(u.pathname.endsWith('/clipping_revisoes')){
  if(method==='GET'){const after=u.searchParams.get('noticia_id')?.slice(3)||'';return send(200,[...rows.values()].filter(r=>r.noticia_id>after).sort((a,b)=>a.noticia_id.localeCompare(b.noticia_id)));}
  const id=method==='POST'?body.noticia_id:u.searchParams.get('noticia_id').slice(3),old=rows.get(id);
@@ -503,6 +504,23 @@ const server=http.createServer((req,res)=>{
  await page.locator('#tipoPeriodo').selectOption('m');
  await page.locator('#periodo').selectOption('m:2026-11');
  assert.match(await page.locator('#viewNoticias').innerText(),/Pesquisa da Unifesspa/);
+ // Fechamento anual imutável: notícia tardia e revisões não alteram a versão entregue.
+ const campos=[['G6','Resultado 2026','50'],['H6','Meta 2026',''],['I6','Numerador',1],['J6','Denominador',2],['K6','Situação 2026','Preliminar'],['L6','Fonte','Extração 21/12/2026'],['M6','Recorte','2026'],['N6','Explicação',''],['O6','Método',''],['Q6','Tema','']];
+ fechamentos=[{ano:2026,versao:1,encerrado_em:'2026-12-21',dados:{total:2,num:1,cl:2,tons:{Positivo:1,Neutro:0,Negativo:1,Pendente:0},pend:0,desc:1,resultado:50,situacao:'Preliminar',disponivel:true},campos}];
+ fixture.push({titulo:'Notícia tardia de 2026',veiculo:'Jornal A',data:'2026-12-22',verificada:true,situacao_editorial:'valida',tom:'Positivo'});
+ await page.reload();await page.locator('#anoPeriodo option[value="2027"]').waitFor({state:'attached'});if(!await page.locator('#appClipping').isVisible())await entrar();
+ await page.locator('#tabRgi').click();assert.doesNotMatch(await page.locator('#rgiRelatorio').innerText(),/Apuração encerrada/);
+ await page.locator('#tabNoticias').click();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tipoPeriodo').selectOption('y');
+ assert.match(await page.locator('#viewNoticias').innerText(),/Notícia tardia de 2026/);
+ await page.locator('#tabRgi').click();
+ assert.match(await page.locator('#rgiRelatorio').innerText(),/Apuração encerrada em 21\/12\/2026/);
+ assert.equal(await page.locator('.rgi-resultado b').innerText(),'50%');
+ assert.equal(await page.locator('#btnRgiTom').count(),0);
+ assert.equal(await page.locator('#btnRgiCsv').isEnabled(),true);
+ const fechadoCsv=page.waitForEvent('download');await page.locator('#btnRgiCsv').click();const arquivo=await fechadoCsv;assert.match(arquivo.suggestedFilename(),/encerrado-v1/);
+ const csvText=fs.readFileSync(await arquivo.path(),'utf8');assert.match(csvText,/"I6";"Numerador";"1"/);assert.match(csvText,/"J6";"Denominador";"2"/);
+ falhaFechamentos=true;await page.reload();await page.locator('#anoPeriodo option[value="2027"]').waitFor({state:'attached'});if(!await page.locator('#appClipping').isVisible())await entrar();await page.locator('#tabNoticias').click();await page.locator('#anoPeriodo').selectOption('2026');await page.locator('#tabRgi').click();
+ assert.equal(await page.locator('#btnRgiCsv').isDisabled(),true);assert.equal(await page.locator('.rgi-resultado b').innerText(),'—');assert.match(await page.locator('#rgiRelatorio').innerText(),/Fechamentos ou revisões indisponíveis/);
  assert.deepEqual(errors,[]);
  console.log('OK: contagens, relatório, impressão, classificação individual/em lote, CSV, persistência compartilhada e bloqueio de importação local.');
  }finally{if(browser)await browser.close();server.close();}
