@@ -1,5 +1,160 @@
 [
  {
+  "data": "2026-12-21",
+  "veiculo": "Portal Canaã",
+  "titulo": "Marabá avança no Ideb do fundamental, mas ensino médio recua e biblioteca segue rara nas escolas",
+  "link": "https://portalcanaa.com.br/educacao/maraba-avanca-no-ideb-do-fundamental-mas-ensino-medio-recua-e-biblioteca-segue-rara-nas-escolas",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) Carajás, as secretarias escolares atendem até 23 de dezembro antes do recesso , e quem quer seguir nos estudos pode acompanhar a seleção da Unifesspa, com inscrições a partir do dia 21 . Análise — o que os números mostram Na minha...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "data_feed": "2026-12-20",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Portal Canaã",
+  "titulo": "Canaã dos Carajás bate recorde no Ideb, mas atraso idade-série segue como desafio",
+  "link": "https://portalcanaa.com.br/educacao/canaa-dos-carajas-bate-recorde-no-ideb-mas-atraso-idade-serie-segue-como-desafio",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) . E a trajetória não termina no ensino básico. Para quem quer seguir nos estudos na região, vale acompanhar oportunidades como a seleção da Unifesspa , com inscrições a partir do dia 21. Análise: o que os números mostram Na minha...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "data_feed": "2026-12-20",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "studocu.com",
+  "titulo": "Obstetricia - Studocu",
+  "link": "https://www.studocu.com/pt-br/course/universidade-federal-do-sul-e-sudeste-do-para/obstetricia/8320109",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Estudando Obstetricia no(a) Universidade Federal do Sul e Sudeste do Pará ? No Studocu, você vai encontrar anotações de aula e muito mais para ...",
+  "dominio": "studocu.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "scilit.com",
+  "titulo": "Poliana Ferreira da Costa - Scilit",
+  "link": "https://www.scilit.com/scholars/019f2760ded1711b8256e8af395c6e6c",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Poliana Ferreira da Costa. Universidade Federal do Sul e Sudeste do Pará . *This is an algorithmically generated author record based on publicly ...",
+  "dominio": "scilit.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "revistas.faculdadefacit.edu.br",
+  "titulo": "QUALIS A2 - Revistas da FACIT",
+  "link": "https://revistas.faculdadefacit.edu.br/index.php/JNT/article/download/4529/2870",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA). E-mail: gabrielhen.vet@gmail.com. ORCID: http://orcid.org/0009-0009-3553-6255. José ...",
+  "dominio": "revistas.faculdadefacit.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "portalolavodutra",
+  "titulo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE",
+  "link": "https://www.portalolavodutra.com.br/materias/unifesspa_conquista_premio_nacional_de_gestao_com_o_laboratorio_laerte",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Iniciativa amazônica vence categoria de Pesquisa e Inovação no I Concurso de Boas Práticas das Novíssimas e Supernovas Universidades Federais ...",
+  "dominio": "portalolavodutra.com.br",
+  "fontes": [
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 11,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "aluno.com.br",
+  "titulo": "Estudar em Jacundá (PA): EAD e faculdades próximas | aluno.com.br",
+  "link": "https://aluno.com.br/cidades/jacunda-pa",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Sim: em Jacundá há Universidade do Estado do Pará, Universidade Federal do Pará e Universidade Federal do Sul e Sudeste do Pará . Qual a faculdade ...",
+  "dominio": "aluno.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "Portal Canaã",
+  "titulo": "Parauapebas volta a avançar nos anos iniciais, mas Ideb dos anos finais segue em 4,5",
+  "link": "https://portalcanaa.com.br/educacao/parauapebas-volta-a-avancar-nos-anos-iniciais-mas-ideb-dos-anos-finais-segue-em-45",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) as secretarias escolares de Canaã atendem até 23 de dezembro antes do recesso , e quem quer seguir nos estudos pode acompanhar a seleção da Unifesspa, com inscrições a partir do dia 21 . Análise — o que os números mostram Na minha...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã",
+   "Portal Canaã (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-20",
   "veiculo": "Portal Canaã",
   "titulo": "Alunos de Parauapebas conquistam 6 medalhas nacionais na OBMEP 2026",
@@ -10,13 +165,60 @@
   "resumo": "(…) ecretarias escolares de Canaã, que atendem até 23 de dezembro antes do recesso . E quem busca seguir nos estudos pode conferir a seleção da Unifesspa, com inscrições a partir do dia 21 . Quer acompanhar mais notícias de Parauapebas e...",
   "dominio": "portalcanaa.com.br",
   "fontes": [
-   "Portal Canaã"
+   "Portal Canaã",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 1,
   "data_feed": "2026-12-19",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "PEBSP Portal de Educação",
+  "titulo": "Universidades Federais somam 1.830 vagas gratuitas de graduação e pós-graduação",
+  "link": "https://www.pebsp.com/universidades-federais-somam-1-830-vagas-gratuitas-de-graduacao-e-pos-graduacao-dcs",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) ram em 11/01/2027 · faltam 22 dias Duas portas de entrada na universidade pública estão abertas neste fim de ano: a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) oferece 1.330 vagas de graduação em 5 campi pelo Processo...",
+  "dominio": "pebsp.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 15,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "O Liberal",
+  "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
+  "link": "https://www.oliberal.com/colunas/reporter70/r70-mais-de-40-dos-paraenses-vivem-abaixo-da-linha-da-pobreza-1.1206034",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) de focos subiu 52% nos 18 primeiros dias de dezembro, na comparação com o mesmo período de 2025. CIÊNCIA PREMIADA A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) trouxe para casa o troféu de primeiro lugar nacional em...",
+  "dominio": "oliberal.com",
+  "fontes": [
+   "Media Cloud",
+   "Google",
+   "Bing",
+   "O Liberal",
+   "O Liberal (Bing)",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
   "situacao_editorial": "valida"
  },
  {
@@ -50,6 +252,46 @@
   ],
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: artigo científico em periódico."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "ojs.ufgd.edu.br",
+  "titulo": "Equipe Editorial | Agrarian - Portal de Periódicos UFGD",
+  "link": "https://ojs.ufgd.edu.br/agrarian/pt_BR/about/editorialMasthead",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Alzira Gabriela Silva Pause, Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA), Brasil. Dra. Claucia Aparecida Honorato da Silva ...",
+  "dominio": "ojs.ufgd.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "mileku.com",
+  "titulo": "Simulador Sisu: notas de corte por cidade, faculdade e curso · Mileku",
+  "link": "https://mileku.com/simulador-sisu",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará , PA, Marabá, Xinguara, Rondon do Pará e mais 2, UNIFESSPA. Universidade Estadual do Paraná, PR, Curitiba ...",
+  "dominio": "mileku.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-19",

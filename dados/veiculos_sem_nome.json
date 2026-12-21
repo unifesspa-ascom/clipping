@@ -207,6 +207,15 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
+  "dominio": "portalolavodutra.com.br",
+  "materias": 2,
+  "nomes": [
+   "portalolavodutra",
+   "Coluna Olavo Dutra"
+  ],
+  "exemplo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE"
+ },
+ {
   "dominio": "resiclima.com.br",
   "materias": 2,
   "nomes": [
@@ -375,6 +384,38 @@
    "acessa.com"
   ],
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
+ },
+ {
+  "dominio": "scilit.com",
+  "materias": 1,
+  "nomes": [
+   "scilit.com"
+  ],
+  "exemplo": "Poliana Ferreira da Costa - Scilit"
+ },
+ {
+  "dominio": "revistas.faculdadefacit.edu.br",
+  "materias": 1,
+  "nomes": [
+   "revistas.faculdadefacit.edu.br"
+  ],
+  "exemplo": "QUALIS A2 - Revistas da FACIT"
+ },
+ {
+  "dominio": "ojs.ufgd.edu.br",
+  "materias": 1,
+  "nomes": [
+   "ojs.ufgd.edu.br"
+  ],
+  "exemplo": "Equipe Editorial | Agrarian - Portal de Periódicos UFGD"
+ },
+ {
+  "dominio": "mileku.com",
+  "materias": 1,
+  "nomes": [
+   "mileku.com"
+  ],
+  "exemplo": "Simulador Sisu: notas de corte por cidade, faculdade e curso · Mileku"
  },
  {
   "dominio": "concursos.atlaspublico.com.br",
@@ -1151,14 +1192,6 @@
    "Blog de Rocha"
   ],
   "exemplo": "Unifap: inscrições abertas para doutorado em educação na Amazônia"
- },
- {
-  "dominio": "portalolavodutra.com.br",
-  "materias": 1,
-  "nomes": [
-   "Coluna Olavo Dutra"
-  ],
-  "exemplo": "Unicamp reconhece professor paraense da Unifesspa como egresso de destaque"
  },
  {
   "dominio": "104moraes.com",
