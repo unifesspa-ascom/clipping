@@ -3,7 +3,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),http=require('n
 const fixture=[{titulo:'Pesquisa de teste',veiculo:'Jornal A',data:'2026-11-01',verificada:true},{titulo:'Extensão de teste',veiculo:'Jornal B',data:'2026-11-02',verificada:true}];
 const server=http.createServer((req,res)=>{
  if(req.url==='/'){res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync('index.html'));}
- else if(req.url==='/clipping-sync.js'){res.setHeader('Content-Type','application/javascript');res.end(fs.readFileSync('clipping-sync.js'));}
+ else if(req.url.split('?')[0]==='/clipping-sync.js'){res.setHeader('Content-Type','application/javascript');res.end(fs.readFileSync('clipping-sync.js'));}
  else if(req.url==='/dados/clipping.json')res.end(JSON.stringify(fixture));
  else if(req.url==='/dados/revisoes.json')res.end(JSON.stringify({over:{},manuais:[],veiculos:{}}));
  else if(req.url.startsWith('/dados/'))res.end('{}');else{res.statusCode=404;res.end();}
@@ -22,6 +22,7 @@ const server=http.createServer((req,res)=>{
  if(u.pathname.endsWith('/clipping_membros'))return send(200,[{perfil:role==='Bearer viewer'?'visualizador':'administrador'}]);
  if(u.pathname.endsWith('/rpc/clipping_autoria'))return send(200,[...rows.values()].map(r=>({noticia_id:r.noticia_id,versao:r.versao,tom:r.campos.tom,classificador:'admin@example.invalid',classificado_em:r.atualizado_em,ultimo_editor:'admin@example.invalid',alterado_em:r.atualizado_em})).slice(Number(u.searchParams.get('offset')||0),Number(u.searchParams.get('offset')||0)+500));
  if(u.pathname.endsWith('/rpc/clipping_historico_materia'))return send(200,role==='Bearer viewer'?[]:[{versao:1,responsavel:'admin@example.invalid',ocorrido_em:'2026-11-03T12:00:00Z',anterior:{tom:'Pendente'},novo:{tom:'Positivo'}}]);
+ if(u.pathname.endsWith('/clipping_rgi_fechamentos'))return send(200,[]);
  if(u.pathname.endsWith('/clipping_revisoes')){
  if(method==='GET'){const after=u.searchParams.get('noticia_id')?.slice(3)||'';return send(200,[...rows.values()].filter(r=>r.noticia_id>after).sort((a,b)=>a.noticia_id.localeCompare(b.noticia_id)));}
  if(role==='Bearer viewer')return send(403,{});
