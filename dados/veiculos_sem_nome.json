@@ -386,6 +386,22 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "scielo.br",
+  "materias": 1,
+  "nomes": [
+   "scielo.br"
+  ],
+  "exemplo": "Agradecimentos - SciELO"
+ },
+ {
+  "dominio": "spsconcursos.com",
+  "materias": 1,
+  "nomes": [
+   "spsconcursos.com"
+  ],
+  "exemplo": "Universidade Federal do Sul e Sudoeste do Pará (UNIFESSPA) cargo: Técnico de Lab"
+ },
+ {
   "dominio": "scilit.com",
   "materias": 1,
   "nomes": [
@@ -400,6 +416,38 @@
    "revistas.faculdadefacit.edu.br"
   ],
   "exemplo": "QUALIS A2 - Revistas da FACIT"
+ },
+ {
+  "dominio": "integra.ifpa.edu.br",
+  "materias": 1,
+  "nomes": [
+   "integra.ifpa.edu.br"
+  ],
+  "exemplo": "Carlos Vinicius de Paes Santos - Integra IFPA - Portal da Inovação"
+ },
+ {
+  "dominio": "entendaoedital.com.br",
+  "materias": 1,
+  "nomes": [
+   "entendaoedital.com.br"
+  ],
+  "exemplo": "Pregão - Eletrônico nº 85/2026: Contratação de empresa especializada para presta"
+ },
+ {
+  "dominio": "cidades.io",
+  "materias": 1,
+  "nomes": [
+   "cidades.io"
+  ],
+  "exemplo": "Economia no Norte: onde estudar e notas do MEC - Cidades.io"
+ },
+ {
+  "dominio": "acreagora.com",
+  "materias": 1,
+  "nomes": [
+   "Acre Agora"
+  ],
+  "exemplo": "Ufac tem terceiro maior orçamento da Região Norte, com R$ 578,8 milhões em 2026 "
  },
  {
   "dominio": "ojs.ufgd.edu.br",

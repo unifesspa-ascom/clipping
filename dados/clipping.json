@@ -1,6 +1,139 @@
 [
  {
   "data": "2026-12-21",
+  "veiculo": "scielo.br",
+  "titulo": "Agradecimentos - SciELO",
+  "link": "https://www.scielo.br/j/ensaio/a/zZXDSQGKmjt3QLRpxN8NK6B?lang=pt&ilang=es",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Rafael Gumiero ( Universidade Federal do Sul e Sudeste do Pará - UNIFESSPA, Marabá, PA, Brasil),. http://orcid.org/0000-0002-6193-8698. http://lattes ...",
+  "dominio": "scielo.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "researchgate.net",
+  "titulo": "Jessica Alejandra Solórzano Orellana's scientific contributions - ResearchGate",
+  "link": "https://www.researchgate.net/scientific-contributions/Jessica-Alejandra-Solorzano-Orellana-2378999896",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... HUMANOS NA AMAZÔNIA: PERMANÊNCIA DE ESTUDANTES INDÍGENAS NA UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ .",
+  "dominio": "researchgate.net",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "atlaspublico.com.br",
+  "titulo": "Processo Seletivo Universidade Federal do Sul e Sudeste do Pará (Unifesspa) 2027",
+  "link": "https://atlaspublico.com.br/concursos/pa/universidade-federal-do-sul-e-sudeste-do-para-unifesspa-7873",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Processo Seletivo da Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) (PA) 2027: 18 vagas, cargos de Técnico de Tecnologia da Informação, ...",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Ver-o-Fato",
+  "titulo": "ANPD publica edital com 50 vagas e salário de R$ 17,7 mil - Ver-o-Fato",
+  "link": "https://ver-o-fato.com.br/concurso-anpd-50-vagas",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) publicou o Edital nº 52 e abriu um novo Processo... Redes Sociais. 28.3k Followers ...",
+  "dominio": "ver-o-fato.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Portal Debate Carajás",
+  "titulo": "Unifesspa abre inscrições para 23 vagas de professor em Marabá e mais três cidades",
+  "link": "https://debatecarajas.com.br/unifesspa-abre-inscricoes-para-23-vagas-de-professor-em-maraba-e-mais-tres-cidades",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "MARABÁ (PA) — A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu nesta segunda-feira (21) as inscrições para 23 vagas de professor substituto em Marabá, Rondon do Pará, São Félix do Xing (…)",
+  "dominio": "debatecarajas.com.br",
+  "fontes": [
+   "Google",
+   "Portal Debate Carajás",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Portal Debate Carajás",
+  "titulo": "Motociclista de 34 anos morre em colisão com ônibus na PA-275, em Parauapebas",
+  "link": "https://debatecarajas.com.br/motociclista-de-34-anos-morre-em-colisao-com-onibus-na-pa-275-em-parauapebas",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Motociclista de 34 anos morre em colisão com ônibus na PA-275, em Parauapebas · Leia mais · Letreiro da Universidade Federal do Sul e Sudeste do Pará ...",
+  "dominio": "debatecarajas.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Portal Canaã",
+  "titulo": "Unifesspa abre 1.330 vagas de graduação pelo Enem; inscrição gratuita vai até 11 de janeiro",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/unifesspa-abre-1-330-vagas-de-graduacao-pelo-enem-inscricao-gratuita-vai-ate-11-de-janeiro",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "O Processo Seletivo Regular 2027 da Unifesspa oferece 1.330 vagas em 42 cursos, em Marabá e outros quatro campi. A seleção usa notas do Enem de 2024, 2025 ou 2026 e prevê acréscimo de 15% para quem estudou na região.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
   "veiculo": "Portal Canaã",
   "titulo": "Marabá avança no Ideb do fundamental, mas ensino médio recua e biblioteca segue rara nas escolas",
   "link": "https://portalcanaa.com.br/educacao/maraba-avanca-no-ideb-do-fundamental-mas-ensino-medio-recua-e-biblioteca-segue-rara-nas-escolas",
@@ -40,6 +173,138 @@
   "situacao_editorial": "valida"
  },
  {
+  "data": "2026-12-21",
+  "veiculo": "O Liberal",
+  "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
+  "link": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) ursar Engenharia Aeronáutica e Astronáutica (Aeronautics and Astronautics). Reconhecimento O Laboratório LAERTE, da Universidade Federal do Sul e Sudeste do Pará (Unifesspa), sagrou-se campeão no I Concurso de Boas Práticas de Gestão,...",
+  "dominio": "oliberal.com",
+  "fontes": [
+   "Google",
+   "Bing",
+   "O Liberal",
+   "O Liberal (Bing)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "data_feed": "2026-12-22",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Diário do Pará",
+  "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
+  "link": "https://diariodopara.com.br/concursos-e-empregos/11-concursos-abrem-1-393-vagas-no-para-salarios-chegam-a-r-137-mil",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) ucação e apoio escolar. Guardas municipais de Marabá e Marituba somam 120 vagas, com salários de R$ 1.800 a R$ 2.076,40. UFRA, Ufopa, UFPA, Unifesspa e IFPA ofertam vagas para professores efetivos, substitutos e bolsistas. 11 concursos...",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Google",
+   "Diário do Pará",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 6,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "DOL Carajás",
+  "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
+  "link": "https://dol.com.br/carajas/cidades/971543/regiao-de-carajas-tem-vagas-em-concursos-e-selecoes-veja",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Entre os destaques estão o concurso da Guarda Municipal de Marabá, seleções da Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) e vagas ...",
+  "dominio": "dol.com.br",
+  "fontes": [
+   "Media Cloud",
+   "Google",
+   "DOL Carajás",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 5,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+  "link": "https://correiodecarajas.com.br/verao-sob-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A mudança da primavera para a estação mais quente do ano, o verão, é marcada pelo solstício, caracterizado pela maior proximidade do planeta em relação ao Sol, com dias mais longos, quentes e maiores volumes de chuva. Nesta temporada, que...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Correio de Carajás"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Unifesspa abre chamada para 18 vagas de técnico e analista de TI em Marabá e mais três cidades.",
+  "link": "https://carajasojornal.com.br/unifesspa-18-vagas-ti-maraba",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "Edital da Progep aceita aprovados de outras federais e as inscrições vão de 21 de dezembro a 21 de janeiro de 2027 A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu nesta segunda-feira (21) chamada pública para aproveitar...",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal",
+   "Carajás O Jornal (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "A Província do Pará",
+  "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
+  "link": "https://aprovinciadopara.com.br/verao-sob-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Estação começa oficialmente nesta segunda-feira, às 17h50 A mudança da primavera para a estação mais quente do ano, o verão, é marcada pelo solstício, caracterizado pela maior proximidade do planeta em relação ao Sol, com dias mais longos,...",
+  "dominio": "aprovinciadopara.com.br",
+  "fontes": [
+   "A Província do Pará"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
   "data": "2026-12-20",
   "veiculo": "studocu.com",
   "titulo": "Obstetricia - Studocu",
@@ -54,6 +319,25 @@
   ],
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "spsconcursos.com",
+  "titulo": "Universidade Federal do Sul e Sudoeste do Pará (UNIFESSPA) cargo: Técnico de Laboratório",
+  "link": "https://www.spsconcursos.com/prova-unifesspa-online/universidade-federal-do-sul-e-sudoeste-do-para-unifesspa/tecnico-de-laboratorio-edificacoes/K20",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Treine com a prova: Universidade Federal do Sul e Sudoeste do Pará ( UNIFESSPA ) da banca UNIFESSPA - Técnico de Laboratório - Edificações online ...",
+  "dominio": "spsconcursos.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-20",
@@ -119,6 +403,83 @@
  },
  {
   "data": "2026-12-20",
+  "veiculo": "integra.ifpa.edu.br",
+  "titulo": "Carlos Vinicius de Paes Santos - Integra IFPA - Portal da Inovação",
+  "link": "https://integra.ifpa.edu.br/ecossistema/pessoas/carlos-vinicius-de-paes-santos/al-cu-si%20alloys",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (2014). Desenvolve atividades de ensino e pesquisa nas áreas de Engenharia de Materiais e ...",
+  "dominio": "integra.ifpa.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "entendaoedital.com.br",
+  "titulo": "Pregão - Eletrônico nº 85/2026: Contratação de empresa especializada para prestação ...",
+  "link": "https://entendaoedital.com.br/editais/pregao-eletronico-no-85-2026-contratacao-de-empresa-especializada-para-prestacao-continuada-de-servicos-de-inf-838b0f",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa), conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
+  "dominio": "entendaoedital.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 4,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "cidades.io",
+  "titulo": "Economia no Norte: onde estudar e notas do MEC - Cidades.io",
+  "link": "https://cidades.io/regiao/norte/cursos/economia",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) Marabá/PA · Bacharelado Pública CPC 5/5 · nota de 2022 Censo 2024: 80 alunos Ver turnos ...",
+  "dominio": "cidades.io",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "atlaspublico",
+  "titulo": "Processo Seletivo Marinha do Brasil 2027 em Belém",
+  "link": "https://atlaspublico.com.br/concursos/pa/marinha-do-brasil-7867",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Processo Seletivo Marinha do Brasil (PA) 2027: 240 vagas, cargos de CFAQ-MFM — Turma 1/2027, CFAQ-MFM — Turma 2/2027, CFAQ-MOM — Turma 1/2027. Inscrições até 29/01/2027, taxa R$ 8,00. Edital e ...",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: cadastro, perfil, catálogo, guia ou página de consulta."
+ },
+ {
+  "data": "2026-12-20",
   "veiculo": "aluno.com.br",
   "titulo": "Estudar em Jacundá (PA): EAD e faculdades próximas | aluno.com.br",
   "link": "https://aluno.com.br/cidades/jacunda-pa",
@@ -132,6 +493,26 @@
   ],
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "UOL Notícias",
+  "titulo": "Pré-Enem 2022 gratuito no Pará inscreve para novas turmas - Vestibular – Brasil Escola",
+  "link": "https://vestibular.brasilescola.uol.com.br/index.php/imprimir/52632",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ). Universidade do Estado do Pará (UEPA). Fonte: Brasil Escola - https://vestibular ...",
+  "dominio": "vestibular.brasilescola.uol.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-20",
@@ -219,6 +600,47 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "DOL Carajás",
+  "titulo": "Diário Online - Portal de Notícias",
+  "link": "https://dol.com.br/?page=1&q=enem",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "dol.com.br",
+  "fontes": [
+   "DOL Carajás"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-20",
+  "veiculo": "Acre Agora",
+  "titulo": "Ufac tem terceiro maior orçamento da Região Norte, com R$ 578,8 milhões em 2026 - Acre Agora",
+  "link": "https://acreagora.com/2026/12/20/ufac-tem-terceiro-maior-orcamento-da-regiao-norte-com-r-5788-milhoes-em-2026",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) niversidade Federal do Amapá – R$ 373,3 milhões 9º – Universidade Federal do Oeste do Pará – R$ 342,5 milhões 10º – Universidade Federal do Sul e Sudeste do Pará – R$ 233 milhões 11º – Universidade Federal do Norte do Tocantins – R$...",
+  "dominio": "acreagora.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "data_feed": "2026-12-21",
   "situacao_editorial": "valida"
  },
  {
@@ -401,7 +823,8 @@
   "fontes": [
    "Google",
    "Portal Canaã",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -467,6 +890,26 @@
   "dominio": "portalamazonia.com",
   "fontes": [
    "Portal Amazônia"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-19",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Queimadas no Pará provocam segunda maior degradação florestal da Amazônia em novembro",
+  "link": "https://correiodecarajas.com.br/queimadas-no-para-provocam-segunda-maior-degradacao-florestal-da-amazonia-em-novembro",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "A degradação florestal na Amazônia atingiu 1.873 km² em novembro de 2026, área 24 vezes maior que a registrada no mesmo mês de 2025, quando foram afetados 78 km². O Pará respondeu por 1.567 km² desse ...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Bing"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
