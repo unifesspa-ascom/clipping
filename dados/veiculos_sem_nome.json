@@ -1,12 +1,12 @@
 [
  {
   "dominio": "agenciasertao.com",
-  "materias": 7,
+  "materias": 12,
   "nomes": [
    "agenciasertao.com",
    "Agência Sertão"
   ],
-  "exemplo": "Rede de pesquisa com participação da UFNT vence concurso nacional de gestão"
+  "exemplo": "Unifesspa recebe nota 7,3 em avaliação nacional da gestão correcional | Portal E"
  },
  {
   "dominio": "news.folhadoprogresso.com.br",
@@ -54,6 +54,14 @@
    "O POVO"
   ],
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+ },
+ {
+  "dominio": "cursarei.com.br",
+  "materias": 5,
+  "nomes": [
+   "cursarei.com.br"
+  ],
+  "exemplo": "Matemática, UECE | Cursarei"
  },
  {
   "dominio": "researchprofessionalnews.com",
@@ -205,6 +213,23 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "radardeconcurso.com.br",
+  "materias": 2,
+  "nomes": [
+   "radardeconcurso.com.br"
+  ],
+  "exemplo": "Concurso Universidade Federal Fluminense (UFF) 2026 · Edital 178/2026"
+ },
+ {
+  "dominio": "infomoney.com.br",
+  "materias": 2,
+  "nomes": [
+   "InfoMoney",
+   "infomoney.com.br"
+  ],
+  "exemplo": "Canaã dos Carajás: como a mina Serra Azul mudou a cidade que mais cresceu no Bra"
  },
  {
   "dominio": "portalolavodutra.com.br",
@@ -386,12 +411,44 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "ufsm.br",
+  "materias": 1,
+  "nomes": [
+   "ufsm.br"
+  ],
+  "exemplo": "Seção 2 - UFSM"
+ },
+ {
+  "dominio": "plantao24horasnews.com.br",
+  "materias": 1,
+  "nomes": [
+   "plantao24horasnews.com.br"
+  ],
+  "exemplo": "Vagas de TI em Marabá na Unifesspa vão até 21/1 - Plantão 24Horas News"
+ },
+ {
+  "dominio": "agrobase.com.br",
+  "materias": 1,
+  "nomes": [
+   "agrobase.com.br"
+  ],
+  "exemplo": "O Reitor da UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ-Unifesspa, no uso ..."
+ },
+ {
   "dominio": "scielo.br",
   "materias": 1,
   "nomes": [
    "scielo.br"
   ],
   "exemplo": "Agradecimentos - SciELO"
+ },
+ {
+  "dominio": "radarsanitarista.com.br",
+  "materias": 1,
+  "nomes": [
+   "radarsanitarista.com.br"
+  ],
+  "exemplo": "Radar Sanitarista"
  },
  {
   "dominio": "spsconcursos.com",
@@ -496,14 +553,6 @@
    "arxiv.org"
   ],
   "exemplo": "Probing nonlinear electrodynamics-sourced black holes ..."
- },
- {
-  "dominio": "radardeconcurso.com.br",
-  "materias": 1,
-  "nomes": [
-   "radardeconcurso.com.br"
-  ],
-  "exemplo": "Concurso Universidade Federal do Sul e Sudeste do Pará 2026: inscrições abertas"
  },
  {
   "dominio": "portal.unifesp.br",
@@ -982,14 +1031,6 @@
   "materias": 1,
   "nomes": [
    "novo2026.portaldoholanda.com.br"
-  ],
-  "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
- },
- {
-  "dominio": "infomoney.com.br",
-  "materias": 1,
-  "nomes": [
-   "infomoney.com.br"
   ],
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },

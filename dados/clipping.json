@@ -1,5 +1,260 @@
 [
  {
+  "data": "2026-12-22",
+  "veiculo": "ufsm.br",
+  "titulo": "Seção 2 - UFSM",
+  "link": "https://www.ufsm.br/app/uploads/sites/341/2024/10/22.12.2026.pdf",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "O REITOR DA UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ , no uso de suas atribuições legais e estatutárias em conformidade com o decreto ...",
+  "dominio": "ufsm.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "radardeconcurso.com.br",
+  "titulo": "Concurso Universidade Federal Fluminense (UFF) 2026 · Edital 178/2026",
+  "link": "https://radardeconcurso.com.br/concurso/universidade-federal-fluminense-2026-178",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Concursos parecidos. Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Professor Substituto — áreas e requisitos conforme Anexo I. Marabá ...",
+  "dominio": "radardeconcurso.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "plantao24horasnews.com.br",
+  "titulo": "Vagas de TI em Marabá na Unifesspa vão até 21/1 - Plantão 24Horas News",
+  "link": "https://plantao24horasnews.com.br/vagas-ti-maraba-unifesspa-chamada-publica",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "... Unifesspa , em Marabá. Foto: Hallel/Wikimedia Commons (CC BY-SA 4.0). A Unifesspa abriu na segunda-feira (21) a chamada pública do Edital nº 20/2026 ...",
+  "dominio": "plantao24horasnews.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "periodicos.ufpb.br",
+  "titulo": "uma análise da cobertura da Fórmula 1 realizada pela jornalista Julianne Cerasoli | Temática",
+  "link": "https://periodicos.ufpb.br/index.php/tematica/article/view/79816",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Cristina Costa Portela Universidade Federal do Sul e Sudeste do Pará (Unifesspa). · Francisco das Chagas Sales Júnior Universidade Federal do Rio ...",
+  "dominio": "periodicos.ufpb.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "periodicos.furg.br",
+  "titulo": "Perfil epidemiológico das atipias cervicais e indicadores de qualidade da citologia oncótica ...",
+  "link": "https://periodicos.furg.br/vittalle/pt_BR/article/view/21642",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Yasmin Leão Tormin Borges Afya Palmas · Luciana Pereira Colares Leitão Professora e pesquisadora da Universidade Federal do Sul e Sudeste do Pará ( ...",
+  "dominio": "periodicos.furg.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "agrobase.com.br",
+  "titulo": "O Reitor da UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ-Unifesspa, no uso ...",
+  "link": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/12/Unifesspa-Universidade-Federal-do-Sul-e-Sudeste-do-Para-PA-Edital.pdf",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "O Centro de Processos Seletivos (Ceps) da Unifesspa será responsável pela coordenação do Processo. Seletivo, no que diz respeito à publicação deste ...",
+  "dominio": "agrobase.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "agenciasertao.com",
+  "titulo": "Unifesspa recebe nota 7,3 em avaliação nacional da gestão correcional | Portal Educação",
+  "link": "https://agenciasertao.com/educacao/noticias/unifesspa-recebe-nota-7-3-em-avaliacao-nacional-da-gestao-correcional",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade ficou no Grupo 2 do IDECOR 2026, que reuniu 213 unidades do Poder Executivo Federal. 22/12/2026 às 16h14 · UNIFESSPA .",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "Ufopa",
+  "titulo": "Ufopa e França estudarão dinâmica do mercúrio em peixes amazônicos",
+  "link": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-e-franca-vao-estudar-a-dinamica-do-mercurio-em-peixes-amazonicos",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (Unifesspa). A Ufopa é uma das duas instituições de ensino superior da Amazônia com projetos ...",
+  "dominio": "ufopa.edu.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "URLError",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "Portal Canaã",
+  "titulo": "ANPD abre primeiro concurso da história com 50 vagas e salário de R$ 17,7 mil",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/anpd-abre-primeiro-concurso-da-historia-com-50-vagas-e-salario-de-r-177-mil-inscricoes-comecam-dia-28",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa abre 1.330 vagas de graduação pelo Enem; inscrição gratuita vai até 11 de janeiro. 21/12/2026 7:15. Deixe um comentário Cancelar resposta.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "InfoMoney",
+  "titulo": "Canaã dos Carajás: como a mina Serra Azul mudou a cidade que mais cresceu no Brasil",
+  "link": "https://www.infomoney.com.br/mercados/dez-anos-de-serra-sul-a-mina-que-redesenhou-o-municipio-que-mais-cresceu-no-pais",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) o momento é oportuno para diversificar a economia, com o Fundo Municipal de Desenvolvimento Sustentável (FMDS), um polo universitário com a Unifesspa e o IFPA e apoio a pequenos negócios e à agricultura familiar. Os próximos capítulos:...",
+  "dominio": "infomoney.com.br",
+  "fontes": [
+   "Bing"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "Agência Sertão",
+  "titulo": "Unifesspa reúne 23 vagas para professor substituto em cinco municípios do Pará",
+  "link": "https://agenciasertao.com/concursos/noticias/unifesspa-23-vagas-professor-substituto-para",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Seleção da Unifesspa tem 23 vagas imediatas para professor substituto no Pará, salários de até R$ 8.340,33 e inscrições pela internet até 10/01/2027.",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_429",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "Agência Sertão",
+  "titulo": "Unifesspa recebe nota 7,3 em avaliação nacional da gestão correcional",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPenVMRnRwejlySDFwd1lheWtEV1ZUMkp1N2dWS1FrV1YtMnBVLWVmTUJBd2c4Z2htcWZnaU82ZlN2TkFQbWJxU3haX2JxOUFSLTFiME13YzFTZmd1REQxMlRoX2R6RWxWTENaZ0c5WTFsQWVlZk1NaWpoZkYtZjdrN2dQeFZNRUE1QnU1UlFrMk8zTHNOd2Q4MEVSNUlEN0dnd09Sbi1vNzJUTzdpVHdsVkFiZkk?oc=5",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "redirecionamento_nao_resolvido",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "Agência Sertão",
+  "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0NtcXRucVJCbFUxcjUydzVDS0xkS2dHaVhJa0lCXzVBbFJFVW01bEloSVVnT192cUNseUFvU0ZpVUJ2Y25SOXYzTDVqYkh5aW1lUTVBNEh2NnRZWEZOQ0lRMW9mX1VKbVlCdFNySC11dVQ1UF9keWUzMHNVNFAxOEVXLTBvbF9Jd1prU0h2bFphaERk?oc=5",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "redirecionamento_nao_resolvido",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
   "data": "2026-12-21",
   "veiculo": "scielo.br",
   "titulo": "Agradecimentos - SciELO",
@@ -34,6 +289,121 @@
   ],
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "radarsanitarista.com.br",
+  "titulo": "Radar Sanitarista",
+  "link": "https://www.radarsanitarista.com.br/",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Professor Substituto, área Saúde Coletiva. Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Local: Marabá (PA). Salário: R$ 5.149,74.",
+  "dominio": "radarsanitarista.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "cursarei.com.br",
+  "titulo": "Matemática, UECE | Cursarei",
+  "link": "https://cursarei.com.br/curso/uece-matematica-graduacao-aracati",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . Graduação. Matemática. O curso de Matemática abrange conteúdos como álgebra, geometria, cálculo e ...",
+  "dominio": "cursarei.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "cursarei.com.br",
+  "titulo": "Letras-Línguas Estrangeiras, UFSC | Cursarei",
+  "link": "https://cursarei.com.br/curso/ufsc-letras-linguas-estrangeiras-florianopolis",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Cursos relacionados. Logo UNIFESSPA. UNIFESSPA. Universidade Federal do Sul e Sudeste do Pará . Graduação. Letras Inglês. O curso de Letras Inglês ...",
+  "dominio": "cursarei.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "cursarei.com.br",
+  "titulo": "Jornalismo, UFRGS | Cursarei",
+  "link": "https://cursarei.com.br/curso/ufrgs-jornalismo-porto-alegre",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . Graduação. Jornalismo. O curso de Jornalismo forma profissionais capacitados para produzir e ...",
+  "dominio": "cursarei.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "cursarei.com.br",
+  "titulo": "História, UECE | Cursarei",
+  "link": "https://cursarei.com.br/curso/uece-historia-graduacao-quixada",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . Graduação. História. O curso de História investiga o passado humano, analisando eventos, culturas e ...",
+  "dominio": "cursarei.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "cursarei.com.br",
+  "titulo": "Geografia (Licenciatura), UFF | Cursarei",
+  "link": "https://cursarei.com.br/curso/uff-geografia-licenciatura-angra-dos-reis",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . Graduação. Geografia (Licenciatura). O curso de Geografia (Licenciatura) prepara educadores para o ...",
+  "dominio": "cursarei.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-21",
@@ -187,7 +557,9 @@
    "Google",
    "Bing",
    "O Liberal",
-   "O Liberal (Bing)"
+   "O Liberal (Bing)",
+   "Media Cloud",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -276,13 +648,37 @@
   "dominio": "carajasojornal.com.br",
   "fontes": [
    "Carajás O Jornal",
-   "Carajás O Jornal (feed)"
+   "Carajás O Jornal (feed)",
+   "Carajás O Jornal (Google direcionado)",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 7,
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Agência Sertão",
+  "titulo": "Unifesspa abre chamada pública com 18 vagas para técnicos-administrativos",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdms0ZGozaEo4TGNwMW5MT21fcXNjSndBa1RyTmRTeGFUTXB2eVFpNG5VZnJleE1ablNYdEdYVkFNeU0yOHpwWGxpTWU2Sm9hWVZ1ZmRjdV8wOXB2bmZnWkRIb2dZTHFvYkhwT0JtSDNrYWwxOUdMaU5JRkN5QlhpSkV6amFiaUNmUzRZQlNyMXlPN0VES0dWMXE3RHNEQUI3NDBxY3ltV3pXU2g3cGc2aHhMU1hJZUlqVmc?oc=5",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) publicou o Edital nº 20/2026, que abre chamada pública para aproveitamento de candidatos ...",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "redirecionamento_nao_resolvido",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-21",
@@ -1015,7 +1411,8 @@
   "resumo": "Natal (RN), 4,17, 5. 7º, Universidade Federal do Sul e Sudeste do Pará (Unifesspa), Marabá (PA), 3,96, 5. 8º, Universidade Estadual de Montes Claros ...",
   "dominio": "querobolsa.com.br",
   "fontes": [
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": false,
