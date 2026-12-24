@@ -1,5 +1,247 @@
 [
  {
+  "data": "2026-12-23",
+  "veiculo": "portalcapanema.net",
+  "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
+  "link": "https://portalcapanema.net/concursos-no-para-encerram-inscricoes-em-breve-salarios-chegam-a-r-13-mil",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Já a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) oferece 23 vagas para professores substitutos, com inscrições até 10 de janeiro de 2027 ...",
+  "dominio": "portalcapanema.net",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "pciconcursos.com.br",
+  "titulo": "Concursos com vagas para Professor - Sistemas de Informação Geográfica",
+  "link": "https://www.pciconcursos.com.br/concursos/vagas/professor-sistemas-de-informacao-geografica",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIFESSPA - Universidade Federal do Sul e Sudeste do Pará . PA. 54 vagas até R$ 8639,50. Professor Adjunto e Assistente Superior. Reaberto até 30/05 ...",
+  "dominio": "pciconcursos.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: listagem de vagas."
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "oimpacto.com.br",
+  "titulo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO EM PEIXES AMAZÔNICOS",
+  "link": "https://oimpacto.com.br/2026/12/pesquisa-entre-ufopa-e-instituicoes-francesas-investigara-presenca-de-mercurio-em-peixes-amazonicos",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) Moraes, Flávia Garcez da Silva, Sérgio de Melo e Gustavo da Silva Claudiano, e a professora Rejane Santos Sousa, da Universidade Federal do Sul e Sudeste do Pará (Unifesspa). A Ufopa é uma das duas instituições de ensino superior da...",
+  "dominio": "oimpacto.com.br",
+  "fontes": [
+   "Media Cloud",
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "conectaprofessores.com",
+  "titulo": "Unifesspa abre inscrições para 1.330 vagas em cursos de graduação 2027",
+  "link": "https://conectaprofessores.com/2026/12/23/unifesspa-abre-inscricoes-para-1-330-vagas-em-cursos-de-graduacao-2027",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) está com inscrições abertas para o Processo Seletivo Regular (PSR 2027), ...",
+  "dominio": "conectaprofessores.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "UOL Notícias",
+  "titulo": "Medicina no interior: veja 10 novos cursos em universidades federais",
+  "link": "https://vestibular.brasilescola.uol.com.br/noticias/10-cursos-medicina-universidades-federais-interior-autorizados-2023/359322.html",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) des oferecem os novos cursos de Medicina Universidade Federal do Oeste do Pará ( Ufopa ) | Santarém (PA) - 40 vagas Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ) | Marabá (PA) - 30 vagas Universidade Federal do Piauí (...",
+  "dominio": "vestibular.brasilescola.uol.com.br",
+  "fontes": [
+   "Media Cloud",
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "UOL Notícias",
+  "titulo": "Medicina 2027: veja 7 universidades públicas com inscrição aberta",
+  "link": "https://vestibular.brasilescola.uol.com.br/noticias/7-vestibulares-medicina-inscricoes-abertas-universidades-publicas-2027/359321.html",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) 17 de janeiro Resultado: 25 de janeiro Inscrição gratuita Seleção via notas do Enem 2023 a 2026 Vagas: 34 Edital Ufopa 2027 7) Medicina na Unifesspa Inscrições abertas até: 16 de janeiro Resultado: até 14 de fevereiro (preliminar)...",
+  "dominio": "vestibular.brasilescola.uol.com.br",
+  "fontes": [
+   "Media Cloud"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "Portal RDN",
+  "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
+  "link": "https://portalrdn.com.br/2026/12/23/concursos-no-para-encerram-inscricoes-em-breve-salarios-chegam-a-r-13-mil",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) nam em 23 de dezembro. Os interessados devem encaminhar a candidatura para o e-mail eadbiologia@ufpa.br, conforme as orientações do edital. Unifesspa abre 23 vagas para professores substitutos A Universidade Federal do Sul e Sudeste do...",
+  "dominio": "portalrdn.com.br",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "Portal Canaã",
+  "titulo": "IFPA Santarém abre seleção para professor substituto com inscrição gratuita",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/ifpa-santarem-abre-selecao-para-professor-substituto-com-inscricao-gratuita",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "São quatro vagas, uma por área, com salário de até R$ 7,7 mil. Inscrições são gratuitas e vão até 18 de janeiro, por e-mail.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "DOL Carajás",
+  "titulo": "Professores do Pará podem concorrer a intercâmbio nos EUA - DOL",
+  "link": "https://dol.com.br/carajas/noticias/para/971708/professores-do-para-podem-concorrer-a-intercambio-nos-eua",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa oferta 1.360 vagas, incluindo 30 em Medicina · Cratera aberta no pavimento de ponte na BR-158, a cerca de 10 km. INFRAESTRUTURA NO SUL DO ...",
+  "dominio": "dol.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "DOL Carajás",
+  "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
+  "link": "https://dol.com.br/concursos/estaduais/971707/concursos-no-para-encerram-inscricoes-em-breve-salarios-chegam-a-r-13-mil",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) nam em 23 de dezembro. Os interessados devem encaminhar a candidatura para o e-mail eadbiologia@ufpa.br, conforme as orientações do edital. Unifesspa abre 23 vagas para professores substitutos A Universidade Federal do Sul e Sudeste do...",
+  "dominio": "dol.com.br",
+  "fontes": [
+   "Media Cloud",
+   "DOL Carajás",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Universidade federal do sul e sudeste do Pará tira nota 7,3 em avaliação nacional da Corregedoria.",
+  "link": "https://carajasojornal.com.br/unifesspa-nota-avaliacao-cgu",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo"
+  ],
+  "resumo": "Unifesspa fica no grupo de instituições com desempenho entre 7 e 8,9 no índice que mede como órgãos federais apuram irregularidades, entre 213 unidades participantes. A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) tirou nota...",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal",
+   "Carajás O Jornal (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "Marabá tem 13 das 23 vagas para professor substituto abertas pela Unifesspa no Pará.",
+  "link": "https://carajasojornal.com.br/unifesspa-vagas-professor-substituto",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "Inscrições da Unifesspa abriram em 21 de dezembro e vão até 10 de janeiro de 2027, com taxa de R$ 120 e pedido de isenção até o dia 27. As inscrições para o processo seletivo de professor substituto da Unifesspa abriram na segunda-feira...",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal",
+   "Carajás O Jornal (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-22",
   "veiculo": "ufsm.br",
   "titulo": "Seção 2 - UFSM",
@@ -93,6 +335,42 @@
  },
  {
   "data": "2026-12-22",
+  "veiculo": "mbset.com",
+  "titulo": "Federal University of Southern and Southeastern Pará ...",
+  "link": "https://mbset.com/zh-CN/br/federal-university-of-southern-and-southeastern-par-unifesspa/biology",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "MBset 为Brazil Federal University of Southern and Southeastern Pará (UNIFESSPA)的学生提供专门定制的全面生物学考试备考。我们的平台提供数千道涵盖所有主要生物学科",
+  "dominio": "mbset.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "eng2026.agb.org.br",
+  "titulo": "ciência cidadã e o potencial do inaturalist no ensino de geografia na educação básica1",
+  "link": "https://www.eng2026.agb.org.br/resources/anais/10/eng2026/1790737957_ARQUIVO_d7b1b639389e50b1bdfa9e3021c4a8ea.pdf",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Professora efetiva da Faculdade de Geografia da Universidade Federal do Sul e Sudeste do Pará /UNIFESSPA. Page 2. e de compreensão da relação ...",
+  "dominio": "eng2026.agb.org.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: PDF de chamada, edital ou trabalho acadêmico."
+ },
+ {
+  "data": "2026-12-22",
   "veiculo": "agrobase.com.br",
   "titulo": "O Reitor da UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ-Unifesspa, no uso ...",
   "link": "https://www.agrobase.com.br/concursos/wp-content/uploads/sites/4/2026/12/Unifesspa-Universidade-Federal-do-Sul-e-Sudeste-do-Para-PA-Edital.pdf",
@@ -129,6 +407,27 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 7,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "acertaquestoes.com.br",
+  "titulo": "Unifesspa 2026 (PA): 23 vagas de professor substituto, até R$ 6.157,29 | Acerta Questões",
+  "link": "https://www.acertaquestoes.com.br/noticias/12638-unifesspa-2026-pa-23-vagas-professor-substituto-ate-r-6-157-29",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Unifesspa abriu processo seletivo simplificado para professor substituto, com 23 vagas em 19 áreas em Marabá e em quatro campi do interior; ...",
+  "dominio": "acertaquestoes.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "data_feed": "2026-12-23",
   "situacao_editorial": "valida"
  },
  {
@@ -307,6 +606,26 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "lanfrica.com",
+  "titulo": "ARQUITETURA RELIGIOSA, REDE ECLESIÁSTICA E MORFOGÊNESE URBANA EM ANGOLA: SEIS NÚCLEOS E DIFERENTES MECANISMOS DE ESTRUTURAÇÃO ESPACIAL",
+  "link": "https://lanfrica.com/en/record/arquitetura-religiosa-rede-eclesi-stica-e-morfog-nese-urbana-em-angola-seis-n-cleos-e-diferentes-mecanismos-de-estrutura-o-espacial",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "- en - English - French - Home - Atlas - Insights - Blog - Docs - Sign in - Home - Atlas - Insights - Blog - Docs - Sign in - en - English - French paper Creator: FabLiz Publisher: Uni Host: - periodicos.unifesspa.edu.br - Share - Report...",
+  "dominio": "lanfrica.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },

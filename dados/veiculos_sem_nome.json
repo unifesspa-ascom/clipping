@@ -122,6 +122,16 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
+  "dominio": "oimpacto.com.br",
+  "materias": 3,
+  "nomes": [
+   "oimpacto.com.br",
+   "O Impacto",
+   "Jornal O Impacto"
+  ],
+  "exemplo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO E"
+ },
+ {
   "dominio": "nuriteca.com.br",
   "materias": 3,
   "nomes": [
@@ -215,12 +225,28 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
+  "dominio": "portalrdn.com.br",
+  "materias": 2,
+  "nomes": [
+   "Portal RDN"
+  ],
+  "exemplo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil"
+ },
+ {
   "dominio": "radardeconcurso.com.br",
   "materias": 2,
   "nomes": [
    "radardeconcurso.com.br"
   ],
   "exemplo": "Concurso Universidade Federal Fluminense (UFF) 2026 · Edital 178/2026"
+ },
+ {
+  "dominio": "mbset.com",
+  "materias": 2,
+  "nomes": [
+   "mbset.com"
+  ],
+  "exemplo": "Federal University of Southern and Southeastern Pará ..."
  },
  {
   "dominio": "infomoney.com.br",
@@ -394,21 +420,28 @@
   "exemplo": "UFNT inicia tratativas para implantação de polo do Doutorado em Educação da Rede"
  },
  {
-  "dominio": "oimpacto.com.br",
-  "materias": 2,
-  "nomes": [
-   "O Impacto",
-   "Jornal O Impacto"
-  ],
-  "exemplo": "UFOPA PROMOVE WORKSHOP SOBRE MINERAÇÃO E INOVAÇÃO EM SANTARÉM"
- },
- {
   "dominio": "acessa.com",
   "materias": 2,
   "nomes": [
    "acessa.com"
   ],
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
+ },
+ {
+  "dominio": "portalcapanema.net",
+  "materias": 1,
+  "nomes": [
+   "portalcapanema.net"
+  ],
+  "exemplo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil"
+ },
+ {
+  "dominio": "conectaprofessores.com",
+  "materias": 1,
+  "nomes": [
+   "conectaprofessores.com"
+  ],
+  "exemplo": "Unifesspa abre inscrições para 1.330 vagas em cursos de graduação 2027"
  },
  {
   "dominio": "ufsm.br",
@@ -435,6 +468,14 @@
   "exemplo": "O Reitor da UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ-Unifesspa, no uso ..."
  },
  {
+  "dominio": "acertaquestoes.com.br",
+  "materias": 1,
+  "nomes": [
+   "acertaquestoes.com.br"
+  ],
+  "exemplo": "Unifesspa 2026 (PA): 23 vagas de professor substituto, até R$ 6.157,29 | Acerta "
+ },
+ {
   "dominio": "scielo.br",
   "materias": 1,
   "nomes": [
@@ -449,6 +490,14 @@
    "radarsanitarista.com.br"
   ],
   "exemplo": "Radar Sanitarista"
+ },
+ {
+  "dominio": "lanfrica.com",
+  "materias": 1,
+  "nomes": [
+   "lanfrica.com"
+  ],
+  "exemplo": "ARQUITETURA RELIGIOSA, REDE ECLESIÁSTICA E MORFOGÊNESE URBANA EM ANGOLA: SEIS NÚ"
  },
  {
   "dominio": "spsconcursos.com",
@@ -627,28 +676,12 @@
   "exemplo": "Universidades do Pará reúnem 146 vagas para professores - Norte Hoje"
  },
  {
-  "dominio": "mbset.com",
-  "materias": 1,
-  "nomes": [
-   "mbset.com"
-  ],
-  "exemplo": "Universidade Federal de Alfenas (UNIFAL) Chemistry"
- },
- {
   "dominio": "cbhri.com.br",
   "materias": 1,
   "nomes": [
    "cbhri.com.br"
   ],
   "exemplo": "Parceiros | CBHRI"
- },
- {
-  "dominio": "portalrdn.com.br",
-  "materias": 1,
-  "nomes": [
-   "Portal RDN"
-  ],
-  "exemplo": "Universidades do Pará oferecem vagas para professores com salários de até R$ 13,"
  },
  {
   "dominio": "operobal.uel.br",
