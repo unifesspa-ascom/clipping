@@ -1,5 +1,193 @@
 [
  {
+  "data": "2026-12-25",
+  "veiculo": "revistas.marilia.unesp.br",
+  "titulo": "EVALUADORES - Unesp Marília",
+  "link": "https://revistas.marilia.unesp.br/index.php/aurora/libraryFiles/downloadPublic/257",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA), Marabá, Pará, Brasil. Page 5. EVALUADORES. Revista Aurora, v. 19, 2026. Fluxo Contínuo.",
+  "dominio": "revistas.marilia.unesp.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "periodicos.upe.br",
+  "titulo": "Entre telas e argumentos: uma experiência pedagógica com o gênero vlog de opinião no ...",
+  "link": "https://periodicos.upe.br/index.php/refami/article/view/2137",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Autores. Maysa de Pádua Teixeira Paulinelli Universidade Federal do Sul e Sudeste do Pará ; Laudinéia Veras Almeida Lobato Profletras na ...",
+  "dominio": "periodicos.upe.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "acertaquestoes.com.br",
+  "titulo": "Unifesspa 2026 (PA): 18 vagas em TI para aprovados de outras federais | Acerta Questões",
+  "link": "https://www.acertaquestoes.com.br/noticias/12792-unifesspa-2026-pa-18-vagas-ti-aprovados-outras-federais",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu o Edital nº 20/2026, uma chamada pública para aproveitar candidatos já aprovados ...",
+  "dominio": "acertaquestoes.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "data_feed": "2026-12-26",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "Portal do Holanda",
+  "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro",
+  "link": "https://novo2026.portaldoholanda.com.br/belem/para-tem-concursos-com-mais-de-mil-vagas-e-prazos-abertos-ate-janeiro",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "(…) cisam ter ensino médio completo, CNH nas categorias A e B e idade entre 18 e 35 anos. No ensino superior federal, a Universidade Federal do Sul e Sudeste do Pará abriu processo seletivo com 23 vagas de professor substituto em...",
+  "dominio": "novo2026.portaldoholanda.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "Portal Canaã",
+  "titulo": "UFMT reabre inscrições do concurso para professor com 112 vagas de 4 a 17 de janeiro",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/ufmt-reabre-inscricoes-do-concurso-para-professor-com-112-vagas-de-4-a-17-de-janeiro",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) r dados ou refazer algum procedimento. A seleção se soma a outras oportunidades para docentes, como o concurso para professor substituto da Unifesspa . Para quem pensa em qualificação, também há o mestrado em Educação Profissional do...",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã",
+   "Portal Canaã (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "Portal Canaã",
+  "titulo": "IFRS abre 24 vagas de mestrado em Educação Básica; inscrições a partir de 4 de janeiro",
+  "link": "https://portalcanaa.com.br/educacao/ifrs-abre-24-vagas-de-mestrado-em-educacao-basica-inscricoes-a-partir-de-4-de-janeiro",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) ao mestrado em Educação Profissional do IFPA . Também vale acompanhar seleções para docentes, como o concurso para professor substituto da Unifesspa . Os interessados devem ler o edital completo na página oficial do programa no IFRS ....",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã",
+   "Portal Canaã (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "Portal Canaã",
+  "titulo": "IFF abre concurso com 131 vagas para professores e técnicos; inscrições até 15 de janeiro",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/instituto-federal-fluminense-abre-concurso-com-131-vagas-para-professores-e-tecnicos-inscricoes-ate-15-de-janeiro",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) quem busca vaga na rede federal de ensino, a seleção se soma a outras oportunidades recentes, como o concurso para professor substituto da Unifesspa . Também segue no radar dos concurseiros o primeiro concurso da ANPD, com 50 vagas ....",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
+  "link": "https://estadodoparaonline.com/processo-seletivo-da-unifesspa-paga-ate-r-8-3-mil-confira",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Feed do veículo",
+   "Sitemap de notícias"
+  ],
+  "resumo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira Seleção reúne 23 vagas distribuídas entre cinco municípios paraenses e segue com inscrições abertas pela inter (…)",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Google",
+   "Estado do Pará Online",
+   "Estado do Pará Online (feed)",
+   "Alerta do Google",
+   "Estado do Pará Online (sitemap)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "Atrasos no pagamento de salario e 13º de servidores em Tucuruí",
+  "link": "https://estadodoparaonline.com/supostos-atrasos-no-pagamento-de-salario-e-13-de-servidores-geram-polemica-em-tucurui-prefeito-acusa-adversarios-de-fake-news",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo",
+   "Sitemap de notícias"
+  ],
+  "resumo": "(…) ibuiu a informação como enganosa e disse que tudo não passa de desinformação por parte de seus opositores. Leia também Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Estado do Pará Online",
+   "Estado do Pará Online (feed)",
+   "Estado do Pará Online (sitemap)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-24",
   "veiculo": "portalpara24horas.com.br",
   "titulo": "Lula prega união e diálogo em pronunciamento de Natal",
@@ -51,7 +239,8 @@
   "resumo": "... ( Unifesspa ). A instituição mantém inscrições abertas para o Processo Seletivo Regular 2027, que oferece 1.330 vagas em cursos gratuitos de ...",
   "dominio": "horabrasil.com.br",
   "fontes": [
-   "Alerta do Google"
+   "Alerta do Google",
+   "Bing"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
@@ -136,6 +325,26 @@
   ],
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: listagem de vagas."
+ },
+ {
+  "data": "2026-12-23",
+  "veiculo": "onlinelibrary.wiley.com",
+  "titulo": "Spermatogenesis and sperm morphology of the <fc> ...",
+  "link": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70767",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Universidade Federal do Sul e Sudeste do Pará (PROPIT/Unifesspa). D.H.S.S. was supported by CNPq research productivity grants (313053/2022–7 and 442763/2023",
+  "dominio": "onlinelibrary.wiley.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-23",
@@ -367,6 +576,25 @@
  },
  {
   "data": "2026-12-22",
+  "veiculo": "tesis.com.py",
+  "titulo": "Las Políticas Públicas de expansión en las Universidades Brasileras en el Estado de Para y sus implicancias: Un estudio de curso de pedagogía en la creación de Universidad Federal de Sul y la Ciudad de Para-UNIFESSPA - Universidad de la Integración de las Américas | tesis.com.py",
+  "link": "https://www.tesis.com.py/tesis/las-politicas-publicas-de-expansion-en-las-universidades-brasileras-en-el-estado-de-para",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) en el Estado de Para y sus implicancias: Un estudio de curso de pedagogía en la creación de Universidad Federal de Sul y la Ciudad de Para-UNIFESSPA MARIA DE OLIVEIRA GOMES DA SILVA ¿Esta tesis es tuya? Reclamá tu autoría Universidad...",
+  "dominio": "tesis.com.py",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 8,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-22",
   "veiculo": "radardeconcurso.com.br",
   "titulo": "Concurso Universidade Federal Fluminense (UFF) 2026 · Edital 178/2026",
   "link": "https://radardeconcurso.com.br/concurso/universidade-federal-fluminense-2026-178",
@@ -436,6 +664,26 @@
   ],
   "descartada": true,
   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "mbset.com",
+  "titulo": "Universidade de Brasília (UnB) Faculdade de Medicina",
+  "link": "https://mbset.com/zh-CN/br/universidade-de-braslia-unb-faculdade-de-medicina/publichealth",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Federal University of Southern and Southeastern Pará (UNIFESSPA). 公共卫生 · School of Public Health, University of São Paulo (FSP-USP). 公共卫生 · Universidade",
+  "dominio": "mbset.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-22",
@@ -592,6 +840,26 @@
   "evidencia_corpo": true,
   "mencoes": 1,
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "Motorista invade contramão e provoca acidente com moto em Castanhal",
+  "link": "https://estadodoparaonline.com/carro-invade-contramao-e-atinge-moto-por-aplicativo-no-centro-de-castanhal",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Estado do Pará Online"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
  },
  {
   "data": "2026-12-22",
@@ -1010,6 +1278,26 @@
   "mencoes": 2,
   "data_feed": "2026-12-22",
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "Estado do Pará Online",
+  "titulo": "Seleção da Coreia do Sul avalia estrutura do Remo para a Copa",
+  "link": "https://estadodoparaonline.com/selecao-da-coreia-do-sul-avalia-estrutura-do-remo-para-a-copa",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "",
+  "dominio": "estadodoparaonline.com",
+  "fontes": [
+   "Estado do Pará Online"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
  },
  {
   "data": "2026-12-21",
@@ -24570,6 +24858,27 @@
   "situacao_editorial": "valida"
  },
  {
+  "data": "2021-06-08",
+  "veiculo": "globoplay.globo.com",
+  "titulo": "Estão abertas as inscrições para evento que vai discutir ...",
+  "link": "http://globoplay.globo.com/v/9583786",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa abre processo seletivo para vagas no ensino superior - Unifesspa abre processo seletivo para vagas. 2 min. Unifesspa abre processo seletivo para",
+  "dominio": "globoplay.globo.com",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-25",
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
   "data": "2019-08-08",
   "veiculo": "resiclima.com.br",
   "titulo": "Home - RESICLIMA",
@@ -24587,6 +24896,27 @@
   "evidencia_corpo": false,
   "mencoes": 0,
   "data_feed": "2026-12-19",
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2016-08-21",
+  "veiculo": "acertaquestoes.com.br",
+  "titulo": "Concurso Público Polícia Civil do Pará (PC-PA) 2016 - Acerta Questões",
+  "link": "https://www.acertaquestoes.com.br/edital/10029923-concurso-publico-policia-civil-do-para-pc-pa-2016",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "✓ Aberto Universidade Federal do Sul e Sudeste do Pará (Unifesspa). PSS Professor Substituto Unifesspa (PA) - Edital nº 52/2026. Inscrições até 10 ...",
+  "dominio": "acertaquestoes.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 6,
+  "data_feed": "2026-12-25",
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  }

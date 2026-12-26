@@ -122,6 +122,14 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
+  "dominio": "acertaquestoes.com.br",
+  "materias": 3,
+  "nomes": [
+   "acertaquestoes.com.br"
+  ],
+  "exemplo": "Unifesspa 2026 (PA): 18 vagas em TI para aprovados de outras federais | Acerta Q"
+ },
+ {
   "dominio": "oimpacto.com.br",
   "materias": 3,
   "nomes": [
@@ -130,6 +138,14 @@
    "Jornal O Impacto"
   ],
   "exemplo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO E"
+ },
+ {
+  "dominio": "mbset.com",
+  "materias": 3,
+  "nomes": [
+   "mbset.com"
+  ],
+  "exemplo": "Universidade de Brasília (UnB) Faculdade de Medicina"
  },
  {
   "dominio": "nuriteca.com.br",
@@ -225,6 +241,15 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
+  "dominio": "novo2026.portaldoholanda.com.br",
+  "materias": 2,
+  "nomes": [
+   "Portal do Holanda",
+   "novo2026.portaldoholanda.com.br"
+  ],
+  "exemplo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro"
+ },
+ {
   "dominio": "portalrdn.com.br",
   "materias": 2,
   "nomes": [
@@ -239,14 +264,6 @@
    "radardeconcurso.com.br"
   ],
   "exemplo": "Concurso Universidade Federal Fluminense (UFF) 2026 · Edital 178/2026"
- },
- {
-  "dominio": "mbset.com",
-  "materias": 2,
-  "nomes": [
-   "mbset.com"
-  ],
-  "exemplo": "Federal University of Southern and Southeastern Pará ..."
  },
  {
   "dominio": "infomoney.com.br",
@@ -428,12 +445,28 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "revistas.marilia.unesp.br",
+  "materias": 1,
+  "nomes": [
+   "revistas.marilia.unesp.br"
+  ],
+  "exemplo": "EVALUADORES - Unesp Marília"
+ },
+ {
   "dominio": "portalcapanema.net",
   "materias": 1,
   "nomes": [
    "portalcapanema.net"
   ],
   "exemplo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil"
+ },
+ {
+  "dominio": "onlinelibrary.wiley.com",
+  "materias": 1,
+  "nomes": [
+   "onlinelibrary.wiley.com"
+  ],
+  "exemplo": "Spermatogenesis and sperm morphology of the <fc> ..."
  },
  {
   "dominio": "conectaprofessores.com",
@@ -452,6 +485,14 @@
   "exemplo": "Seção 2 - UFSM"
  },
  {
+  "dominio": "tesis.com.py",
+  "materias": 1,
+  "nomes": [
+   "tesis.com.py"
+  ],
+  "exemplo": "Las Políticas Públicas de expansión en las Universidades Brasileras en el Estado"
+ },
+ {
   "dominio": "plantao24horasnews.com.br",
   "materias": 1,
   "nomes": [
@@ -466,14 +507,6 @@
    "agrobase.com.br"
   ],
   "exemplo": "O Reitor da UNIVERSIDADE FEDERAL DO SUL E SUDESTE DO PARÁ-Unifesspa, no uso ..."
- },
- {
-  "dominio": "acertaquestoes.com.br",
-  "materias": 1,
-  "nomes": [
-   "acertaquestoes.com.br"
-  ],
-  "exemplo": "Unifesspa 2026 (PA): 23 vagas de professor substituto, até R$ 6.157,29 | Acerta "
  },
  {
   "dominio": "scielo.br",
@@ -1058,14 +1091,6 @@
    "propesp.uepa.br"
   ],
   "exemplo": "LaQuiProN marca presença em dois importantes congressos científicos nacionais co"
- },
- {
-  "dominio": "novo2026.portaldoholanda.com.br",
-  "materias": 1,
-  "nomes": [
-   "novo2026.portaldoholanda.com.br"
-  ],
-  "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },
  {
   "dominio": "f5noticias.com.br",
@@ -1866,5 +1891,13 @@
    "unifap.br"
   ],
   "exemplo": "Inscrições abertas para doutorado em educação na Amazônia - UNIFAP"
+ },
+ {
+  "dominio": "globoplay.globo.com",
+  "materias": 1,
+  "nomes": [
+   "globoplay.globo.com"
+  ],
+  "exemplo": "Estão abertas as inscrições para evento que vai discutir ..."
  }
 ]
