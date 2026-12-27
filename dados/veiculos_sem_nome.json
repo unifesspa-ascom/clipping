@@ -1,12 +1,12 @@
 [
  {
   "dominio": "agenciasertao.com",
-  "materias": 12,
+  "materias": 13,
   "nomes": [
    "agenciasertao.com",
    "Agência Sertão"
   ],
-  "exemplo": "Unifesspa recebe nota 7,3 em avaliação nacional da gestão correcional | Portal E"
+  "exemplo": "Processo seletivo UFOPA – Edital 003/2026: 25 vagas - Agência Sertão"
  },
  {
   "dominio": "news.folhadoprogresso.com.br",
@@ -54,6 +54,14 @@
    "O POVO"
   ],
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+ },
+ {
+  "dominio": "acertaquestoes.com.br",
+  "materias": 5,
+  "nomes": [
+   "acertaquestoes.com.br"
+  ],
+  "exemplo": "Concurso da Prefeitura de Sapucaia/PA: banca escolhida, edital ainda não saiu"
  },
  {
   "dominio": "cursarei.com.br",
@@ -122,12 +130,21 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
-  "dominio": "acertaquestoes.com.br",
+  "dominio": "estudiosos.com.br",
   "materias": 3,
   "nomes": [
-   "acertaquestoes.com.br"
+   "estudiosos.com.br"
   ],
-  "exemplo": "Unifesspa 2026 (PA): 18 vagas em TI para aprovados de outras federais | Acerta Q"
+  "exemplo": "Radar de concursos: o que saiu nos diários oficiais - Estudiosos"
+ },
+ {
+  "dominio": "imprensa24h.com.br",
+  "materias": 3,
+  "nomes": [
+   "Imprensa 24h",
+   "imprensa24h.com.br"
+  ],
+  "exemplo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro"
  },
  {
   "dominio": "oimpacto.com.br",
@@ -264,6 +281,14 @@
    "radardeconcurso.com.br"
   ],
   "exemplo": "Concurso Universidade Federal Fluminense (UFF) 2026 · Edital 178/2026"
+ },
+ {
+  "dominio": "portalparanews.com.br",
+  "materias": 2,
+  "nomes": [
+   "portalparanews.com.br"
+  ],
+  "exemplo": "Seduc abre intercâmbio para professores de inglês nos EUA"
  },
  {
   "dominio": "infomoney.com.br",
@@ -443,6 +468,22 @@
    "acessa.com"
   ],
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
+ },
+ {
+  "dominio": "universobr.com.br",
+  "materias": 1,
+  "nomes": [
+   "universobr.com.br"
+  ],
+  "exemplo": "Educação em Folha 17, Quadra 05, Marabá: 2 opções | UniversoBR"
+ },
+ {
+  "dominio": "busca-cv-lattes.cnpq.br",
+  "materias": 1,
+  "nomes": [
+   "busca-cv-lattes.cnpq.br"
+  ],
+  "exemplo": "Currículo Lattes (Giliarde Sousa Silva)"
  },
  {
   "dominio": "revistas.marilia.unesp.br",
@@ -843,14 +884,6 @@
    "Pensar Piauí"
   ],
   "exemplo": "Conexão Lilás: programa de capacitação de alunas resulta em desenvolvimento de a"
- },
- {
-  "dominio": "imprensa24h.com.br",
-  "materias": 1,
-  "nomes": [
-   "Imprensa 24h"
-  ],
-  "exemplo": "Unifesspa abre 20 vagas para Professor Substituto com ganhos de até R$ 8 mil"
  },
  {
   "dominio": "24h.com.br",

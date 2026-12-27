@@ -1,5 +1,171 @@
 [
  {
+  "data": "2026-12-26",
+  "veiculo": "universobr.com.br",
+  "titulo": "Educação em Folha 17, Quadra 05, Marabá: 2 opções | UniversoBR",
+  "link": "https://universobr.com.br/pa/maraba/folha-17-quadra-05/educacao",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Biblioteca Setorial da Unifesspa · Universidade Federal do Sul e Sudeste do Pará , Campus de Marabá, Unidade II · Novidades da sua cidade · Estados.",
+  "dominio": "universobr.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "estudiosos.com.br",
+  "titulo": "Radar de concursos: o que saiu nos diários oficiais - Estudiosos",
+  "link": "https://estudiosos.com.br/radar",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . EDITAL DE 21 DE DEZEMBRO DE 2026. Retificação de edital. Ver o que o site leu neste ato Abrir a ...",
+  "dominio": "estudiosos.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "busca-cv-lattes.cnpq.br",
+  "titulo": "Currículo Lattes (Giliarde Sousa Silva)",
+  "link": "https://busca-cv-lattes.cnpq.br/curriculo/3989522385207205",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Graduando do curso de Zootecnia da Universidade Federal do Sul e Sudeste do Pará . Membro do grupo de estudos em bovinocultura BovIETU, ...",
+  "dominio": "busca-cv-lattes.cnpq.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "agenciasertao.com",
+  "titulo": "Processo seletivo UFOPA – Edital 003/2026: 25 vagas - Agência Sertão",
+  "link": "https://agenciasertao.com/concursos/universidade-federal-do-oeste-do-para-edital-003-2026",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará · Edital 052/2026Professor · 23 vagasInscrições até 10/01/2027 · Todos os concursos no Pará. Concursos ...",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_429",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "acertaquestoes.com.br",
+  "titulo": "Concurso da Prefeitura de Sapucaia/PA: banca escolhida, edital ainda não saiu",
+  "link": "https://www.acertaquestoes.com.br/edital/27759-concurso-publico-prefeitura-sapucaia-pa",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "✓ Aberto Universidade Federal do Sul e Sudeste do Pará (Unifesspa). Chamada Pública Unifesspa (PA) para Aproveitamento de Concurso - Edital 20/2026.",
+  "dominio": "acertaquestoes.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 6,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "Imprensa 24h",
+  "titulo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro",
+  "link": "https://imprensa24h.com.br/unifesspa-psr-2027-1330-vagas-inscricoes",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) está com inscrições abertas no Processo Seletivo Regular (PSR) 2027. São 1.330 vagas distribuídas em 42 cursos. A inscrição é g (…)",
+  "dominio": "imprensa24h.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "Diário do Pará",
+  "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
+  "link": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) a. As inscrições serão realizadas pela internet até 3 de janeiro de 2027. Outras informações e inscrições no site concursos.ufopa.edu.br. l UNIFESSPA (Processo Seletivo) A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu...",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Google",
+   "Bing",
+   "Diário do Pará",
+   "Diário do Pará (Bing)",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 4,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "A Província do Pará",
+  "titulo": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
+  "link": "https://aprovinciadopara.com.br/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Segundo a Sociedade Brasileira de Dermatologia, transpiração que começou há pouco tempo, atinge o corpo todo ou aparece à noite precisa de avaliação médica Manuella Dal Mas, da CNN Brasil, em São Paulo O Brasil chega a este sábado (26) sob...",
+  "dominio": "aprovinciadopara.com.br",
+  "fontes": [
+   "A Província do Pará"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
   "data": "2026-12-25",
   "veiculo": "revistas.marilia.unesp.br",
   "titulo": "EVALUADORES - Unesp Marília",
@@ -37,11 +203,32 @@
  },
  {
   "data": "2026-12-25",
+  "veiculo": "estudiosos.com.br",
+  "titulo": "Editais de concurso com inscrição aberta: prazo, vagas e cargos - Estudiosos",
+  "link": "https://estudiosos.com.br/editais",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . EDITAL Nº 19 DE 30 DE NOVEMBRO DE 2026. Professor do Magistério Superior. Ver o que o edital diz. DOU ...",
+  "dominio": "estudiosos.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-25",
   "veiculo": "acertaquestoes.com.br",
   "titulo": "Unifesspa 2026 (PA): 18 vagas em TI para aprovados de outras federais | Acerta Questões",
   "link": "https://www.acertaquestoes.com.br/noticias/12792-unifesspa-2026-pa-18-vagas-ti-aprovados-outras-federais",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu o Edital nº 20/2026, uma chamada pública para aproveitar candidatos já aprovados ...",
   "dominio": "acertaquestoes.com.br",
@@ -52,6 +239,27 @@
   "verificada": true,
   "evidencia_corpo": true,
   "mencoes": 2,
+  "data_feed": "2026-12-26",
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "acertaquestoes.com.br",
+  "titulo": "Chamada Pública Unifesspa (PA) para Aproveitamento de Concurso - Edital 20/2026",
+  "link": "https://www.acertaquestoes.com.br/edital/26681-chamada-publica-unifesspa-pa-aproveitamento-concurso-edital-20-2026",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará ( Unifesspa ), por meio da Pró-Reitoria de Desenvolvimento e Gestão de Pessoas (Progep), publicou o ...",
+  "dominio": "acertaquestoes.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 3,
   "data_feed": "2026-12-26",
   "situacao_editorial": "valida"
  },
@@ -89,7 +297,9 @@
   "dominio": "portalcanaa.com.br",
   "fontes": [
    "Portal Canaã",
-   "Portal Canaã (feed)"
+   "Portal Canaã (feed)",
+   "Google",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -110,7 +320,9 @@
   "dominio": "portalcanaa.com.br",
   "fontes": [
    "Portal Canaã",
-   "Portal Canaã (feed)"
+   "Portal Canaã (feed)",
+   "Google",
+   "Alerta do Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -130,7 +342,8 @@
   "dominio": "portalcanaa.com.br",
   "fontes": [
    "Portal Canaã",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Google"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -332,7 +545,8 @@
   "titulo": "Spermatogenesis and sperm morphology of the <fc> ...",
   "link": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70767",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "... Universidade Federal do Sul e Sudeste do Pará (PROPIT/Unifesspa). D.H.S.S. was supported by CNPq research productivity grants (313053/2022–7 and 442763/2023",
   "dominio": "onlinelibrary.wiley.com",
@@ -610,6 +824,27 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-22",
+  "veiculo": "portalparanews.com.br",
+  "titulo": "Seduc abre intercâmbio para professores de inglês nos EUA",
+  "link": "https://portalparanews.com.br/seduc-abre-intercambio-para-professores-de-ingles-nos-eua",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Laboratório LAERTE leva Unifesspa ao topo de prêmio nacional. 21 de dezembro ... Menu. Home · About Us · Categories · Author Details · Shop · Contact. ParaNews",
+  "dominio": "portalparanews.com.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "data_feed": "2026-12-23",
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -998,6 +1233,27 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-21",
+  "veiculo": "portalparanews.com.br",
+  "titulo": "Laboratório LAERTE leva Unifesspa ao topo de prêmio ...",
+  "link": "https://portalparanews.com.br/laboratorio-laerte-leva-unifesspa-ao-topo-de-premio-nacional",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) conquistou o 1º lugar na categoria “Gestão da Pesquisa e da Inovação” do I Concurso de Boas",
+  "dominio": "portalparanews.com.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "data_feed": "2026-12-22",
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -4621,6 +4877,27 @@
  },
  {
   "data": "2026-12-13",
+  "veiculo": "imprensa24h.com.br",
+  "titulo": "Notícias de Sergipe e Aracaju | Imprensa 24h",
+  "link": "https://imprensa24h.com.br/?query-7-page=4499",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu inscrições para a… Esportes · Fortaleza anuncia Luciano Paciello como novo CEO da ...",
+  "dominio": "imprensa24h.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-26",
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-13",
   "veiculo": "atlaspublico",
   "titulo": "Concursos públicos abertos no Pará",
   "link": "https://atlaspublico.com.br/concursos/pa",
@@ -6703,6 +6980,27 @@
   "mencoes": 2,
   "motivo": "Validação editorial de 16/12/2026, conferida na publicação original: Menção substantiva à mentoria da Unifesspa no programa Conexão Lilás.",
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-08",
+  "veiculo": "estudiosos.com.br",
+  "titulo": "Concurso Universidade Federal do Cariri: EDITAL Nº 63/2026/PROGEP, de 4 de dezembro ...",
+  "link": "https://estudiosos.com.br/editais/universidade-federal-do-cariri-edital-no-632026progep-de-4-de-dezembro-de-2026-276",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará . EDITAL Nº 19 DE 30 DE NOVEMBRO DE 2026 · PA. Professor do Magistério Superior. Inscrições abertas até ...",
+  "dominio": "estudiosos.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "data_feed": "2026-12-26",
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-08",
