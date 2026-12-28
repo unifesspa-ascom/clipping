@@ -1,5 +1,87 @@
 [
  {
+  "data": "2026-12-27",
+  "veiculo": "cidades.io",
+  "titulo": "Medicina veterinária no Norte: onde estudar e notas do MEC - Cidades.io",
+  "link": "https://cidades.io/regiao/norte/cursos/medicina-veterinaria",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) Xinguara/PA · Bacharelado Pública CPC 5/5 · nota de 2023 Censo 2024: 231 alunos · 13 se ...",
+  "dominio": "cidades.io",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-27",
+  "veiculo": "cidades.io",
+  "titulo": "Engenharia de computação no Pará: onde estudar e notas do MEC - Cidades.io",
+  "link": "https://cidades.io/estado/pa/cursos/engenharia-de-computacao",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) Marabá/PA · Bacharelado Pública CPC 4/5 · nota de 2023 Censo 2024: 145 alunos · 20 se ...",
+  "dominio": "cidades.io",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-27",
+  "veiculo": "Portal Canaã",
+  "titulo": "Educação do DF abre concurso com 10.604 vagas para professores e gestores; inscrições em janeiro",
+  "link": "https://portalcanaa.com.br/oportunidades/concursos/educacao-do-df-abre-concurso-com-10-604-vagas-para-professores-e-gestores-inscricoes-em-janeiro",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "São 2.650 vagas imediatas e 7.954 de cadastro reserva, para nível superior. Pedido de isenção da taxa será em 7 e 8 de janeiro, antes da abertura das inscrições.",
+  "dominio": "portalcanaa.com.br",
+  "fontes": [
+   "Portal Canaã"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-27",
+  "veiculo": "Diário do Pará",
+  "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
+  "link": "https://diariodopara.com.br/noticias/brasil/jader-barbalho-um-legado-voltado-aos-municipios-e-ao-desenvolvimento-do-para",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
+  ],
+  "resumo": "(…) nização das instituições públicas de ensino, especialmente no interior do Estado. Em Marabá, no sudeste paraense, a Universidade Federal do Sul e Sudeste do Pará (Unifesspa) foi contemplada com recursos para a construção de um prédio...",
+  "dominio": "diariodopara.com.br",
+  "fontes": [
+   "Google",
+   "Diário do Pará",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 2,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-26",
   "veiculo": "universobr.com.br",
   "titulo": "Educação em Folha 17, Quadra 05, Marabá: 2 opções | UniversoBR",
@@ -16,6 +98,26 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-26",
+  "veiculo": "superprof.com.br",
+  "titulo": "Aulas particulares em Marabá - 322 profes",
+  "link": "https://www.superprof.com.br/aulas/todas-as-materias/maraba-para",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Mestranda (unifesspa), especialista (ufpa), engenheira (uepa) e estudante de licenciatura em ciências biológicas (ufpa). destrave o seu tcc, artigo ou",
+  "dominio": "superprof.com.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "http_405",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -147,6 +249,25 @@
  },
  {
   "data": "2026-12-26",
+  "veiculo": "Blog do Hiroshi Bogéa",
+  "titulo": "Indígenas e quilombolas bloqueiam acesso ao Campus da Unifesspa em Marabá",
+  "link": "https://hiroshibogea.com.br/indigenas-e-quilombolas-bloqueiam-acesso-ao-campus-da-unifesspa-em-maraba",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Atualmente o valor é de R$ 1.400,00. Na Unifesspa , 95 alunos indígenas e quilombolas estão na fila de espera para receber do MEC o benefício, cuja ...",
+  "dominio": "hiroshibogea.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 5,
+  "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-26",
   "veiculo": "A Província do Pará",
   "titulo": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
   "link": "https://aprovinciadopara.com.br/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos",
@@ -184,6 +305,25 @@
   "mencoes": 2,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-25",
+  "veiculo": "portaldoholanda.com.br",
+  "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | Portal do Holanda",
+  "link": "https://www.portaldoholanda.com.br/belem/para-tem-concursos-com-mais-de-mil-vagas-e-prazos-abertos-ate-janeiro",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "# Pará tem concursos com mais de mil vagas e prazos abertos até janeiro No ensino superior federal, a Universidade Federal do Sul e Sudeste do Pará abriu processo seletivo com 23 vagas de professor substituto em municípios como Marabá,...",
+  "dominio": "portaldoholanda.com.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-25",
@@ -369,7 +509,8 @@
    "Estado do Pará Online",
    "Estado do Pará Online (feed)",
    "Alerta do Google",
-   "Estado do Pará Online (sitemap)"
+   "Estado do Pará Online (sitemap)",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -399,6 +540,26 @@
   "evidencia_corpo": true,
   "mencoes": 1,
   "situacao_editorial": "valida"
+ },
+ {
+  "data": "2026-12-24",
+  "veiculo": "ufrn.br",
+  "titulo": "560 resultados em Notícias",
+  "link": "https://ufrn.br/imprensa/noticias/filtros?keyword=UFRN",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Portal da Universidade Federal do Rio Grande do Norte - UFRN. ... Unifesspa. 2 de dezembro de 2026. Projeto da UFRN promove bate-papo sobre o",
+  "dominio": "ufrn.br",
+  "fontes": [
+   "Tavily"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 1,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2026-12-24",
@@ -453,7 +614,8 @@
   "dominio": "horabrasil.com.br",
   "fontes": [
    "Alerta do Google",
-   "Bing"
+   "Bing",
+   "Tavily"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
@@ -475,7 +637,8 @@
   "dominio": "diariodopara.com.br",
   "fontes": [
    "Diário do Pará",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -502,6 +665,25 @@
   "mencoes": 0,
   "descartada": true,
   "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-24",
+  "veiculo": "Agência Sertão",
+  "titulo": "UFCA vence concurso nacional com projeto de Orçamento Participativo",
+  "link": "https://agenciasertao.com/educacao/noticias/ufca-vence-concurso-nacional-com-projeto-de-orcamento-participativo",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "(…) dade. Além da UFCA, o grupo de universidades novíssimas e supernovas reúne as federais do Oeste da Bahia (Ufob), do Sul da Bahia (UFSB), do Sul e Sudeste do Pará (Unifesspa), do Agreste de Pernambuco (Ufape), de Catalão (UFCAT), do...",
+  "dominio": "agenciasertao.com",
+  "fontes": [
+   "Google"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
  },
  {
   "data": "2026-12-23",
@@ -655,7 +837,8 @@
   "resumo": "(…) nam em 23 de dezembro. Os interessados devem encaminhar a candidatura para o e-mail eadbiologia@ufpa.br, conforme as orientações do edital. Unifesspa abre 23 vagas para professores substitutos A Universidade Federal do Sul e Sudeste do...",
   "dominio": "portalrdn.com.br",
   "fontes": [
-   "Google"
+   "Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -1109,7 +1292,8 @@
   "dominio": "agenciasertao.com",
   "fontes": [
    "Bing",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "http_429",
   "verificada": false,
@@ -1526,7 +1710,8 @@
    "O Liberal",
    "O Liberal (Bing)",
    "Media Cloud",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -1569,7 +1754,8 @@
   "fontes": [
    "Google",
    "Diário do Pará",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "corpo_identificado",
   "verificada": true,
@@ -1592,7 +1778,8 @@
    "Media Cloud",
    "Google",
    "DOL Carajás",
-   "Alerta do Google"
+   "Alerta do Google",
+   "Tavily"
   ],
   "diagnostico_leitura": "sem_bloco_editorial",
   "verificada": false,
@@ -4881,7 +5068,8 @@
   "titulo": "Notícias de Sergipe e Aracaju | Imprensa 24h",
   "link": "https://imprensa24h.com.br/?query-7-page=4499",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "A Universidade Federal do Sul e Sudeste do Pará (Unifesspa) abriu inscrições para a… Esportes · Fortaleza anuncia Luciano Paciello como novo CEO da ...",
   "dominio": "imprensa24h.com.br",

@@ -1,12 +1,22 @@
 {
- "quando": "2026-12-27T03:04:18+00:00",
- "inicio": "2026-12-19",
- "fim": "2026-12-26",
+ "quando": "2026-12-28T03:31:47+00:00",
+ "inicio": "2026-12-21",
+ "fim": "2026-12-28",
  "observacao": "Metadados de resultados; sem texto integral de matérias ou credenciais.",
  "itens": [
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-21",
+   "veiculo": "portalparanews.com.br",
+   "titulo": "Laboratório LAERTE leva Unifesspa ao topo de prêmio nacional - PORTAL PARÁ NEWS",
+   "url": "https://portalparanews.com.br/laboratorio-laerte-leva-unifesspa-ao-topo-de-premio-nacional",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-22",
    "veiculo": "tesis.com.py",
    "titulo": "Las Políticas Públicas de expansión en las Universidades Brasileras en el Estado de Para y sus implicancias: Un estudio de curso de pedagogía en la creación de Universidad Federal de Sul y la Ciudad de Para-UNIFESSPA - Universidad de la Integración de las Américas | tesis.com.py",
@@ -16,7 +26,47 @@
   },
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "Hora Brasil",
+   "titulo": "Universidade Federal oferece 1.330 vagas em graduação ...",
+   "url": "https://www.horabrasil.com.br/2026/12/24/universidade-federal-oferece-1-330-vagas-em-graduacao-gratuita-usando-apenas-a-nota-do-enem",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-26",
+   "veiculo": "superprof.com.br",
+   "titulo": "Aulas particulares em Marabá - 322 profes",
+   "url": "https://www.superprof.com.br/aulas/todas-as-materias/maraba-para",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "ufrn.br",
+   "titulo": "560 resultados em Notícias",
+   "url": "https://ufrn.br/imprensa/noticias/filtros?keyword=UFRN",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-22",
+   "veiculo": "mbset.com",
+   "titulo": "Federal University of Southern and Southeastern Pará ...",
+   "url": "https://mbset.com/zh-CN/br/federal-university-of-southern-and-southeastern-par-unifesspa/publichealth",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-23",
    "veiculo": "onlinelibrary.wiley.com",
    "titulo": "Spermatogenesis and sperm morphology of the <fc>Amazonian</fc> fish <fi>Hemiodus unimaculatus</fi> - Rosa‐Silva - Journal of Fish Biology - Wiley Online Library",
@@ -26,37 +76,117 @@
   },
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "portalparanews.com.br",
-   "titulo": "Laboratório LAERTE leva Unifesspa ao topo de prêmio ...",
-   "url": "https://portalparanews.com.br/laboratorio-laerte-leva-unifesspa-ao-topo-de-premio-nacional",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-22",
    "veiculo": "portalparanews.com.br",
-   "titulo": "Seduc abre intercâmbio para professores de inglês nos EUA",
+   "titulo": "Seduc abre intercâmbio para professores de inglês nos EUA - PORTAL PARÁ NEWS",
    "url": "https://portalparanews.com.br/seduc-abre-intercambio-para-professores-de-ingles-nos-eua",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+   "resultado": "duplicada",
+   "motivo": ""
   },
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-21",
+   "veiculo": "Diário do Pará",
+   "titulo": "Concursos no Pará: 1.393 vagas e salários de até R$ 13,7 mil",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/11-concursos-abrem-1-393-vagas-no-para-salarios-chegam-a-r-137-mil",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-21",
+   "veiculo": "DOL Carajás",
+   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja • DOL",
+   "url": "https://dol.com.br/carajas/cidades/971543/regiao-de-carajas-tem-vagas-em-concursos-e-selecoes-veja",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "Diário do Pará",
+   "titulo": "Antes de 2027, confira as seleções com mais de mil vagas no Pará",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/mais-de-12-mil-vagas-em-concursos-no-para-veja-onde-ganhar-ate-r-137-mil",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "Hora Brasil",
+   "titulo": "Universidade Federal oferece 1.330 vagas em graduação gratuita usando apenas a nota do Enem | Hora Brasil",
+   "url": "https://www.horabrasil.com.br/2026/12/24/universidade-federal-oferece-1-330-vagas-em-graduacao-gratuita-usando-apenas-a-nota-do-enem",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "UOL Notícias",
+   "titulo": "Medicina no interior: veja 10 novos cursos em universidades federais",
+   "url": "https://vestibular.brasilescola.uol.com.br/noticias/10-cursos-medicina-universidades-federais-interior-autorizados-2023/359322.html",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
    "data": "2026-12-25",
-   "veiculo": "globoplay.globo.com",
-   "titulo": "Bom Dia Pará | Estão abertas as inscrições para evento que vai discutir ciência, tecnologia e inovação | Globoplay",
-   "url": "http://globoplay.globo.com/v/9583786",
+   "veiculo": "Estado do Pará Online",
+   "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira – Estado do Pará Online",
+   "url": "https://estadodoparaonline.com/processo-seletivo-da-unifesspa-paga-ate-r-8-3-mil-confira",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-21",
+   "veiculo": "O Liberal",
+   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
+   "url": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "portaldoholanda.com.br",
+   "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | Portal do Holanda",
+   "url": "https://www.portaldoholanda.com.br/belem/para-tem-concursos-com-mais-de-mil-vagas-e-prazos-abertos-ate-janeiro",
+   "resultado": "valida",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "agenciasertao.com",
+   "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
+   "url": "https://agenciasertao.com/concursos/noticias/unifesspa-23-vagas-professor-substituto-para",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "portalrdn.com.br",
+   "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
+   "url": "https://portalrdn.com.br/2026/12/23/concursos-no-para-encerram-inscricoes-em-breve-salarios-chegam-a-r-13-mil",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Media Cloud",
+   "consulta": "21/12/2026 a 28/12/2026",
    "data": "2026-12-23",
    "veiculo": "UOL Notícias",
    "titulo": "Medicina no interior: veja 10 novos cursos em universidades federais",
@@ -65,28 +195,8 @@
    "motivo": ""
   },
   {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-23",
-   "veiculo": "onlinelibrary.wiley.com",
-   "titulo": "Spermatogenesis and sperm morphology of the <fc>Amazonian</fc> fish <fi>Hemiodus unimaculatus</fi> - Rosa‐Silva - Journal of Fish Biology - Wiley Online Library",
-   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70767",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
    "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
-   "data": "2026-12-23",
-   "veiculo": "UOL Notícias",
-   "titulo": "Medicina no interior: veja 10 novos cursos em universidades federais",
-   "url": "https://vestibular.brasilescola.uol.com.br/noticias/10-cursos-medicina-universidades-federais-interior-autorizados-2023/359322.html",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
+   "consulta": "21/12/2026 a 28/12/2026",
    "data": "2026-12-23",
    "veiculo": "oimpacto.com.br",
    "titulo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO EM PEIXES AMAZÔNICOS",
@@ -96,7 +206,7 @@
   },
   {
    "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
+   "consulta": "21/12/2026 a 28/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
@@ -106,7 +216,7 @@
   },
   {
    "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
+   "consulta": "21/12/2026 a 28/12/2026",
    "data": "2026-12-23",
    "veiculo": "UOL Notícias",
    "titulo": "Medicina 2027: veja 7 universidades públicas com inscrição aberta",
@@ -116,7 +226,7 @@
   },
   {
    "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
+   "consulta": "21/12/2026 a 28/12/2026",
    "data": "2026-12-21",
    "veiculo": "O Liberal",
    "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
@@ -126,7 +236,7 @@
   },
   {
    "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
+   "consulta": "21/12/2026 a 28/12/2026",
    "data": "2026-12-21",
    "veiculo": "DOL Carajás",
    "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
@@ -135,48 +245,8 @@
    "motivo": ""
   },
   {
-   "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "O Liberal",
-   "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
-   "url": "https://www.oliberal.com/colunas/reporter70/r70-mais-de-40-dos-paraenses-vivem-abaixo-da-linha-da-pobreza-1.1206034",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Media Cloud",
-   "consulta": "19/12/2026 a 26/12/2026",
-   "data": "2026-12-19",
-   "veiculo": "Correio de Carajás",
-   "titulo": "Café natalino celebra a solidariedade na Unifesspa",
-   "url": "https://correiodecarajas.com.br/cafe-natalino-celebra-a-solidariedade-na-unifesspa",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
    "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "Coluna Olavo Dutra",
-   "titulo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR0RRSXZSbnE5cVNYclluX0RMVERuV2RrVTlvTkVZSUpDNzNUYVZ4ZVlhUmdLcXk5VnNpaWZZaWlPNk9fdWlYay1BU3pZOTV5V2twSHEtSGZqWWcxMjhGNzdRZS1wYUNneHFOYnJWekxNbnQyQmUxSm9VUW1FSGR3WXJ4UDNlMDM4N2ZFQVhkZHhDamNJTnFaTjdlVVN1OEFCVjlQSFE1MExnRmdZN1M5UQ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "PEBSP Portal de Educação",
-   "titulo": "Universidades Federais somam 1.830 vagas gratuitas de graduação e pós-graduação",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWM3UmpDXzNNazZ2X2xtUXpFaHllelVac2doUkVCVXFEcmVVRlBscWtuRDczOVJQZk5Wamg1dGRncllOQzByZ2M4Ukw4MHNYSlhCOTRZSUNSWU40cWNkUzB2QnNPWTI3c1REbDM3eU00a0dIVXFEbkpGYnh2QUtnVWhndlRKOFFzbmZrN3ZHaWI0XzVOX0NiT3VBLWM5Sy16d0w0dHpTOTJ3UQ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-21",
    "veiculo": "DOL Carajás",
    "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
@@ -186,147 +256,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "Estado do Pará Online",
-   "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3lzZ2NKbE9FY21HMTlUQnZpaTVEazExeXN3ZmEzeWlCbW5xU1BjQ18xdzVuVXZOMVZycG5MMUk0ZFRnZnM3WmxjS3VoMVExcy0yQ2xoYkduZUJyaVdHRjh4NFpiTW1fRE1IWExtTmc5dFhUbVU0NG9OaVNfTVpkZl92NFo5Qzk2MGFXLWtRZmdjeUk?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Portal Debate Carajás",
-   "titulo": "Unifesspa abre inscrições para 23 vagas de professor em Marabá e mais três cidades",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW1Vc2RqZGJWQ0pKQk1LODB5eHhqUzMyVVNUbDdFNjUtYkJ6Qkg1ODBYUnZNSjZ4WEYzcmdPVXg3dWJ0dGhlbldKaXZUb3BKYnRqR1NWMXdmYlFZR2xDekVpeGdodmNfdUxXT2hPZDNhUkJ0NkM5Mi1hcDZNT2hsQmxyVzZ4WHpKZUZndVBQM0lKMW9zWklzMXNRcER3R21oVVV1Ulc2amlLSUxmNEFZR0d3?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Agência Sertão",
-   "titulo": "Unifesspa abre chamada pública com 18 vagas para técnicos-administrativos",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdms0ZGozaEo4TGNwMW5MT21fcXNjSndBa1RyTmRTeGFUTXB2eVFpNG5VZnJleE1ablNYdEdYVkFNeU0yOHpwWGxpTWU2Sm9hWVZ1ZmRjdV8wOXB2bmZnWkRIb2dZTHFvYkhwT0JtSDNrYWwxOUdMaU5JRkN5QlhpSkV6amFiaUNmUzRZQlNyMXlPN0VES0dWMXE3RHNEQUI3NDBxY3ltV3pXU2g3cGc2aHhMU1hJZUlqVmc?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "Agência Sertão",
-   "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0NtcXRucVJCbFUxcjUydzVDS0xkS2dHaVhJa0lCXzVBbFJFVW01bEloSVVnT192cUNseUFvU0ZpVUJ2Y25SOXYzTDVqYkh5aW1lUTVBNEh2NnRZWEZOQ0lRMW9mX1VKbVlCdFNySC11dVQ1UF9keWUzMHNVNFAxOEVXLTBvbF9Jd1prU0h2bFphaERk?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "Portal Canaã",
-   "titulo": "IFRS abre 24 vagas de mestrado em Educação Básica; inscrições a partir de 4 de janeiro",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLUctR2hGVEFfNzl3T0dyenBTNTd0QTlZeWQ2TU1Qa1o3NmZncGtYNVF0TXh0Q3ZCQ0hFdGFYYmZTOHpQd1JaV21TUWR1c0RzYl8zNUNBNENnaWNPd1NmX29zSFZBSGxObXpvbmpNWFNGZ2k5RWJUR01aTUM5cUZxY1B3c29kZnFvZHNaRk9DR0ttdjhLdlA1dENsb2JQY2N0VUg1aklEY0dvWXpoY0tQbmhjbWloc3ZuYnVwM3Ficw?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "Portal Canaã",
-   "titulo": "UFMT reabre inscrições do concurso para professor com 112 vagas de 4 a 17 de janeiro",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0t1UHFkaGJJSV9XRWMwZi01X1ZkUVNlSVhHMzA4TVc1VVV3RVQ0NDFLaTBlOWJabHVpdnBQMXJLXzQ5T2Z2SDk3VXZtY1pBOVlzWm9hTk56LV95NVNZWFhCb01pRDhwd0tvbGRudG13UEZ4VTJkSFA1eThTWlRmT3ViUjZfclRYMHo4Y0RqQTI2emluYjJHeVBNX1pZd0VCeDdQZVpQcTVXTUFMaDV3dzJ3cWNaUmZUZ3otVEFSaHZEckwwS2l4S2xCbVNLdnhOUlE?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 19/12/2026 a 26/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "Portal Canaã",
-   "titulo": "IFF abre concurso com 131 vagas para professores e técnicos; inscrições até 15 de janeiro",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdjlDSUdjMFhlQ3dyQmw4MF9vck95WTBqOWFLdVEzdlRPbjR3UEhKQ2QwQWl5dVJWaDI3YjI2LTczVW1nSy1tMEJqdUV4VHRIaXROV1pOS2c0ZGVUdFB5WFRZSU5Qa3hOXzhNVW1GdFNKbXhBNnJEVXN0YVQwNmZFYXhLRUpaSno4YnlhWVlfVHdEM3E5OXEtSUZNNnFJd0plQUxsbkJMdm4zd0tKNmV5NFVIcW1HWUQtLWdJeWcyOE5TT1BSTmJBc0tnQmxpeGRoX08zMUJfOFZJZE9vaXpLQVFNZHBSQm1wVDQ2R1JudHA5bHBIdlR2Wg?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 26/12/2026 a 27/12/2026",
-   "data": "2026-12-26",
-   "veiculo": "Imprensa 24h",
-   "titulo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro",
-   "url": "https://imprensa24h.com.br/unifesspa-psr-2027-1330-vagas-inscricoes",
-   "resultado": "valida",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "PEBSP Portal de Educação",
-   "titulo": "Universidades Federais somam 1.830 vagas gratuitas de graduação e pós-graduação",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcWM3UmpDXzNNazZ2X2xtUXpFaHllelVac2doUkVCVXFEcmVVRlBscWtuRDczOVJQZk5Wamg1dGRncllOQzByZ2M4Ukw4MHNYSlhCOTRZSUNSWU40cWNkUzB2QnNPWTI3c1REbDM3eU00a0dIVXFEbkpGYnh2QUtnVWhndlRKOFFzbmZrN3ZHaWI0XzVOX0NiT3VBLWM5Sy16d0w0dHpTOTJ3UQ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-23",
-   "veiculo": "UOL Notícias",
-   "titulo": "MEC autorizou 10 novos cursos de Medicina em universidades federais desde 2023; todos no interior",
-   "url": "https://vestibular.brasilescola.uol.com.br/noticias/10-cursos-medicina-universidades-federais-interior-autorizados-2023/359322.html",
-   "resultado": "duplicada",
-   "motivo": "URL final já validada."
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "Coluna Olavo Dutra",
-   "titulo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR0RRSXZSbnE5cVNYclluX0RMVERuV2RrVTlvTkVZSUpDNzNUYVZ4ZVlhUmdLcXk5VnNpaWZZaWlPNk9fdWlYay1BU3pZOTV5V2twSHEtSGZqWWcxMjhGNzdRZS1wYUNneHFOYnJWekxNbnQyQmUxSm9VUW1FSGR3WXJ4UDNlMDM4N2ZFQVhkZHhDamNJTnFaTjdlVVN1OEFCVjlQSFE1MExnRmdZN1M5UQ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "Portal do Holanda",
-   "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMElBZGNOdC05S051WTE1TTF5cU8tblJSLWxGZVUzWFZ5dGlGWjVmdUxTaUNqdGZaOEhPaXZWV1Y0YjlISTVxdGx3VG52ekY5ZE9tTE4xODRMaHVIUC00a1FneXhKOVFQRm9aclRWSGt3VzRqLXFISnRLU0V0SnU0bnZzYm83QzdncGFLTjZ0RHhVM0kwWWRyb3ZOS0FOU1hXQ0ZLdi1fQjRoUjExdE1fU2xRalV3dw?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "DOL Carajás",
-   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFZTd2toWXMweU1LVmRQT3JoSDVJMzhXZ0c0UFhSRjZPSUFzTGl5M1BROS1GYV9JRkZrcmkzR0FqWlFVTmZxdi1EU2YzUjZibktWbkhxclVraHpaRjdkOUlXQnJWZ0xQMTNiSWpseTFuRENQRUVNeURyeDllckd3bk5hQ3BJMnplQ1BVVU5MTFhVZV8tcXM1X0JIWDFhZDDSAacBQVVfeXFMTmVZWmUwa3RtUXJ5NmVIUnZ0STdZdTBNeGIxNWt5cHhrMllubDRWcFlyMENOU2pXZWNqTXExYkhZQUU5WFBjWmNySzBVQUxCZkRVQ3ZxT2lKNDJYRTM1NzdHUmZiZWtTQzU1ZkJvcWRGMERlclE0ekhTZHFjZW53TmpWZkZfV2Z6M0R0ZFRfbHlCbkxEakZnWWRHaFhYUVJzRGp2UHZPMjA?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQay1tRXhYcEpNYkthVGJFU1RPamZyT29vM3B5LU9kdnE0YnpTa19vNmtZSmdUamxnWG9LUDRsOUdvdVlXZm9rMWFrakl1MVl4UzFUdE9FSFNBdjlHdWcxcG9KT2pkSUtSSFRYdlUwX3VPNTh6LVRjOFVxOHVaY2xFT2FTcjc5VDR6R3M0RXVQYW5XdHpCTFplWml3dGlMNF9peW5pMzVGYlp2aEdUTnZtX0E5MmVvYWVFOUkzbVE2ekhjeFNhM3VZ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-21",
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
@@ -336,37 +266,27 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-27",
+   "veiculo": "DOL Carajás",
+   "titulo": "Carreta pega fogo na Transamazônica em Novo Repartimento, veja",
+   "url": "https://dol.com.br/carajas/noticias/para/972003/carreta-pega-fogo-na-transamazonica-em-novo-repartimento-veja",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-23",
-   "veiculo": "O Impacto",
-   "titulo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO EM PEIXES AMAZÔNICOS",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVNoaDNKZkFpbmx2eXZSTEt0akloZGpzc1JLamJURi05OGgtUVdLZlByVXRhdzJiMDFQYnhmVjRSZXF3RjFGbUt5dHdBbG1NTkJrOFo1dE5BZ3htMFhqSjN4enVmbFNmZ3FCZmk3RWI1Ym9tYmxOdUQzemhnWXNmRHJ5M0tOMDZRazBzMnRZNVpnNEdTeUw0NGlySTQ2Vkx5MkJsamgxRXVhd05Obmt3T2g4VFc0eHFKQ3NQeEpXa281dlNBVmdDaDNmWjI?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
+   "veiculo": "DOL Carajás",
+   "titulo": "Professores do Pará podem concorrer a intercâmbio nos EUA",
+   "url": "https://dol.com.br/carajas/noticias/para/971708/professores-do-para-podem-concorrer-a-intercambio-nos-eua",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "O Liberal",
-   "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkpVOVBGVkJ3NnV2d2l2eUNJYW5MVjdCMVlNSE1la2FMRWYyRjVTaG1jTzlyZU91Sl9RWkt0X1MxTTJ4aWNOMlRzczlGTURZaVJRcWlPQ056MUtFUDhjbTVYZkZrV3hDM19mVXRRS2Y1eFZWRERZU2hLQms3YnRVdGxfY09NT2ZqcUZJQXVWSktWenh0WHowb2dZeHhtdFFPbUtHRVFWTFB0TGVvdG1CSjdRMlkyZw?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Portal Debate Carajás",
-   "titulo": "Unifesspa abre inscrições para 23 vagas de professor em Marabá e mais três cidades",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSW1Vc2RqZGJWQ0pKQk1LODB5eHhqUzMyVVNUbDdFNjUtYkJ6Qkg1ODBYUnZNSjZ4WEYzcmdPVXg3dWJ0dGhlbldKaXZUb3BKYnRqR1NWMXdmYlFZR2xDekVpeGdodmNfdUxXT2hPZDNhUkJ0NkM5Mi1hcDZNT2hsQmxyVzZ4WHpKZUZndVBQM0lKMW9zWklzMXNRcER3R21oVVV1Ulc2amlLSUxmNEFZR0d3?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
@@ -376,7 +296,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-21",
    "veiculo": "Agência Sertão",
    "titulo": "Unifesspa abre chamada pública com 18 vagas para técnicos-administrativos",
@@ -386,37 +306,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-23",
-   "veiculo": "Portal RDN",
-   "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlByTGFBb3N4Rnl4X1o3anNuR0tlOXVfRW9sYnpCZzFHYk5RWFdnWG9vTVZiTjRxTU5qSzA0V0Y2SEpBNF9UUml3SjlFUnVILWVwT1hMSWJMaG1oZVdIZXNPOUNMVDdwMV9uZWRWNU45T2JlMHVpM203MmJkOFprU1l6Y0RkMFdFQ2NIcUlESEJIbzJjMHQybG00eVh3cHJIWDNSLWRZSmlNZENmVDBv?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "atlaspublico.com.br",
-   "titulo": "73 concursos e processos seletivos abriram inscrições esta semana. Veja quais",
-   "url": "https://atlaspublico.com.br/boletins/73-concursos-e-processos-seletivos-abriram-inscricoes-esta-115074",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "Portal Canaã",
-   "titulo": "Último dia: concursos que encerram inscrições hoje, 20, somam 1.099 vagas e salários de até R$ 8.340,33",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/ultimo-dia-concursos-que-encerram-inscricoes-hoje-20-somam-1-099-vagas-e-salarios-de-ate-r-8-34033",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 19/12/2026 a 26/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
    "data": "2026-12-22",
    "veiculo": "Agência Sertão",
    "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
@@ -426,12 +316,162 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 26/12/2026 a 27/12/2026",
-   "data": "2026-12-26",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
-   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "Portal Canaã",
+   "titulo": "IFRS abre 24 vagas de mestrado em Educação Básica; inscrições a partir de 4 de janeiro",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLUctR2hGVEFfNzl3T0dyenBTNTd0QTlZeWQ2TU1Qa1o3NmZncGtYNVF0TXh0Q3ZCQ0hFdGFYYmZTOHpQd1JaV21TUWR1c0RzYl8zNUNBNENnaWNPd1NmX29zSFZBSGxObXpvbmpNWFNGZ2k5RWJUR01aTUM5cUZxY1B3c29kZnFvZHNaRk9DR0ttdjhLdlA1dENsb2JQY2N0VUg1aklEY0dvWXpoY0tQbmhjbWloc3ZuYnVwM3Ficw?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "Portal Canaã",
+   "titulo": "UFMT reabre inscrições do concurso para professor com 112 vagas de 4 a 17 de janeiro",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOd0t1UHFkaGJJSV9XRWMwZi01X1ZkUVNlSVhHMzA4TVc1VVV3RVQ0NDFLaTBlOWJabHVpdnBQMXJLXzQ5T2Z2SDk3VXZtY1pBOVlzWm9hTk56LV95NVNZWFhCb01pRDhwd0tvbGRudG13UEZ4VTJkSFA1eThTWlRmT3ViUjZfclRYMHo4Y0RqQTI2emluYjJHeVBNX1pZd0VCeDdQZVpQcTVXTUFMaDV3dzJ3cWNaUmZUZ3otVEFSaHZEckwwS2l4S2xCbVNLdnhOUlE?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "Agência Sertão",
+   "titulo": "UFCA vence concurso nacional com projeto de Orçamento Participativo",
+   "url": "https://agenciasertao.com/educacao/noticias/ufca-vence-concurso-nacional-com-projeto-de-orcamento-participativo",
    "resultado": "valida",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-18",
+   "veiculo": "Quero Bolsa",
+   "titulo": "Melhores faculdades de Economia: conheça as principais do Brasil",
+   "url": "https://querobolsa.com.br/revista/melhores-faculdades-de-economia",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "UOL Notícias",
+   "titulo": "MEC autorizou 10 novos cursos de Medicina em universidades federais desde 2023; todos no interior",
+   "url": "https://vestibular.brasilescola.uol.com.br/noticias/10-cursos-medicina-universidades-federais-interior-autorizados-2023/359322.html",
+   "resultado": "duplicada",
+   "motivo": "URL final já validada."
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "Portal do Holanda",
+   "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMElBZGNOdC05S051WTE1TTF5cU8tblJSLWxGZVUzWFZ5dGlGWjVmdUxTaUNqdGZaOEhPaXZWV1Y0YjlISTVxdGx3VG52ekY5ZE9tTE4xODRMaHVIUC00a1FneXhKOVFQRm9aclRWSGt3VzRqLXFISnRLU0V0SnU0bnZzYm83QzdncGFLTjZ0RHhVM0kwWWRyb3ZOS0FOU1hXQ0ZLdi1fQjRoUjExdE1fU2xRalV3dw?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-21",
+   "veiculo": "DOL Carajás",
+   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFZTd2toWXMweU1LVmRQT3JoSDVJMzhXZ0c0UFhSRjZPSUFzTGl5M1BROS1GYV9JRkZrcmkzR0FqWlFVTmZxdi1EU2YzUjZibktWbkhxclVraHpaRjdkOUlXQnJWZ0xQMTNiSWpseTFuRENQRUVNeURyeDllckd3bk5hQ3BJMnplQ1BVVU5MTFhVZV8tcXM1X0JIWDFhZDDSAacBQVVfeXFMTmVZWmUwa3RtUXJ5NmVIUnZ0STdZdTBNeGIxNWt5cHhrMllubDRWcFlyMENOU2pXZWNqTXExYkhZQUU5WFBjWmNySzBVQUxCZkRVQ3ZxT2lKNDJYRTM1NzdHUmZiZWtTQzU1ZkJvcWRGMERlclE0ekhTZHFjZW53TmpWZkZfV2Z6M0R0ZFRfbHlCbkxEakZnWWRHaFhYUVJzRGp2UHZPMjA?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-22",
+   "veiculo": "O Liberal",
+   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQay1tRXhYcEpNYkthVGJFU1RPamZyT29vM3B5LU9kdnE0YnpTa19vNmtZSmdUamxnWG9LUDRsOUdvdVlXZm9rMWFrakl1MVl4UzFUdE9FSFNBdjlHdWcxcG9KT2pkSUtSSFRYdlUwX3VPNTh6LVRjOFVxOHVaY2xFT2FTcjc5VDR6R3M0RXVQYW5XdHpCTFplWml3dGlMNF9peW5pMzVGYlp2aEdUTnZtX0E5MmVvYWVFOUkzbVE2ekhjeFNhM3VZ?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-21",
+   "veiculo": "Diário do Pará",
+   "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUtsX19QR1FSNnFSbVZUd0syZURDRjljSlFNdUxadmlYYU5ZOUhnRi1GMm9BWTY4dWlkVUd3ZE1xY1VYWVFIU0RKcTFvZ2cxMFhmX1N0cXBpNl9yclJMLVN3NVZ2YnNVY3J6OTRqMkhmOU54elVMR1hLb3lNeWRqTm9pdjlRX01Vc3F4YnhYLXV0R3JRc0FhektvRk1zcVVCM3JfOTRadS1Hd1pHLWhQa2pzMXBaQ3c?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "O Impacto",
+   "titulo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO EM PEIXES AMAZÔNICOS",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcVNoaDNKZkFpbmx2eXZSTEt0akloZGpzc1JLamJURi05OGgtUVdLZlByVXRhdzJiMDFQYnhmVjRSZXF3RjFGbUt5dHdBbG1NTkJrOFo1dE5BZ3htMFhqSjN4enVmbFNmZ3FCZmk3RWI1Ym9tYmxOdUQzemhnWXNmRHJ5M0tOMDZRazBzMnRZNVpnNEdTeUw0NGlySTQ2Vkx5MkJsamgxRXVhd05Obmt3T2g4VFc0eHFKQ3NQeEpXa281dlNBVmdDaDNmWjI?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-27",
+   "veiculo": "Diário do Pará",
+   "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
+   "url": "https://diariodopara.com.br/noticias/brasil/jader-barbalho-um-legado-voltado-aos-municipios-e-ao-desenvolvimento-do-para",
+   "resultado": "valida",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "Estado do Pará Online",
+   "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ3lzZ2NKbE9FY21HMTlUQnZpaTVEazExeXN3ZmEzeWlCbW5xU1BjQ18xdzVuVXZOMVZycG5MMUk0ZFRnZnM3WmxjS3VoMVExcy0yQ2xoYkduZUJyaVdHRjh4NFpiTW1fRE1IWExtTmc5dFhUbVU0NG9OaVNfTVpkZl92NFo5Qzk2MGFXLWtRZmdjeUk?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-21",
+   "veiculo": "Agência Sertão",
+   "titulo": "Unifesspa abre chamada pública com 18 vagas para técnicos-administrativos",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdms0ZGozaEo4TGNwMW5MT21fcXNjSndBa1RyTmRTeGFUTXB2eVFpNG5VZnJleE1ablNYdEdYVkFNeU0yOHpwWGxpTWU2Sm9hWVZ1ZmRjdV8wOXB2bmZnWkRIb2dZTHFvYkhwT0JtSDNrYWwxOUdMaU5JRkN5QlhpSkV6amFiaUNmUzRZQlNyMXlPN0VES0dWMXE3RHNEQUI3NDBxY3ltV3pXU2g3cGc2aHhMU1hJZUlqVmc?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "Portal RDN",
+   "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZlByTGFBb3N4Rnl4X1o3anNuR0tlOXVfRW9sYnpCZzFHYk5RWFdnWG9vTVZiTjRxTU5qSzA0V0Y2SEpBNF9UUml3SjlFUnVILWVwT1hMSWJMaG1oZVdIZXNPOUNMVDdwMV9uZWRWNU45T2JlMHVpM203MmJkOFprU1l6Y0RkMFdFQ2NIcUlESEJIbzJjMHQybG00eVh3cHJIWDNSLWRZSmlNZENmVDBv?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "atlaspublico.com.br",
+   "titulo": "73 concursos e processos seletivos abriram inscrições esta semana. Veja quais",
+   "url": "https://atlaspublico.com.br/boletins/73-concursos-e-processos-seletivos-abriram-inscricoes-esta-115074",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "data": "2026-12-22",
+   "veiculo": "Agência Sertão",
+   "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0NtcXRucVJCbFUxcjUydzVDS0xkS2dHaVhJa0lCXzVBbFJFVW01bEloSVVnT192cUNseUFvU0ZpVUJ2Y25SOXYzTDVqYkh5aW1lUTVBNEh2NnRZWEZOQ0lRMW9mX1VKbVlCdFNySC11dVQ1UF9keWUzMHNVNFAxOEVXLTBvbF9Jd1prU0h2bFphaERk?oc=5",
+   "resultado": "duplicada",
    "motivo": ""
   },
   {
@@ -441,16 +481,6 @@
    "veiculo": "Agência Sertão",
    "titulo": "Unifesspa reúne 23 vagas para professor substituto em cinco municípios do Pará",
    "url": "https://agenciasertao.com/concursos/noticias/unifesspa-23-vagas-professor-substituto-para",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "Imprensa 24h",
-   "titulo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro",
-   "url": "https://imprensa24h.com.br/unifesspa-psr-2027-1330-vagas-inscricoes",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -467,10 +497,30 @@
   {
    "fonte": "Bing",
    "consulta": "Unifesspa",
-   "data": "2026-12-20",
-   "veiculo": "portalolavodutra",
-   "titulo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE",
-   "url": "https://www.portalolavodutra.com.br/materias/unifesspa_conquista_premio_nacional_de_gestao_com_o_laboratorio_laerte",
+   "data": "2026-12-26",
+   "veiculo": "Imprensa 24h",
+   "titulo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro",
+   "url": "https://imprensa24h.com.br/unifesspa-psr-2027-1330-vagas-inscricoes",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Bing",
+   "consulta": "Unifesspa",
+   "data": "2026-12-22",
+   "veiculo": "Zé Dudu",
+   "titulo": "Justiça determina que Dnit apresente cronograma para solução definitiva em ponte de Marabá",
+   "url": "https://www.zedudu.com.br/justica-determina-que-dnit-apresente-cronograma-para-solucao-definitiva-em-ponte-de-maraba",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+  },
+  {
+   "fonte": "Bing",
+   "consulta": "Unifesspa",
+   "data": "2026-12-22",
+   "veiculo": "InfoMoney",
+   "titulo": "Canaã dos Carajás: como a mina Serra Azul mudou a cidade que mais cresceu no Brasil",
+   "url": "https://www.infomoney.com.br/mercados/dez-anos-de-serra-sul-a-mina-que-redesenhou-o-municipio-que-mais-cresceu-no-pais",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -488,39 +538,9 @@
    "fonte": "Bing",
    "consulta": "Unifesspa",
    "data": "2026-12-22",
-   "veiculo": "Zé Dudu",
-   "titulo": "Justiça determina que Dnit apresente cronograma para solução definitiva em ponte de Marabá",
-   "url": "https://www.zedudu.com.br/justica-determina-que-dnit-apresente-cronograma-para-solucao-definitiva-em-ponte-de-maraba",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Unifesspa",
-   "data": "2026-12-20",
-   "veiculo": "atlaspublico",
-   "titulo": "Processo Seletivo Marinha do Brasil 2027 em Belém",
-   "url": "https://atlaspublico.com.br/concursos/pa/marinha-do-brasil-7867",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Unifesspa",
-   "data": "2026-12-22",
-   "veiculo": "InfoMoney",
-   "titulo": "Canaã dos Carajás: como a mina Serra Azul mudou a cidade que mais cresceu no Brasil",
-   "url": "https://www.infomoney.com.br/mercados/dez-anos-de-serra-sul-a-mina-que-redesenhou-o-municipio-que-mais-cresceu-no-pais",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
-   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "veiculo": "Agência Sertão",
+   "titulo": "UFJF terá inscrições para 3 editais com 3 vagas a partir de 28/12",
+   "url": "https://agenciasertao.com/concursos/noticias/ufjf-tres-editais-tres-vagas-inscricoes",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -537,10 +557,10 @@
   {
    "fonte": "Bing",
    "consulta": "Unifesspa",
-   "data": "2026-12-22",
-   "veiculo": "Agência Sertão",
-   "titulo": "UFJF terá inscrições para 3 editais com 3 vagas a partir de 28/12",
-   "url": "https://agenciasertao.com/concursos/noticias/ufjf-tres-editais-tres-vagas-inscricoes",
+   "data": "2026-12-26",
+   "veiculo": "Diário do Pará",
+   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -577,20 +597,10 @@
   {
    "fonte": "Bing",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-20",
-   "veiculo": "atlaspublico",
-   "titulo": "Processo Seletivo Marinha do Brasil 2027 em Belém",
-   "url": "https://atlaspublico.com.br/concursos/pa/marinha-do-brasil-7867",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
-   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "data": "2026-12-24",
+   "veiculo": "novo2026.portaldoholanda.com.br",
+   "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro",
+   "url": "https://novo2026.portaldoholanda.com.br/belem/para-tem-concursos-com-mais-de-mil-vagas-e-prazos-abertos-ate-janeiro",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -607,30 +617,20 @@
   {
    "fonte": "Bing",
    "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-26",
+   "veiculo": "Diário do Pará",
+   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Bing",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
    "data": "2026-12-24",
-   "veiculo": "novo2026.portaldoholanda.com.br",
-   "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro",
-   "url": "https://novo2026.portaldoholanda.com.br/belem/para-tem-concursos-com-mais-de-mil-vagas-e-prazos-abertos-ate-janeiro",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-20",
-   "veiculo": "O Liberal",
-   "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
-   "url": "https://www.oliberal.com/colunas/reporter70/r70-mais-de-40-dos-paraenses-vivem-abaixo-da-linha-da-pobreza-1.1206034",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-20",
-   "veiculo": "portalolavodutra",
-   "titulo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE",
-   "url": "https://www.portalolavodutra.com.br/materias/unifesspa_conquista_premio_nacional_de_gestao_com_o_laboratorio_laerte",
+   "veiculo": "atlaspublico",
+   "titulo": "Concursos públicos abertos no Pará",
+   "url": "https://atlaspublico.com.br/concursos/pa",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -1051,8 +1051,98 @@
    "veiculo": "Correio de Carajás",
    "titulo": "Café natalino celebra a solidariedade na Unifesspa",
    "url": "https://correiodecarajas.com.br/cafe-natalino-celebra-a-solidariedade-na-unifesspa",
-   "resultado": "duplicada",
-   "motivo": ""
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-16",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Justiça revoga prisão de ex-nora suspeita de encomendar atentado contra empresária",
+   "url": "https://correiodecarajas.com.br/justica-revoga-prisao-de-ex-nora-suspeita-de-encomendar-atentado-contra-empresaria",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-15",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Balanço literário: 2026 em livros, páginas e escritores",
+   "url": "https://correiodecarajas.com.br/balanco-literario-2026-em-livros-paginas-e-escritores",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-11",
+   "veiculo": "Correio de Carajás",
+   "titulo": "MPPA e Unifesspa lançam cartilha sobre HIV para combater o preconceito",
+   "url": "https://correiodecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-sobre-hiv-para-combater-o-preconceito",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-08",
+   "veiculo": "Correio de Carajás",
+   "titulo": "De IA a saúde, Unifesspa avança em editais do CNPq",
+   "url": "https://correiodecarajas.com.br/de-ia-a-saude-unifesspa-avanca-em-editais-do-cnpq",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-08",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Todo mundo cita Clarice, quase ninguém leu Clarice",
+   "url": "https://correiodecarajas.com.br/todo-mundo-cita-clarice-quase-ninguem-leu-clarice",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-04",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Unifesspa terá vestibular próprio para ingresso em 2027",
+   "url": "https://correiodecarajas.com.br/unifesspa-tera-vestibular-proprio-para-ingresso-em-2027",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-03",
+   "veiculo": "Correio de Carajás",
+   "titulo": "PDTSA celebra 15 anos de pesquisa e produção acadêmica na região",
+   "url": "https://correiodecarajas.com.br/pdtsa-celebra-15-anos-de-pesquisa-e-producao-academica-na-regiao",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-01",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Jornalismo da Unifesspa conquista seis prêmios em simpósio de comunicação no Maranhão",
+   "url": "https://correiodecarajas.com.br/jornalismo-da-unifesspa-conquista-seis-premios-em-simposio-de-comunicacao-no-maranhao",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-01",
+   "veiculo": "Correio de Carajás",
+   "titulo": "ESCRITOR ANIVERSARIANTE DO MÊS: EÇA DE QUEIROZ",
+   "url": "https://correiodecarajas.com.br/escritor-aniversariante-do-mes-eca-de-queiroz",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
   },
   {
    "fonte": "Correio de Carajás",
@@ -1065,24 +1155,14 @@
    "motivo": ""
   },
   {
-   "fonte": "Correio de Carajás",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-19",
-   "veiculo": "Correio de Carajás",
-   "titulo": "Juiz fala sobre a superlotação e das ‘saidinhas’ em Marabá",
-   "url": "https://correiodecarajas.com.br/juiz-fala-sobre-a-superlotacao-e-das-saidinhas-em-maraba",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Correio de Carajás",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-19",
-   "veiculo": "Correio de Carajás",
-   "titulo": "Café natalino celebra a solidariedade na Unifesspa",
-   "url": "https://correiodecarajas.com.br/cafe-natalino-celebra-a-solidariedade-na-unifesspa",
-   "resultado": "duplicada",
-   "motivo": ""
+   "fonte": "Portal Canaã",
+   "consulta": "Unifesspa",
+   "data": "2026-12-27",
+   "veiculo": "Portal Canaã",
+   "titulo": "Educação do DF abre concurso com 10.604 vagas para professores e gestores; inscrições em janeiro",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/educacao-do-df-abre-concurso-com-10-604-vagas-para-professores-e-gestores-inscricoes-em-janeiro",
+   "resultado": "falso_positivo",
+   "motivo": "O texto da matéria não cita a Unifesspa."
   },
   {
    "fonte": "Portal Canaã",
@@ -1146,83 +1226,103 @@
   },
   {
    "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-20",
-   "veiculo": "Portal Canaã",
-   "titulo": "Marabá avança no Ideb do fundamental, mas ensino médio recua e biblioteca segue rara nas escolas",
-   "url": "https://portalcanaa.com.br/educacao/maraba-avanca-no-ideb-do-fundamental-mas-ensino-medio-recua-e-biblioteca-segue-rara-nas-escolas",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-20",
-   "veiculo": "Portal Canaã",
-   "titulo": "Canaã dos Carajás bate recorde no Ideb, mas atraso idade-série segue como desafio",
-   "url": "https://portalcanaa.com.br/educacao/canaa-dos-carajas-bate-recorde-no-ideb-mas-atraso-idade-serie-segue-como-desafio",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-20",
-   "veiculo": "Portal Canaã",
-   "titulo": "Parauapebas volta a avançar nos anos iniciais, mas Ideb dos anos finais segue em 4,5",
-   "url": "https://portalcanaa.com.br/educacao/parauapebas-volta-a-avancar-nos-anos-iniciais-mas-ideb-dos-anos-finais-segue-em-45",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-19",
-   "veiculo": "Portal Canaã",
-   "titulo": "Alunos de Parauapebas conquistam 6 medalhas nacionais na OBMEP 2026",
-   "url": "https://portalcanaa.com.br/para/parauapebas/alunos-de-parauapebas-conquistam-6-medalhas-nacionais-na-obmep-2026",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-19",
-   "veiculo": "Portal Canaã",
-   "titulo": "Mestrado em Educação Profissional abre 20 vagas no IFPA e inscrições vão até 29 de janeiro",
-   "url": "https://portalcanaa.com.br/educacao/mestrado-em-educacao-profissional-abre-20-vagas-no-ifpa-e-inscricoes-vao-ate-29-de-janeiro",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-19",
-   "veiculo": "Portal Canaã",
-   "titulo": "Anapu abre seleção com 370 vagas imediatas na educação e inscrição gratuita até 27 de dezembro",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/anapu-abre-selecao-com-370-vagas-imediatas-na-educacao-e-inscricao-gratuita-ate-27-de-dezembro",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-19",
-   "veiculo": "Portal Canaã",
-   "titulo": "Retificação amplia para 23 vagas seleção da Unifesspa e inscrições começam dia 21",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/retificacao-amplia-para-23-vagas-selecao-da-unifesspa-e-inscricoes-comecam-dia-21",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
    "consulta": "Universidade Federal do Sul e Sudeste do",
    "data": "2026-12-19",
    "veiculo": "Portal Canaã",
    "titulo": "Retificação amplia para 23 vagas seleção da Unifesspa e inscrições começam dia 21",
    "url": "https://portalcanaa.com.br/oportunidades/concursos/retificacao-amplia-para-23-vagas-selecao-da-unifesspa-e-inscricoes-comecam-dia-21",
-   "resultado": "duplicada",
-   "motivo": ""
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-15",
+   "veiculo": "Portal Canaã",
+   "titulo": "Unifesspa abre inscrições para 20 professores substitutos em Marabá e região, com salário de até R$ 8,3 mil",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/unifesspa-abre-inscricoes-para-20-professores-substitutos-em-maraba-e-regiao-com-salario-de-ate-r-83-mil",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-13",
+   "veiculo": "Portal Canaã",
+   "titulo": "Concursos na região de Carajás: Ufra, Guarda de Marabá e Unifesspa somam 166 vagas",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/concursos-na-regiao-de-carajas-ufra-guarda-de-maraba-e-unifesspa-somam-166-vagas",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-09-12",
+   "veiculo": "Portal Canaã",
+   "titulo": "Canaã avança para receber a UFRA e projeta implantação do curso de Medicina",
+   "url": "https://portalcanaa.com.br/para/canaa-avanca-para-receber-a-ufra-e-projeta-implantacao-do-curso-de-medicina",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-07-23",
+   "veiculo": "Portal Canaã",
+   "titulo": "Unifesspa anuncia resultado final do processo seletivo 2026 de Canaã",
+   "url": "https://portalcanaa.com.br/canaa-dos-carajas/unifesspa-anuncia-resultado-final-do-processo-seletivo-2026",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-07-14",
+   "veiculo": "Portal Canaã",
+   "titulo": "Canaã dos Carajás entra na era da Inteligência Artificial com bacharelado autorizado pelo MEC",
+   "url": "https://portalcanaa.com.br/canaa-dos-carajas/canaa-dos-carajas-entra-na-era-da-inteligencia-artificial-com-bacharelado-autorizado-pelo-mec",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-05-07",
+   "veiculo": "Portal Canaã",
+   "titulo": "Em ritmo de cidade universitária, Canaã dos Carajás realiza aulões preparatórios para o Processo Seletivo 2026 da Unifesspa",
+   "url": "https://portalcanaa.com.br/canaa-dos-carajas/em-ritmo-de-cidade-universitaria-canaa-dos-carajas-realiza-auloes-preparatorios-para-o-processo-seletivo-2026-da-unifesspa",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-04-24",
+   "veiculo": "Portal Canaã",
+   "titulo": "Para ficar na história: Canaã dos Carajás realiza primeira Aula Magna do Mestrado em Letras",
+   "url": "https://portalcanaa.com.br/canaa-dos-carajas/para-ficar-na-historia-canaa-dos-carajas-realiza-primeira-aula-magna-do-mestrado-em-letras",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-04-23",
+   "veiculo": "Portal Canaã",
+   "titulo": "Inscrições Abertas: Unifesspa oferece vagas para Direito e Engenharias em Canaã dos Carajás",
+   "url": "https://portalcanaa.com.br/oportunidades/inscricoes-abertas-unifesspa-oferece-vagas-para-direito-e-engenharias-em-canaa-dos-carajas",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-04-23",
+   "veiculo": "Portal Canaã",
+   "titulo": "Inscrições abertas: veja como se inscrever nos cursos de Direito e Engenharias em Canaã dos Carajás",
+   "url": "https://portalcanaa.com.br/para/inscricoes-abertas-veja-como-se-inscrever-nos-cursos-de-direito-e-engenharias-em-canaa-dos-carajas",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
   },
   {
    "fonte": "Portal Pebão",
@@ -3665,16 +3765,6 @@
    "motivo": "Data fora do intervalo solicitado."
   },
   {
-   "fonte": "Portal Amazônia",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-19",
-   "veiculo": "Portal Amazônia",
-   "titulo": "Pesquisadores indígenas criam acervos digitais com ética e regulação própria",
-   "url": "https://portalamazonia.com/amazonia/pesquisas-indigenas-acervos-digitais",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
    "fonte": "Carajás O Jornal",
    "consulta": "Unifesspa",
    "data": "2026-12-23",
@@ -4711,8 +4801,8 @@
    "veiculo": "A Província do Pará",
    "titulo": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
    "url": "https://aprovinciadopara.com.br/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos",
-   "resultado": "falso_positivo",
-   "motivo": "O texto da matéria não cita a Unifesspa."
+   "resultado": "duplicada",
+   "motivo": ""
   },
   {
    "fonte": "A Província do Pará",
@@ -5356,27 +5446,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "DOL Carajás",
-   "titulo": "Diário Online - Portal de Notícias",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xcTNFWGdobmk3S0lDYmxkSTlqYkdkRDRQbGdJMHJtQlJGS3FsQmVhaFAzODJldjliOHZoZTloY1JRMVNtZkNrVg?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-23",
-   "veiculo": "DOL Carajás",
-   "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2l0UUNwUC1EUUk0NTR3MzBoT2NMdVEtZWx3bGFRNWdNdmg4QzljOFZUU2dMYVNzZmFZRkhKX1ZXakV4bnVzQVlPaXlLb2E0MUs1eHBUOUFuRGtSck05bmxmVEJ6eUw1dEtxWjFndXd2RlZraV9pSlNGcWlqbmF2VWJva3pabkpIQWF1czh6TF9FcmlDMmtnb0dEOC0tSUhldjRzWUZHeTBnMUo4N29FdWFtQnVRaHZOYzJF0gHDAUFVX3lxTE9RMHJhY2hfZFVpazBBT0k0Ym5xajlsYnc3TUE0bmZrVmtMYVdIcVFOeHI4RGV2XzdtV1JuQlI2Z0RvMF80dWx6Z3huOXRJX3JGekh0VTF4NENYUDQtbU4wLVBVZUVOVVg4ZkdxVm5UU0JSVDBpV05oVVNwLTBKVzZOenM2TXJJZXk3UW8tTURGVU94eVIwaDFSdXYtX2ZhMkZSR290Q0xPd0pxRER6cG53WEZRWkhpekllMlR4QzgtR1RFOA?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-21",
    "veiculo": "DOL Carajás",
    "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
@@ -5386,7 +5456,17 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "DOL Carajás",
+   "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ2l0UUNwUC1EUUk0NTR3MzBoT2NMdVEtZWx3bGFRNWdNdmg4QzljOFZUU2dMYVNzZmFZRkhKX1ZXakV4bnVzQVlPaXlLb2E0MUs1eHBUOUFuRGtSck05bmxmVEJ6eUw1dEtxWjFndXd2RlZraV9pSlNGcWlqbmF2VWJva3pabkpIQWF1czh6TF9FcmlDMmtnb0dEOC0tSUhldjRzWUZHeTBnMUo4N29FdWFtQnVRaHZOYzJF0gHDAUFVX3lxTE9RMHJhY2hfZFVpazBBT0k0Ym5xajlsYnc3TUE0bmZrVmtMYVdIcVFOeHI4RGV2XzdtV1JuQlI2Z0RvMF80dWx6Z3huOXRJX3JGekh0VTF4NENYUDQtbU4wLVBVZUVOVVg4ZkdxVm5UU0JSVDBpV05oVVNwLTBKVzZOenM2TXJJZXk3UW8tTURGVU94eVIwaDFSdXYtX2ZhMkZSR290Q0xPd0pxRER6cG53WEZRWkhpekllMlR4QzgtR1RFOA?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "DOL Carajás",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "DOL Carajás",
    "titulo": "Justiça suspende obra de R$ 1 bilhão no Rio Tocantins",
@@ -5396,7 +5476,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Professores do Pará podem concorrer a intercâmbio nos EUA",
@@ -5406,7 +5486,17 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "data": "2026-12-27",
+   "veiculo": "DOL Carajás",
+   "titulo": "Carreta pega fogo na Transamazônica em Novo Repartimento, veja",
+   "url": "https://dol.com.br/carajas/noticias/para/972003/carreta-pega-fogo-na-transamazonica-em-novo-repartimento-veja",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+  },
+  {
+   "fonte": "DOL Carajás",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
@@ -5416,7 +5506,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
    "data": "2026-12-21",
    "veiculo": "DOL Carajás",
    "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
@@ -5425,62 +5515,12 @@
    "motivo": ""
   },
   {
-   "fonte": "Carajás em Foco",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-19",
-   "veiculo": "Carajás em Foco",
-   "titulo": "Mulher é presa suspeita de simular o próprio sequestro e exigir R$ 50 mil da família",
-   "url": "https://carajasemfoco.com.br/noticia/10715/mulher-e-presa-suspeita-de-simular-o-proprio-sequestro-e-exigir-r-50-mil-da-familia",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
-  },
-  {
-   "fonte": "Carajás em Foco",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2025-02-01",
-   "veiculo": "Carajás em Foco",
-   "titulo": "Páginas",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXTnh2elZJblBkV080X3pnR0o4YTJVOWkxQlJxWng5Ym9zN1NmbzNoYnllNDdLVkdNNzhoS1J3WlJwWkZGUFc0ZHI0OC0?oc=5",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Carajás em Foco",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
-   "data": "2026-12-19",
-   "veiculo": "Carajás em Foco",
-   "titulo": "Mulher é presa suspeita de simular o próprio sequestro e exigir R$ 50 mil da família",
-   "url": "https://carajasemfoco.com.br/noticia/10715/mulher-e-presa-suspeita-de-simular-o-proprio-sequestro-e-exigir-r-50-mil-da-familia",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
-  },
-  {
-   "fonte": "Agência Pará",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "Agência Pará",
-   "titulo": "Notícias",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVE5YNGVrNnVRX3o3b2dJZXlvYnVSWUVocDBmdlM4cWI3OVdoUXJJMnduckxBXzRQLXdRMVlvTHBIS0F1aFlkNU45QXoya01mMDNuWC1wQzJXT1I3NmJZQTZLcnRaU3h1enozVw?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
    "fonte": "O Liberal",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-22",
    "veiculo": "O Liberal",
    "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQay1tRXhYcEpNYkthVGJFU1RPamZyT29vM3B5LU9kdnE0YnpTa19vNmtZSmdUamxnWG9LUDRsOUdvdVlXZm9rMWFrakl1MVl4UzFUdE9FSFNBdjlHdWcxcG9KT2pkSUtSSFRYdlUwX3VPNTh6LVRjOFVxOHVaY2xFT2FTcjc5VDR6R3M0RXVQYW5XdHpCTFplWml3dGlMNF9peW5pMzVGYlp2aEdUTnZtX0E5MmVvYWVFOUkzbVE2ekhjeFNhM3VZ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "O Liberal",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "O Liberal",
-   "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkpVOVBGVkJ3NnV2d2l2eUNJYW5MVjdCMVlNSE1la2FMRWYyRjVTaG1jTzlyZU91Sl9RWkt0X1MxTTJ4aWNOMlRzczlGTURZaVJRcWlPQ056MUtFUDhjbTVYZkZrV3hDM19mVXRRS2Y1eFZWRERZU2hLQms3YnRVdGxfY09NT2ZqcUZJQXVWSktWenh0WHowb2dZeHhtdFFPbUtHRVFWTFB0TGVvdG1CSjdRMlkyZw?oc=5",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -5495,32 +5535,12 @@
    "motivo": ""
   },
   {
-   "fonte": "O Liberal (Bing)",
-   "consulta": "Unifesspa",
-   "data": "2026-12-20",
-   "veiculo": "O Liberal",
-   "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
-   "url": "https://www.oliberal.com/colunas/reporter70/r70-mais-de-40-dos-paraenses-vivem-abaixo-da-linha-da-pobreza-1.1206034",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
    "fonte": "O Liberal",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
    "data": "2026-12-22",
    "veiculo": "O Liberal",
    "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQay1tRXhYcEpNYkthVGJFU1RPamZyT29vM3B5LU9kdnE0YnpTa19vNmtZSmdUamxnWG9LUDRsOUdvdVlXZm9rMWFrakl1MVl4UzFUdE9FSFNBdjlHdWcxcG9KT2pkSUtSSFRYdlUwX3VPNTh6LVRjOFVxOHVaY2xFT2FTcjc5VDR6R3M0RXVQYW5XdHpCTFplWml3dGlMNF9peW5pMzVGYlp2aEdUTnZtX0E5MmVvYWVFOUkzbVE2ekhjeFNhM3VZ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "O Liberal",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
-   "data": "2026-12-20",
-   "veiculo": "O Liberal",
-   "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVkpVOVBGVkJ3NnV2d2l2eUNJYW5MVjdCMVlNSE1la2FMRWYyRjVTaG1jTzlyZU91Sl9RWkt0X1MxTTJ4aWNOMlRzczlGTURZaVJRcWlPQ056MUtFUDhjbTVYZkZrV3hDM19mVXRRS2Y1eFZWRERZU2hLQms3YnRVdGxfY09NT2ZqcUZJQXVWSktWenh0WHowb2dZeHhtdFFPbUtHRVFWTFB0TGVvdG1CSjdRMlkyZw?oc=5",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -5531,22 +5551,12 @@
    "veiculo": "O Liberal",
    "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
    "url": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "O Liberal (Bing)",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-20",
-   "veiculo": "O Liberal",
-   "titulo": "R70: 'Mais de 40% dos paraenses vivem abaixo da linha da pobreza'",
-   "url": "https://www.oliberal.com/colunas/reporter70/r70-mais-de-40-dos-paraenses-vivem-abaixo-da-linha-da-pobreza-1.1206034",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
@@ -5556,7 +5566,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Bolsa Família 2027 muda datas de pagamento; veja calendário",
@@ -5566,7 +5576,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo em Castanhal tem salário de até R$ 5,1 mil",
@@ -5576,17 +5586,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "Estado do Pará Online",
-   "titulo": "Perdão de dívidas do INSS para MEIs começa em janeiro de 2027; confira regras",
-   "url": "https://estadodoparaonline.com/perdao-de-dividas-do-inss-para-meis-comeca-em-janeiro-de-2027-confira-regras",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
-  },
-  {
-   "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Atrasos no pagamento de salario e 13º de servidores em Tucuruí",
@@ -5596,7 +5596,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
@@ -5606,7 +5606,17 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "data": "2026-12-27",
+   "veiculo": "Diário do Pará",
+   "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOem5JdXlCVUpzZjF1a1lTLUFhTXNWMmdGWno1UElwS0JueU5iRy1MdmRxdU9Dd3p0UTEzMVF2SXFOZjgzZndTajg3SXdjZUpEZHdwMmR1YXlwWTYxUFY1cmdXZmRQaE5RSk15Yng3eFVLTnp2NmNibWVKQWMtWDItTkJYVTB2SWd5NUs5dTljQUVOdE1xWmVVR2c2RWRYQjFsb1NidW9pRXZtUzhlbmZSOW1RV2dDWXIyZ203ODdn?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Diário do Pará",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-21",
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
@@ -5616,7 +5626,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-24",
    "veiculo": "Diário do Pará",
    "titulo": "Mais de 1,2 mil vagas em concursos no Pará; veja onde ganhar até R$ 13,7 mil",
@@ -5626,7 +5636,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
+   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
    "data": "2026-12-26",
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
@@ -5646,7 +5656,17 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
+   "data": "2026-12-27",
+   "veiculo": "Diário do Pará",
+   "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOem5JdXlCVUpzZjF1a1lTLUFhTXNWMmdGWno1UElwS0JueU5iRy1MdmRxdU9Dd3p0UTEzMVF2SXFOZjgzZndTajg3SXdjZUpEZHdwMmR1YXlwWTYxUFY1cmdXZmRQaE5RSk15Yng3eFVLTnp2NmNibWVKQWMtWDItTkJYVTB2SWd5NUs5dTljQUVOdE1xWmVVR2c2RWRYQjFsb1NidW9pRXZtUzhlbmZSOW1RV2dDWXIyZ203ODdn?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Diário do Pará",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
    "data": "2026-12-24",
    "veiculo": "Diário do Pará",
    "titulo": "Mais de 1,2 mil vagas em concursos no Pará; veja onde ganhar até R$ 13,7 mil",
@@ -5656,7 +5676,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
    "data": "2026-12-21",
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
@@ -5666,7 +5686,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
+   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
    "data": "2026-12-26",
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
@@ -5685,82 +5705,42 @@
    "motivo": ""
   },
   {
-   "fonte": "Carajás O Jornal (Google direcionado)",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Carajás O Jornal",
-   "titulo": "Unifesspa abre chamada para 18 vagas de técnico e analista de TI em Marabá e mais três cidades.",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1scEhnOVZWQjJoVC14dEd3ZVhhcGF0MFZkbDJWZ3MtaTlaQll3RVdIc3ZsT2dCdDhhMGlmSTVpVkdWd3g3WE4wN3FDNUozZGN2eDBELU94UnVoakxlSGk4NXVMQ2hsT0IyMTkw?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-27",
+   "veiculo": "youtube.com",
+   "titulo": "isenção da taxa da Unifesspa para professor substituto termina HOJE (27) | Giro 13h",
+   "url": "https://www.youtube.com/watch?v=HGUF8AFoKn8",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
-   "fonte": "Carajás O Jornal (Google direcionado)",
-   "consulta": "Unifesspa 19/12/2026 a 27/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Carajás O Jornal",
-   "titulo": "Caminhão do mel chega a Marabá e deve atender mais de 100 produtores do Sul e Sudeste do Pará.",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HdERlTVUxWmtFZU95VHYzNUN0VWJWY3pxUEYyRlZ4ckVmVm9hdWY4LWRCb1gwUVZGQU5XMkpFekF4WGo3VFdIUEZxZHZFN0V6M1VMTlBhZ2l0S0hBZGxfbGQxYkM4MGF5Yzg4Qi1LUQ?oc=5",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-27",
+   "veiculo": "instagram.com",
+   "titulo": "A nova edição do Conexão China destaca as parcerias da Unesp com instituições chinesas ...",
+   "url": "https://www.instagram.com/p/Dhc_BSlAf8i",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
-   "fonte": "Carajás O Jornal (Google direcionado)",
-   "consulta": "Universidade Federal d 19/12/2026 a 27/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Carajás O Jornal",
-   "titulo": "Unifesspa abre chamada para 18 vagas de técnico e analista de TI em Marabá e mais três cidades.",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1scEhnOVZWQjJoVC14dEd3ZVhhcGF0MFZkbDJWZ3MtaTlaQll3RVdIc3ZsT2dCdDhhMGlmSTVpVkdWd3g3WE4wN3FDNUozZGN2eDBELU94UnVoakxlSGk4NXVMQ2hsT0IyMTkw?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-27",
+   "veiculo": "br.linkedin.com",
+   "titulo": "Taiane Marques - Graduanda em Geografia pela UNIFESSPA e estagiária da Secretaria ...",
+   "url": "https://br.linkedin.com/in/taiane-marques-36092741b",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Unifesspa",
    "data": "2026-12-26",
-   "veiculo": "imprensa24h.com.br",
-   "titulo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro - Imprensa 24h",
-   "url": "https://imprensa24h.com.br/unifesspa-psr-2027-1330-vagas-inscricoes",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "Portal Canaã",
-   "titulo": "UFMT reabre inscrições do concurso para professor com 112 vagas de 4 a 17 de janeiro",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/ufmt-reabre-inscricoes-do-concurso-para-professor-com-112-vagas-de-4-a-17-de-janeiro",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "Portal Canaã",
-   "titulo": "IFRS abre 24 vagas de mestrado em Educação Básica; inscrições a partir de 4 de janeiro",
-   "url": "https://portalcanaa.com.br/educacao/ifrs-abre-24-vagas-de-mestrado-em-educacao-basica-inscricoes-a-partir-de-4-de-janeiro",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "Estado do Pará Online",
-   "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira - Estado do Pará Online",
-   "url": "https://estadodoparaonline.com/processo-seletivo-da-unifesspa-paga-ate-r-8-3-mil-confira",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Unifesspa",
-   "data": "2026-12-25",
-   "veiculo": "acertaquestoes.com.br",
-   "titulo": "Chamada Pública Unifesspa (PA) para Aproveitamento de Concurso - Edital 20/2026",
-   "url": "https://www.acertaquestoes.com.br/edital/26681-chamada-publica-unifesspa-pa-aproveitamento-concurso-edital-20-2026",
+   "veiculo": "Blog do Hiroshi Bogéa",
+   "titulo": "Indígenas e quilombolas bloqueiam acesso ao Campus da Unifesspa em Marabá",
+   "url": "https://hiroshibogea.com.br/indigenas-e-quilombolas-bloqueiam-acesso-ao-campus-da-unifesspa-em-maraba",
    "resultado": "valida",
    "motivo": ""
   },
@@ -5768,191 +5748,81 @@
    "fonte": "Alerta do Google",
    "consulta": "Unifesspa",
    "data": "2026-12-26",
-   "veiculo": "acertaquestoes.com.br",
-   "titulo": "Unifesspa 2026 (PA): 18 vagas em TI para aprovados de outras federais | Acerta Questões",
-   "url": "https://www.acertaquestoes.com.br/noticias/12792-unifesspa-2026-pa-18-vagas-ti-aprovados-outras-federais",
+   "veiculo": "dados.unifesspa.edu.br",
+   "titulo": "数据集 - Dados Abertos Unifesspa",
+   "url": "https://dados.unifesspa.edu.br/zh_Hans_CN/dataset?res_format=.cvs&tags=or%C3%A7amento&organization=unifesspa",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-26",
+   "veiculo": "imprensa24h.com.br",
+   "titulo": "Notícias de Sergipe e Aracaju - Imprensa 24h",
+   "url": "https://imprensa24h.com.br/?query-7-page=4499",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Unifesspa",
-   "data": "2026-12-25",
+   "data": "2026-12-26",
    "veiculo": "dados.unifesspa.edu.br",
    "titulo": "数据集 - Dados Abertos Unifesspa",
-   "url": "https://dados.unifesspa.edu.br/zh_Hans_CN/dataset?organization=unifesspa&_tags_limit=0&groups=despesas-e-orcamento&tags=or%C3%A7ament%C3%A1ria",
+   "url": "https://dados.unifesspa.edu.br/zh_Hans_CN/dataset?_tags_limit=0&_res_format_limit=0&res_format=.cvs&tags=DFC",
    "resultado": "fora_escopo",
    "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "acertaquestoes.com.br",
-   "titulo": "Concurso da Prefeitura de Sapucaia/PA: banca escolhida, edital ainda não saiu",
-   "url": "https://www.acertaquestoes.com.br/edital/27759-concurso-publico-prefeitura-sapucaia-pa",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-13",
-   "veiculo": "imprensa24h.com.br",
-   "titulo": "Notícias de Sergipe e Aracaju | Imprensa 24h",
-   "url": "https://imprensa24h.com.br/?query-7-page=4499",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "imprensa24h.com.br",
-   "titulo": "Notícias de Sergipe e Aracaju - Imprensa 24h",
-   "url": "https://imprensa24h.com.br/?query-7-page=5205",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "imprensa24h.com.br",
-   "titulo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro - Imprensa 24h",
-   "url": "https://imprensa24h.com.br/unifesspa-psr-2027-1330-vagas-inscricoes",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "busca-cv-lattes.cnpq.br",
-   "titulo": "Currículo Lattes (Giliarde Sousa Silva)",
-   "url": "https://busca-cv-lattes.cnpq.br/curriculo/3989522385207205",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
+   "data": "2026-12-27",
    "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
-   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
+   "url": "https://diariodopara.com.br/noticias/brasil/jader-barbalho-um-legado-voltado-aos-municipios-e-ao-desenvolvimento-do-para",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "universobr.com.br",
-   "titulo": "Educação em Folha 17, Quadra 05, Marabá: 2 opções | UniversoBR",
-   "url": "https://universobr.com.br/pa/maraba/folha-17-quadra-05/educacao",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "acertaquestoes.com.br",
-   "titulo": "Chamada Pública Unifesspa (PA) para Aproveitamento de Concurso - Edital 20/2026",
-   "url": "https://www.acertaquestoes.com.br/edital/26681-chamada-publica-unifesspa-pa-aproveitamento-concurso-edital-20-2026",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "acertaquestoes.com.br",
-   "titulo": "Unifesspa 2026 (PA): 18 vagas em TI para aprovados de outras federais | Acerta Questões",
-   "url": "https://www.acertaquestoes.com.br/noticias/12792-unifesspa-2026-pa-18-vagas-ti-aprovados-outras-federais",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "agenciasertao.com",
-   "titulo": "Processo seletivo UFOPA – Edital 003/2026: 25 vagas - Agência Sertão",
-   "url": "https://agenciasertao.com/concursos/universidade-federal-do-oeste-do-para-edital-003-2026",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-08",
-   "veiculo": "estudiosos.com.br",
-   "titulo": "Concurso Universidade Federal do Cariri: EDITAL Nº 63/2026/PROGEP, de 4 de dezembro ...",
-   "url": "https://estudiosos.com.br/editais/universidade-federal-do-cariri-edital-no-632026progep-de-4-de-dezembro-de-2026-276",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-26",
-   "veiculo": "estudiosos.com.br",
-   "titulo": "Radar de concursos: o que saiu nos diários oficiais - Estudiosos",
-   "url": "https://estudiosos.com.br/radar",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-25",
-   "veiculo": "revistas.marilia.unesp.br",
-   "titulo": "EVALUADORES - Unesp Marília",
-   "url": "https://revistas.marilia.unesp.br/index.php/aurora/libraryFiles/downloadPublic/257",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-25",
-   "veiculo": "saudecoletiva.unifesspa.edu.br",
-   "titulo": "ATA DA SEGUNDA REUNIÃO ORDINÁRIA DO CONSELHO DA FACULDADE DE SAÚDE ... - FASC",
-   "url": "https://saudecoletiva.unifesspa.edu.br/images/2026/Atas_ordin%C3%A1rias/Ata_2_Ord_Fasc_04_02_26.pdf",
+   "data": "2026-12-27",
+   "veiculo": "instagram.com",
+   "titulo": "A nova edição do Conexão China destaca as parcerias da Unesp com instituições chinesas ...",
+   "url": "https://www.instagram.com/p/Dhc_BSlAf8i",
    "resultado": "fora_escopo",
    "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-25",
-   "veiculo": "estudiosos.com.br",
-   "titulo": "Editais de concurso com inscrição aberta: prazo, vagas e cargos - Estudiosos",
-   "url": "https://estudiosos.com.br/editais",
+   "data": "2026-12-27",
+   "veiculo": "cidades.io",
+   "titulo": "Engenharia de computação no Pará: onde estudar e notas do MEC - Cidades.io",
+   "url": "https://cidades.io/estado/pa/cursos/engenharia-de-computacao",
    "resultado": "pendente",
    "motivo": "Leitura inconclusiva; aguarda revisão editorial."
   },
   {
-   "fonte": "Estado do Pará Online (sitemap)",
-   "consulta": "últimas 48 horas",
-   "data": "2026-12-25",
-   "veiculo": "Estado do Pará Online",
-   "titulo": "Supostos atrasos no pagamento de salario e 13º de servidores geram polêmica em Tucuruí; prefeito acusa adversários de Fake News",
-   "url": "https://estadodoparaonline.com/supostos-atrasos-no-pagamento-de-salario-e-13-de-servidores-geram-polemica-em-tucurui-prefeito-acusa-adversarios-de-fake-news",
-   "resultado": "duplicada",
-   "motivo": ""
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-27",
+   "veiculo": "br.linkedin.com",
+   "titulo": "Taiane Marques - Graduanda em Geografia pela UNIFESSPA e estagiária da Secretaria ...",
+   "url": "https://br.linkedin.com/in/taiane-marques-36092741b",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
-   "fonte": "Estado do Pará Online (sitemap)",
-   "consulta": "últimas 48 horas",
-   "data": "2026-12-25",
-   "veiculo": "Estado do Pará Online",
-   "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
-   "url": "https://estadodoparaonline.com/processo-seletivo-da-unifesspa-paga-ate-r-8-3-mil-confira",
-   "resultado": "duplicada",
-   "motivo": ""
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-27",
+   "veiculo": "cidades.io",
+   "titulo": "Medicina veterinária no Norte: onde estudar e notas do MEC - Cidades.io",
+   "url": "https://cidades.io/regiao/norte/cursos/medicina-veterinaria",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
   }
  ]
 }

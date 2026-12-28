@@ -1,7 +1,7 @@
 [
  {
   "dominio": "agenciasertao.com",
-  "materias": 13,
+  "materias": 14,
   "nomes": [
    "agenciasertao.com",
    "Agência Sertão"
@@ -130,6 +130,14 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
+  "dominio": "cidades.io",
+  "materias": 3,
+  "nomes": [
+   "cidades.io"
+  ],
+  "exemplo": "Medicina veterinária no Norte: onde estudar e notas do MEC - Cidades.io"
+ },
+ {
   "dominio": "estudiosos.com.br",
   "materias": 3,
   "nomes": [
@@ -145,6 +153,15 @@
    "imprensa24h.com.br"
   ],
   "exemplo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro"
+ },
+ {
+  "dominio": "ufrn.br",
+  "materias": 3,
+  "nomes": [
+   "ufrn.br",
+   "Portal da UFRN"
+  ],
+  "exemplo": "560 resultados em Notícias"
  },
  {
   "dominio": "oimpacto.com.br",
@@ -405,14 +422,6 @@
   "exemplo": "Vestibular Unifesspa 2027: inscrições previstas para dezembro em 41 cursos - Sis"
  },
  {
-  "dominio": "ufrn.br",
-  "materias": 2,
-  "nomes": [
-   "Portal da UFRN"
-  ],
-  "exemplo": "Tô no Clima conquista dois prêmios em simpósio de comunicação"
- },
- {
   "dominio": "portalf5.com.br",
   "materias": 2,
   "nomes": [
@@ -478,6 +487,14 @@
   "exemplo": "Educação em Folha 17, Quadra 05, Marabá: 2 opções | UniversoBR"
  },
  {
+  "dominio": "superprof.com.br",
+  "materias": 1,
+  "nomes": [
+   "superprof.com.br"
+  ],
+  "exemplo": "Aulas particulares em Marabá - 322 profes"
+ },
+ {
   "dominio": "busca-cv-lattes.cnpq.br",
   "materias": 1,
   "nomes": [
@@ -492,6 +509,14 @@
    "revistas.marilia.unesp.br"
   ],
   "exemplo": "EVALUADORES - Unesp Marília"
+ },
+ {
+  "dominio": "portaldoholanda.com.br",
+  "materias": 1,
+  "nomes": [
+   "portaldoholanda.com.br"
+  ],
+  "exemplo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | "
  },
  {
   "dominio": "portalcapanema.net",
@@ -612,14 +637,6 @@
    "entendaoedital.com.br"
   ],
   "exemplo": "Pregão - Eletrônico nº 85/2026: Contratação de empresa especializada para presta"
- },
- {
-  "dominio": "cidades.io",
-  "materias": 1,
-  "nomes": [
-   "cidades.io"
-  ],
-  "exemplo": "Economia no Norte: onde estudar e notas do MEC - Cidades.io"
  },
  {
   "dominio": "acreagora.com",
