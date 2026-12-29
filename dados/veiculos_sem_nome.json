@@ -97,6 +97,23 @@
   "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
  },
  {
+  "dominio": "journal.editorailustracao.com.br",
+  "materias": 4,
+  "nomes": [
+   "journal.editorailustracao.com.br"
+  ],
+  "exemplo": "Vista do FORMAÇÃO DOCENTE, INCLUSÃO E TECNOLOGIAS DIGITAIS NA EDUCAÇÃO"
+ },
+ {
+  "dominio": "imprensa24h.com.br",
+  "materias": 4,
+  "nomes": [
+   "imprensa24h.com.br",
+   "Imprensa 24h"
+  ],
+  "exemplo": "Gabaritos da reaplicação do Enem 2026 e do Enem PPL já estão no portal do Inep, "
+ },
+ {
   "dominio": "giromixnews.com.br",
   "materias": 4,
   "nomes": [
@@ -138,21 +155,20 @@
   "exemplo": "Medicina veterinária no Norte: onde estudar e notas do MEC - Cidades.io"
  },
  {
+  "dominio": "resiclima.com.br",
+  "materias": 3,
+  "nomes": [
+   "resiclima.com.br"
+  ],
+  "exemplo": "Projetos"
+ },
+ {
   "dominio": "estudiosos.com.br",
   "materias": 3,
   "nomes": [
    "estudiosos.com.br"
   ],
   "exemplo": "Radar de concursos: o que saiu nos diários oficiais - Estudiosos"
- },
- {
-  "dominio": "imprensa24h.com.br",
-  "materias": 3,
-  "nomes": [
-   "Imprensa 24h",
-   "imprensa24h.com.br"
-  ],
-  "exemplo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro"
  },
  {
   "dominio": "ufrn.br",
@@ -275,6 +291,14 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
+  "dominio": "busca-cv-lattes.cnpq.br",
+  "materias": 2,
+  "nomes": [
+   "busca-cv-lattes.cnpq.br"
+  ],
+  "exemplo": "Currículo Lattes (Ana Claudia Barbosa Figueiredo)"
+ },
+ {
   "dominio": "novo2026.portaldoholanda.com.br",
   "materias": 2,
   "nomes": [
@@ -324,14 +348,6 @@
    "Coluna Olavo Dutra"
   ],
   "exemplo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE"
- },
- {
-  "dominio": "resiclima.com.br",
-  "materias": 2,
-  "nomes": [
-   "resiclima.com.br"
-  ],
-  "exemplo": "Contato"
  },
  {
   "dominio": "querobolsa.com.br",
@@ -479,6 +495,54 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "revistaarace.com.br",
+  "materias": 1,
+  "nomes": [
+   "revistaarace.com.br"
+  ],
+  "exemplo": "qualidade física e bromatológica das rações comerciais utilizadas - Revista Arac"
+ },
+ {
+  "dominio": "olhonalicitacao.com.br",
+  "materias": 1,
+  "nomes": [
+   "olhonalicitacao.com.br"
+  ],
+  "exemplo": "Pregão Eletrônico 100/2026: Contratação de mão de obra de serviços… - Olho na Li"
+ },
+ {
+  "dominio": "licitaaidigital.com.br",
+  "materias": 1,
+  "nomes": [
+   "licitaaidigital.com.br"
+  ],
+  "exemplo": "CATMAT 391740 – TRIPÉ, MATERIAL:ALUMÍNIO, ALTURA MÁXIMA - LICITA.AI"
+ },
+ {
+  "dominio": "jaderbarbalho.com.br",
+  "materias": 1,
+  "nomes": [
+   "jaderbarbalho.com.br"
+  ],
+  "exemplo": "Jader Barbalho consolida legado municipalista e fortalece o desenvolvimento do P"
+ },
+ {
+  "dominio": "inovaconcurso.com.br",
+  "materias": 1,
+  "nomes": [
+   "inovaconcurso.com.br"
+  ],
+  "exemplo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) · Edital 52/2026"
+ },
+ {
+  "dominio": "blogdorenanrodrigues.com.br",
+  "materias": 1,
+  "nomes": [
+   "blogdorenanrodrigues.com.br"
+  ],
+  "exemplo": "Ufopa, em Santarém, inicia em janeiro estudo sobre mercúrio em peixes amazônicos"
+ },
+ {
   "dominio": "universobr.com.br",
   "materias": 1,
   "nomes": [
@@ -495,14 +559,6 @@
   "exemplo": "Aulas particulares em Marabá - 322 profes"
  },
  {
-  "dominio": "busca-cv-lattes.cnpq.br",
-  "materias": 1,
-  "nomes": [
-   "busca-cv-lattes.cnpq.br"
-  ],
-  "exemplo": "Currículo Lattes (Giliarde Sousa Silva)"
- },
- {
   "dominio": "revistas.marilia.unesp.br",
   "materias": 1,
   "nomes": [
@@ -517,6 +573,14 @@
    "portaldoholanda.com.br"
   ],
   "exemplo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | "
+ },
+ {
+  "dominio": "projetomedicina.com.br",
+  "materias": 1,
+  "nomes": [
+   "projetomedicina.com.br"
+  ],
+  "exemplo": "Vestibulares de Medicina 2027: 7 universidades públicas com inscrições abertas -"
  },
  {
   "dominio": "portalcapanema.net",

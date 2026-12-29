@@ -1,35 +1,35 @@
 {
- "quando": "2026-12-28T03:31:47+00:00",
- "novas": 9,
- "inicio": "2026-12-21",
- "fim": "2026-12-28",
+ "quando": "2026-12-29T05:12:06+00:00",
+ "novas": 22,
+ "inicio": "2026-12-22",
+ "fim": "2026-12-29",
  "tipo_execucao": "schedule",
  "descartadas": 1,
- "total": 1303,
+ "total": 1325,
  "consultas": 203,
- "falhas": 0,
+ "falhas": 7,
  "por_fonte": {
   "Tavily": 3,
   "Media Cloud": 0,
-  "Google": 2,
+  "Google": 0,
   "Bing": 0,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
-  "Portal Canaã": 1,
+  "Portal Canaã": 0,
   "Portal Pebão": 0,
   "Blog do Hiroshi Bogéa": 0,
   "Portal Debate Carajás": 0,
   "Pebinha de Açúcar": 0,
-  "Fato Regional": 0,
+  "Fato Regional": 1,
   "Portal Amazônia": 0,
-  "Carajás O Jornal": 0,
+  "Carajás O Jornal": 3,
   "Portal Infopebas": 0,
   "Portal Chocopeba": 0,
   "Sudeste Paraense": 0,
   "Canaã Notícias": 0,
   "paraonline.com.br": 0,
   "portalpara24horas.com.br": 0,
-  "radiocarajasfm.com.br": 0,
+  "radiocarajasfm.com.br": 1,
   "paramais.com.br": 0,
   "A Província do Pará": 0,
   "redenoticiasdamazonia.com.br": 0,
@@ -119,7 +119,7 @@
   "cksonline.com.br (feed)": 0,
   "Ver-o-Fato (feed)": 0,
   "Estado do Pará Online (feed)": 0,
-  "Alerta do Google": 3,
+  "Alerta do Google": 14,
   "Gazeta Carajás (sitemap)": 0,
   "cksonline.com.br (sitemap)": 0,
   "Estado do Pará Online (sitemap)": 0
@@ -129,16 +129,15 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 3,
-   "resultados_brutos": 18,
-   "duplicadas": 15,
+   "resultados_brutos": 15,
+   "duplicadas": 12,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 1,
-   "pendentes": 2,
-   "avisos": 2,
+   "novas_validas": 2,
+   "pendentes": 1,
+   "avisos": 1,
    "detalhes_avisos": [
-    "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada.",
     "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada."
    ],
    "requisicoes_api": 2,
@@ -149,8 +148,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 6,
-   "duplicadas": 6,
+   "resultados_brutos": 4,
+   "duplicadas": 4,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -160,28 +159,28 @@
   "Google": {
    "consultas": 4,
    "falhas": 0,
-   "novas": 2,
-   "resultados_brutos": 23,
-   "duplicadas": 17,
-   "fora_intervalo": 0,
-   "fora_escopo": 0,
-   "falsos_positivos": 0,
-   "novas_validas": 2,
-   "pendentes": 0,
-   "candidatas_sem_evidencia": 4
-  },
-  "Bing": {
-   "consultas": 2,
-   "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 17,
-   "duplicadas": 13,
+   "resultados_brutos": 21,
+   "duplicadas": 15,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
    "pendentes": 0,
-   "candidatas_sem_evidencia": 4
+   "candidatas_sem_evidencia": 6
+  },
+  "Bing": {
+   "consultas": 2,
+   "falhas": 0,
+   "novas": 0,
+   "resultados_brutos": 16,
+   "duplicadas": 11,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0,
+   "candidatas_sem_evidencia": 5
   },
   "Zé Dudu": {
    "consultas": 2,
@@ -199,9 +198,9 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 11,
-   "duplicadas": 1,
-   "fora_intervalo": 10,
+   "resultados_brutos": 20,
+   "duplicadas": 0,
+   "fora_intervalo": 20,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -210,12 +209,12 @@
   "Portal Canaã": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 17,
-   "duplicadas": 6,
-   "fora_intervalo": 10,
+   "novas": 0,
+   "resultados_brutos": 8,
+   "duplicadas": 8,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 1,
+   "falsos_positivos": 0,
    "novas_validas": 0,
    "pendentes": 0
   },
@@ -247,9 +246,9 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 2,
-   "duplicadas": 2,
-   "fora_intervalo": 0,
+   "resultados_brutos": 20,
+   "duplicadas": 0,
+   "fora_intervalo": 20,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -270,13 +269,13 @@
   "Fato Regional": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 185,
-   "duplicadas": 0,
-   "fora_intervalo": 185,
+   "novas": 1,
+   "resultados_brutos": 2,
+   "duplicadas": 1,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 0,
+   "novas_validas": 1,
    "pendentes": 0
   },
   "Portal Amazônia": {
@@ -294,13 +293,13 @@
   "Carajás O Jornal": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 5,
-   "duplicadas": 5,
+   "novas": 3,
+   "resultados_brutos": 6,
+   "duplicadas": 3,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 0,
+   "novas_validas": 3,
    "pendentes": 0
   },
   "Portal Infopebas": {
@@ -378,13 +377,13 @@
   "radiocarajasfm.com.br": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 6,
+   "novas": 1,
+   "resultados_brutos": 4,
    "duplicadas": 0,
-   "fora_intervalo": 6,
+   "fora_intervalo": 3,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 0,
+   "novas_validas": 1,
    "pendentes": 0
   },
   "paramais.com.br": {
@@ -403,8 +402,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 12,
-   "duplicadas": 2,
+   "resultados_brutos": 11,
+   "duplicadas": 1,
    "fora_intervalo": 10,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -473,7 +472,7 @@
   },
   "Jornal A Notícia (AN10) (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -481,7 +480,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "Gazeta Carajás": {
    "consultas": 2,
@@ -511,8 +513,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 7,
-   "duplicadas": 4,
+   "resultados_brutos": 5,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -522,7 +524,7 @@
   },
   "DOL Carajás (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -530,7 +532,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "G1 Pará": {
    "consultas": 2,
@@ -546,7 +551,7 @@
   },
   "G1 Pará (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -554,7 +559,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "Rondon Notícias": {
    "consultas": 2,
@@ -738,7 +746,7 @@
   },
   "Roma News (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -746,7 +754,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "Agência Pará": {
    "consultas": 2,
@@ -762,6 +773,21 @@
   },
   "Agência Pará (Bing)": {
    "consultas": 2,
+   "falhas": 1,
+   "novas": 0,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
+   "fora_intervalo": 0,
+   "fora_escopo": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
+  },
+  "O Liberal": {
+   "consultas": 2,
    "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
@@ -772,24 +798,12 @@
    "novas_validas": 0,
    "pendentes": 0
   },
-  "O Liberal": {
-   "consultas": 2,
-   "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 2,
-   "duplicadas": 2,
-   "fora_intervalo": 0,
-   "fora_escopo": 0,
-   "falsos_positivos": 0,
-   "novas_validas": 0,
-   "pendentes": 0
-  },
   "O Liberal (Bing)": {
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 2,
-   "duplicadas": 2,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -897,8 +911,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 8,
-   "duplicadas": 8,
+   "resultados_brutos": 6,
+   "duplicadas": 6,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1003,7 +1017,7 @@
   },
   "Portal Avança Pará (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1011,7 +1025,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "Portal Canaã Notícias": {
    "consultas": 2,
@@ -1027,7 +1044,7 @@
   },
   "Portal Canaã Notícias (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1035,7 +1052,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "AF Notícias": {
    "consultas": 2,
@@ -1209,8 +1229,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1269,8 +1289,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1281,8 +1301,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 3,
+   "duplicadas": 3,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1365,8 +1385,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1460,14 +1480,14 @@
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 3,
-   "resultados_brutos": 12,
-   "duplicadas": 2,
+   "novas": 14,
+   "resultados_brutos": 27,
+   "duplicadas": 3,
    "fora_intervalo": 0,
-   "fora_escopo": 7,
-   "falsos_positivos": 0,
-   "novas_validas": 1,
-   "pendentes": 2
+   "fora_escopo": 10,
+   "falsos_positivos": 1,
+   "novas_validas": 3,
+   "pendentes": 10
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
@@ -1507,11 +1527,10 @@
   }
  },
  "avisos": [
-  "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada.",
   "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada."
  ],
  "consumo_api_diario": {
-  "utc_date": "2026-12-28",
+  "utc_date": "2026-12-29",
   "requests": {
    "tavily": 2
   }
@@ -1615,6 +1634,23 @@
    "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
   },
   {
+   "dominio": "journal.editorailustracao.com.br",
+   "materias": 4,
+   "nomes": [
+    "journal.editorailustracao.com.br"
+   ],
+   "exemplo": "Vista do FORMAÇÃO DOCENTE, INCLUSÃO E TECNOLOGIAS DIGITAIS NA EDUCAÇÃO"
+  },
+  {
+   "dominio": "imprensa24h.com.br",
+   "materias": 4,
+   "nomes": [
+    "imprensa24h.com.br",
+    "Imprensa 24h"
+   ],
+   "exemplo": "Gabaritos da reaplicação do Enem 2026 e do Enem PPL já estão no portal do Inep, "
+  },
+  {
    "dominio": "giromixnews.com.br",
    "materias": 4,
    "nomes": [
@@ -1656,21 +1692,20 @@
    "exemplo": "Medicina veterinária no Norte: onde estudar e notas do MEC - Cidades.io"
   },
   {
+   "dominio": "resiclima.com.br",
+   "materias": 3,
+   "nomes": [
+    "resiclima.com.br"
+   ],
+   "exemplo": "Projetos"
+  },
+  {
    "dominio": "estudiosos.com.br",
    "materias": 3,
    "nomes": [
     "estudiosos.com.br"
    ],
    "exemplo": "Radar de concursos: o que saiu nos diários oficiais - Estudiosos"
-  },
-  {
-   "dominio": "imprensa24h.com.br",
-   "materias": 3,
-   "nomes": [
-    "Imprensa 24h",
-    "imprensa24h.com.br"
-   ],
-   "exemplo": "Unifesspa PSR 2027: 1.330 vagas até 11 de janeiro"
   },
   {
    "dominio": "ufrn.br",
@@ -1793,6 +1828,14 @@
    "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
   },
   {
+   "dominio": "busca-cv-lattes.cnpq.br",
+   "materias": 2,
+   "nomes": [
+    "busca-cv-lattes.cnpq.br"
+   ],
+   "exemplo": "Currículo Lattes (Ana Claudia Barbosa Figueiredo)"
+  },
+  {
    "dominio": "novo2026.portaldoholanda.com.br",
    "materias": 2,
    "nomes": [
@@ -1842,14 +1885,6 @@
     "Coluna Olavo Dutra"
    ],
    "exemplo": "Unifesspa conquista prêmio nacional de gestão com o Laboratório LAERTE"
-  },
-  {
-   "dominio": "resiclima.com.br",
-   "materias": 2,
-   "nomes": [
-    "resiclima.com.br"
-   ],
-   "exemplo": "Contato"
   },
   {
    "dominio": "querobolsa.com.br",
@@ -1997,6 +2032,54 @@
    "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
   },
   {
+   "dominio": "revistaarace.com.br",
+   "materias": 1,
+   "nomes": [
+    "revistaarace.com.br"
+   ],
+   "exemplo": "qualidade física e bromatológica das rações comerciais utilizadas - Revista Arac"
+  },
+  {
+   "dominio": "olhonalicitacao.com.br",
+   "materias": 1,
+   "nomes": [
+    "olhonalicitacao.com.br"
+   ],
+   "exemplo": "Pregão Eletrônico 100/2026: Contratação de mão de obra de serviços… - Olho na Li"
+  },
+  {
+   "dominio": "licitaaidigital.com.br",
+   "materias": 1,
+   "nomes": [
+    "licitaaidigital.com.br"
+   ],
+   "exemplo": "CATMAT 391740 – TRIPÉ, MATERIAL:ALUMÍNIO, ALTURA MÁXIMA - LICITA.AI"
+  },
+  {
+   "dominio": "jaderbarbalho.com.br",
+   "materias": 1,
+   "nomes": [
+    "jaderbarbalho.com.br"
+   ],
+   "exemplo": "Jader Barbalho consolida legado municipalista e fortalece o desenvolvimento do P"
+  },
+  {
+   "dominio": "inovaconcurso.com.br",
+   "materias": 1,
+   "nomes": [
+    "inovaconcurso.com.br"
+   ],
+   "exemplo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) · Edital 52/2026"
+  },
+  {
+   "dominio": "blogdorenanrodrigues.com.br",
+   "materias": 1,
+   "nomes": [
+    "blogdorenanrodrigues.com.br"
+   ],
+   "exemplo": "Ufopa, em Santarém, inicia em janeiro estudo sobre mercúrio em peixes amazônicos"
+  },
+  {
    "dominio": "universobr.com.br",
    "materias": 1,
    "nomes": [
@@ -2013,14 +2096,6 @@
    "exemplo": "Aulas particulares em Marabá - 322 profes"
   },
   {
-   "dominio": "busca-cv-lattes.cnpq.br",
-   "materias": 1,
-   "nomes": [
-    "busca-cv-lattes.cnpq.br"
-   ],
-   "exemplo": "Currículo Lattes (Giliarde Sousa Silva)"
-  },
-  {
    "dominio": "revistas.marilia.unesp.br",
    "materias": 1,
    "nomes": [
@@ -2035,6 +2110,14 @@
     "portaldoholanda.com.br"
    ],
    "exemplo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | "
+  },
+  {
+   "dominio": "projetomedicina.com.br",
+   "materias": 1,
+   "nomes": [
+    "projetomedicina.com.br"
+   ],
+   "exemplo": "Vestibulares de Medicina 2027: 7 universidades públicas com inscrições abertas -"
   },
   {
    "dominio": "portalcapanema.net",

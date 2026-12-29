@@ -1,122 +1,62 @@
 {
- "quando": "2026-12-28T03:31:47+00:00",
- "inicio": "2026-12-21",
- "fim": "2026-12-28",
+ "quando": "2026-12-29T05:12:06+00:00",
+ "inicio": "2026-12-22",
+ "fim": "2026-12-29",
  "observacao": "Metadados de resultados; sem texto integral de matérias ou credenciais.",
  "itens": [
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "portalparanews.com.br",
-   "titulo": "Laboratório LAERTE leva Unifesspa ao topo de prêmio nacional - PORTAL PARÁ NEWS",
-   "url": "https://portalparanews.com.br/laboratorio-laerte-leva-unifesspa-ao-topo-de-premio-nacional",
-   "resultado": "duplicada",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "projetomedicina.com.br",
+   "titulo": "Vestibulares de Medicina 2027: 7 universidades públicas com inscrições abertas - Projeto Medicina",
+   "url": "https://projetomedicina.com.br/noticias/vestibulares-medicina-2027-inscricoes-universidades-publicas",
+   "resultado": "valida",
    "motivo": ""
   },
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "tesis.com.py",
-   "titulo": "Las Políticas Públicas de expansión en las Universidades Brasileras en el Estado de Para y sus implicancias: Un estudio de curso de pedagogía en la creación de Universidad Federal de Sul y la Ciudad de Para-UNIFESSPA - Universidad de la Integración de las Américas | tesis.com.py",
-   "url": "https://www.tesis.com.py/tesis/las-politicas-publicas-de-expansion-en-las-universidades-brasileras-en-el-estado-de-para",
-   "resultado": "duplicada",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal ...",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
+   "resultado": "valida",
    "motivo": ""
   },
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-24",
-   "veiculo": "Hora Brasil",
-   "titulo": "Universidade Federal oferece 1.330 vagas em graduação ...",
-   "url": "https://www.horabrasil.com.br/2026/12/24/universidade-federal-oferece-1-330-vagas-em-graduacao-gratuita-usando-apenas-a-nota-do-enem",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
    "data": "2026-12-26",
    "veiculo": "superprof.com.br",
    "titulo": "Aulas particulares em Marabá - 322 profes",
    "url": "https://www.superprof.com.br/aulas/todas-as-materias/maraba-para",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-26",
+   "veiculo": "resiclima.com.br",
+   "titulo": "Projetos",
+   "url": "https://resiclima.com.br/projetos",
    "resultado": "pendente",
    "motivo": "Leitura inconclusiva; aguarda revisão editorial."
   },
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-24",
-   "veiculo": "ufrn.br",
-   "titulo": "560 resultados em Notícias",
-   "url": "https://ufrn.br/imprensa/noticias/filtros?keyword=UFRN",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "mbset.com",
-   "titulo": "Federal University of Southern and Southeastern Pará ...",
-   "url": "https://mbset.com/zh-CN/br/federal-university-of-southern-and-southeastern-par-unifesspa/publichealth",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "globoplay.globo.com",
+   "titulo": "Bom Dia Pará | Estão abertas as inscrições para evento que vai discutir ciência, tecnologia e inovação | Globoplay",
+   "url": "http://globoplay.globo.com/v/9583786",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-23",
-   "veiculo": "onlinelibrary.wiley.com",
-   "titulo": "Spermatogenesis and sperm morphology of the <fc>Amazonian</fc> fish <fi>Hemiodus unimaculatus</fi> - Rosa‐Silva - Journal of Fish Biology - Wiley Online Library",
-   "url": "https://onlinelibrary.wiley.com/doi/10.1111/jfb.70767",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "portalparanews.com.br",
-   "titulo": "Seduc abre intercâmbio para professores de inglês nos EUA - PORTAL PARÁ NEWS",
-   "url": "https://portalparanews.com.br/seduc-abre-intercambio-para-professores-de-ingles-nos-eua",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Diário do Pará",
-   "titulo": "Concursos no Pará: 1.393 vagas e salários de até R$ 13,7 mil",
-   "url": "https://diariodopara.com.br/concursos-e-empregos/11-concursos-abrem-1-393-vagas-no-para-salarios-chegam-a-r-137-mil",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "DOL Carajás",
-   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja • DOL",
-   "url": "https://dol.com.br/carajas/cidades/971543/regiao-de-carajas-tem-vagas-em-concursos-e-selecoes-veja",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-24",
-   "veiculo": "Diário do Pará",
-   "titulo": "Antes de 2027, confira as seleções com mais de mil vagas no Pará",
-   "url": "https://diariodopara.com.br/concursos-e-empregos/mais-de-12-mil-vagas-em-concursos-no-para-veja-onde-ganhar-ate-r-137-mil",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-24",
    "veiculo": "Hora Brasil",
    "titulo": "Universidade Federal oferece 1.330 vagas em graduação gratuita usando apenas a nota do Enem | Hora Brasil",
@@ -126,7 +66,37 @@
   },
   {
    "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-26",
+   "veiculo": "Diário do Pará",
+   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96 - Diário do Pará",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-22",
+   "veiculo": "agenciasertao.com",
+   "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
+   "url": "https://agenciasertao.com/concursos/noticias/unifesspa-23-vagas-professor-substituto-para",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "Diário do Pará",
+   "titulo": "Antes de 2027, confira as seleções com mais de mil vagas no Pará",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/mais-de-12-mil-vagas-em-concursos-no-para-veja-onde-ganhar-ate-r-137-mil",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "UOL Notícias",
    "titulo": "Medicina no interior: veja 10 novos cursos em universidades federais",
@@ -136,7 +106,7 @@
   },
   {
    "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira – Estado do Pará Online",
@@ -146,47 +116,47 @@
   },
   {
    "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-25",
-   "veiculo": "portaldoholanda.com.br",
-   "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | Portal do Holanda",
-   "url": "https://www.portaldoholanda.com.br/belem/para-tem-concursos-com-mais-de-mil-vagas-e-prazos-abertos-ate-janeiro",
-   "resultado": "valida",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
-   "veiculo": "agenciasertao.com",
-   "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
-   "url": "https://agenciasertao.com/concursos/noticias/unifesspa-23-vagas-professor-substituto-para",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Tavily",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-24",
    "veiculo": "portalrdn.com.br",
-   "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
+   "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil – Portal RDN",
    "url": "https://portalrdn.com.br/2026/12/23/concursos-no-para-encerram-inscricoes-em-breve-salarios-chegam-a-r-13-mil",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "portaldoholanda.com.br",
+   "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | Portal do Holanda",
+   "url": "https://www.portaldoholanda.com.br/belem/para-tem-concursos-com-mais-de-mil-vagas-e-prazos-abertos-ate-janeiro",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-23",
+   "veiculo": "Ufopa",
+   "titulo": "Ufopa e França estudarão dinâmica do mercúrio em peixes amazônicos – Ufopa",
+   "url": "https://ufopa.edu.br/ufopa/comunica/noticias/ufopa-e-franca-vao-estudar-a-dinamica-do-mercurio-em-peixes-amazonicos",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Tavily",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa; veja prazos e links oficiais",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
    "fonte": "Media Cloud",
-   "consulta": "21/12/2026 a 28/12/2026",
+   "consulta": "22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "UOL Notícias",
    "titulo": "Medicina no interior: veja 10 novos cursos em universidades federais",
@@ -196,7 +166,7 @@
   },
   {
    "fonte": "Media Cloud",
-   "consulta": "21/12/2026 a 28/12/2026",
+   "consulta": "22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "oimpacto.com.br",
    "titulo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO EM PEIXES AMAZÔNICOS",
@@ -206,7 +176,7 @@
   },
   {
    "fonte": "Media Cloud",
-   "consulta": "21/12/2026 a 28/12/2026",
+   "consulta": "22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
@@ -216,7 +186,7 @@
   },
   {
    "fonte": "Media Cloud",
-   "consulta": "21/12/2026 a 28/12/2026",
+   "consulta": "22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "UOL Notícias",
    "titulo": "Medicina 2027: veja 7 universidades públicas com inscrição aberta",
@@ -225,48 +195,8 @@
    "motivo": ""
   },
   {
-   "fonte": "Media Cloud",
-   "consulta": "21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Media Cloud",
-   "consulta": "21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "DOL Carajás",
-   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
-   "url": "https://dol.com.br/carajas/cidades/971543/regiao-de-carajas-tem-vagas-em-concursos-e-selecoes-veja",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
    "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "DOL Carajás",
-   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFZTd2toWXMweU1LVmRQT3JoSDVJMzhXZ0c0UFhSRjZPSUFzTGl5M1BROS1GYV9JRkZrcmkzR0FqWlFVTmZxdi1EU2YzUjZibktWbkhxclVraHpaRjdkOUlXQnJWZ0xQMTNiSWpseTFuRENQRUVNeURyeDllckd3bk5hQ3BJMnplQ1BVVU5MTFhVZV8tcXM1X0JIWDFhZDDSAacBQVVfeXFMTmVZWmUwa3RtUXJ5NmVIUnZ0STdZdTBNeGIxNWt5cHhrMllubDRWcFlyMENOU2pXZWNqTXExYkhZQUU5WFBjWmNySzBVQUxCZkRVQ3ZxT2lKNDJYRTM1NzdHUmZiZWtTQzU1ZkJvcWRGMERlclE0ekhTZHFjZW53TmpWZkZfV2Z6M0R0ZFRfbHlCbkxEakZnWWRHaFhYUVJzRGp2UHZPMjA?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUtsX19QR1FSNnFSbVZUd0syZURDRjljSlFNdUxadmlYYU5ZOUhnRi1GMm9BWTY4dWlkVUd3ZE1xY1VYWVFIU0RKcTFvZ2cxMFhmX1N0cXBpNl9yclJMLVN3NVZ2YnNVY3J6OTRqMkhmOU54elVMR1hLb3lNeWRqTm9pdjlRX01Vc3F4YnhYLXV0R3JRc0FhektvRk1zcVVCM3JfOTRadS1Hd1pHLWhQa2pzMXBaQ3c?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
    "data": "2026-12-27",
    "veiculo": "DOL Carajás",
    "titulo": "Carreta pega fogo na Transamazônica em Novo Repartimento, veja",
@@ -276,7 +206,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Professores do Pará podem concorrer a intercâmbio nos EUA",
@@ -286,7 +216,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
@@ -296,17 +226,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Agência Sertão",
-   "titulo": "Unifesspa abre chamada pública com 18 vagas para técnicos-administrativos",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdms0ZGozaEo4TGNwMW5MT21fcXNjSndBa1RyTmRTeGFUTXB2eVFpNG5VZnJleE1ablNYdEdYVkFNeU0yOHpwWGxpTWU2Sm9hWVZ1ZmRjdV8wOXB2bmZnWkRIb2dZTHFvYkhwT0JtSDNrYWwxOUdMaU5JRkN5QlhpSkV6amFiaUNmUzRZQlNyMXlPN0VES0dWMXE3RHNEQUI3NDBxY3ltV3pXU2g3cGc2aHhMU1hJZUlqVmc?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
    "data": "2026-12-22",
    "veiculo": "Agência Sertão",
    "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
@@ -316,17 +236,27 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-25",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-28",
    "veiculo": "Portal Canaã",
-   "titulo": "IFRS abre 24 vagas de mestrado em Educação Básica; inscrições a partir de 4 de janeiro",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLUctR2hGVEFfNzl3T0dyenBTNTd0QTlZeWQ2TU1Qa1o3NmZncGtYNVF0TXh0Q3ZCQ0hFdGFYYmZTOHpQd1JaV21TUWR1c0RzYl8zNUNBNENnaWNPd1NmX29zSFZBSGxObXpvbmpNWFNGZ2k5RWJUR01aTUM5cUZxY1B3c29kZnFvZHNaRk9DR0ttdjhLdlA1dENsb2JQY2N0VUg1aklEY0dvWXpoY0tQbmhjbWloc3ZuYnVwM3Ficw?oc=5",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa; veja prazos e links oficiais",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
+   "resultado": "duplicada",
+   "motivo": "URL final já validada."
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-24",
+   "veiculo": "Agência Sertão",
+   "titulo": "UFCA vence concurso nacional com projeto de Orçamento Participativo",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeVlCbXB6ckNzNDNpTnZFM2R6NHRDZVdnWXRua1d6VTAxZGgxTXN4eTNsVVg3elRWY3dDcGQ4ZU5zaGRhWHJrLTdqYXFXSklGNDJKdnFKWGo1UDRIM2RQVlJiaEJxbEhtQjhHalRPcmdSMmk2RnZ4QVdBWVFyTnN3ZDBNbXh6TGRENFJwa2tDUkxna1ZzT2tYenhxc2FyM0plelp6MTRVeDd1N0VsNUEtMGZ3?oc=5",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Portal Canaã",
    "titulo": "UFMT reabre inscrições do concurso para professor com 112 vagas de 4 a 17 de janeiro",
@@ -336,27 +266,37 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Unifesspa 21/12/2026 a 28/12/2026",
-   "data": "2026-12-24",
-   "veiculo": "Agência Sertão",
-   "titulo": "UFCA vence concurso nacional com projeto de Orçamento Participativo",
-   "url": "https://agenciasertao.com/educacao/noticias/ufca-vence-concurso-nacional-com-projeto-de-orcamento-participativo",
-   "resultado": "valida",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-18",
-   "veiculo": "Quero Bolsa",
-   "titulo": "Melhores faculdades de Economia: conheça as principais do Brasil",
-   "url": "https://querobolsa.com.br/revista/melhores-faculdades-de-economia",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-27",
+   "veiculo": "Portal Canaã",
+   "titulo": "Polícia Civil do Tocantins abre concurso com 452 vagas e salários de até R$ 21,9 mil",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/policia-civil-do-tocantins-abre-concurso-com-452-vagas-e-salarios-de-ate-r-219-mil",
    "resultado": "candidata_sem_evidencia",
    "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "Último dia: concursos que encerram inscrições hoje, 28, somam 247 vagas imediatas e salários de até R$ 24.027,75",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/ultimo-dia-concursos-que-encerram-inscricoes-hoje-28-somam-247-vagas-imediatas-e-salarios-de-ate-r-24-02775",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Unifesspa 22/12/2026 a 29/12/2026",
+   "data": "2026-12-27",
+   "veiculo": "Portal Canaã",
+   "titulo": "Educação do DF abre concurso com 10.604 vagas para professores e gestores; inscrições em janeiro",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTVUzTWc5QzdjNWtzWUZPb3NSSVR5Q3NjLXlVcWRpVExwUTJpN0FXNmJTSU1UQ2tVVmdWN2tOdnJpd2lyT21hb2RYZ2ZqaUJ3OE1JZ01XUFlMcDNqVU1XX2ptekswRGVpQV9USk44RUdrTDNhamg1VnMycEhoNGtlWkdIRy15ekhiaWdCQ1lCczVjRnI1QXFvQnFrdXdleVdBTzN2dmVaQk93dWswSE11OFdvaHY0ZExnWTQ4cU9CemJVYXhDaF9XYnB5TFRIYldlNG5YVWdvVzl4OEo0YjZWUA?oc=5",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "UOL Notícias",
    "titulo": "MEC autorizou 10 novos cursos de Medicina em universidades federais desde 2023; todos no interior",
@@ -366,7 +306,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Portal do Holanda",
    "titulo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro",
@@ -376,37 +316,7 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "DOL Carajás",
-   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFZTd2toWXMweU1LVmRQT3JoSDVJMzhXZ0c0UFhSRjZPSUFzTGl5M1BROS1GYV9JRkZrcmkzR0FqWlFVTmZxdi1EU2YzUjZibktWbkhxclVraHpaRjdkOUlXQnJWZ0xQMTNiSWpseTFuRENQRUVNeURyeDllckd3bk5hQ3BJMnplQ1BVVU5MTFhVZV8tcXM1X0JIWDFhZDDSAacBQVVfeXFMTmVZWmUwa3RtUXJ5NmVIUnZ0STdZdTBNeGIxNWt5cHhrMllubDRWcFlyMENOU2pXZWNqTXExYkhZQUU5WFBjWmNySzBVQUxCZkRVQ3ZxT2lKNDJYRTM1NzdHUmZiZWtTQzU1ZkJvcWRGMERlclE0ekhTZHFjZW53TmpWZkZfV2Z6M0R0ZFRfbHlCbkxEakZnWWRHaFhYUVJzRGp2UHZPMjA?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQay1tRXhYcEpNYkthVGJFU1RPamZyT29vM3B5LU9kdnE0YnpTa19vNmtZSmdUamxnWG9LUDRsOUdvdVlXZm9rMWFrakl1MVl4UzFUdE9FSFNBdjlHdWcxcG9KT2pkSUtSSFRYdlUwX3VPNTh6LVRjOFVxOHVaY2xFT2FTcjc5VDR6R3M0RXVQYW5XdHpCTFplWml3dGlMNF9peW5pMzVGYlp2aEdUTnZtX0E5MmVvYWVFOUkzbVE2ekhjeFNhM3VZ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUtsX19QR1FSNnFSbVZUd0syZURDRjljSlFNdUxadmlYYU5ZOUhnRi1GMm9BWTY4dWlkVUd3ZE1xY1VYWVFIU0RKcTFvZ2cxMFhmX1N0cXBpNl9yclJMLVN3NVZ2YnNVY3J6OTRqMkhmOU54elVMR1hLb3lNeWRqTm9pdjlRX01Vc3F4YnhYLXV0R3JRc0FhektvRk1zcVVCM3JfOTRadS1Hd1pHLWhQa2pzMXBaQ3c?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "O Impacto",
    "titulo": "PESQUISA ENTRE UFOPA E INSTITUIÇÕES FRANCESAS INVESTIGARÁ PRESENÇA DE MERCÚRIO EM PEIXES AMAZÔNICOS",
@@ -416,17 +326,17 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-27",
    "veiculo": "Diário do Pará",
    "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
-   "url": "https://diariodopara.com.br/noticias/brasil/jader-barbalho-um-legado-voltado-aos-municipios-e-ao-desenvolvimento-do-para",
-   "resultado": "valida",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOem5JdXlCVUpzZjF1a1lTLUFhTXNWMmdGWno1UElwS0JueU5iRy1MdmRxdU9Dd3p0UTEzMVF2SXFOZjgzZndTajg3SXdjZUpEZHdwMmR1YXlwWTYxUFY1cmdXZmRQaE5RSk15Yng3eFVLTnp2NmNibWVKQWMtWDItTkJYVTB2SWd5NUs5dTljQUVOdE1xWmVVR2c2RWRYQjFsb1NidW9pRXZtUzhlbmZSOW1RV2dDWXIyZ203ODdn?oc=5",
+   "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
@@ -436,17 +346,17 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-21",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-22",
    "veiculo": "Agência Sertão",
-   "titulo": "Unifesspa abre chamada pública com 18 vagas para técnicos-administrativos",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdms0ZGozaEo4TGNwMW5MT21fcXNjSndBa1RyTmRTeGFUTXB2eVFpNG5VZnJleE1ablNYdEdYVkFNeU0yOHpwWGxpTWU2Sm9hWVZ1ZmRjdV8wOXB2bmZnWkRIb2dZTHFvYkhwT0JtSDNrYWwxOUdMaU5JRkN5QlhpSkV6amFiaUNmUzRZQlNyMXlPN0VES0dWMXE3RHNEQUI3NDBxY3ltV3pXU2g3cGc2aHhMU1hJZUlqVmc?oc=5",
+   "titulo": "Unifesspa recebe nota 7,3 em avaliação nacional da gestão correcional",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPenVMRnRwejlySDFwd1lheWtEV1ZUMkp1N2dWS1FrV1YtMnBVLWVmTUJBd2c4Z2htcWZnaU82ZlN2TkFQbWJxU3haX2JxOUFSLTFiME13YzFTZmd1REQxMlRoX2R6RWxWTENaZ0c5WTFsQWVlZk1NaWpoZkYtZjdrN2dQeFZNRUE1QnU1UlFrMk8zTHNOd2Q4MEVSNUlEN0dnd09Sbi1vNzJUTzdpVHdsVkFiZkk?oc=5",
    "resultado": "duplicada",
    "motivo": ""
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-23",
    "veiculo": "Portal RDN",
    "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
@@ -456,23 +366,43 @@
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
-   "data": "2026-12-25",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa; veja prazos e links oficiais",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
+   "resultado": "duplicada",
+   "motivo": "URL final já validada."
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-28",
    "veiculo": "atlaspublico.com.br",
-   "titulo": "73 concursos e processos seletivos abriram inscrições esta semana. Veja quais",
-   "url": "https://atlaspublico.com.br/boletins/73-concursos-e-processos-seletivos-abriram-inscricoes-esta-115074",
+   "titulo": "As inscrições para 57 concursos e processos seletivos se encerram esta semana. Veja quais",
+   "url": "https://atlaspublico.com.br/boletins/as-inscricoes-para-57-concursos-e-processos-seletivos-se-115238",
    "resultado": "candidata_sem_evidencia",
    "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
   },
   {
    "fonte": "Google",
-   "consulta": "Universidade Federal do Su 21/12/2026 a 28/12/2026",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
    "data": "2026-12-22",
    "veiculo": "Agência Sertão",
    "titulo": "Unifesspa oferece 23 vagas para professor substituto no Pará",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0NtcXRucVJCbFUxcjUydzVDS0xkS2dHaVhJa0lCXzVBbFJFVW01bEloSVVnT192cUNseUFvU0ZpVUJ2Y25SOXYzTDVqYkh5aW1lUTVBNEh2NnRZWEZOQ0lRMW9mX1VKbVlCdFNySC11dVQ1UF9keWUzMHNVNFAxOEVXLTBvbF9Jd1prU0h2bFphaERk?oc=5",
    "resultado": "duplicada",
    "motivo": ""
+  },
+  {
+   "fonte": "Google",
+   "consulta": "Universidade Federal do Su 22/12/2026 a 29/12/2026",
+   "data": "2026-12-25",
+   "veiculo": "atlaspublico.com.br",
+   "titulo": "73 concursos e processos seletivos abriram inscrições esta semana. Veja quais",
+   "url": "https://atlaspublico.com.br/boletins/73-concursos-e-processos-seletivos-abriram-inscricoes-esta-115074",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
   },
   {
    "fonte": "Bing",
@@ -517,6 +447,16 @@
   {
    "fonte": "Bing",
    "consulta": "Unifesspa",
+   "data": "2026-12-26",
+   "veiculo": "Imprensa 24h",
+   "titulo": "UFFS Seletivo 2027: 285 vagas e inscrições até 22 de janeiro",
+   "url": "https://imprensa24h.com.br/uffs-seletivo-2027-285-vagas-inscricoes",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+  },
+  {
+   "fonte": "Bing",
+   "consulta": "Unifesspa",
    "data": "2026-12-22",
    "veiculo": "InfoMoney",
    "titulo": "Canaã dos Carajás: como a mina Serra Azul mudou a cidade que mais cresceu no Brasil",
@@ -528,11 +468,11 @@
    "fonte": "Bing",
    "consulta": "Unifesspa",
    "data": "2026-12-26",
-   "veiculo": "Imprensa 24h",
-   "titulo": "UFFS Seletivo 2027: 285 vagas e inscrições até 22 de janeiro",
-   "url": "https://imprensa24h.com.br/uffs-seletivo-2027-285-vagas-inscricoes",
-   "resultado": "candidata_sem_evidencia",
-   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
+   "veiculo": "Diário do Pará",
+   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
+   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "resultado": "duplicada",
+   "motivo": ""
   },
   {
    "fonte": "Bing",
@@ -547,20 +487,20 @@
   {
    "fonte": "Bing",
    "consulta": "Unifesspa",
-   "data": "2026-12-21",
-   "veiculo": "Ache Concursos",
-   "titulo": "Prefeitura de Castanhal-PA abre 1.450 vagas na educação para 2027",
-   "url": "https://www.acheconcursos.com.br/concursos-para/prefeitura-de-castanhal-pa-abre-1-450-vagas-na-educacao-para-2027-95534",
+   "data": "2026-12-28",
+   "veiculo": "atlaspublico",
+   "titulo": "As inscrições para 57 concursos e processos seletivos se encerram esta semana. Veja quais",
+   "url": "https://atlaspublico.com.br/boletins/as-inscricoes-para-57-concursos-e-processos-seletivos-se-115238",
    "resultado": "candidata_sem_evidencia",
    "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
   },
   {
    "fonte": "Bing",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
-   "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-23",
+   "veiculo": "Hora Brasil",
+   "titulo": "Universidade Federal oferece 1.330 vagas em graduação gratuita usando apenas a nota do Enem",
+   "url": "https://www.horabrasil.com.br/2026/12/24/universidade-federal-oferece-1-330-vagas-em-graduacao-gratuita-usando-apenas-a-nota-do-enem",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -571,16 +511,6 @@
    "veiculo": "Agência Sertão",
    "titulo": "Unifesspa reúne 23 vagas para professor substituto em cinco municípios do Pará",
    "url": "https://agenciasertao.com/concursos/noticias/unifesspa-23-vagas-professor-substituto-para",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-23",
-   "veiculo": "Hora Brasil",
-   "titulo": "Universidade Federal oferece 1.330 vagas em graduação gratuita usando apenas a nota do Enem",
-   "url": "https://www.horabrasil.com.br/2026/12/24/universidade-federal-oferece-1-330-vagas-em-graduacao-gratuita-usando-apenas-a-nota-do-enem",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -607,12 +537,12 @@
   {
    "fonte": "Bing",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-21",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
-   "resultado": "duplicada",
-   "motivo": ""
+   "data": "2026-12-28",
+   "veiculo": "atlaspublico",
+   "titulo": "As inscrições para 57 concursos e processos seletivos se encerram esta semana. Veja quais",
+   "url": "https://atlaspublico.com.br/boletins/as-inscricoes-para-57-concursos-e-processos-seletivos-se-115238",
+   "resultado": "candidata_sem_evidencia",
+   "motivo": "Sem menção institucional no título, resumo ou leitura; encaminhada ao diagnóstico técnico."
   },
   {
    "fonte": "Bing",
@@ -621,16 +551,6 @@
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
    "url": "https://diariodopara.com.br/concursos-e-empregos/para-tem-1-670-vagas-com-remuneracoes-de-ate-r-13-75396",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Bing",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-24",
-   "veiculo": "atlaspublico",
-   "titulo": "Concursos públicos abertos no Pará",
-   "url": "https://atlaspublico.com.br/concursos/pa",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -1147,10 +1067,110 @@
   {
    "fonte": "Correio de Carajás",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-21",
+   "data": "2026-12-19",
    "veiculo": "Correio de Carajás",
-   "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
-   "url": "https://correiodecarajas.com.br/verao-sob-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
+   "titulo": "Café natalino celebra a solidariedade na Unifesspa",
+   "url": "https://correiodecarajas.com.br/cafe-natalino-celebra-a-solidariedade-na-unifesspa",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-16",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Justiça revoga prisão de ex-nora suspeita de encomendar atentado contra empresária",
+   "url": "https://correiodecarajas.com.br/justica-revoga-prisao-de-ex-nora-suspeita-de-encomendar-atentado-contra-empresaria",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-11",
+   "veiculo": "Correio de Carajás",
+   "titulo": "MPPA e Unifesspa lançam cartilha sobre HIV para combater o preconceito",
+   "url": "https://correiodecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-sobre-hiv-para-combater-o-preconceito",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-08",
+   "veiculo": "Correio de Carajás",
+   "titulo": "De IA a saúde, Unifesspa avança em editais do CNPq",
+   "url": "https://correiodecarajas.com.br/de-ia-a-saude-unifesspa-avanca-em-editais-do-cnpq",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-04",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Unifesspa terá vestibular próprio para ingresso em 2027",
+   "url": "https://correiodecarajas.com.br/unifesspa-tera-vestibular-proprio-para-ingresso-em-2027",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-03",
+   "veiculo": "Correio de Carajás",
+   "titulo": "PDTSA celebra 15 anos de pesquisa e produção acadêmica na região",
+   "url": "https://correiodecarajas.com.br/pdtsa-celebra-15-anos-de-pesquisa-e-producao-academica-na-regiao",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-01",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Jornalismo da Unifesspa conquista seis prêmios em simpósio de comunicação no Maranhão",
+   "url": "https://correiodecarajas.com.br/jornalismo-da-unifesspa-conquista-seis-premios-em-simposio-de-comunicacao-no-maranhao",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-11-27",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Livro sobre presença feminina na política será lançado hoje",
+   "url": "https://correiodecarajas.com.br/livro-sobre-presenca-feminina-na-politica-sera-lancado-hoje",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-11-27",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Dilma recebe título de Doutora Honoris Causa da Unifesspa na China",
+   "url": "https://correiodecarajas.com.br/dilma-recebe-titulo-de-doutora-honoris-causa-da-unifesspa-na-china",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Correio de Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-11-26",
+   "veiculo": "Correio de Carajás",
+   "titulo": "Médico veterinário de 25 anos morre em acidente na Nova Marabá",
+   "url": "https://correiodecarajas.com.br/medico-veterinario-de-25-anos-morre-em-acidente-na-nova-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Canaã",
+   "consulta": "Unifesspa",
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa; veja prazos e links oficiais",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -1161,8 +1181,8 @@
    "veiculo": "Portal Canaã",
    "titulo": "Educação do DF abre concurso com 10.604 vagas para professores e gestores; inscrições em janeiro",
    "url": "https://portalcanaa.com.br/oportunidades/concursos/educacao-do-df-abre-concurso-com-10-604-vagas-para-professores-e-gestores-inscricoes-em-janeiro",
-   "resultado": "falso_positivo",
-   "motivo": "O texto da matéria não cita a Unifesspa."
+   "resultado": "duplicada",
+   "motivo": ""
   },
   {
    "fonte": "Portal Canaã",
@@ -1216,113 +1236,13 @@
   },
   {
    "fonte": "Portal Canaã",
-   "consulta": "Unifesspa",
-   "data": "2026-12-21",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
    "veiculo": "Portal Canaã",
-   "titulo": "Unifesspa abre 1.330 vagas de graduação pelo Enem; inscrição gratuita vai até 11 de janeiro",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/unifesspa-abre-1-330-vagas-de-graduacao-pelo-enem-inscricao-gratuita-vai-ate-11-de-janeiro",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa; veja prazos e links oficiais",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
    "resultado": "duplicada",
    "motivo": ""
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-19",
-   "veiculo": "Portal Canaã",
-   "titulo": "Retificação amplia para 23 vagas seleção da Unifesspa e inscrições começam dia 21",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/retificacao-amplia-para-23-vagas-selecao-da-unifesspa-e-inscricoes-comecam-dia-21",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-15",
-   "veiculo": "Portal Canaã",
-   "titulo": "Unifesspa abre inscrições para 20 professores substitutos em Marabá e região, com salário de até R$ 8,3 mil",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/unifesspa-abre-inscricoes-para-20-professores-substitutos-em-maraba-e-regiao-com-salario-de-ate-r-83-mil",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-13",
-   "veiculo": "Portal Canaã",
-   "titulo": "Concursos na região de Carajás: Ufra, Guarda de Marabá e Unifesspa somam 166 vagas",
-   "url": "https://portalcanaa.com.br/oportunidades/concursos/concursos-na-regiao-de-carajas-ufra-guarda-de-maraba-e-unifesspa-somam-166-vagas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-09-12",
-   "veiculo": "Portal Canaã",
-   "titulo": "Canaã avança para receber a UFRA e projeta implantação do curso de Medicina",
-   "url": "https://portalcanaa.com.br/para/canaa-avanca-para-receber-a-ufra-e-projeta-implantacao-do-curso-de-medicina",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-07-23",
-   "veiculo": "Portal Canaã",
-   "titulo": "Unifesspa anuncia resultado final do processo seletivo 2026 de Canaã",
-   "url": "https://portalcanaa.com.br/canaa-dos-carajas/unifesspa-anuncia-resultado-final-do-processo-seletivo-2026",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-07-14",
-   "veiculo": "Portal Canaã",
-   "titulo": "Canaã dos Carajás entra na era da Inteligência Artificial com bacharelado autorizado pelo MEC",
-   "url": "https://portalcanaa.com.br/canaa-dos-carajas/canaa-dos-carajas-entra-na-era-da-inteligencia-artificial-com-bacharelado-autorizado-pelo-mec",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-05-07",
-   "veiculo": "Portal Canaã",
-   "titulo": "Em ritmo de cidade universitária, Canaã dos Carajás realiza aulões preparatórios para o Processo Seletivo 2026 da Unifesspa",
-   "url": "https://portalcanaa.com.br/canaa-dos-carajas/em-ritmo-de-cidade-universitaria-canaa-dos-carajas-realiza-auloes-preparatorios-para-o-processo-seletivo-2026-da-unifesspa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-04-24",
-   "veiculo": "Portal Canaã",
-   "titulo": "Para ficar na história: Canaã dos Carajás realiza primeira Aula Magna do Mestrado em Letras",
-   "url": "https://portalcanaa.com.br/canaa-dos-carajas/para-ficar-na-historia-canaa-dos-carajas-realiza-primeira-aula-magna-do-mestrado-em-letras",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-04-23",
-   "veiculo": "Portal Canaã",
-   "titulo": "Inscrições Abertas: Unifesspa oferece vagas para Direito e Engenharias em Canaã dos Carajás",
-   "url": "https://portalcanaa.com.br/oportunidades/inscricoes-abertas-unifesspa-oferece-vagas-para-direito-e-engenharias-em-canaa-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Portal Canaã",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-04-23",
-   "veiculo": "Portal Canaã",
-   "titulo": "Inscrições abertas: veja como se inscrever nos cursos de Direito e Engenharias em Canaã dos Carajás",
-   "url": "https://portalcanaa.com.br/para/inscricoes-abertas-veja-como-se-inscrever-nos-cursos-de-direito-e-engenharias-em-canaa-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
   },
   {
    "fonte": "Portal Pebão",
@@ -1701,8 +1621,98 @@
    "veiculo": "Portal Debate Carajás",
    "titulo": "Unifesspa abre inscrições para 23 vagas de professor em Marabá e mais três cidades",
    "url": "https://debatecarajas.com.br/unifesspa-abre-inscricoes-para-23-vagas-de-professor-em-maraba-e-mais-tres-cidades",
-   "resultado": "duplicada",
-   "motivo": ""
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-17",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Justiça revoga prisão de mulher investigada por mandar matar a ex-sogra em Marabá",
+   "url": "https://debatecarajas.com.br/justica-revoga-prisao-de-mulher-investigada-por-mandar-matar-a-ex-sogra-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-12",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "MPPA e Unifesspa lançam cartilha de combate ao preconceito contra pessoas com HIV em Marabá",
+   "url": "https://debatecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-de-combate-ao-preconceito-contra-pessoas-com-hiv-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-08",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Projetos da Unifesspa preveem R$ 473 mil para pesquisas em saúde e tecnologia",
+   "url": "https://debatecarajas.com.br/projetos-da-unifesspa-preveem-r-473-mil-para-pesquisas-em-saude-e-tecnologia",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-05",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Unifesspa deixa o Sisu e anuncia seleção própria com 1.360 vagas para 2027",
+   "url": "https://debatecarajas.com.br/unifesspa-deixa-o-sisu-e-anuncia-selecao-propria-com-1-360-vagas-para-2027",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-04",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Dia D do Dezembro Vermelho ocorre com grande ação e Carreta da Mulher em Marabá",
+   "url": "https://debatecarajas.com.br/dia-d-do-dezembro-vermelho-ocorre-com-grande-acao-e-carreta-da-mulher-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-12-04",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Unifesspa celebra 15 anos de programa de pós-graduação em Marabá",
+   "url": "https://debatecarajas.com.br/unifesspa-celebra-15-anos-de-programa-de-pos-graduacao-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-11-26",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marabá",
+   "url": "https://debatecarajas.com.br/veterinario-de-25-anos-morre-apos-carro-colidir-contra-poste-na-br-222-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-11-18",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Comissão da Mulher debate aumento de casos de feminicídio em Marabá",
+   "url": "https://debatecarajas.com.br/comissao-da-mulher-debate-aumento-de-casos-de-feminicidio-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Unifesspa",
+   "data": "2026-11-17",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Marabá terá unidade de referência para atendimento à população trans",
+   "url": "https://debatecarajas.com.br/maraba-tera-unidade-de-referencia-para-atendimento-a-populacao-trans",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
   },
   {
    "fonte": "Portal Debate Carajás",
@@ -1711,8 +1721,98 @@
    "veiculo": "Portal Debate Carajás",
    "titulo": "Unifesspa abre inscrições para 23 vagas de professor em Marabá e mais três cidades",
    "url": "https://debatecarajas.com.br/unifesspa-abre-inscricoes-para-23-vagas-de-professor-em-maraba-e-mais-tres-cidades",
-   "resultado": "duplicada",
-   "motivo": ""
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-17",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Justiça revoga prisão de mulher investigada por mandar matar a ex-sogra em Marabá",
+   "url": "https://debatecarajas.com.br/justica-revoga-prisao-de-mulher-investigada-por-mandar-matar-a-ex-sogra-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-12",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "MPPA e Unifesspa lançam cartilha de combate ao preconceito contra pessoas com HIV em Marabá",
+   "url": "https://debatecarajas.com.br/mppa-e-unifesspa-lancam-cartilha-de-combate-ao-preconceito-contra-pessoas-com-hiv-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-08",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Projetos da Unifesspa preveem R$ 473 mil para pesquisas em saúde e tecnologia",
+   "url": "https://debatecarajas.com.br/projetos-da-unifesspa-preveem-r-473-mil-para-pesquisas-em-saude-e-tecnologia",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-05",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Unifesspa deixa o Sisu e anuncia seleção própria com 1.360 vagas para 2027",
+   "url": "https://debatecarajas.com.br/unifesspa-deixa-o-sisu-e-anuncia-selecao-propria-com-1-360-vagas-para-2027",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-04",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Unifesspa celebra 15 anos de programa de pós-graduação em Marabá",
+   "url": "https://debatecarajas.com.br/unifesspa-celebra-15-anos-de-programa-de-pos-graduacao-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-11-26",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marabá",
+   "url": "https://debatecarajas.com.br/veterinario-de-25-anos-morre-apos-carro-colidir-contra-poste-na-br-222-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-11-18",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Comissão da Mulher debate aumento de casos de feminicídio em Marabá",
+   "url": "https://debatecarajas.com.br/comissao-da-mulher-debate-aumento-de-casos-de-feminicidio-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-11-17",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Marabá terá unidade de referência para atendimento à população trans",
+   "url": "https://debatecarajas.com.br/maraba-tera-unidade-de-referencia-para-atendimento-a-populacao-trans",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
+  },
+  {
+   "fonte": "Portal Debate Carajás",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-11-13",
+   "veiculo": "Portal Debate Carajás",
+   "titulo": "Operação Duque prende seis pessoas e investiga atentado contra empresária e assassinato de jovem em Marabá",
+   "url": "https://debatecarajas.com.br/operacao-duque-prende-seis-pessoas-e-investiga-atentado-contra-empresaria-e-assassinato-de-jovem-em-maraba",
+   "resultado": "fora_intervalo",
+   "motivo": "Data fora do intervalo solicitado."
   },
   {
    "fonte": "Pebinha de Açúcar",
@@ -1917,1852 +2017,52 @@
   {
    "fonte": "Fato Regional",
    "consulta": "Unifesspa",
-   "data": "2026-11-19",
-   "veiculo": "Fato Regional",
-   "titulo": "Mário da Saúde articula mais de R$ 4 milhões em emendas para São Félix do Xingu e garante avanços em projetos para saúde e esporte",
-   "url": "https://fatoregional.com.br/mario-da-saude-emendas-sao-felix-do-xingu-brasilia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2026-09-28",
-   "veiculo": "Fato Regional",
-   "titulo": "Inscrições para mestrado da Unifesspa em tecnologias para mineração termina nesta quarta-feira",
-   "url": "https://fatoregional.com.br/inscricoes-para-mestrado-da-unifesspa-em-tecnologias-para-mineracao-termina-nesta-quarta-feira",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2026-05-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Cacau movimenta bilhões no Pará e impulsiona avanço da bioeconomia no Sul do Estado, aponta estudo da Fapespa",
-   "url": "https://fatoregional.com.br/cacau-movimenta-bilhoes-no-para-e-impulsiona-avanco-da-bioeconomia-no-sul-do-estado-aponta-estudo-da-fapespa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2026-02-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Ministro da Educação visita Unifesspa para inaugurar estruturas em Santana do Araguaia e autorizar curso de Medicina em Marabá",
-   "url": "https://fatoregional.com.br/ministro-da-educacao-visita-unifesspa-para-inaugurar-estruturas-em-santana-do-araguaia-e-autorizar-curso-de-medicina-em-maraba",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2026-02-06",
-   "veiculo": "Fato Regional",
-   "titulo": "Sisu 2026 aprova quase 2,5 mil candidatos no Pará e preenche todas as vagas",
-   "url": "https://fatoregional.com.br/sisu-2026-aprova-quase-25-mil-candidatos-no-para-e-preenche-todas-as-vagas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2026-01-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Sisu 2026: Pará terá cerca de 2,5 mil vagas em universidades federais",
-   "url": "https://fatoregional.com.br/sisu-2026-para-tera-cerca-de-25-mil-vagas-em-universidades-federais",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-10-24",
-   "veiculo": "Fato Regional",
-   "titulo": "PIB do Pará cresce 6,23% em 2025 e supera média nacional; agropecuária impulsiona economia",
-   "url": "https://fatoregional.com.br/pib-do-para-cresce-623-em-2025-e-supera-media-nacional-agropecuaria-impulsiona-economia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-07-25",
-   "veiculo": "Fato Regional",
-   "titulo": "Homem é detido por desobediência e ameaças dentro da Unifesspa em Xinguara",
-   "url": "https://fatoregional.com.br/homem-e-detido-por-desobediencia-e-ameacas-dentro-da-unifesspa-em-xinguara",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-06-24",
-   "veiculo": "Fato Regional",
-   "titulo": "Mário da Saúde, prefeito Fabricio e Joaquim Passarinho garantem mais de R$ 3,3 milhões em investimentos para São Félix do Xingu",
-   "url": "https://fatoregional.com.br/mario-da-saude-prefeito-fabricio-e-joaquim-passarinho-garantem-mais-de-r-33-milhoes-em-investimentos-para-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-06-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Sessão Especial na Alepa apoia criação da Universidade Estadual do Sul e Sudeste do Pará",
-   "url": "https://fatoregional.com.br/sessao-especial-na-alepa-apoia-criacao-da-universidade-estadual-do-sul-e-sudeste-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-04-04",
-   "veiculo": "Fato Regional",
-   "titulo": "Prefeito Osvaldinho e secretária Janaína encerram agenda em Brasília, reforçando parcerias e conquistando melhorias para Xinguara",
-   "url": "https://fatoregional.com.br/prefeito-osvaldinho-e-secretaria-janaina-encerram-agenda-em-brasilia-reforcando-parcerias-e-conquistando-melhorias-para-xinguara",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-04-02",
-   "veiculo": "Fato Regional",
-   "titulo": "VÍDEO: Em agenda com deputado Passarinho, prefeito Osvaldinho e secretária Janaína conseguem R$ 2,7 milhões em emendas para Xinguara",
-   "url": "https://fatoregional.com.br/video-em-agenda-com-deputado-passarinho-prefeito-osvaldinho-e-secretaria-janaina-conseguem-r-27-milhoes-em-emendas-para-xinguara",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-03-20",
-   "veiculo": "Fato Regional",
-   "titulo": "Em Brasília, prefeito Fabrício e vereadores de São Félix do Xingu conquistam recursos para saúde e infraestrutura",
-   "url": "https://fatoregional.com.br/em-brasilia-prefeito-fabricio-e-vereadores-conquistam-recursos-para-saude-e-infraestrutura-de-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-02-21",
-   "veiculo": "Fato Regional",
-   "titulo": "Secretário José Leite faz balanço da Jornada Pedagógica de Ourilândia: ‘Educação 5S, a escola no coração’",
-   "url": "https://fatoregional.com.br/secretario-jose-leite-faz-balanco-da-jornada-pedagogica-de-ourilandia-com-a-escola-no-coracao",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2025-02-20",
-   "veiculo": "Fato Regional",
-   "titulo": "2º dia da Jornada Pedagógica 2025 traz especialista em educação de tempo integral a Ourilândia",
-   "url": "https://fatoregional.com.br/2o-dia-da-jornada-pedagogica-2025-traz-especialista-em-educacao-de-tempo-integral-a-ourilandia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-09-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Estação Conhecimento Tucumã realiza 2ª Feira das Profissões no dia 21 de setembro",
-   "url": "https://fatoregional.com.br/estacao-conhecimento-tucuma-realiza-2a-feira-das-profissoes-no-dia-21-de-setembro",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-26",
-   "veiculo": "Fato Regional",
-   "titulo": "PF cumpre mandado de busca e apreensão em Ourilândia do Norte para investigar suposto pedófilo",
-   "url": "https://fatoregional.com.br/pf-cumpre-mandado-de-busca-e-apreensao-em-ourilandia-do-norte-para-investigar-suposto-pedofilo",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-24",
-   "veiculo": "Fato Regional",
-   "titulo": "Menino de 11 anos morre durante reação a assalto em chácara na vila Sudoeste, na zona rural de São Félix do Xingu",
-   "url": "https://fatoregional.com.br/menino-de-11-anos-morre-durante-reacao-a-assalto-em-chacara-na-vila-sudoeste-na-zona-rural-de-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-24",
-   "veiculo": "Fato Regional",
-   "titulo": "Júri condena criminosos pelo assassinato de Gustavo Murari, em Tucumã; saiba a pena de cada um",
-   "url": "https://fatoregional.com.br/juri-condena-criminosos-pelo-assassinato-de-gustavo-murari-em-tucuma-saiba-a-pena-de-cada-um",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-23",
-   "veiculo": "Fato Regional",
-   "titulo": "VÍDEO: câmera registra rapaz sendo roubado e agredido por dois homens, no setor Alecrim, em São Félix do Xingu",
-   "url": "https://fatoregional.com.br/video-camera-registra-rapaz-sendo-roubado-e-agredido-por-dois-homens-no-setor-alecrim-em-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-23",
-   "veiculo": "Fato Regional",
-   "titulo": "VÍDEO: mototaxista morre após ser atropelado por caminhonete, em Ourilândia do Norte",
-   "url": "https://fatoregional.com.br/mototaxista-morre-apos-ser-atropelado-por-caminhonete-em-ourilandia-do-norte",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-23",
-   "veiculo": "Fato Regional",
-   "titulo": "MPPA instaura inquérito civil para apurar prejuízos causados a clientes do Banpará por falha de 4 dias",
-   "url": "https://fatoregional.com.br/mppa-instaura-inquerito-civil-para-apurar-prejuizos-causados-a-clientes-do-banpara-por-falha-de-4-dias",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-23",
-   "veiculo": "Fato Regional",
-   "titulo": "Com investimentos do Governo Federal, Brasil inaugura fábrica de medicamentos para diabetes e obesidade",
-   "url": "https://fatoregional.com.br/com-investimentos-do-governo-federal-brasil-inaugura-fabrica-de-medicamentos-para-diabetes-e-obesidade",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-08-23",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa inicia curso de Licenciatura Intercultural Indígena, na aldeia Kayapó Gorotire, em Cumaru do Norte",
-   "url": "https://fatoregional.com.br/unifesspa-inicia-curso-de-licenciatura-intercultural-indigena-na-aldeia-kayapo-gorotire-em-cumaru-do-norte",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Projeto de lei prevê atendimento on-line pelo SUS para gestantes em zonas rurais",
-   "url": "https://fatoregional.com.br/projeto-de-lei-preve-atendimento-on-line-pelo-sus-para-gestantes-em-zonas-rurais",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Na madrugada, ‘Índio’ é morto a tiros no setor Aripuanã, em Redenção",
-   "url": "https://fatoregional.com.br/na-madrugada-indio-e-morto-a-tiros-no-setor-aripuana-em-redencao",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Câmara aprova PEC que facilita o refinanciamento de dívidas de partidos políticos",
-   "url": "https://fatoregional.com.br/camara-aprova-pec-que-facilita-o-refinanciamento-de-dividas-de-partidos-politicos",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Ufra abre Processo Seletivo Especial para 337 vagas remanescentes do Sisu e Prosel",
-   "url": "https://fatoregional.com.br/ufra-abre-processo-seletivo-especial-para-337-vagas-remanescentes-do-sisu-prosel",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Reoneração gradual da folha de pagamentos de 17 setores da economia será votada no Senado",
-   "url": "https://fatoregional.com.br/reoneracao-gradual-da-folha-de-pagamentos-de-17-setores-da-economia-sera-votada-no-senado",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Bloqueio na BR-230 causa engarrafamento de 2 Km entre Marabá e São João do Araguaia",
-   "url": "https://fatoregional.com.br/bloqueio-na-br-230-causa-engarrafamento-de-2-km-entre-maraba-e-sao-joao-do-araguaia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Casa da Cultura de Canaã dos Carajás, no sul do Pará, lança nova edição do Edital “Apoia” nesta terça-feira (16)",
-   "url": "https://fatoregional.com.br/casa-da-cultura-de-canaa-dos-carajas-no-sul-do-para-lanca-nova-edicao-do-edital-apoia-nesta-terca-feira-16",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-07-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa define novo calendário acadêmico após greve; confira as datas completas",
-   "url": "https://fatoregional.com.br/unifesspa-define-novo-calendario-academico-apos-greve-confira-as-datas-completas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-05-21",
-   "veiculo": "Fato Regional",
-   "titulo": "Polícia Federal identifica outra fraude contra o Enem em Marabá e inicia nova fase da operação ‘Passe Livre’",
-   "url": "https://fatoregional.com.br/policia-federal-identifica-outra-fraude-contra-o-enem-em-maraba-e-inicia-nova-fase-da-operacao-passe-livre",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-04-24",
-   "veiculo": "Fato Regional",
-   "titulo": "Caderno pedagógico vai apoiar professores no combate ao racismo em escolas de Tucumã, Ourilândia e mais 6 municípios do Pará",
-   "url": "https://fatoregional.com.br/caderno-pedagogico-vai-apoiar-professores-no-combate-ao-racismo-em-escolas-de-tucuma-ourilandia-e-mais-6-municipios-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-03-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Piquiatuba Táxi Aéreo, investigada por garimpo em terra indígena, tem contrato com o Governo Federal para o DSEI Kayapó em Redenção",
-   "url": "https://fatoregional.com.br/piquiatuba-taxi-aereo-investigada-por-garimpo-em-terra-indigena-tem-contrato-com-o-governo-federal-para-o-dsei-kayapo-em-redencao",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-03-13",
-   "veiculo": "Fato Regional",
-   "titulo": "STF e Governo Federal fazem ‘devolução simbólica’ da Apyterewa a indígenas Parakanã; famílias expulsas vivem em condições precárias",
-   "url": "https://fatoregional.com.br/stf-e-governo-federal-fazem-devolucao-simbolica-da-apyterewa-a-indigenas-parakana-familias-expulsas-vivem-em-condicoes-precarias",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-03-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Prefeito João Cleber e vereadora Adriana Torres acompanham início de nova etapa das obras da ponte sobre o rio Fresco, em São Félix do Xingu",
-   "url": "https://fatoregional.com.br/prefeito-joao-cleber-e-vereadora-adriana-torres-acompanham-inicio-de-nova-etapa-das-obras-da-ponte-sobre-o-rio-fresco-em-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-03-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Instituto Tecnológico Vale e Unifesspa descobrem bactéria em Paragominas que pode combater herpes e câncer de mama",
-   "url": "https://fatoregional.com.br/instituto-tecnologico-vale-e-unifesspa-descobrem-bacteria-em-paragominas-que-pode-combater-herpes-e-cancer-de-mama",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-03-06",
-   "veiculo": "Fato Regional",
-   "titulo": "PT lança pré-candidatura de José Davi Passos para disputar a prefeitura de Xinguara pela esquerda contra Osvaldinho",
-   "url": "https://fatoregional.com.br/pt-lanca-pre-candidatura-de-jose-davi-passos-para-disputar-a-prefeitura-de-xinguara-pela-esquerda-contra-osvaldinho",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-25",
-   "veiculo": "Fato Regional",
-   "titulo": "Inscrições no Sisu 2024 encerram nesta quinta-feira (25); Unifesspa tem vagas para São Félix do Xingu, Xinguara e Santana do Araguaia",
-   "url": "https://fatoregional.com.br/inscricoes-no-sisu-2024-nesta-quinta-feira-25-unifesspa-tem-vagas-para-sao-felix-do-xingu-xinguara-e-santana-do-araguaia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-19",
-   "veiculo": "Fato Regional",
-   "titulo": "Projeto do prefeito João Cleber apoia pecuaristas de São Félix do Xingu na melhoria genéticas dos rebanhos",
-   "url": "https://fatoregional.com.br/projeto-do-prefeito-joao-cleber-apoia-pecuaristas-de-sao-felix-do-xingu-na-melhoria-geneticas-dos-rebanhos",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-19",
-   "veiculo": "Fato Regional",
-   "titulo": "Vale se une à iniciativa 1 Trillion Trees, que visa plantar 1 trilhão de árvores no planeta até 2030",
-   "url": "https://fatoregional.com.br/vale-se-une-a-iniciativa-1-trillion-trees-que-visa-plantar-1-trilhao-de-arvores-no-planeta-ate-2030",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-18",
-   "veiculo": "Fato Regional",
-   "titulo": "Professores da rede estadual do Pará entram em estado de greve após assembleia convocada pelo Sintepp",
-   "url": "https://fatoregional.com.br/professores-da-rede-estadual-do-para-entram-em-estado-de-greve-apos-assembleia-convocada-pelo-sintepp",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-18",
-   "veiculo": "Fato Regional",
-   "titulo": "Prefeitura de Ourilândia do Norte vai reajustar salários de professores em até 18,57%",
-   "url": "https://fatoregional.com.br/prefeitura-de-ourilandia-vai-reajustar-salarios-de-professores-em-ate-18-75",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Estudantes terão poupança para concluir o ensino médio e incentivo financeiro para fazer o Enem",
-   "url": "https://fatoregional.com.br/estudantes-terao-poupanca-para-concluir-o-ensino-medio-e-incentivo-financeiro-para-fazer-o-enem",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Criminosos tacam fogo em escola rural de Anapu e estabelecimento é destruído pelo incêndio",
-   "url": "https://fatoregional.com.br/criminosos-tacam-fogo-em-escola-rural-de-anapu-e-estabelecimento-e-destruido-pelo-incendio",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Gestão do prefeito João Cleber avança com obras de pavimentação em São Félix do Xingu",
-   "url": "https://fatoregional.com.br/gestao-do-prefeito-joao-cleber-avanca-com-obras-de-pavimentacao-em-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-16",
-   "veiculo": "Fato Regional",
-   "titulo": "TRT-8 realiza programação de combate ao trabalho escravo em Redenção, Marabá e Belém",
-   "url": "https://fatoregional.com.br/trt-8-realiza-programacao-de-combate-ao-trabalho-escravo-em-redencao-maraba-e-belem",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Lei proposta pelo deputado Torrinho Torres e sancionada pelo governador Helder reconhece Aspop como entidade de utilidade pública",
-   "url": "https://fatoregional.com.br/lei-proposta-pelo-deputado-torrinho-torres-e-sancionada-pelo-governador-helder-reconhece-aspop-como-entidade-de-utilidade-publica",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2024-01-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Projeto da Unifesspa pesquisa futuro do sul e sudeste do Pará após mineração e políticas públicas para municípios",
-   "url": "https://fatoregional.com.br/projeto-da-unifesspa-pesquisa-futuro-do-sul-e-sudeste-do-para-apos-mineracao-e-politicas-publicas-para-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-12-23",
-   "veiculo": "Fato Regional",
-   "titulo": "São Félix do Xingu teve ano marcado por grandes obras de infraestrutura e integração dos distritos, analisa prefeito João Cleber",
-   "url": "https://fatoregional.com.br/sao-felix-do-xingu-teve-ano-marcado-por-grandes-obras-de-infraestrutura-e-integracao-dos-distritos-analisa-prefeito-joao-cleber",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-12-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Homem é preso em Redenção por suspeita de fraudar carteiras de pescador profissional",
-   "url": "https://fatoregional.com.br/homem-e-preso-em-redencao-por-suspeita-de-fraudar-carteiras-de-pescador-profissional",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-12-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Gambiarra fiscal não funciona e ônibus é apreendido pela Sefa em Conceição do Araguaia",
-   "url": "https://fatoregional.com.br/gambiarra-fiscal-nao-funciona-e-onibus-e-apreendido-pela-sefa-em-conceicao-do-araguaia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-12-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Suspeito de ser o maior desmatador da APA Triunfo do Xingu é preso em São Félix do Xingu",
-   "url": "https://fatoregional.com.br/suspeito-de-ser-o-maior-desmatador-da-apa-triunfo-do-xingu-e-preso-em-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-12-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Dr. Celso entrega Auxílio Natalino de R$ 300 a 1,5 mil famílias de Tucumã",
-   "url": "https://fatoregional.com.br/dr-celso-entrega-auxilio-natalino-de-r-300-a-15-mil-familias-de-tucuma",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-12-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Motociclista de 18 anos morre ao colidir com caminhão na BR-155, em Rio Maria",
-   "url": "https://fatoregional.com.br/motociclista-de-18-anos-morre-ao-colidir-com-caminhao-na-br-155-em-rio-maria",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-12-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa publica edital com 1.360 vagas para o Sisu 2024; confira os cursos e cronograma",
-   "url": "https://fatoregional.com.br/unifesspa-publica-edital-com-1-360-vagas-para-o-sisu-2024-confira-os-cursos-e-cronograma",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-11-01",
-   "veiculo": "Fato Regional",
-   "titulo": "Ministro Barroso, do STF, rejeita pedido de permanência de famílias na Apyterewa",
-   "url": "https://fatoregional.com.br/ministro-barroso-do-stf-rejeita-pedido-de-permanencia-de-familias-na-apyterewa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-11-01",
-   "veiculo": "Fato Regional",
-   "titulo": "Mulher presa por suspeita de matar companheiro em São Félix do Xingu é liberada após imagens levarem a outra linha de investigação",
-   "url": "https://fatoregional.com.br/mulher-presa-por-suspeita-de-matar-companheiro-em-sao-felix-do-xingu-e-liberada-apos-imagens-levarem-a-outra-linha-de-investigacao",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-10-31",
-   "veiculo": "Fato Regional",
-   "titulo": "Usina de asfalto da Prefeitura de Ourilândia do Norte segue atuando a todo vapor e pavimentação dos setores Joel Hermógenes e Dra. Márcia está perto da conclusão",
-   "url": "https://fatoregional.com.br/usina-de-asfalto-da-prefeitura-de-ourilandia-do-norte-segue-atuando-a-todo-vapor-e-pavimentacao-dos-setores-joel-hermogenes-e-dra-marcia-esta-perto-da-conclusao",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-10-31",
-   "veiculo": "Fato Regional",
-   "titulo": "Deputado Torrinho e vereador Gonçalo buscam abertura de curso de Direito pela Unifesspa para São Félix do Xingu",
-   "url": "https://fatoregional.com.br/deputado-torrinho-e-vereador-goncalo-buscam-abertura-de-curso-de-direito-pela-unifesspa-para-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-10-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Estação Conhecimento realiza 1ª Feira das Profissões para estudantes de Tucumã e Ourilândia do Norte",
-   "url": "https://fatoregional.com.br/estacao-conhecimento-realiza-1a-feira-das-profissoes-para-estudantes-de-tucuma-e-ourilandia-do-norte",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-14",
-   "veiculo": "Fato Regional",
-   "titulo": "Cigarro eletrônico de maconha: Receita Federal faz apreensão incomum nos Correios em Belém",
-   "url": "https://fatoregional.com.br/cigarro-eletronico-de-maconha-receita-federal-faz-apreensao-incomum-nos-correios-em-belem",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-14",
-   "veiculo": "Fato Regional",
-   "titulo": "Mais 11 mil crianças não receberam o nome do pai nos últimos 12 meses no Pará; saiba como reconhecer a paternidade",
-   "url": "https://fatoregional.com.br/mais-11-mil-criancas-nao-receberam-o-nome-do-pai-nos-ultimos-12-meses-no-para-saiba-como-reconhecer-a-paternidade",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-14",
-   "veiculo": "Fato Regional",
-   "titulo": "Expotuor 2023 foi sucesso com apoio das prefeituras de Tucumã e Ourilândia do Norte, avalia Francival Cassiano",
-   "url": "https://fatoregional.com.br/expotuor-2023-foi-sucesso-com-apoio-das-prefeituras-de-tucuma-e-ourilandia-do-norte-avalia-francival-cassiano",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-14",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa abre processo seletivo com 48 vagas para professor substituto e salários de até R$ 6,3 mil; veja o edital",
-   "url": "https://fatoregional.com.br/unifesspa-abre-processo-seletivo-com-48-vagas-para-professor-substituto-e-salarios-de-ate-r-63-mil-veja-o-edital",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Dupla armada é presa pela PM com arma de fogo e simulacro em Canaã dos Carajás",
-   "url": "https://fatoregional.com.br/dupla-armada-e-presa-pela-pm-com-arma-de-fogo-e-simulacro-em-canaa-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa: inscrições para processo seletivo especial com 70 vagas para Licenciatura em Educação do Campo seguem até 24 de agosto; veja o edital",
-   "url": "https://fatoregional.com.br/unifesspa-inscricoes-para-processo-seletivo-especial-com-70-vagas-para-licenciatura-em-educacao-do-campo-seguem-ate-24-de-agosto-veja-o-edital",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Em Belém, prefeito Dr. Celso assina acordo de cooperação entre Tucumã e Sedeme",
-   "url": "https://fatoregional.com.br/em-belem-prefeito-dr-celso-assina-acordo-de-cooperacao-entre-tucuma-e-sedeme",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-08-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Torneio de Pesca Esportiva movimenta São Félix do Xingu nesta sexta e sábado",
-   "url": "https://fatoregional.com.br/torneio-de-pesca-esportiva-movimenta-sao-felix-do-xingu-nesta-sexta-e-sabado",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-07-11",
-   "veiculo": "Fato Regional",
-   "titulo": "Suspeito de estupro é preso em Novo Repartimento; mãe da vítima também é presa por omissão",
-   "url": "https://fatoregional.com.br/suspeito-de-estupro-e-preso-em-novo-repartimento-mae-da-vitima-tambem-e-presa-por-omissao",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-07-11",
-   "veiculo": "Fato Regional",
-   "titulo": "VÍDEO: Prefeito João Cleber vistoria obras do Terminal Rodoviário de São Félix do Xingu, o mais moderno do sul do Pará",
-   "url": "https://fatoregional.com.br/video-prefeito-joao-cleber-vistoria-obras-do-terminal-rodoviario-de-sao-felix-do-xingu-o-mais-moderno-do-sul-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-07-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Prefeitura de São Félix do Xingu agiliza tratativas para unidades de conservação e investimento em ecoturismo",
-   "url": "https://fatoregional.com.br/prefeitura-de-sao-felix-do-xingu-agiliza-tratativas-para-unidades-de-conservacao-e-investimento-em-ecoturismo",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2023-01-25",
-   "veiculo": "Fato Regional",
-   "titulo": "Pará recebe final da Superliga Universitária de 26 a 29 de janeiro",
-   "url": "https://fatoregional.com.br/para-recebe-final-da-superliga-universitaria-de-26-a-29-de-janeiro",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-10-25",
-   "veiculo": "Fato Regional",
-   "titulo": "Forma Pará abre processo seletivo para cursos de Direito e Administração; veja",
-   "url": "https://fatoregional.com.br/forma-para-abre-processo-seletivo-para-cursos-de-direito-e-administracao-veja",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-09-08",
-   "veiculo": "Fato Regional",
-   "titulo": "Edital do IFPA efetiva universalização do programa Forma Pará",
-   "url": "https://fatoregional.com.br/edital-do-ifpa-efetiva-universalizacao-do-programa-forma-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-09-02",
-   "veiculo": "Fato Regional",
-   "titulo": "UEPA, IFPA e UNIFESSPA realizam Feira de Profissões, em Marabá",
-   "url": "https://fatoregional.com.br/uepa-ifpa-e-unifesspa-realizam-feira-de-profissoes-em-maraba",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-08-19",
-   "veiculo": "Fato Regional",
-   "titulo": "Carreta com projeto de capacitação em geração de energia renovável passará pela Unifesspa",
-   "url": "https://fatoregional.com.br/carreta-com-projeto-de-capacitacao-em-geracao-de-energia-renovavel-passara-pela-unifesspa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-04-28",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa realiza Processo Seletivo para Arquitetura e Urbanismo em Canaã",
-   "url": "https://fatoregional.com.br/unifesspa-realiza-processo-seletivo-para-arquitetura-e-urbanismo-em-canaa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-04-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Forma Pará abre inscrições para 150 vagas no ensino superior em três municípios",
-   "url": "https://fatoregional.com.br/forma-para-abre-inscricoes-para-150-vagas-no-ensino-superior-em-tres-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-04-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa divulga edital para professor do magistério",
-   "url": "https://fatoregional.com.br/o-concurso-e-destinado-ao-preenchimento-de-vagas-distribuidas-no-campus-de-maraba-xinguara-sao-felix-do-xingu-e-santana-do-araguaia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-03-21",
-   "veiculo": "Fato Regional",
-   "titulo": "Forma Pará abre inscrições para 1.210 vagas em 24 municípios",
-   "url": "https://fatoregional.com.br/forma-para-abre-inscricoes-para-1-210-vagas-em-24-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-03-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa encerra nesta terça (15) prazo de inscrição para Processo Seletivo",
-   "url": "https://fatoregional.com.br/unifesspa-encerra-nesta-terca-15-prazo-de-inscricao-para-processo-seletivo",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-02-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Forma Pará abre inscrições para vagas remanescentes de Geologia em Ourilândia",
-   "url": "https://fatoregional.com.br/forma-para-abre-inscricoes-para-vagas-remanescentes-de-geologia-em-ourilandia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-02-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Canaã: Unifesspa convoca candidatos aprovados no 2º Processo Seletivo de 2021",
-   "url": "https://fatoregional.com.br/canaa-unifesspa-convoca-candidatos-aprovados-no-2o-processo-seletivo-de-2021",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2022-02-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Pará tem 3.855 vagas para estudantes em 13 municípios no Sisu 2022",
-   "url": "https://fatoregional.com.br/para-tem-3-855-vagas-para-estudantes-em-13-municipios-no-sisu-2022",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-12-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa apresenta projeto que estuda a situação econômica do sudeste paraense",
-   "url": "https://fatoregional.com.br/unifesspa-apresenta-projeto-que-estuda-a-situacao-economica-do-sudeste-paraense",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-11-24",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa publica novo cronograma para vestibular de Canaã dos Carajás",
-   "url": "https://fatoregional.com.br/unifesspa-publica-novo-cronograma-para-vestibular-de-canaa-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-10-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Casa da Cultura de Canaã promove palestra sobre produção literária do sul e sudeste do Pará",
-   "url": "https://fatoregional.com.br/casa-da-cultura-de-canaa-promove-palestra-sobre-producao-literaria-do-sul-e-sudeste-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-10-08",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa abre inscrições para 170 vagas de cinco cursos superiores em Canaã dos Carajás",
-   "url": "https://fatoregional.com.br/unifesspa-abre-inscricoes-para-170-vagas-de-cinco-cursos-superiores-em-canaa-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-10-05",
-   "veiculo": "Fato Regional",
-   "titulo": "Pesquisadora da Unifesspa afirma que não há casos de doença da urina preta na bacia Araguaia-Tocantins",
-   "url": "https://fatoregional.com.br/pesquisadora-da-unifesspa-afirma-que-nao-ha-casos-de-doenca-da-urina-preta-na-bacia-araguaia-tocantins",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-09-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa entrega bloco multiuso do Instituto de Estudos do Xingu para a comunidade",
-   "url": "https://fatoregional.com.br/unifesspa-entrega-bloco-multiuso-do-instituto-de-estudos-do-xingu-para-a-comunidade",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-09-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Rondon do Pará terá cursos de nível superior pela Unifesspa e UFPA",
-   "url": "https://fatoregional.com.br/rondon-do-para-tera-cursos-de-nivel-superior-pela-unifesspa-e-ufpa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-08-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Ourilândia do Norte terá cursos gratuitos de Geologia e Zootecnia ofertados por universidade pública",
-   "url": "https://fatoregional.com.br/ourilandia-do-norte-tera-cursos-gratuitos-de-geologia-e-zootecnia-ofertados-por-universidade-publica",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-07-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Secretaria de Educação de Ourilândia revisa  ônibus escolares e planeja retorno às aulas presenciais para o 2° semestre",
-   "url": "https://fatoregional.com.br/secretaria-de-educacao-de-ourilandia-revisa-onibus-escolares-e-planeja-retorno-as-aulas-presenciais-para-o-2-semestre",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-05-04",
-   "veiculo": "Fato Regional",
-   "titulo": "6º CineFront: Festival de cinema da região sul do Pará segue com programação gratuita até 15 de maio",
-   "url": "https://fatoregional.com.br/6o-cinefront-festival-de-cinema-da-regiao-sul-do-para-segue-com-programacao-gratuita-ate-15-de-maio",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2021-04-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Casa da Cultura de Canaã dos Carajás celebra Dia Mundial do Livro com contação de história on-line",
-   "url": "https://fatoregional.com.br/casa-da-cultura-de-canaa-dos-carajas-celebra-dia-mundial-do-livro-com-contacao-de-historia-on-line",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-12-14",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa define calendário acadêmico 2021 nesta terça (15)",
-   "url": "https://fatoregional.com.br/unifesspa-define-calendario-academico-2021-nesta-terca-15",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-12-02",
-   "veiculo": "Fato Regional",
-   "titulo": "MEC recua e aulas presenciais nas universidades federais não precisam voltar em janeiro",
-   "url": "https://fatoregional.com.br/mec-recua-e-aulas-presenciais-nas-universidades-federais-nao-precisam-voltar-em-janeiro",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-11-28",
-   "veiculo": "Fato Regional",
-   "titulo": "Provas do processo seletivo do Forma Pará estão suspensas",
-   "url": "https://fatoregional.com.br/provas-do-processo-seletivo-do-forma-para-estao-suspensas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-11-28",
-   "veiculo": "Fato Regional",
-   "titulo": "Programa Territórios Sustentáveis capacita produtores e agricultores da PA-279",
-   "url": "https://fatoregional.com.br/programa-territorios-sustentaveis-capacita-produtores-e-agricultores-da-pa-279",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-11-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Provas do Forma Pará estão suspensas devido à pandemia de covid-19",
-   "url": "https://fatoregional.com.br/provas-do-forma-para-estao-suspensas-devido-a-pandemia-de-covid-19",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-11-04",
-   "veiculo": "Fato Regional",
-   "titulo": "Casa da Cultura de Canaã dos Carajás celebra o mês da Consciência Negra",
-   "url": "https://fatoregional.com.br/casa-da-cultura-de-canaa-dos-carajas-celebra-o-mes-da-consciencia-negra",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-10-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Zootecnia da Unifesspa vai preparar profissionais para desenvolver a agropecuária de Ourilândia",
-   "url": "https://fatoregional.com.br/zootecnia-da-unifesspa-vai-preparar-profissionais-para-desenvolver-a-agropecuaria-de-ourilandia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-10-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Inscrições para processo seletivo especial da Unifesspa reabrem até 12 de novembro",
-   "url": "https://fatoregional.com.br/inscricoes-para-processo-seletivo-especial-da-unifesspa-reabrem-ate-12-de-novembro",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-10-05",
-   "veiculo": "Fato Regional",
-   "titulo": "Mulheres foram as que tiveram a saúde mental mais afetada pelo distanciamento social",
-   "url": "https://fatoregional.com.br/mulheres-foram-as-que-tiveram-a-saude-mental-mais-afetada-pelo-distanciamento-social",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-09-23",
-   "veiculo": "Fato Regional",
-   "titulo": "Listas preliminares de isenção do Forma Pará Unifesspa e Ufopa estão disponíveis",
-   "url": "https://fatoregional.com.br/listas-preliminares-de-isencao-do-forma-para-unifesspa-e-ufopa-estao-disponiveis",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-09-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Programa “Forma Pará” busca a graduação de 4 mil pessoas em 40 municípios",
-   "url": "https://fatoregional.com.br/programa-forma-para-busca-a-graduacao-de-4-mil-pessoas-em-40-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-09-11",
-   "veiculo": "Fato Regional",
-   "titulo": "Fadesp oferta gratuitamente 40 vagas para curso de Zootecnia em Ourilândia",
-   "url": "https://fatoregional.com.br/fadesp-oferta-gratuitamente-40-vagas-para-curso-de-zootecnia-em-ourilandia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-01-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Novo prédio da Unifesspa será entregue no final deste mês",
-   "url": "https://fatoregional.com.br/novo-predio-da-unifesspa-sera-entregue-no-final-deste-mes",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2020-01-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Universidade Federal do Sul e Sudeste do Pará oferece mais de 1,4 mil vagas no Sisu 2020",
-   "url": "https://fatoregional.com.br/universidade-federal-do-sul-e-sudeste-do-para-oferece-mais-de-14-mil-vagas-no-sisu-2020",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-09-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Reintegração de posse pode deixar 212 famílias desalojadas em Eldorado dos Carajás",
-   "url": "https://fatoregional.com.br/reintegracao-de-posse-pode-deixar-212-familias-desalojadas-em-eldorado-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-09-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Avança no Senado o projeto para a criação da Universidade Federal do Xingu",
-   "url": "https://fatoregional.com.br/avanca-no-senado-o-projeto-para-a-criacao-da-universidade-federal-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-09-13",
-   "veiculo": "Fato Regional",
-   "titulo": "MST promete confronto em despejo de famílias em Eldorado dos Carajás",
-   "url": "https://fatoregional.com.br/mst-promete-confronto-em-despejo-de-familias-em-eldorado-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-09-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Atos em defesa da educação são realizados na UFPA, em Belém, e na Unifesspa, em Marabá",
-   "url": "https://fatoregional.com.br/atos-em-defesa-da-educacao-sao-realizados-na-ufpa-em-belem-e-na-unifesspa-em-maraba",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-08-22",
-   "veiculo": "Fato Regional",
-   "titulo": "São Félix do Xingu promove “I Conferência Municipal de Cultura”",
-   "url": "https://fatoregional.com.br/sao-felix-do-xingu-promove-i-conferencia-municipal-de-cultura",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-08-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Sem orçamento, Unifesspa está ameaçada de perder serviços",
-   "url": "https://fatoregional.com.br/sem-orcamento-unifesspa-esta-ameacada-de-perder-servicos",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-07-18",
-   "veiculo": "Fato Regional",
-   "titulo": "Jader garante mais de R$ 4 milhões em emendas para o Estado",
-   "url": "https://fatoregional.com.br/jader-garante-mais-de-r-4-milhoes-em-emendas-para-o-estado",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-07-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Universidades paraenses abrem mil vagas, nesta terça, em 15 municípios do Pará",
-   "url": "https://fatoregional.com.br/universidades-paraenses-abrem-mil-vagas-nesta-terca-em-15-municipios-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-07-09",
-   "veiculo": "Fato Regional",
-   "titulo": "Mais de 3 mil quilos de lixo e entulho são retirados dos Rios e Praias de São Félix do Xingu",
-   "url": "https://fatoregional.com.br/mais-de-3-mil-quilos-de-lixo-e-entulho-sao-retirados-dos-rios-e-praias-de-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-05-07",
-   "veiculo": "Fato Regional",
-   "titulo": "Após anúncio de corte de verbas, instituições federais do Pará temem paralisação de atividades",
-   "url": "https://fatoregional.com.br/apos-anuncio-de-corte-de-verbas-instituicoes-federais-do-para-temem-paralisacao-de-atividades",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2019-04-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Governo inaugura Unidade Integrada de Polícia, em Tucumã, na próxima sexta",
-   "url": "https://fatoregional.com.br/governo-inaugura-unidade-integrada-de-policia-em-tucuma-na-proxima-sexta",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2018-12-19",
-   "veiculo": "Fato Regional",
-   "titulo": "Indígenas e Quilombolas do sul do Pará, poderão cursar Universidade",
-   "url": "https://fatoregional.com.br/indigenas-e-quilombolas-do-sul-do-para-poderao-cursar-universidade",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Unifesspa",
-   "data": "2018-12-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Obras do prédio da Unifesspa de São Félix do Xingu começam em 11 de janeiro",
-   "url": "https://fatoregional.com.br/obras-do-predio-da-unifesspa-de-sao-felix-do-xingu-comecam-em-11-de-janeiro",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
+   "data": "2026-12-28",
+   "veiculo": "Fato Regional",
+   "titulo": "Professora de Tucumã conquista o 1º lugar no PROFEI, mestrado profissional de âmbito nacional em Educação Inclusiva",
+   "url": "https://fatoregional.com.br/professora-de-tucuma-conquista-primeiro-lugar-mestrado-educacao-inclusiva",
+   "resultado": "valida",
+   "motivo": ""
   },
   {
    "fonte": "Fato Regional",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-11-19",
+   "data": "2026-12-28",
    "veiculo": "Fato Regional",
-   "titulo": "Mário da Saúde articula mais de R$ 4 milhões em emendas para São Félix do Xingu e garante avanços em projetos para saúde e esporte",
-   "url": "https://fatoregional.com.br/mario-da-saude-emendas-sao-felix-do-xingu-brasilia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
+   "titulo": "Professora de Tucumã conquista o 1º lugar no PROFEI, mestrado profissional de âmbito nacional em Educação Inclusiva",
+   "url": "https://fatoregional.com.br/professora-de-tucuma-conquista-primeiro-lugar-mestrado-educacao-inclusiva",
+   "resultado": "duplicada",
+   "motivo": ""
   },
   {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-09-28",
-   "veiculo": "Fato Regional",
-   "titulo": "Inscrições para mestrado da Unifesspa em tecnologias para mineração termina nesta quarta-feira",
-   "url": "https://fatoregional.com.br/inscricoes-para-mestrado-da-unifesspa-em-tecnologias-para-mineracao-termina-nesta-quarta-feira",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
+   "fonte": "Carajás O Jornal",
+   "consulta": "Unifesspa",
+   "data": "2026-12-28",
+   "veiculo": "Carajás O Jornal",
+   "titulo": "Rio Maria une história de migrantes, gado e devoção a Nossa Senhora Aparecida.",
+   "url": "https://carajasojornal.com.br/rio-maria-historia-municipio-para",
+   "resultado": "valida",
+   "motivo": ""
   },
   {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-05-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Cacau movimenta bilhões no Pará e impulsiona avanço da bioeconomia no Sul do Estado, aponta estudo da Fapespa",
-   "url": "https://fatoregional.com.br/cacau-movimenta-bilhoes-no-para-e-impulsiona-avanco-da-bioeconomia-no-sul-do-estado-aponta-estudo-da-fapespa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
+   "fonte": "Carajás O Jornal",
+   "consulta": "Unifesspa",
+   "data": "2026-12-28",
+   "veiculo": "Carajás O Jornal",
+   "titulo": "Conceição do Araguaia nasce de um arraial de 1897 e depois dá origem a Redenção e Xinguara.",
+   "url": "https://carajasojornal.com.br/conceicao-do-araguaia-historia",
+   "resultado": "valida",
+   "motivo": ""
   },
   {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-02-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Ministro da Educação visita Unifesspa para inaugurar estruturas em Santana do Araguaia e autorizar curso de Medicina em Marabá",
-   "url": "https://fatoregional.com.br/ministro-da-educacao-visita-unifesspa-para-inaugurar-estruturas-em-santana-do-araguaia-e-autorizar-curso-de-medicina-em-maraba",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-02-06",
-   "veiculo": "Fato Regional",
-   "titulo": "Sisu 2026 aprova quase 2,5 mil candidatos no Pará e preenche todas as vagas",
-   "url": "https://fatoregional.com.br/sisu-2026-aprova-quase-25-mil-candidatos-no-para-e-preenche-todas-as-vagas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-01-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Sisu 2026: Pará terá cerca de 2,5 mil vagas em universidades federais",
-   "url": "https://fatoregional.com.br/sisu-2026-para-tera-cerca-de-25-mil-vagas-em-universidades-federais",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2025-10-24",
-   "veiculo": "Fato Regional",
-   "titulo": "PIB do Pará cresce 6,23% em 2025 e supera média nacional; agropecuária impulsiona economia",
-   "url": "https://fatoregional.com.br/pib-do-para-cresce-623-em-2025-e-supera-media-nacional-agropecuaria-impulsiona-economia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2025-07-25",
-   "veiculo": "Fato Regional",
-   "titulo": "Homem é detido por desobediência e ameaças dentro da Unifesspa em Xinguara",
-   "url": "https://fatoregional.com.br/homem-e-detido-por-desobediencia-e-ameacas-dentro-da-unifesspa-em-xinguara",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2025-06-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Sessão Especial na Alepa apoia criação da Universidade Estadual do Sul e Sudeste do Pará",
-   "url": "https://fatoregional.com.br/sessao-especial-na-alepa-apoia-criacao-da-universidade-estadual-do-sul-e-sudeste-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2024-08-23",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa inicia curso de Licenciatura Intercultural Indígena, na aldeia Kayapó Gorotire, em Cumaru do Norte",
-   "url": "https://fatoregional.com.br/unifesspa-inicia-curso-de-licenciatura-intercultural-indigena-na-aldeia-kayapo-gorotire-em-cumaru-do-norte",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2024-07-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa define novo calendário acadêmico após greve; confira as datas completas",
-   "url": "https://fatoregional.com.br/unifesspa-define-novo-calendario-academico-apos-greve-confira-as-datas-completas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2024-05-21",
-   "veiculo": "Fato Regional",
-   "titulo": "Polícia Federal identifica outra fraude contra o Enem em Marabá e inicia nova fase da operação ‘Passe Livre’",
-   "url": "https://fatoregional.com.br/policia-federal-identifica-outra-fraude-contra-o-enem-em-maraba-e-inicia-nova-fase-da-operacao-passe-livre",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2024-03-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Instituto Tecnológico Vale e Unifesspa descobrem bactéria em Paragominas que pode combater herpes e câncer de mama",
-   "url": "https://fatoregional.com.br/instituto-tecnologico-vale-e-unifesspa-descobrem-bacteria-em-paragominas-que-pode-combater-herpes-e-cancer-de-mama",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2024-03-06",
-   "veiculo": "Fato Regional",
-   "titulo": "PT lança pré-candidatura de José Davi Passos para disputar a prefeitura de Xinguara pela esquerda contra Osvaldinho",
-   "url": "https://fatoregional.com.br/pt-lanca-pre-candidatura-de-jose-davi-passos-para-disputar-a-prefeitura-de-xinguara-pela-esquerda-contra-osvaldinho",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2024-01-25",
-   "veiculo": "Fato Regional",
-   "titulo": "Inscrições no Sisu 2024 encerram nesta quinta-feira (25); Unifesspa tem vagas para São Félix do Xingu, Xinguara e Santana do Araguaia",
-   "url": "https://fatoregional.com.br/inscricoes-no-sisu-2024-nesta-quinta-feira-25-unifesspa-tem-vagas-para-sao-felix-do-xingu-xinguara-e-santana-do-araguaia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2024-01-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Projeto da Unifesspa pesquisa futuro do sul e sudeste do Pará após mineração e políticas públicas para municípios",
-   "url": "https://fatoregional.com.br/projeto-da-unifesspa-pesquisa-futuro-do-sul-e-sudeste-do-para-apos-mineracao-e-politicas-publicas-para-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2023-12-12",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa publica edital com 1.360 vagas para o Sisu 2024; confira os cursos e cronograma",
-   "url": "https://fatoregional.com.br/unifesspa-publica-edital-com-1-360-vagas-para-o-sisu-2024-confira-os-cursos-e-cronograma",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2023-10-31",
-   "veiculo": "Fato Regional",
-   "titulo": "Deputado Torrinho e vereador Gonçalo buscam abertura de curso de Direito pela Unifesspa para São Félix do Xingu",
-   "url": "https://fatoregional.com.br/deputado-torrinho-e-vereador-goncalo-buscam-abertura-de-curso-de-direito-pela-unifesspa-para-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2023-08-14",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa abre processo seletivo com 48 vagas para professor substituto e salários de até R$ 6,3 mil; veja o edital",
-   "url": "https://fatoregional.com.br/unifesspa-abre-processo-seletivo-com-48-vagas-para-professor-substituto-e-salarios-de-ate-r-63-mil-veja-o-edital",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2023-08-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa: inscrições para processo seletivo especial com 70 vagas para Licenciatura em Educação do Campo seguem até 24 de agosto; veja o edital",
-   "url": "https://fatoregional.com.br/unifesspa-inscricoes-para-processo-seletivo-especial-com-70-vagas-para-licenciatura-em-educacao-do-campo-seguem-ate-24-de-agosto-veja-o-edital",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2023-07-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Prefeitura de São Félix do Xingu agiliza tratativas para unidades de conservação e investimento em ecoturismo",
-   "url": "https://fatoregional.com.br/prefeitura-de-sao-felix-do-xingu-agiliza-tratativas-para-unidades-de-conservacao-e-investimento-em-ecoturismo",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2023-01-25",
-   "veiculo": "Fato Regional",
-   "titulo": "Pará recebe final da Superliga Universitária de 26 a 29 de janeiro",
-   "url": "https://fatoregional.com.br/para-recebe-final-da-superliga-universitaria-de-26-a-29-de-janeiro",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-09-08",
-   "veiculo": "Fato Regional",
-   "titulo": "Edital do IFPA efetiva universalização do programa Forma Pará",
-   "url": "https://fatoregional.com.br/edital-do-ifpa-efetiva-universalizacao-do-programa-forma-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-09-02",
-   "veiculo": "Fato Regional",
-   "titulo": "UEPA, IFPA e UNIFESSPA realizam Feira de Profissões, em Marabá",
-   "url": "https://fatoregional.com.br/uepa-ifpa-e-unifesspa-realizam-feira-de-profissoes-em-maraba",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-08-19",
-   "veiculo": "Fato Regional",
-   "titulo": "Carreta com projeto de capacitação em geração de energia renovável passará pela Unifesspa",
-   "url": "https://fatoregional.com.br/carreta-com-projeto-de-capacitacao-em-geracao-de-energia-renovavel-passara-pela-unifesspa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-04-28",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa realiza Processo Seletivo para Arquitetura e Urbanismo em Canaã",
-   "url": "https://fatoregional.com.br/unifesspa-realiza-processo-seletivo-para-arquitetura-e-urbanismo-em-canaa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-04-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Forma Pará abre inscrições para 150 vagas no ensino superior em três municípios",
-   "url": "https://fatoregional.com.br/forma-para-abre-inscricoes-para-150-vagas-no-ensino-superior-em-tres-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-04-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa divulga edital para professor do magistério",
-   "url": "https://fatoregional.com.br/o-concurso-e-destinado-ao-preenchimento-de-vagas-distribuidas-no-campus-de-maraba-xinguara-sao-felix-do-xingu-e-santana-do-araguaia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-03-21",
-   "veiculo": "Fato Regional",
-   "titulo": "Forma Pará abre inscrições para 1.210 vagas em 24 municípios",
-   "url": "https://fatoregional.com.br/forma-para-abre-inscricoes-para-1-210-vagas-em-24-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-03-15",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa encerra nesta terça (15) prazo de inscrição para Processo Seletivo",
-   "url": "https://fatoregional.com.br/unifesspa-encerra-nesta-terca-15-prazo-de-inscricao-para-processo-seletivo",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-02-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Forma Pará abre inscrições para vagas remanescentes de Geologia em Ourilândia",
-   "url": "https://fatoregional.com.br/forma-para-abre-inscricoes-para-vagas-remanescentes-de-geologia-em-ourilandia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-02-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Canaã: Unifesspa convoca candidatos aprovados no 2º Processo Seletivo de 2021",
-   "url": "https://fatoregional.com.br/canaa-unifesspa-convoca-candidatos-aprovados-no-2o-processo-seletivo-de-2021",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2022-02-03",
-   "veiculo": "Fato Regional",
-   "titulo": "Pará tem 3.855 vagas para estudantes em 13 municípios no Sisu 2022",
-   "url": "https://fatoregional.com.br/para-tem-3-855-vagas-para-estudantes-em-13-municipios-no-sisu-2022",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-12-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa apresenta projeto que estuda a situação econômica do sudeste paraense",
-   "url": "https://fatoregional.com.br/unifesspa-apresenta-projeto-que-estuda-a-situacao-economica-do-sudeste-paraense",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-11-24",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa publica novo cronograma para vestibular de Canaã dos Carajás",
-   "url": "https://fatoregional.com.br/unifesspa-publica-novo-cronograma-para-vestibular-de-canaa-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-10-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Casa da Cultura de Canaã promove palestra sobre produção literária do sul e sudeste do Pará",
-   "url": "https://fatoregional.com.br/casa-da-cultura-de-canaa-promove-palestra-sobre-producao-literaria-do-sul-e-sudeste-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-09-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa entrega bloco multiuso do Instituto de Estudos do Xingu para a comunidade",
-   "url": "https://fatoregional.com.br/unifesspa-entrega-bloco-multiuso-do-instituto-de-estudos-do-xingu-para-a-comunidade",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-09-13",
-   "veiculo": "Fato Regional",
-   "titulo": "Rondon do Pará terá cursos de nível superior pela Unifesspa e UFPA",
-   "url": "https://fatoregional.com.br/rondon-do-para-tera-cursos-de-nivel-superior-pela-unifesspa-e-ufpa",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-08-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Ourilândia do Norte terá cursos gratuitos de Geologia e Zootecnia ofertados por universidade pública",
-   "url": "https://fatoregional.com.br/ourilandia-do-norte-tera-cursos-gratuitos-de-geologia-e-zootecnia-ofertados-por-universidade-publica",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-07-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Secretaria de Educação de Ourilândia revisa  ônibus escolares e planeja retorno às aulas presenciais para o 2° semestre",
-   "url": "https://fatoregional.com.br/secretaria-de-educacao-de-ourilandia-revisa-onibus-escolares-e-planeja-retorno-as-aulas-presenciais-para-o-2-semestre",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2021-04-22",
-   "veiculo": "Fato Regional",
-   "titulo": "Casa da Cultura de Canaã dos Carajás celebra Dia Mundial do Livro com contação de história on-line",
-   "url": "https://fatoregional.com.br/casa-da-cultura-de-canaa-dos-carajas-celebra-dia-mundial-do-livro-com-contacao-de-historia-on-line",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-12-14",
-   "veiculo": "Fato Regional",
-   "titulo": "Unifesspa define calendário acadêmico 2021 nesta terça (15)",
-   "url": "https://fatoregional.com.br/unifesspa-define-calendario-academico-2021-nesta-terca-15",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-11-28",
-   "veiculo": "Fato Regional",
-   "titulo": "Provas do processo seletivo do Forma Pará estão suspensas",
-   "url": "https://fatoregional.com.br/provas-do-processo-seletivo-do-forma-para-estao-suspensas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-11-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Provas do Forma Pará estão suspensas devido à pandemia de covid-19",
-   "url": "https://fatoregional.com.br/provas-do-forma-para-estao-suspensas-devido-a-pandemia-de-covid-19",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-11-04",
-   "veiculo": "Fato Regional",
-   "titulo": "Casa da Cultura de Canaã dos Carajás celebra o mês da Consciência Negra",
-   "url": "https://fatoregional.com.br/casa-da-cultura-de-canaa-dos-carajas-celebra-o-mes-da-consciencia-negra",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-10-27",
-   "veiculo": "Fato Regional",
-   "titulo": "Inscrições para processo seletivo especial da Unifesspa reabrem até 12 de novembro",
-   "url": "https://fatoregional.com.br/inscricoes-para-processo-seletivo-especial-da-unifesspa-reabrem-ate-12-de-novembro",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-10-05",
-   "veiculo": "Fato Regional",
-   "titulo": "Mulheres foram as que tiveram a saúde mental mais afetada pelo distanciamento social",
-   "url": "https://fatoregional.com.br/mulheres-foram-as-que-tiveram-a-saude-mental-mais-afetada-pelo-distanciamento-social",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-09-23",
-   "veiculo": "Fato Regional",
-   "titulo": "Listas preliminares de isenção do Forma Pará Unifesspa e Ufopa estão disponíveis",
-   "url": "https://fatoregional.com.br/listas-preliminares-de-isencao-do-forma-para-unifesspa-e-ufopa-estao-disponiveis",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-09-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Programa “Forma Pará” busca a graduação de 4 mil pessoas em 40 municípios",
-   "url": "https://fatoregional.com.br/programa-forma-para-busca-a-graduacao-de-4-mil-pessoas-em-40-municipios",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-01-27",
-   "veiculo": "Fato Regional",
-   "titulo": "UFPA suspende divulgação de listão, previsto para terça, 28",
-   "url": "https://fatoregional.com.br/ufpa-suspende-divulgacao-de-listao-previsto-para-terca-28",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-01-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Novo prédio da Unifesspa será entregue no final deste mês",
-   "url": "https://fatoregional.com.br/novo-predio-da-unifesspa-sera-entregue-no-final-deste-mes",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2020-01-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Universidade Federal do Sul e Sudeste do Pará oferece mais de 1,4 mil vagas no Sisu 2020",
-   "url": "https://fatoregional.com.br/universidade-federal-do-sul-e-sudeste-do-para-oferece-mais-de-14-mil-vagas-no-sisu-2020",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-09-17",
-   "veiculo": "Fato Regional",
-   "titulo": "Reintegração de posse pode deixar 212 famílias desalojadas em Eldorado dos Carajás",
-   "url": "https://fatoregional.com.br/reintegracao-de-posse-pode-deixar-212-familias-desalojadas-em-eldorado-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-09-13",
-   "veiculo": "Fato Regional",
-   "titulo": "MST promete confronto em despejo de famílias em Eldorado dos Carajás",
-   "url": "https://fatoregional.com.br/mst-promete-confronto-em-despejo-de-familias-em-eldorado-dos-carajas",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-08-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Sem orçamento, Unifesspa está ameaçada de perder serviços",
-   "url": "https://fatoregional.com.br/sem-orcamento-unifesspa-esta-ameacada-de-perder-servicos",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-07-18",
-   "veiculo": "Fato Regional",
-   "titulo": "Jader garante mais de R$ 4 milhões em emendas para o Estado",
-   "url": "https://fatoregional.com.br/jader-garante-mais-de-r-4-milhoes-em-emendas-para-o-estado",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-07-16",
-   "veiculo": "Fato Regional",
-   "titulo": "Universidades paraenses abrem mil vagas, nesta terça, em 15 municípios do Pará",
-   "url": "https://fatoregional.com.br/universidades-paraenses-abrem-mil-vagas-nesta-terca-em-15-municipios-do-para",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-06-20",
-   "veiculo": "Fato Regional",
-   "titulo": "A batalha judicial do níquel no coração da Amazônia",
-   "url": "https://fatoregional.com.br/a-batalha-judicial-do-niquel-no-coracao-da-amazonia",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-05-07",
-   "veiculo": "Fato Regional",
-   "titulo": "Após anúncio de corte de verbas, instituições federais do Pará temem paralisação de atividades",
-   "url": "https://fatoregional.com.br/apos-anuncio-de-corte-de-verbas-instituicoes-federais-do-para-temem-paralisacao-de-atividades",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2019-04-02",
-   "veiculo": "Fato Regional",
-   "titulo": "Governo inaugura Unidade Integrada de Polícia, em Tucumã, na próxima sexta",
-   "url": "https://fatoregional.com.br/governo-inaugura-unidade-integrada-de-policia-em-tucuma-na-proxima-sexta",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "Fato Regional",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2018-12-19",
-   "veiculo": "Fato Regional",
-   "titulo": "Indígenas e Quilombolas do sul do Pará, poderão cursar Universidade",
-   "url": "https://fatoregional.com.br/indigenas-e-quilombolas-do-sul-do-para-poderao-cursar-universidade",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
+   "fonte": "Carajás O Jornal",
+   "consulta": "Unifesspa",
+   "data": "2026-12-28",
+   "veiculo": "Carajás O Jornal",
+   "titulo": "Parauapebas nasce como vila projetada para até 5 mil moradores e vira município em 1988.",
+   "url": "https://carajasojornal.com.br/historia-de-parauapebas",
+   "resultado": "valida",
+   "motivo": ""
   },
   {
    "fonte": "Carajás O Jornal",
@@ -3786,31 +2086,11 @@
   },
   {
    "fonte": "Carajás O Jornal",
-   "consulta": "Unifesspa",
-   "data": "2026-12-21",
-   "veiculo": "Carajás O Jornal",
-   "titulo": "Unifesspa abre chamada para 18 vagas de técnico e analista de TI em Marabá e mais três cidades.",
-   "url": "https://carajasojornal.com.br/unifesspa-18-vagas-ti-maraba",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Carajás O Jornal",
    "consulta": "Universidade Federal do Sul e Sudeste do",
    "data": "2026-12-23",
    "veiculo": "Carajás O Jornal",
    "titulo": "Universidade federal do sul e sudeste do Pará tira nota 7,3 em avaliação nacional da Corregedoria.",
    "url": "https://carajasojornal.com.br/unifesspa-nota-avaliacao-cgu",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Carajás O Jornal",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-21",
-   "veiculo": "Carajás O Jornal",
-   "titulo": "Unifesspa abre chamada para 18 vagas de técnico e analista de TI em Marabá e mais três cidades.",
-   "url": "https://carajasojornal.com.br/unifesspa-18-vagas-ti-maraba",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -4487,32 +2767,12 @@
   {
    "fonte": "radiocarajasfm.com.br",
    "consulta": "Unifesspa",
-   "data": "2026-12-15",
+   "data": "2026-12-28",
    "veiculo": "radiocarajasfm.com.br",
-   "titulo": "Unifesspa abre inscrições para 20 vagas de professor substituto; Marabá tem 13 e Xinguara, 2",
-   "url": "https://radiocarajasfm.com.br/regiao/unifesspa-professor-substituto-20-vagas-maraba-xinguara-edital-52-2026",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "radiocarajasfm.com.br",
-   "consulta": "Unifesspa",
-   "data": "2026-12-09",
-   "veiculo": "radiocarajasfm.com.br",
-   "titulo": "Medicina na Unifesspa: Marabá terá primeira turma com 30 vagas; veja os cursos e as vagas da sede",
-   "url": "https://radiocarajasfm.com.br/regiao/medicina-unifesspa-maraba-30-vagas-cursos-2027",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
-  },
-  {
-   "fonte": "radiocarajasfm.com.br",
-   "consulta": "Unifesspa",
-   "data": "2026-12-09",
-   "veiculo": "radiocarajasfm.com.br",
-   "titulo": "Unifesspa 2027: veja os cursos e as vagas em Xinguara, Rondon do Pará, Santana do Araguaia e São Félix do Xingu",
-   "url": "https://radiocarajasfm.com.br/regiao/unifesspa-2027-cursos-vagas-xinguara-rondon-do-para-santana-do-araguaia-sao-felix-do-xingu",
-   "resultado": "fora_intervalo",
-   "motivo": "Data fora do intervalo solicitado."
+   "titulo": "Vagas de emprego na região de Carajás: veja oportunidades em sete cidades",
+   "url": "https://radiocarajasfm.com.br/regiao/vagas-emprego-regiao-carajas-por-cidade-dezembro-2026",
+   "resultado": "valida",
+   "motivo": ""
   },
   {
    "fonte": "radiocarajasfm.com.br",
@@ -4801,16 +3061,6 @@
    "veiculo": "A Província do Pará",
    "titulo": "Onda de calor no Brasil: suor excessivo pode ser sinal de hiperidrose; veja quando procurar um médico e quais são os tratamentos",
    "url": "https://aprovinciadopara.com.br/onda-de-calor-no-brasil-suor-excessivo-pode-ser-sinal-de-hiperidrose-veja-quando-procurar-um-medico-e-quais-sao-os-tratamentos",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "A Província do Pará",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-21",
-   "veiculo": "A Província do Pará",
-   "titulo": "Verão sob efeito do El Niño terá calor excessivo e chuvas extremas",
-   "url": "https://aprovinciadopara.com.br/verao-sob-efeito-do-el-nino-tera-calor-excessivo-e-chuvas-extremas",
    "resultado": "duplicada",
    "motivo": ""
   },
@@ -5446,17 +3696,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "DOL Carajás",
-   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFZTd2toWXMweU1LVmRQT3JoSDVJMzhXZ0c0UFhSRjZPSUFzTGl5M1BROS1GYV9JRkZrcmkzR0FqWlFVTmZxdi1EU2YzUjZibktWbkhxclVraHpaRjdkOUlXQnJWZ0xQMTNiSWpseTFuRENQRUVNeURyeDllckd3bk5hQ3BJMnplQ1BVVU5MTFhVZV8tcXM1X0JIWDFhZDDSAacBQVVfeXFMTmVZWmUwa3RtUXJ5NmVIUnZ0STdZdTBNeGIxNWt5cHhrMllubDRWcFlyMENOU2pXZWNqTXExYkhZQUU5WFBjWmNySzBVQUxCZkRVQ3ZxT2lKNDJYRTM1NzdHUmZiZWtTQzU1ZkJvcWRGMERlclE0ekhTZHFjZW53TmpWZkZfV2Z6M0R0ZFRfbHlCbkxEakZnWWRHaFhYUVJzRGp2UHZPMjA?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
@@ -5466,7 +3706,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-25",
    "veiculo": "DOL Carajás",
    "titulo": "Justiça suspende obra de R$ 1 bilhão no Rio Tocantins",
@@ -5476,7 +3716,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Professores do Pará podem concorrer a intercâmbio nos EUA",
@@ -5486,7 +3726,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-27",
    "veiculo": "DOL Carajás",
    "titulo": "Carreta pega fogo na Transamazônica em Novo Repartimento, veja",
@@ -5496,7 +3736,7 @@
   },
   {
    "fonte": "DOL Carajás",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
+   "consulta": "Universidade Federal d 22/12/2026 a 30/12/2026",
    "data": "2026-12-23",
    "veiculo": "DOL Carajás",
    "titulo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil",
@@ -5505,58 +3745,8 @@
    "motivo": ""
   },
   {
-   "fonte": "DOL Carajás",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "DOL Carajás",
-   "titulo": "Região de Carajás tem vagas em concursos e seleções; veja",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFZTd2toWXMweU1LVmRQT3JoSDVJMzhXZ0c0UFhSRjZPSUFzTGl5M1BROS1GYV9JRkZrcmkzR0FqWlFVTmZxdi1EU2YzUjZibktWbkhxclVraHpaRjdkOUlXQnJWZ0xQMTNiSWpseTFuRENQRUVNeURyeDllckd3bk5hQ3BJMnplQ1BVVU5MTFhVZV8tcXM1X0JIWDFhZDDSAacBQVVfeXFMTmVZWmUwa3RtUXJ5NmVIUnZ0STdZdTBNeGIxNWt5cHhrMllubDRWcFlyMENOU2pXZWNqTXExYkhZQUU5WFBjWmNySzBVQUxCZkRVQ3ZxT2lKNDJYRTM1NzdHUmZiZWtTQzU1ZkJvcWRGMERlclE0ekhTZHFjZW53TmpWZkZfV2Z6M0R0ZFRfbHlCbkxEakZnWWRHaFhYUVJzRGp2UHZPMjA?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "O Liberal",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQay1tRXhYcEpNYkthVGJFU1RPamZyT29vM3B5LU9kdnE0YnpTa19vNmtZSmdUamxnWG9LUDRsOUdvdVlXZm9rMWFrakl1MVl4UzFUdE9FSFNBdjlHdWcxcG9KT2pkSUtSSFRYdlUwX3VPNTh6LVRjOFVxOHVaY2xFT2FTcjc5VDR6R3M0RXVQYW5XdHpCTFplWml3dGlMNF9peW5pMzVGYlp2aEdUTnZtX0E5MmVvYWVFOUkzbVE2ekhjeFNhM3VZ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "O Liberal (Bing)",
-   "consulta": "Unifesspa",
-   "data": "2026-12-21",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "O Liberal",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
-   "data": "2026-12-22",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQay1tRXhYcEpNYkthVGJFU1RPamZyT29vM3B5LU9kdnE0YnpTa19vNmtZSmdUamxnWG9LUDRsOUdvdVlXZm9rMWFrakl1MVl4UzFUdE9FSFNBdjlHdWcxcG9KT2pkSUtSSFRYdlUwX3VPNTh6LVRjOFVxOHVaY2xFT2FTcjc5VDR6R3M0RXVQYW5XdHpCTFplWml3dGlMNF9peW5pMzVGYlp2aEdUTnZtX0E5MmVvYWVFOUkzbVE2ekhjeFNhM3VZ?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "O Liberal (Bing)",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-21",
-   "veiculo": "O Liberal",
-   "titulo": "Rainha das Rainhas, conquistas e comemorações em Belém são destaques",
-   "url": "https://www.oliberal.com/colunas/christian-emanoel/rainha-das-rainhas-conquistas-e-comemoracoes-em-belem-sao-destaques-1.1206413",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
@@ -5566,7 +3756,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Bolsa Família 2027 muda datas de pagamento; veja calendário",
@@ -5576,7 +3766,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo em Castanhal tem salário de até R$ 5,1 mil",
@@ -5586,7 +3776,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Atrasos no pagamento de salario e 13º de servidores em Tucuruí",
@@ -5596,7 +3786,7 @@
   },
   {
    "fonte": "Estado do Pará Online",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
+   "consulta": "Universidade Federal d 22/12/2026 a 30/12/2026",
    "data": "2026-12-25",
    "veiculo": "Estado do Pará Online",
    "titulo": "Processo seletivo da Unifesspa paga até R$ 8,3 mil; confira",
@@ -5606,7 +3796,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-27",
    "veiculo": "Diário do Pará",
    "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
@@ -5616,17 +3806,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUtsX19QR1FSNnFSbVZUd0syZURDRjljSlFNdUxadmlYYU5ZOUhnRi1GMm9BWTY4dWlkVUd3ZE1xY1VYWVFIU0RKcTFvZ2cxMFhmX1N0cXBpNl9yclJMLVN3NVZ2YnNVY3J6OTRqMkhmOU54elVMR1hLb3lNeWRqTm9pdjlRX01Vc3F4YnhYLXV0R3JRc0FhektvRk1zcVVCM3JfOTRadS1Hd1pHLWhQa2pzMXBaQ3c?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Diário do Pará",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-24",
    "veiculo": "Diário do Pará",
    "titulo": "Mais de 1,2 mil vagas em concursos no Pará; veja onde ganhar até R$ 13,7 mil",
@@ -5636,7 +3816,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Unifesspa 21/12/2026 a 29/12/2026",
+   "consulta": "Unifesspa 22/12/2026 a 30/12/2026",
    "data": "2026-12-26",
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
@@ -5656,7 +3836,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
+   "consulta": "Universidade Federal d 22/12/2026 a 30/12/2026",
    "data": "2026-12-27",
    "veiculo": "Diário do Pará",
    "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
@@ -5666,7 +3846,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
+   "consulta": "Universidade Federal d 22/12/2026 a 30/12/2026",
    "data": "2026-12-24",
    "veiculo": "Diário do Pará",
    "titulo": "Mais de 1,2 mil vagas em concursos no Pará; veja onde ganhar até R$ 13,7 mil",
@@ -5676,17 +3856,7 @@
   },
   {
    "fonte": "Diário do Pará",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
-   "data": "2026-12-21",
-   "veiculo": "Diário do Pará",
-   "titulo": "Pará tem 11 concursos e seleções com 1.393 vagas e salários de até R$ 13,7 mil",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUtsX19QR1FSNnFSbVZUd0syZURDRjljSlFNdUxadmlYYU5ZOUhnRi1GMm9BWTY4dWlkVUd3ZE1xY1VYWVFIU0RKcTFvZ2cxMFhmX1N0cXBpNl9yclJMLVN3NVZ2YnNVY3J6OTRqMkhmOU54elVMR1hLb3lNeWRqTm9pdjlRX01Vc3F4YnhYLXV0R3JRc0FhektvRk1zcVVCM3JfOTRadS1Hd1pHLWhQa2pzMXBaQ3c?oc=5",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Diário do Pará",
-   "consulta": "Universidade Federal d 21/12/2026 a 29/12/2026",
+   "consulta": "Universidade Federal d 22/12/2026 a 30/12/2026",
    "data": "2026-12-26",
    "veiculo": "Diário do Pará",
    "titulo": "Pará tem 1.670 vagas, com remunerações de até R$ 13.753,96",
@@ -5705,102 +3875,322 @@
    "motivo": ""
   },
   {
+   "fonte": "Portal Canaã (feed)",
+   "consulta": "últimas publicadas",
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa; veja prazos e links oficiais",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Fato Regional (feed)",
+   "consulta": "últimas publicadas",
+   "data": "2026-12-28",
+   "veiculo": "Fato Regional",
+   "titulo": "Professora de Tucumã conquista o 1º lugar no PROFEI, mestrado profissional de âmbito nacional em Educação Inclusiva",
+   "url": "https://fatoregional.com.br/professora-de-tucuma-conquista-primeiro-lugar-mestrado-educacao-inclusiva",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Carajás O Jornal (feed)",
+   "consulta": "últimas publicadas",
+   "data": "2026-12-28",
+   "veiculo": "Carajás O Jornal",
+   "titulo": "Rio Maria une história de migrantes, gado e devoção a Nossa Senhora Aparecida.",
+   "url": "https://carajasojornal.com.br/rio-maria-historia-municipio-para",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Carajás O Jornal (feed)",
+   "consulta": "últimas publicadas",
+   "data": "2026-12-28",
+   "veiculo": "Carajás O Jornal",
+   "titulo": "Conceição do Araguaia nasce de um arraial de 1897 e depois dá origem a Redenção e Xinguara.",
+   "url": "https://carajasojornal.com.br/conceicao-do-araguaia-historia",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Carajás O Jornal (feed)",
+   "consulta": "últimas publicadas",
+   "data": "2026-12-28",
+   "veiculo": "Carajás O Jornal",
+   "titulo": "Parauapebas nasce como vila projetada para até 5 mil moradores e vira município em 1988.",
+   "url": "https://carajasojornal.com.br/historia-de-parauapebas",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "radiocarajasfm.com.br (feed)",
+   "consulta": "últimas publicadas",
+   "data": "2026-12-28",
+   "veiculo": "radiocarajasfm.com.br",
+   "titulo": "Vagas de emprego na região de Carajás: veja oportunidades em sete cidades",
+   "url": "https://radiocarajasfm.com.br/regiao/vagas-emprego-regiao-carajas-por-cidade-dezembro-2026",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
    "fonte": "Alerta do Google",
    "consulta": "Unifesspa",
-   "data": "2026-12-27",
-   "veiculo": "youtube.com",
-   "titulo": "isenção da taxa da Unifesspa para professor substituto termina HOJE (27) | Giro 13h",
-   "url": "https://www.youtube.com/watch?v=HGUF8AFoKn8",
+   "data": "2026-12-28",
+   "veiculo": "unifesspa.edu.br",
+   "titulo": "Notícias - Unifesspa",
+   "url": "https://www.unifesspa.edu.br/noticias.html?start=5020",
    "resultado": "fora_escopo",
    "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Unifesspa",
-   "data": "2026-12-27",
-   "veiculo": "instagram.com",
-   "titulo": "A nova edição do Conexão China destaca as parcerias da Unesp com instituições chinesas ...",
-   "url": "https://www.instagram.com/p/Dhc_BSlAf8i",
-   "resultado": "fora_escopo",
-   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa - Portal Canaã",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
+   "resultado": "duplicada",
+   "motivo": ""
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Unifesspa",
-   "data": "2026-12-27",
-   "veiculo": "br.linkedin.com",
-   "titulo": "Taiane Marques - Graduanda em Geografia pela UNIFESSPA e estagiária da Secretaria ...",
-   "url": "https://br.linkedin.com/in/taiane-marques-36092741b",
-   "resultado": "fora_escopo",
-   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
+   "data": "2026-12-28",
    "veiculo": "Blog do Hiroshi Bogéa",
-   "titulo": "Indígenas e quilombolas bloqueiam acesso ao Campus da Unifesspa em Marabá",
-   "url": "https://hiroshibogea.com.br/indigenas-e-quilombolas-bloqueiam-acesso-ao-campus-da-unifesspa-em-maraba",
+   "titulo": "Com mais três cursos, Unifesspa inaugura prédio do Campus Universitário de Xinguara",
+   "url": "https://hiroshibogea.com.br/com-mais-tres-cursos-unifesspa-inaugura-predio-campus-universitario-de-xinguara",
    "resultado": "valida",
    "motivo": ""
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "dados.unifesspa.edu.br",
-   "titulo": "数据集 - Dados Abertos Unifesspa",
-   "url": "https://dados.unifesspa.edu.br/zh_Hans_CN/dataset?res_format=.cvs&tags=or%C3%A7amento&organization=unifesspa",
-   "resultado": "fora_escopo",
-   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "imprensa24h.com.br",
-   "titulo": "Notícias de Sergipe e Aracaju - Imprensa 24h",
-   "url": "https://imprensa24h.com.br/?query-7-page=4499",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Unifesspa",
-   "data": "2026-12-26",
-   "veiculo": "dados.unifesspa.edu.br",
-   "titulo": "数据集 - Dados Abertos Unifesspa",
-   "url": "https://dados.unifesspa.edu.br/zh_Hans_CN/dataset?_tags_limit=0&_res_format_limit=0&res_format=.cvs&tags=DFC",
-   "resultado": "fora_escopo",
-   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-27",
-   "veiculo": "Diário do Pará",
-   "titulo": "Jader Barbalho: um legado voltado aos municípios e ao desenvolvimento do Pará",
-   "url": "https://diariodopara.com.br/noticias/brasil/jader-barbalho-um-legado-voltado-aos-municipios-e-ao-desenvolvimento-do-para",
-   "resultado": "duplicada",
-   "motivo": ""
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-27",
+   "data": "2026-12-28",
    "veiculo": "instagram.com",
-   "titulo": "A nova edição do Conexão China destaca as parcerias da Unesp com instituições chinesas ...",
-   "url": "https://www.instagram.com/p/Dhc_BSlAf8i",
+   "titulo": "PREFEITURA MUNICIPAL DE CAMPO FORMOSO (BA) 9 (5 AC, 4 PPIQ) + 13 CR",
+   "url": "https://www.instagram.com/p/Dhfo62xtmJt",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-28",
+   "veiculo": "inovaconcurso.com.br",
+   "titulo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa) · Edital 52/2026",
+   "url": "https://www.inovaconcurso.com.br/concurso/universidade-federal-do-sul-e-sudeste-do-para-unifesspa-52-2026",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-27",
+   "veiculo": "dados.unifesspa.edu.br",
+   "titulo": "数据集 - Dados Abertos Unifesspa",
+   "url": "https://dados.unifesspa.edu.br/zh_Hans_CN/dataset?groups=pessoas&tags=administrativo&res_format=.csv",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-27",
+   "veiculo": "dados.unifesspa.edu.br",
+   "titulo": "Gagnapakki - Dados Abertos Unifesspa",
+   "url": "https://dados.unifesspa.edu.br/is/dataset?_tags_limit=0&organization=unifesspa&res_format=CSV&_res_format_limit=0&tags=alunos",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Unifesspa",
+   "data": "2026-12-27",
+   "veiculo": "editais.unifesspa.edu.br",
+   "titulo": "Page 28 - Portal de Editais da Unifesspa",
+   "url": "https://editais.unifesspa.edu.br/editais?Vzrl=%7BXxZN%7D&page=27",
    "resultado": "fora_escopo",
    "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
   },
   {
    "fonte": "Alerta do Google",
    "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-27",
-   "veiculo": "cidades.io",
-   "titulo": "Engenharia de computação no Pará: onde estudar e notas do MEC - Cidades.io",
-   "url": "https://cidades.io/estado/pa/cursos/engenharia-de-computacao",
+   "data": "2026-12-28",
+   "veiculo": "unifesspa.edu.br",
+   "titulo": "Notícias - Unifesspa",
+   "url": "https://www.unifesspa.edu.br/noticias.html?start=5020",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "jaderbarbalho.com.br",
+   "titulo": "Jader Barbalho consolida legado municipalista e fortalece o desenvolvimento do Pará",
+   "url": "https://jaderbarbalho.com.br/jader-barbalho-consolida-legado-municipalista-e-fortalece-o-desenvolvimento-do-para",
+   "resultado": "valida",
+   "motivo": ""
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "Portal Canaã",
+   "titulo": "PSS abertos no Pará somam 770 vagas em Castanhal, Unifesspa e Ufopa - Portal Canaã",
+   "url": "https://portalcanaa.com.br/oportunidades/concursos/pss-abertos-no-para-somam-770-vagas-em-castanhal-unifesspa-e-ufopa-veja-prazos-e-links-oficiais",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "imprensa24h.com.br",
+   "titulo": "Gabaritos da reaplicação do Enem 2026 e do Enem PPL já estão no portal do Inep, veja ...",
+   "url": "https://imprensa24h.com.br/enem-2026-gabaritos-reaplicacao-enem-ppl-inep",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "instagram.com",
+   "titulo": "Enoque Rodrigues da Silva morreu na tarde de domingo (27/12), após sofrer um acidente ...",
+   "url": "https://www.instagram.com/p/DhgOJSRCNII",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "revistaarace.com.br",
+   "titulo": "qualidade física e bromatológica das rações comerciais utilizadas - Revista Aracê",
+   "url": "https://revistaarace.com.br/arace/pt_BR/article/download/8935/8667/28353",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "journal.editorailustracao.com.br",
+   "titulo": "FORMAÇÃO DOCENTE, INCLUSÃO E TECNOLOGIAS DIGITAIS NA EDUCAÇÃO",
+   "url": "https://journal.editorailustracao.com.br/index.php/ilustracao/article/view/965",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "journal.editorailustracao.com.br",
+   "titulo": "Vista do AVALIAÇÃO EXTERNA, POLÍTICAS EDUCACIONAIS E FORMAÇÃO DOCENTE",
+   "url": "https://journal.editorailustracao.com.br/index.php/ilustracao/article/view/964/886",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "journal.editorailustracao.com.br",
+   "titulo": "AVALIAÇÃO EXTERNA, POLÍTICAS EDUCACIONAIS E FORMAÇÃO DOCENTE - Revista Ilustração",
+   "url": "https://journal.editorailustracao.com.br/index.php/ilustracao/article/view/964",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "journal.editorailustracao.com.br",
+   "titulo": "Vista do FORMAÇÃO DOCENTE, INCLUSÃO E TECNOLOGIAS DIGITAIS NA EDUCAÇÃO",
+   "url": "https://journal.editorailustracao.com.br/index.php/ilustracao/article/view/965/887",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "licitaaidigital.com.br",
+   "titulo": "CATMAT 391740 – TRIPÉ, MATERIAL:ALUMÍNIO, ALTURA MÁXIMA - LICITA.AI",
+   "url": "https://licitaaidigital.com.br/catmat/material/391740-tripe-materialaluminio-altura-maxima151-m-peso360-kg-capacidade20-kg-aplicacaoca",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "Blog do Hiroshi Bogéa",
+   "titulo": "Com mais três cursos, Unifesspa inaugura prédio do Campus Universitário de Xinguara",
+   "url": "https://hiroshibogea.com.br/com-mais-tres-cursos-unifesspa-inaugura-predio-campus-universitario-de-xinguara",
+   "resultado": "duplicada",
+   "motivo": ""
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "busca-cv-lattes.cnpq.br",
+   "titulo": "Currículo Lattes (Ana Claudia Barbosa Figueiredo)",
+   "url": "https://busca-cv-lattes.cnpq.br/curriculo/7896362253252352",
+   "resultado": "pendente",
+   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "instagram.com",
+   "titulo": "PREFEITURA MUNICIPAL DE CAMPO FORMOSO (BA) 9 (5 AC, 4 PPIQ) + 13 CR",
+   "url": "https://www.instagram.com/p/Dhfo62xtmJt",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "instagram.com",
+   "titulo": "A professora e neuropsicopedagoga Cinthia Marques Chaves da Silva celebra sua ... - Instagram",
+   "url": "https://www.instagram.com/p/DhfsTLYhe27",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "instagram.com",
+   "titulo": "UNIPAMPA - UNIVERSIDADE FEDERAL DO PAMPA (RS) 1 vaga - Professor Substituto - Instagram",
+   "url": "https://www.instagram.com/p/Dhfoyi3Nbib",
+   "resultado": "fora_escopo",
+   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "querolicitacao.com.br",
+   "titulo": "Higienização e sanitização de… · Pregão 63/2027 · Marabá/PA - Quero Licitação",
+   "url": "https://querolicitacao.com.br/licitacoes/higienizacao-e-sanitizacao-de-reservatorios-de-agua-cisternas-e-caixas-d-agua-limpeza-e-desinfeccao-/18657063000180-1-000001/2027",
+   "resultado": "falso_positivo",
+   "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+  },
+  {
+   "fonte": "Alerta do Google",
+   "consulta": "Universidade Federal do Sul e Sudeste do",
+   "data": "2026-12-28",
+   "veiculo": "olhonalicitacao.com.br",
+   "titulo": "Pregão Eletrônico 100/2026: Contratação de mão de obra de serviços… - Olho na Licitação",
+   "url": "https://olhonalicitacao.com.br/licitacao/10763998000130-2026-186",
    "resultado": "pendente",
    "motivo": "Leitura inconclusiva; aguarda revisão editorial."
   },
@@ -5808,21 +4198,11 @@
    "fonte": "Alerta do Google",
    "consulta": "Universidade Federal do Sul e Sudeste do",
    "data": "2026-12-27",
-   "veiculo": "br.linkedin.com",
-   "titulo": "Taiane Marques - Graduanda em Geografia pela UNIFESSPA e estagiária da Secretaria ...",
-   "url": "https://br.linkedin.com/in/taiane-marques-36092741b",
-   "resultado": "fora_escopo",
-   "motivo": "Canal próprio, endereço fora do formato de publicação ou rede social."
-  },
-  {
-   "fonte": "Alerta do Google",
-   "consulta": "Universidade Federal do Sul e Sudeste do",
-   "data": "2026-12-27",
-   "veiculo": "cidades.io",
-   "titulo": "Medicina veterinária no Norte: onde estudar e notas do MEC - Cidades.io",
-   "url": "https://cidades.io/regiao/norte/cursos/medicina-veterinaria",
-   "resultado": "pendente",
-   "motivo": "Leitura inconclusiva; aguarda revisão editorial."
+   "veiculo": "blogdorenanrodrigues.com.br",
+   "titulo": "Ufopa, em Santarém, inicia em janeiro estudo sobre mercúrio em peixes amazônicos com a França",
+   "url": "https://blogdorenanrodrigues.com.br/materia/ufopa-em-santarem-inicia-em-janeiro-estudo-sobre-mercurio-em-peixes-amazonicos-com-a-franc-c86a9c",
+   "resultado": "valida",
+   "motivo": ""
   }
  ]
 }
