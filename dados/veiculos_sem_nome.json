@@ -9,6 +9,15 @@
   "exemplo": "Processo seletivo UFOPA – Edital 003/2026: 25 vagas - Agência Sertão"
  },
  {
+  "dominio": "atlaspublico.com.br",
+  "materias": 8,
+  "nomes": [
+   "atlaspublico.com.br",
+   "atlaspublico"
+  ],
+  "exemplo": "As inscrições para 57 concursos e processos seletivos se encerram esta semana. V"
+ },
+ {
   "dominio": "news.folhadoprogresso.com.br",
   "materias": 7,
   "nomes": [
@@ -19,13 +28,12 @@
   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
  },
  {
-  "dominio": "atlaspublico.com.br",
+  "dominio": "acertaquestoes.com.br",
   "materias": 6,
   "nomes": [
-   "atlaspublico.com.br",
-   "atlaspublico"
+   "acertaquestoes.com.br"
   ],
-  "exemplo": "Universidade Federal do Sul e Sudeste do Pará - Atlas Público"
+  "exemplo": "PSS Prefeitura de Castanhal (PA) – Edital nº 01/2026 – Professores - Acerta Ques"
  },
  {
   "dominio": "maraba.pa.gov.br",
@@ -54,14 +62,6 @@
    "O POVO"
   ],
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
- },
- {
-  "dominio": "acertaquestoes.com.br",
-  "materias": 5,
-  "nomes": [
-   "acertaquestoes.com.br"
-  ],
-  "exemplo": "Concurso da Prefeitura de Sapucaia/PA: banca escolhida, edital ainda não saiu"
  },
  {
   "dominio": "cursarei.com.br",
@@ -145,6 +145,22 @@
    "pontaporainforma.com.br"
   ],
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
+ },
+ {
+  "dominio": "brasilemfolhas.com.br",
+  "materias": 3,
+  "nomes": [
+   "brasilemfolhas.com.br"
+  ],
+  "exemplo": "Oito seleções públicas abrem 914 vagas no Pará"
+ },
+ {
+  "dominio": "busca-cv-lattes.cnpq.br",
+  "materias": 3,
+  "nomes": [
+   "busca-cv-lattes.cnpq.br"
+  ],
+  "exemplo": "Currículo Lattes (Ana Claudia Barbosa Figueiredo)"
  },
  {
   "dominio": "cidades.io",
@@ -291,12 +307,12 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
-  "dominio": "busca-cv-lattes.cnpq.br",
+  "dominio": "concursos.atlaspublico.com.br",
   "materias": 2,
   "nomes": [
-   "busca-cv-lattes.cnpq.br"
+   "concursos.atlaspublico.com.br"
   ],
-  "exemplo": "Currículo Lattes (Ana Claudia Barbosa Figueiredo)"
+  "exemplo": "Seleção UESB 2027 — 29 vagas, inscrições até 31/01/2027 · Portal de Concursos"
  },
  {
   "dominio": "novo2026.portaldoholanda.com.br",
@@ -398,14 +414,6 @@
   "exemplo": "46 concursos abrem inscrições na semana de 14 a 18 de dezembro para 4 mil vagas"
  },
  {
-  "dominio": "brasilemfolhas.com.br",
-  "materias": 2,
-  "nomes": [
-   "brasilemfolhas.com.br"
-  ],
-  "exemplo": "Unifesspa abre seleção para 20 professores substitutos"
- },
- {
   "dominio": "leiaja.com",
   "materias": 2,
   "nomes": [
@@ -495,6 +503,38 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "portalintercom.org.br",
+  "materias": 1,
+  "nomes": [
+   "portalintercom.org.br"
+  ],
+  "exemplo": "Pesquisadores(as) já podem submeter propostas de GTs para os Congressos Regionai"
+ },
+ {
+  "dominio": "faculfora.com.br",
+  "materias": 1,
+  "nomes": [
+   "faculfora.com.br"
+  ],
+  "exemplo": "Nota de corte Arquitetura e Urbanismo UNIFESSPA (Integral) – Sisu 2025 - Faculfo"
+ },
+ {
+  "dominio": "amazoniaonline.com.br",
+  "materias": 1,
+  "nomes": [
+   "amazoniaonline.com.br"
+  ],
+  "exemplo": "Concursos e processos seletivos no Pará reúnem mais de 900 vagas abertas"
+ },
+ {
+  "dominio": "ajudaenem.com",
+  "materias": 1,
+  "nomes": [
+   "ajudaenem.com"
+  ],
+  "exemplo": "Notas de corte do Sisu por instituição e curso | Ajuda ENEM"
+ },
+ {
   "dominio": "revistaarace.com.br",
   "materias": 1,
   "nomes": [
@@ -573,6 +613,14 @@
    "portaldoholanda.com.br"
   ],
   "exemplo": "Pará tem concursos com mais de mil vagas e prazos abertos até janeiro - Belém | "
+ },
+ {
+  "dominio": "agendatipara.com.br",
+  "materias": 1,
+  "nomes": [
+   "agendatipara.com.br"
+  ],
+  "exemplo": "Eventos - Agenda TI Pará - Agenda de Eventos de Tecnologia da Informação e Inova"
  },
  {
   "dominio": "projetomedicina.com.br",
@@ -725,14 +773,6 @@
    "mileku.com"
   ],
   "exemplo": "Simulador Sisu: notas de corte por cidade, faculdade e curso · Mileku"
- },
- {
-  "dominio": "concursos.atlaspublico.com.br",
-  "materias": 1,
-  "nomes": [
-   "concursos.atlaspublico.com.br"
-  ],
-  "exemplo": "6 seleções com inscrições abertas - Concursos - Atlas Público"
  },
  {
   "dominio": "heranking.com",
