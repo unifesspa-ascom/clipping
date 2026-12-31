@@ -1,35 +1,35 @@
 {
- "quando": "2026-12-30T03:59:22+00:00",
- "novas": 19,
- "inicio": "2026-12-23",
- "fim": "2026-12-30",
+ "quando": "2026-12-31T04:13:29+00:00",
+ "novas": 23,
+ "inicio": "2026-12-24",
+ "fim": "2026-12-31",
  "tipo_execucao": "schedule",
- "descartadas": 4,
- "total": 1344,
+ "descartadas": 9,
+ "total": 1367,
  "consultas": 203,
- "falhas": 6,
+ "falhas": 0,
  "por_fonte": {
-  "Tavily": 5,
+  "Tavily": 4,
   "Media Cloud": 0,
-  "Google": 0,
-  "Bing": 2,
+  "Google": 1,
+  "Bing": 1,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
-  "Portal Canaã": 0,
+  "Portal Canaã": 3,
   "Portal Pebão": 0,
   "Blog do Hiroshi Bogéa": 0,
-  "Portal Debate Carajás": 0,
+  "Portal Debate Carajás": 1,
   "Pebinha de Açúcar": 0,
   "Fato Regional": 0,
-  "Portal Amazônia": 1,
-  "Carajás O Jornal": 2,
+  "Portal Amazônia": 0,
+  "Carajás O Jornal": 0,
   "Portal Infopebas": 0,
   "Portal Chocopeba": 0,
   "Sudeste Paraense": 0,
   "Canaã Notícias": 0,
   "paraonline.com.br": 0,
   "portalpara24horas.com.br": 0,
-  "radiocarajasfm.com.br": 0,
+  "radiocarajasfm.com.br": 1,
   "paramais.com.br": 0,
   "A Província do Pará": 0,
   "redenoticiasdamazonia.com.br": 0,
@@ -119,7 +119,7 @@
   "cksonline.com.br (feed)": 0,
   "Ver-o-Fato (feed)": 0,
   "Estado do Pará Online (feed)": 0,
-  "Alerta do Google": 9,
+  "Alerta do Google": 12,
   "Gazeta Carajás (sitemap)": 0,
   "cksonline.com.br (sitemap)": 0,
   "Estado do Pará Online (sitemap)": 0
@@ -128,14 +128,14 @@
   "Tavily": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 5,
+   "novas": 4,
    "resultados_brutos": 16,
-   "duplicadas": 11,
+   "duplicadas": 12,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 1,
-   "pendentes": 4,
+   "pendentes": 3,
    "avisos": 1,
    "detalhes_avisos": [
     "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada."
@@ -148,8 +148,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 5,
-   "duplicadas": 5,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -159,28 +159,28 @@
   "Google": {
    "consultas": 4,
    "falhas": 0,
-   "novas": 0,
+   "novas": 1,
    "resultados_brutos": 20,
    "duplicadas": 14,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
+   "falsos_positivos": 1,
    "novas_validas": 0,
    "pendentes": 0,
-   "candidatas_sem_evidencia": 6
+   "candidatas_sem_evidencia": 5
   },
   "Bing": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 2,
-   "resultados_brutos": 15,
-   "duplicadas": 12,
-   "fora_intervalo": 0,
+   "novas": 1,
+   "resultados_brutos": 16,
+   "duplicadas": 11,
+   "fora_intervalo": 2,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
+   "falsos_positivos": 1,
    "novas_validas": 0,
-   "pendentes": 2,
-   "candidatas_sem_evidencia": 1
+   "pendentes": 0,
+   "candidatas_sem_evidencia": 2
   },
   "Zé Dudu": {
    "consultas": 2,
@@ -209,12 +209,12 @@
   "Portal Canaã": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 11,
-   "duplicadas": 8,
+   "novas": 3,
+   "resultados_brutos": 13,
+   "duplicadas": 7,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
+   "falsos_positivos": 3,
    "novas_validas": 0,
    "pendentes": 0,
    "candidatas_sem_evidencia": 3
@@ -246,13 +246,13 @@
   "Portal Debate Carajás": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 20,
-   "duplicadas": 0,
-   "fora_intervalo": 20,
+   "novas": 1,
+   "resultados_brutos": 2,
+   "duplicadas": 1,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 0,
+   "novas_validas": 1,
    "pendentes": 0
   },
   "Pebinha de Açúcar": {
@@ -282,25 +282,25 @@
   "Portal Amazônia": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 1,
+   "novas": 0,
    "resultados_brutos": 1,
-   "duplicadas": 0,
+   "duplicadas": 1,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 1,
+   "falsos_positivos": 0,
    "novas_validas": 0,
    "pendentes": 0
   },
   "Carajás O Jornal": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 2,
-   "resultados_brutos": 8,
-   "duplicadas": 6,
+   "novas": 0,
+   "resultados_brutos": 5,
+   "duplicadas": 5,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 1,
-   "novas_validas": 1,
+   "falsos_positivos": 0,
+   "novas_validas": 0,
    "pendentes": 0
   },
   "Portal Infopebas": {
@@ -378,12 +378,12 @@
   "radiocarajasfm.com.br": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 4,
+   "novas": 1,
+   "resultados_brutos": 2,
    "duplicadas": 1,
-   "fora_intervalo": 3,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
+   "falsos_positivos": 1,
    "novas_validas": 0,
    "pendentes": 0
   },
@@ -511,18 +511,18 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 7,
-   "duplicadas": 4,
+   "resultados_brutos": 4,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
    "pendentes": 0,
-   "candidatas_sem_evidencia": 3
+   "candidatas_sem_evidencia": 2
   },
   "DOL Carajás (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -530,10 +530,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "G1 Pará": {
    "consultas": 2,
@@ -669,7 +666,7 @@
   },
   "Carajás em Foco (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -677,10 +674,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "Xinguara Ativa": {
    "consultas": 2,
@@ -696,7 +690,7 @@
   },
   "Xinguara Ativa (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -704,10 +698,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "Plantão Canaã": {
    "consultas": 2,
@@ -761,9 +752,9 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 4,
+   "resultados_brutos": 8,
    "duplicadas": 0,
-   "fora_intervalo": 4,
+   "fora_intervalo": 8,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -771,7 +762,7 @@
   },
   "Agência Pará (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -779,10 +770,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "O Liberal": {
    "consultas": 2,
@@ -798,7 +786,7 @@
   },
   "O Liberal (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -806,10 +794,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "Estado do Pará Online": {
    "consultas": 2,
@@ -874,7 +859,7 @@
   },
   "Fala Sério Carajás (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -882,10 +867,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "Rede Brasil de Televisão": {
    "consultas": 2,
@@ -1299,8 +1281,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 1,
-   "duplicadas": 1,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1478,14 +1460,14 @@
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 9,
-   "resultados_brutos": 18,
-   "duplicadas": 4,
+   "novas": 12,
+   "resultados_brutos": 17,
+   "duplicadas": 1,
    "fora_intervalo": 0,
-   "fora_escopo": 5,
-   "falsos_positivos": 2,
-   "novas_validas": 2,
-   "pendentes": 5
+   "fora_escopo": 4,
+   "falsos_positivos": 3,
+   "novas_validas": 0,
+   "pendentes": 9
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
@@ -1528,7 +1510,7 @@
   "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada."
  ],
  "consumo_api_diario": {
-  "utc_date": "2026-12-30",
+  "utc_date": "2026-12-31",
   "requests": {
    "tavily": 2
   }
@@ -1680,6 +1662,14 @@
     "pontaporainforma.com.br"
    ],
    "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
+  },
+  {
+   "dominio": "concursos.atlaspublico.com.br",
+   "materias": 3,
+   "nomes": [
+    "concursos.atlaspublico.com.br"
+   ],
+   "exemplo": "Processo Seletivo Universidade Federal do Amapá 2026 - Concursos - Atlas Público"
   },
   {
    "dominio": "brasilemfolhas.com.br",
@@ -1842,12 +1832,28 @@
    "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
   },
   {
-   "dominio": "concursos.atlaspublico.com.br",
+   "dominio": "universobr.com.br",
    "materias": 2,
    "nomes": [
-    "concursos.atlaspublico.com.br"
+    "universobr.com.br"
    ],
-   "exemplo": "Seleção UESB 2027 — 29 vagas, inscrições até 31/01/2027 · Portal de Concursos"
+   "exemplo": "O Pontinho Delivey em Marabá: horário, telefone e endereço - UniversoBR"
+  },
+  {
+   "dominio": "descomplica.com.br",
+   "materias": 2,
+   "nomes": [
+    "descomplica.com.br"
+   ],
+   "exemplo": "Nota de corte Psicologia SiSU 2026: todas as universidades - Descomplica"
+  },
+  {
+   "dominio": "onlinelibrary.wiley.com",
+   "materias": 2,
+   "nomes": [
+    "onlinelibrary.wiley.com"
+   ],
+   "exemplo": "Experimental and DFT Study of the Antioxidant ..."
   },
   {
    "dominio": "novo2026.portaldoholanda.com.br",
@@ -2038,6 +2044,46 @@
    "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
   },
   {
+   "dominio": "vagaoficial.com.br",
+   "materias": 1,
+   "nomes": [
+    "vagaoficial.com.br"
+   ],
+   "exemplo": "Concurso Prefeitura de Nova Timboteua/PA 2026: Professor e outros cargos"
+  },
+  {
+   "dominio": "portalsudesteparaense.com.br",
+   "materias": 1,
+   "nomes": [
+    "portalsudesteparaense.com.br"
+   ],
+   "exemplo": "Vagas de Emprego - Portal Sudeste Paraense"
+  },
+  {
+   "dominio": "novaconcursos.com.br",
+   "materias": 1,
+   "nomes": [
+    "novaconcursos.com.br"
+   ],
+   "exemplo": "Concursos para o cargo Analista Tecnologia Informação"
+  },
+  {
+   "dominio": "mecnormas.mec.gov.br",
+   "materias": 1,
+   "nomes": [
+    "mecnormas.mec.gov.br"
+   ],
+   "exemplo": "Portaria MEC nº 887, de 29 de dezembro de 2026"
+  },
+  {
+   "dominio": "e-publicacoes.uerj.br",
+   "materias": 1,
+   "nomes": [
+    "e-publicacoes.uerj.br"
+   ],
+   "exemplo": "a informalidade urbana e a institucionalização de ações de regularização fundiár"
+  },
+  {
    "dominio": "portalintercom.org.br",
    "materias": 1,
    "nomes": [
@@ -2052,6 +2098,14 @@
     "faculfora.com.br"
    ],
    "exemplo": "Nota de corte Arquitetura e Urbanismo UNIFESSPA (Integral) – Sisu 2025 - Faculfo"
+  },
+  {
+   "dominio": "brasilgatewayconsulting.com",
+   "materias": 1,
+   "nomes": [
+    "brasilgatewayconsulting.com"
+   ],
+   "exemplo": "Sobre | Brasil Gateway Consulting"
   },
   {
    "dominio": "amazoniaonline.com.br",
@@ -2118,14 +2172,6 @@
    "exemplo": "Ufopa, em Santarém, inicia em janeiro estudo sobre mercúrio em peixes amazônicos"
   },
   {
-   "dominio": "universobr.com.br",
-   "materias": 1,
-   "nomes": [
-    "universobr.com.br"
-   ],
-   "exemplo": "Educação em Folha 17, Quadra 05, Marabá: 2 opções | UniversoBR"
-  },
-  {
    "dominio": "superprof.com.br",
    "materias": 1,
    "nomes": [
@@ -2172,14 +2218,6 @@
     "portalcapanema.net"
    ],
    "exemplo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil"
-  },
-  {
-   "dominio": "onlinelibrary.wiley.com",
-   "materias": 1,
-   "nomes": [
-    "onlinelibrary.wiley.com"
-   ],
-   "exemplo": "Spermatogenesis and sperm morphology of the <fc> ..."
   },
   {
    "dominio": "conectaprofessores.com",
@@ -3580,6 +3618,14 @@
     "unifap.br"
    ],
    "exemplo": "Inscrições abertas para doutorado em educação na Amazônia - UNIFAP"
+  },
+  {
+   "dominio": "studymaps.com.br",
+   "materias": 1,
+   "nomes": [
+    "studymaps.com.br"
+   ],
+   "exemplo": "Nota de corte UNIFESSPA 2026 - Sisu"
   },
   {
    "dominio": "globoplay.globo.com",

@@ -147,6 +147,14 @@
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
  },
  {
+  "dominio": "concursos.atlaspublico.com.br",
+  "materias": 3,
+  "nomes": [
+   "concursos.atlaspublico.com.br"
+  ],
+  "exemplo": "Processo Seletivo Universidade Federal do Amapá 2026 - Concursos - Atlas Público"
+ },
+ {
   "dominio": "brasilemfolhas.com.br",
   "materias": 3,
   "nomes": [
@@ -307,12 +315,28 @@
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
  },
  {
-  "dominio": "concursos.atlaspublico.com.br",
+  "dominio": "universobr.com.br",
   "materias": 2,
   "nomes": [
-   "concursos.atlaspublico.com.br"
+   "universobr.com.br"
   ],
-  "exemplo": "Seleção UESB 2027 — 29 vagas, inscrições até 31/01/2027 · Portal de Concursos"
+  "exemplo": "O Pontinho Delivey em Marabá: horário, telefone e endereço - UniversoBR"
+ },
+ {
+  "dominio": "descomplica.com.br",
+  "materias": 2,
+  "nomes": [
+   "descomplica.com.br"
+  ],
+  "exemplo": "Nota de corte Psicologia SiSU 2026: todas as universidades - Descomplica"
+ },
+ {
+  "dominio": "onlinelibrary.wiley.com",
+  "materias": 2,
+  "nomes": [
+   "onlinelibrary.wiley.com"
+  ],
+  "exemplo": "Experimental and DFT Study of the Antioxidant ..."
  },
  {
   "dominio": "novo2026.portaldoholanda.com.br",
@@ -503,6 +527,46 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "vagaoficial.com.br",
+  "materias": 1,
+  "nomes": [
+   "vagaoficial.com.br"
+  ],
+  "exemplo": "Concurso Prefeitura de Nova Timboteua/PA 2026: Professor e outros cargos"
+ },
+ {
+  "dominio": "portalsudesteparaense.com.br",
+  "materias": 1,
+  "nomes": [
+   "portalsudesteparaense.com.br"
+  ],
+  "exemplo": "Vagas de Emprego - Portal Sudeste Paraense"
+ },
+ {
+  "dominio": "novaconcursos.com.br",
+  "materias": 1,
+  "nomes": [
+   "novaconcursos.com.br"
+  ],
+  "exemplo": "Concursos para o cargo Analista Tecnologia Informação"
+ },
+ {
+  "dominio": "mecnormas.mec.gov.br",
+  "materias": 1,
+  "nomes": [
+   "mecnormas.mec.gov.br"
+  ],
+  "exemplo": "Portaria MEC nº 887, de 29 de dezembro de 2026"
+ },
+ {
+  "dominio": "e-publicacoes.uerj.br",
+  "materias": 1,
+  "nomes": [
+   "e-publicacoes.uerj.br"
+  ],
+  "exemplo": "a informalidade urbana e a institucionalização de ações de regularização fundiár"
+ },
+ {
   "dominio": "portalintercom.org.br",
   "materias": 1,
   "nomes": [
@@ -517,6 +581,14 @@
    "faculfora.com.br"
   ],
   "exemplo": "Nota de corte Arquitetura e Urbanismo UNIFESSPA (Integral) – Sisu 2025 - Faculfo"
+ },
+ {
+  "dominio": "brasilgatewayconsulting.com",
+  "materias": 1,
+  "nomes": [
+   "brasilgatewayconsulting.com"
+  ],
+  "exemplo": "Sobre | Brasil Gateway Consulting"
  },
  {
   "dominio": "amazoniaonline.com.br",
@@ -583,14 +655,6 @@
   "exemplo": "Ufopa, em Santarém, inicia em janeiro estudo sobre mercúrio em peixes amazônicos"
  },
  {
-  "dominio": "universobr.com.br",
-  "materias": 1,
-  "nomes": [
-   "universobr.com.br"
-  ],
-  "exemplo": "Educação em Folha 17, Quadra 05, Marabá: 2 opções | UniversoBR"
- },
- {
   "dominio": "superprof.com.br",
   "materias": 1,
   "nomes": [
@@ -637,14 +701,6 @@
    "portalcapanema.net"
   ],
   "exemplo": "Concursos no Pará encerram inscrições em breve; salários chegam a R$ 13 mil"
- },
- {
-  "dominio": "onlinelibrary.wiley.com",
-  "materias": 1,
-  "nomes": [
-   "onlinelibrary.wiley.com"
-  ],
-  "exemplo": "Spermatogenesis and sperm morphology of the <fc> ..."
  },
  {
   "dominio": "conectaprofessores.com",
@@ -2045,6 +2101,14 @@
    "unifap.br"
   ],
   "exemplo": "Inscrições abertas para doutorado em educação na Amazônia - UNIFAP"
+ },
+ {
+  "dominio": "studymaps.com.br",
+  "materias": 1,
+  "nomes": [
+   "studymaps.com.br"
+  ],
+  "exemplo": "Nota de corte UNIFESSPA 2026 - Sisu"
  },
  {
   "dominio": "globoplay.globo.com",
