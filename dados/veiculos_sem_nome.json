@@ -9,6 +9,14 @@
   "exemplo": "Processo seletivo UFOPA – Edital 003/2026: 25 vagas - Agência Sertão"
  },
  {
+  "dominio": "descomplica.com.br",
+  "materias": 9,
+  "nomes": [
+   "descomplica.com.br"
+  ],
+  "exemplo": "Nota de corte Pedagogia UNIFESSPA SiSU 2026 - Descomplica"
+ },
+ {
   "dominio": "atlaspublico.com.br",
   "materias": 8,
   "nomes": [
@@ -16,6 +24,14 @@
    "atlaspublico"
   ],
   "exemplo": "As inscrições para 57 concursos e processos seletivos se encerram esta semana. V"
+ },
+ {
+  "dominio": "acertaquestoes.com.br",
+  "materias": 8,
+  "nomes": [
+   "acertaquestoes.com.br"
+  ],
+  "exemplo": "PSS Prefeitura de Castanhal (PA) – Edital nº 01/2026 – Professores - Acerta Ques"
  },
  {
   "dominio": "news.folhadoprogresso.com.br",
@@ -26,14 +42,6 @@
    "folhadoprogresso.com.br"
   ],
   "exemplo": "Veterinário de 25 anos morre após carro colidir contra poste na BR-222, em Marab"
- },
- {
-  "dominio": "acertaquestoes.com.br",
-  "materias": 6,
-  "nomes": [
-   "acertaquestoes.com.br"
-  ],
-  "exemplo": "PSS Prefeitura de Castanhal (PA) – Edital nº 01/2026 – Professores - Acerta Ques"
  },
  {
   "dominio": "maraba.pa.gov.br",
@@ -95,6 +103,23 @@
    "gov.br"
   ],
   "exemplo": "Chamada de Apoio a Eventos de Empreendedorismo e Inovação apoiará 11 ações no 1º"
+ },
+ {
+  "dominio": "pciconcursos.com.br",
+  "materias": 4,
+  "nomes": [
+   "pciconcursos.com.br",
+   "PCI Concursos"
+  ],
+  "exemplo": "PCI Concursos - Pesquisa por Cargos"
+ },
+ {
+  "dominio": "cidades.io",
+  "materias": 4,
+  "nomes": [
+   "cidades.io"
+  ],
+  "exemplo": "Ciências sociais no Norte: onde estudar e notas do MEC - Cidades.io"
  },
  {
   "dominio": "journal.editorailustracao.com.br",
@@ -171,14 +196,6 @@
   "exemplo": "Currículo Lattes (Ana Claudia Barbosa Figueiredo)"
  },
  {
-  "dominio": "cidades.io",
-  "materias": 3,
-  "nomes": [
-   "cidades.io"
-  ],
-  "exemplo": "Medicina veterinária no Norte: onde estudar e notas do MEC - Cidades.io"
- },
- {
   "dominio": "resiclima.com.br",
   "materias": 3,
   "nomes": [
@@ -245,14 +262,6 @@
    "vestibulandoweb.com.br"
   ],
   "exemplo": "Sisu 2027 no Pará: confira os prazos e as notas do Enem aceitas em 5 instituiçõe"
- },
- {
-  "dominio": "pciconcursos.com.br",
-  "materias": 3,
-  "nomes": [
-   "PCI Concursos"
-  ],
-  "exemplo": "Unifesspa - PA adia abertura das inscrições para seleção de professores substitu"
  },
  {
   "dominio": "correiobraziliense.com.br",
@@ -323,12 +332,12 @@
   "exemplo": "O Pontinho Delivey em Marabá: horário, telefone e endereço - UniversoBR"
  },
  {
-  "dominio": "descomplica.com.br",
+  "dominio": "acha.studioadamas.com.br",
   "materias": 2,
   "nomes": [
-   "descomplica.com.br"
+   "acha.studioadamas.com.br"
   ],
-  "exemplo": "Nota de corte Psicologia SiSU 2026: todas as universidades - Descomplica"
+  "exemplo": "Unifesspa - Campus de Xinguara - Unidade 2 — Universidade pública em Xinguara - "
  },
  {
   "dominio": "onlinelibrary.wiley.com",
@@ -525,6 +534,14 @@
    "acessa.com"
   ],
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
+ },
+ {
+  "dominio": "journals.openedition.org",
+  "materias": 1,
+  "nomes": [
+   "journals.openedition.org"
+  ],
+  "exemplo": "Paradigma tecnológico e trajetórias do agrário amazônico: cumulatividade e condi"
  },
  {
   "dominio": "vagaoficial.com.br",

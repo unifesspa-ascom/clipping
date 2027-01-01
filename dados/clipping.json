@@ -1,5 +1,288 @@
 [
  {
+  "data": "2027-01-01",
+  "veiculo": "Carajás O Jornal",
+  "titulo": "CANAÃ DOS CARAJÁS, 30 ANOS DE AUTONOMIA: DA PRECARIEDADE DE UMA VILA DE COLONOS À GRANDEZA DE UMA POTÊNCIA ECONÔMICA NACIONAL",
+  "link": "https://carajasojornal.com.br/canaa-dos-carajas-30-anos-autonomia",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Canaã dos Carajás completa 30 anos de autonomia em 1º de janeiro de 2027. Conheça os pioneiros, os prefeitos e a virada econômica da cidade.",
+  "dominio": "carajasojornal.com.br",
+  "fontes": [
+   "Carajás O Jornal"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "revistas.ufg.br",
+  "titulo": "Vista do Processos de constituição subjetiva de mulheres-docentes-pesquisadoras da ...",
+  "link": "https://revistas.ufg.br/historia/article/view/83615/46295",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "... Processos de constituição subjetiva de mulheres-docentes-pesquisadoras da Universidade Federal do Sul e Sudeste do Pará Baixar Baixar PDF.",
+  "dominio": "revistas.ufg.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "pciconcursos.com.br",
+  "titulo": "PCI Concursos - Pesquisa por Cargos",
+  "link": "https://www.pciconcursos.com.br/cargos/professor-substituto-avicultura-manejo-de-animais-silvestres-nutricao-de-nao-ruminantes",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Unifesspa - Universidade Federal do Sul e Sudeste do Pará - PA · PROFESSOR SUBSTITUTO - AVICULTURA/MANEJO DE ANIMAIS SILVESTRES/NUTRIÇÃO DE NÃO ...",
+  "dominio": "pciconcursos.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "journals.openedition.org",
+  "titulo": "Paradigma tecnológico e trajetórias do agrário amazônico: cumulatividade e condições de ...",
+  "link": "https://journals.openedition.org/confins/74085",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (Unifesspa), ORCID: 0000-0002-5427-7211, diegomacedo@unifesspa.edu.br · Maurílio de Abreu Monteiro.",
+  "dominio": "journals.openedition.org",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "pagina_insuficiente_ou_incompativel",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "descomplica.com.br",
+  "titulo": "Nota de corte Pedagogia UNIFESSPA SiSU 2026 - Descomplica",
+  "link": "https://descomplica.com.br/sisu/nota-de-corte/pedagogia/unifesspa",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Pedagogia na UNIFESSPA : nota de corte 628,35 na ampla concorrência do SiSU 2026. Veja as cotas, os pesos e as notas por campus e turno.",
+  "dominio": "descomplica.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 11,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "descomplica.com.br",
+  "titulo": "Nota de corte Pedagogia SiSU 2026: todas as universidades - Descomplica",
+  "link": "https://descomplica.com.br/sisu/nota-de-corte/pedagogia",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIFESSPA Universidade Federal do Sul e Sudeste do Pará , PA, 628,35, –. UFFUniversidade Federal Fluminense4 opções de campus, turno e grau, RJ, de 629, ...",
+  "dominio": "descomplica.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "descomplica.com.br",
+  "titulo": "Nota de corte Geografia UNIFESSPA SiSU 2026 - Descomplica",
+  "link": "https://descomplica.com.br/sisu/nota-de-corte/geografia/unifesspa",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Geografia na UNIFESSPA : nota de corte de 596,84 a 623,42 na ampla concorrência do SiSU 2026. Veja as cotas, os pesos e as notas por campus e ...",
+  "dominio": "descomplica.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 11,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "descomplica.com.br",
+  "titulo": "Nota de corte Engenharia de Computação SiSU 2026: todas as universidades",
+  "link": "https://descomplica.com.br/sisu/nota-de-corte/engenharia-de-computacao",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIFESSPA Universidade Federal do Sul e Sudeste do Pará , PA, 725,20, 709,30. UFPBUniversidade Federal da Paraíba, PB, 730,66, 717,76. UEMUniversidade ...",
+  "dominio": "descomplica.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "descomplica.com.br",
+  "titulo": "Nota de corte Engenharia Florestal SiSU 2026: todas as universidades - Descomplica",
+  "link": "https://descomplica.com.br/sisu/nota-de-corte/engenharia-florestal",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "UNIFESSPA Universidade Federal do Sul e Sudeste do Pará , PA, 619,01, 610,65. UEAPUniversidade do Estado do Amapá, AP, 627,26, –. UNIMONTESUniversidade ...",
+  "dominio": "descomplica.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "descomplica.com.br",
+  "titulo": "Nota de corte Ciências Biológicas UNIFESSPA SiSU 2026 - Descomplica",
+  "link": "https://descomplica.com.br/sisu/nota-de-corte/ciencias-biologicas/unifesspa",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Ciências Biológicas na UNIFESSPA : nota de corte de 613,46 a 659,28 na ampla concorrência do SiSU 2026. Veja as cotas, os pesos e as notas por ...",
+  "dominio": "descomplica.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 12,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "descomplica.com.br",
+  "titulo": "Nota de corte Agronomia UNIFESSPA SiSU 2026 - Descomplica",
+  "link": "https://descomplica.com.br/sisu/nota-de-corte/agronomia/unifesspa",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Agronomia na UNIFESSPA : nota de corte 661,98 na ampla concorrência do SiSU 2026. Veja as cotas, os pesos e as notas por campus e turno.",
+  "dominio": "descomplica.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 11,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "cidades.io",
+  "titulo": "Ciências sociais no Norte: onde estudar e notas do MEC - Cidades.io",
+  "link": "https://cidades.io/regiao/norte/cursos/ciencias-sociais",
+  "termos": [
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) Marabá/PA · Bacharelado Pública Avaliação do curso 5/5 · nota de 2023 Censo 2024: 53 ...",
+  "dominio": "cidades.io",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 2,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "atlaspublico.com.br",
+  "titulo": "Portaria conjunta 366/2026 — DOU",
+  "link": "https://atlaspublico.com.br/regulacao/dou/portaria-conjunta-n-366-de-26-de-dezembro-de-2026-1083727",
+  "termos": [
+   "Unifesspa",
+   "Universidade Federal do Sul e Sudeste do Pará"
+  ],
+  "resumo": "MEC e MCTI renovaram por um ano a autorização da FADESP para atuar como fundação de apoio à UNIFESSPA . Atlas PúblicoEdição Diária. segunda-feira ...",
+  "dominio": "atlaspublico.com.br",
+  "fontes": [
+   "Google",
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "http_403",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 0,
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: reprodução de ato do Diário Oficial da União."
+ },
+ {
+  "data": "2026-12-31",
+  "veiculo": "Correio de Carajás",
+  "titulo": "Retrospectiva 2026: o ano em que Marabá foi notícia todos os dias",
+  "link": "https://correiodecarajas.com.br/retrospectiva-2026-o-ano-em-que-maraba-foi-noticia-todos-os-dias",
+  "termos": [
+   "Unifesspa",
+   "Feed do veículo"
+  ],
+  "resumo": "(…) do Tocantins, e o povo da Terra Indígena Mãe Maria ficou de luto. – Dia 28: “Em Marabá, ministro da Educação autoriza curso de Medicina da Unifesspa” . MARÇO – Dia 5: “Delegado diz que ocorrência com jet ski está sendo tratada como um...",
+  "dominio": "correiodecarajas.com.br",
+  "fontes": [
+   "Media Cloud",
+   "Bing",
+   "Correio de Carajás",
+   "Correio de Carajás (feed)"
+  ],
+  "diagnostico_leitura": "corpo_identificado",
+  "verificada": true,
+  "evidencia_corpo": true,
+  "mencoes": 1,
+  "situacao_editorial": "valida"
+ },
+ {
   "data": "2026-12-30",
   "veiculo": "vagaoficial.com.br",
   "titulo": "Concurso Prefeitura de Nova Timboteua/PA 2026: Professor e outros cargos",
@@ -38,6 +321,22 @@
   "mencoes": 1,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-30",
+  "veiculo": "sisusimulator.com.br",
+  "titulo": "HISTÓRIA — UNIFESSPA CAMPUS DE MARABÁ - UNIDADE I: nota de corte - SiSU Simulator",
+  "link": "https://sisusimulator.com.br/unifesspa/campus-de-maraba-unidade-i/historia-licenciatura",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Nota de corte de HISTÓRIA na UNIFESSPA CAMPUS DE MARABÁ - UNIDADE I, em Marabá – PA. Planeje-se para o ENEM agora mesmo!",
+  "dominio": "sisusimulator.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "descartada": true,
+  "motivo": "Conteúdo não jornalístico: fonte acadêmica, cadastro, documento ou serviço de consulta."
  },
  {
   "data": "2026-12-30",
@@ -212,6 +511,46 @@
   "verificada": false,
   "evidencia_corpo": false,
   "mencoes": 0,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-30",
+  "veiculo": "acha.studioadamas.com.br",
+  "titulo": "Unifesspa - Campus de Xinguara - Unidade 2 — Universidade pública em Xinguara - ACHA",
+  "link": "https://acha.studioadamas.com.br/estabelecimento/180b15a5-74af-4ad7-97aa-91103aa7e48f",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Unifesspa - Campus de Xinguara - Unidade 2 — Universidade pública em Xinguara/PA. Confira endereço completo, telefone/WhatsApp +55 94 2101-5934 e ...",
+  "dominio": "acha.studioadamas.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 4,
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2026-12-30",
+  "veiculo": "acha.studioadamas.com.br",
+  "titulo": "UNIFESSPA — Universidade em Luislândia (PA) - ACHA",
+  "link": "https://acha.studioadamas.com.br/estabelecimento/4eea74ae-65da-4b5b-a9da-d980df0bfa2e",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Consulte as informações de contato de UNIFESSPA e fale diretamente com o estabelecimento. Este perfil ainda não tem telefone ou WhatsApp válido ...",
+  "dominio": "acha.studioadamas.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 3,
   "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
   "situacao_editorial": "pendente"
  },
@@ -1077,7 +1416,8 @@
   "titulo": "Enfermagem, em Bragança, é curso mais concorrido na prova do \"Forma Pará\" | Agência Pará",
   "link": "https://agenciapara.com.br/noticia/36662/enfermagem-em-braganca-e-curso-mais-concorrido-na-prova-do-forma-para",
   "termos": [
-   "Universidade Federal do Sul e Sudeste do Pará"
+   "Universidade Federal do Sul e Sudeste do Pará",
+   "Unifesspa"
   ],
   "resumo": "(…) res executados pela Universidade do Estado do Pará (Uepa), pela Universidade Federal Rural da Amazônia (Ufra), pela Universidade Federal do Sul e Sudeste do Pará (Unifesspa) e pela Universidade Federal do Oeste do Pará (Ufopa). Lançado...",
   "dominio": "agenciapara.com.br",
@@ -26563,6 +26903,48 @@
   "mencoes": 0,
   "descartada": true,
   "motivo": "O texto da matéria não cita a Unifesspa."
+ },
+ {
+  "data": "2025-09-24",
+  "veiculo": "acertaquestoes.com.br",
+  "titulo": "Concurso UNIFESSPA 2025 – Edital 2: prova e resultado - Acerta Questões",
+  "link": "https://www.acertaquestoes.com.br/edital/27661-concurso-publico-unifesspa-2025-edital-02-2025",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "Concurso Público UNIFESSPA 2025 – Edital 02/2025 em PA. Salário A consultar, vários níveis. Questões grátis.",
+  "dominio": "acertaquestoes.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 10,
+  "data_feed": "2026-12-30",
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
+ },
+ {
+  "data": "2025-06-30",
+  "veiculo": "acertaquestoes.com.br",
+  "titulo": "Concurso UNIFESSPA 2025 – Edital 1: prova e resultado | Acerta Questões",
+  "link": "https://www.acertaquestoes.com.br/edital/22723-concurso-publico-unifesspa-2025-edital-01-2025",
+  "termos": [
+   "Unifesspa"
+  ],
+  "resumo": "O concurso público 01/2025 da UNIFESSPA (PA) foi organizado pela banca FADESP. O edital trouxe 24 cargos, com 110 vagas, e salários de R$ 3.029,90 ...",
+  "dominio": "acertaquestoes.com.br",
+  "fontes": [
+   "Alerta do Google"
+  ],
+  "diagnostico_leitura": "sem_bloco_editorial",
+  "verificada": false,
+  "evidencia_corpo": false,
+  "mencoes": 62,
+  "data_feed": "2026-12-31",
+  "motivo": "Leitura inconclusiva; aguarda revisão editorial.",
+  "situacao_editorial": "pendente"
  },
  {
   "data": "2025-05-31",
