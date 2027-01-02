@@ -1,17 +1,17 @@
 {
- "quando": "2027-01-01T04:14:21+00:00",
- "novas": 19,
- "inicio": "2026-12-25",
- "fim": "2027-01-01",
+ "quando": "2027-01-02T03:53:27+00:00",
+ "novas": 15,
+ "inicio": "2026-12-26",
+ "fim": "2027-01-02",
  "tipo_execucao": "schedule",
- "descartadas": 4,
- "total": 1386,
+ "descartadas": 7,
+ "total": 1401,
  "consultas": 203,
  "falhas": 5,
  "por_fonte": {
-  "Tavily": 0,
-  "Media Cloud": 1,
-  "Google": 1,
+  "Tavily": 7,
+  "Media Cloud": 0,
+  "Google": 0,
   "Bing": 0,
   "Zé Dudu": 0,
   "Correio de Carajás": 0,
@@ -117,7 +117,7 @@
   "cksonline.com.br (feed)": 0,
   "Ver-o-Fato (feed)": 0,
   "Estado do Pará Online (feed)": 0,
-  "Alerta do Google": 16,
+  "Alerta do Google": 7,
   "Gazeta Carajás (sitemap)": 0,
   "cksonline.com.br (sitemap)": 0,
   "Estado do Pará Online (sitemap)": 0
@@ -126,15 +126,19 @@
   "Tavily": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 0,
-   "resultados_brutos": 15,
-   "duplicadas": 14,
+   "novas": 7,
+   "resultados_brutos": 14,
+   "duplicadas": 3,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 0,
-   "novas_validas": 0,
+   "falsos_positivos": 6,
+   "novas_validas": 1,
    "pendentes": 0,
-   "candidatas_sem_evidencia": 1,
+   "avisos": 1,
+   "detalhes_avisos": [
+    "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada."
+   ],
+   "candidatas_sem_evidencia": 4,
    "requisicoes_api": 2,
    "consumo_diario_utc": 2,
    "limite_diario": 4
@@ -142,35 +146,35 @@
   "Media Cloud": {
    "consultas": 1,
    "falhas": 0,
-   "novas": 1,
+   "novas": 0,
    "resultados_brutos": 2,
-   "duplicadas": 1,
+   "duplicadas": 2,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
-   "novas_validas": 1,
+   "novas_validas": 0,
    "pendentes": 0
   },
   "Google": {
    "consultas": 4,
    "falhas": 0,
-   "novas": 1,
-   "resultados_brutos": 16,
-   "duplicadas": 9,
+   "novas": 0,
+   "resultados_brutos": 14,
+   "duplicadas": 11,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 1,
+   "falsos_positivos": 0,
    "novas_validas": 0,
    "pendentes": 0,
-   "candidatas_sem_evidencia": 6
+   "candidatas_sem_evidencia": 3
   },
   "Bing": {
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 15,
+   "resultados_brutos": 14,
    "duplicadas": 12,
-   "fora_intervalo": 1,
+   "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -205,8 +209,8 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 12,
-   "duplicadas": 9,
+   "resultados_brutos": 13,
+   "duplicadas": 10,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -290,12 +294,12 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 1,
-   "resultados_brutos": 6,
-   "duplicadas": 5,
+   "resultados_brutos": 8,
+   "duplicadas": 7,
    "fora_intervalo": 0,
    "fora_escopo": 0,
-   "falsos_positivos": 1,
-   "novas_validas": 0,
+   "falsos_positivos": 0,
+   "novas_validas": 1,
    "pendentes": 0
   },
   "Portal Infopebas": {
@@ -750,9 +754,9 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 5,
-   "duplicadas": 1,
-   "fora_intervalo": 4,
+   "resultados_brutos": 4,
+   "duplicadas": 2,
+   "fora_intervalo": 2,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
@@ -798,14 +802,13 @@
    "consultas": 2,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 3,
-   "duplicadas": 2,
+   "resultados_brutos": 0,
+   "duplicadas": 0,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "candidatas_sem_evidencia": 1
+   "pendentes": 0
   },
   "Estado do Pará Online (Bing)": {
    "consultas": 2,
@@ -1001,7 +1004,7 @@
   },
   "Portal Avança Pará (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1009,7 +1012,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "Portal Canaã Notícias": {
    "consultas": 2,
@@ -1049,7 +1055,7 @@
   },
   "AF Notícias (Bing)": {
    "consultas": 2,
-   "falhas": 0,
+   "falhas": 1,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1057,7 +1063,10 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0
+   "pendentes": 0,
+   "erros": [
+    "ParseError (código do parser 4)"
+   ]
   },
   "Berokan FM": {
    "consultas": 2,
@@ -1097,7 +1106,7 @@
   },
   "A Gazeta do Tapajós (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1105,10 +1114,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "Portal Pebão (Google direcionado)": {
    "consultas": 2,
@@ -1148,7 +1154,7 @@
   },
   "Carajás O Jornal (Bing)": {
    "consultas": 2,
-   "falhas": 1,
+   "falhas": 0,
    "novas": 0,
    "resultados_brutos": 0,
    "duplicadas": 0,
@@ -1156,10 +1162,7 @@
    "fora_escopo": 0,
    "falsos_positivos": 0,
    "novas_validas": 0,
-   "pendentes": 0,
-   "erros": [
-    "ParseError (código do parser 4)"
-   ]
+   "pendentes": 0
   },
   "Sudeste Paraense (Google direcionado)": {
    "consultas": 2,
@@ -1285,8 +1288,8 @@
    "consultas": 1,
    "falhas": 0,
    "novas": 0,
-   "resultados_brutos": 0,
-   "duplicadas": 0,
+   "resultados_brutos": 1,
+   "duplicadas": 1,
    "fora_intervalo": 0,
    "fora_escopo": 0,
    "falsos_positivos": 0,
@@ -1467,14 +1470,14 @@
   "Alerta do Google": {
    "consultas": 2,
    "falhas": 0,
-   "novas": 16,
-   "resultados_brutos": 29,
-   "duplicadas": 4,
+   "novas": 7,
+   "resultados_brutos": 21,
+   "duplicadas": 3,
    "fora_intervalo": 0,
-   "fora_escopo": 9,
-   "falsos_positivos": 2,
-   "novas_validas": 0,
-   "pendentes": 14
+   "fora_escopo": 11,
+   "falsos_positivos": 1,
+   "novas_validas": 1,
+   "pendentes": 5
   },
   "Gazeta Carajás (sitemap)": {
    "consultas": 1,
@@ -1514,11 +1517,12 @@
   }
  },
  "avisos": [
+  "Tavily: teto de 10 resultados por consulta; cobertura pode estar truncada.",
   "paraonline.com.br: WordPress API indisponível na página 1 (JSONDecodeError)",
   "paraonline.com.br: WordPress API indisponível na página 1 (JSONDecodeError)"
  ],
  "consumo_api_diario": {
-  "utc_date": "2027-01-01",
+  "utc_date": "2027-01-02",
   "requests": {
    "tavily": 2
   }
@@ -1595,6 +1599,14 @@
     "O POVO"
    ],
    "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
+  },
+  {
+   "dominio": "concursos.atlaspublico.com.br",
+   "materias": 5,
+   "nomes": [
+    "concursos.atlaspublico.com.br"
+   ],
+   "exemplo": "Processo Seletivo Universidade Estadual de Santa Cruz 2026 - Concursos - Atlas P"
   },
   {
    "dominio": "cursarei.com.br",
@@ -1695,14 +1707,6 @@
     "pontaporainforma.com.br"
    ],
    "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
-  },
-  {
-   "dominio": "concursos.atlaspublico.com.br",
-   "materias": 3,
-   "nomes": [
-    "concursos.atlaspublico.com.br"
-   ],
-   "exemplo": "Processo Seletivo Universidade Federal do Amapá 2026 - Concursos - Atlas Público"
   },
   {
    "dominio": "brasilemfolhas.com.br",
@@ -1847,6 +1851,14 @@
     "conexaoto.com.br"
    ],
    "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+  },
+  {
+   "dominio": "vagaoficial.com.br",
+   "materias": 2,
+   "nomes": [
+    "vagaoficial.com.br"
+   ],
+   "exemplo": "Concurso DPU 2026: Defensor Público Federal de Segunda Categoria 2"
   },
   {
    "dominio": "universobr.com.br",
@@ -2061,20 +2073,20 @@
    "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
   },
   {
+   "dominio": "eagendas.cgu.gov.br",
+   "materias": 1,
+   "nomes": [
+    "eagendas.cgu.gov.br"
+   ],
+   "exemplo": "e-Agendas - Sistema Eletrônico de Agendas do Poder Executivo Federal"
+  },
+  {
    "dominio": "journals.openedition.org",
    "materias": 1,
    "nomes": [
     "journals.openedition.org"
    ],
    "exemplo": "Paradigma tecnológico e trajetórias do agrário amazônico: cumulatividade e condi"
-  },
-  {
-   "dominio": "vagaoficial.com.br",
-   "materias": 1,
-   "nomes": [
-    "vagaoficial.com.br"
-   ],
-   "exemplo": "Concurso Prefeitura de Nova Timboteua/PA 2026: Professor e outros cargos"
   },
   {
    "dominio": "portalsudesteparaense.com.br",

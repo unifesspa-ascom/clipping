@@ -72,6 +72,14 @@
   "exemplo": "Congresso dá aval para créditos suplementares e especiais; veja o que foi aprova"
  },
  {
+  "dominio": "concursos.atlaspublico.com.br",
+  "materias": 5,
+  "nomes": [
+   "concursos.atlaspublico.com.br"
+  ],
+  "exemplo": "Processo Seletivo Universidade Estadual de Santa Cruz 2026 - Concursos - Atlas P"
+ },
+ {
   "dominio": "cursarei.com.br",
   "materias": 5,
   "nomes": [
@@ -170,14 +178,6 @@
    "pontaporainforma.com.br"
   ],
   "exemplo": "MEC credencia novos campi da UFRGS e da Unifesspa"
- },
- {
-  "dominio": "concursos.atlaspublico.com.br",
-  "materias": 3,
-  "nomes": [
-   "concursos.atlaspublico.com.br"
-  ],
-  "exemplo": "Processo Seletivo Universidade Federal do Amapá 2026 - Concursos - Atlas Público"
  },
  {
   "dominio": "brasilemfolhas.com.br",
@@ -322,6 +322,14 @@
    "conexaoto.com.br"
   ],
   "exemplo": "Finep destina quase R$ 150 milhões para fortalecer a infraestrutura de pesquisa "
+ },
+ {
+  "dominio": "vagaoficial.com.br",
+  "materias": 2,
+  "nomes": [
+   "vagaoficial.com.br"
+  ],
+  "exemplo": "Concurso DPU 2026: Defensor Público Federal de Segunda Categoria 2"
  },
  {
   "dominio": "universobr.com.br",
@@ -536,20 +544,20 @@
   "exemplo": "Ossos encontrados em obra de ferrovia no Maranhão são de dinossauro pescoçudo"
  },
  {
+  "dominio": "eagendas.cgu.gov.br",
+  "materias": 1,
+  "nomes": [
+   "eagendas.cgu.gov.br"
+  ],
+  "exemplo": "e-Agendas - Sistema Eletrônico de Agendas do Poder Executivo Federal"
+ },
+ {
   "dominio": "journals.openedition.org",
   "materias": 1,
   "nomes": [
    "journals.openedition.org"
   ],
   "exemplo": "Paradigma tecnológico e trajetórias do agrário amazônico: cumulatividade e condi"
- },
- {
-  "dominio": "vagaoficial.com.br",
-  "materias": 1,
-  "nomes": [
-   "vagaoficial.com.br"
-  ],
-  "exemplo": "Concurso Prefeitura de Nova Timboteua/PA 2026: Professor e outros cargos"
  },
  {
   "dominio": "portalsudesteparaense.com.br",
